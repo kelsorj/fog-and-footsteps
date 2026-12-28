@@ -20,6 +20,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750103001000',
+    image: 'bayjonesarms',
+    title: 'Bay Street at Jones',
+    note: 'Added paired curved traffic signal arms. Positions estimated from both approaches.',
+    walk: './#walk--459_-1548_0000356',
+    shot: '1277954587208582',
+  },
+  {
+    code: '060750103001000',
     image: 'bayjonesislands',
     title: 'Bay, Jones and Columbus curbs',
     note: 'Matched curb returns and two islands to the survey. Signals and street paint pending.',

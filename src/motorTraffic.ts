@@ -1,4 +1,4 @@
-import { bayJunctions, bayPoles } from "./bayHyde"
+import { bayJunctions, bayPoles, jonesArms } from "./bayHyde"
 import { thirdKingSignal } from './kingThird'
 import type { SignalHead } from './streets'
 import { StreetActivity } from './streetActivity'
@@ -143,7 +143,7 @@ export class MotorTraffic {
       this.layer,
       new T.CylinderGeometry(0.148, 0.148, 0.02, 12).rotateZ(Math.PI / 2),
       new T.MeshBasicMaterial(),
-      heads.length + 1 + 2 * bayPoles.length,
+      heads.length + 1 + 2 * bayPoles.length + jonesArms.length,
     )
     this.streetActivity = new StreetActivity(scene)
     this.decks = deckCars(world.decks)
@@ -362,6 +362,13 @@ export class MotorTraffic {
       const lens = lenses[this.flow.signal(signalPhase(1264.63, 1764.62), false)]
       this.local.makeRotationY(head.angle).setPosition(head.x, head.y + lens.offset, head.z)
       add(this.signals, this.local, lens.color)
+    }
+    if (this.world.loaded.get('-2_-7')?.near && Math.hypot(x+441,z+1550)<400) {
+      const lens = lenses[this.flow.signal(signalPhase(-441.22,-1549.79), true)]
+      for (const {x,z,dx,reach} of jonesArms) {
+        const height = this.world.terrain.at(x,z) + 6.15
+        add(this.signals, this.local.makeTranslation(x+dx*0.27,height+lens.offset,z+reach),lens.color)
+      }
     }
     if (this.world.loaded.get('-3_-7')?.near) for (const junction of bayJunctions) {
       if (Math.abs(x-junction.x) > 400 || Math.abs(z-junction.z) > 400) continue

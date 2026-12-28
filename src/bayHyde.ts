@@ -65,3 +65,27 @@ export function baySignals(b: Batch) {
     b.box(0x292d2b, x, y+2.6, z+dz*0.29, 0.47, 0.52, 0.46)
   }
 }
+
+// Bay approaches in the August 2025 panoramas. Mast reach and height
+// estimated from the crosswalks. Keep each base behind the surveyed curb.
+export const jonesArms = [
+  { x: -451.8, z: -1558.7, dx: 1, reach: 6.2 },
+  { x: -447.1, z: -1540.1, dx: -1, reach: -7.1 },
+]
+
+export function jonesSignals(b: Batch) {
+  for (const {x,z,dx,reach} of jonesArms) {
+    const y = b.at(x,z)
+    b.post(0x565957,x,y-0.15,z,5.3,0.2)
+    b.post(0x424643,x,y-0.15,z,0.77,0.36)
+    const arc = (t: number): [number,number,number] =>
+      [x,y+4.9+1.25*t*(2-t),z+reach*t]
+    for (let i=0;i<6;i++) b.rod(0x656965,arc(i/6),arc((i+1)/6),0.135)
+    const tip = z+reach
+    b.box(0x202622,x,y+6.15,tip,0.38,1.44,0.53)
+    for (const h of [5.71,6.15,6.59]) {
+      b.rod(0x151a18,[x+dx*0.18,y+h,tip],[x+dx*0.25,y+h,tip],0.35)
+      b.box(0x202622,x+dx*0.33,y+h+0.18,tip,0.31,0.04,0.37)
+    }
+  }
+}

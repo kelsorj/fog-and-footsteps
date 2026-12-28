@@ -294,6 +294,7 @@ For each linked node, record the result of the visual corner and crossing review
 | Bay window grilles | 1,605 | 0 | Restored 0049625 street front. Roof heights estimated. |
 | Bay courtyard | 1,605 | 0 | Restored 0009957 street front. Roof heights estimated. |
 | Bay, Columbus and Jones | 1,605 | 0 | Rebuilt curb returns and two islands from DataSF. |
+| Bay at Jones | 1,605 | 0 | Paired overhead signals estimated from both approaches. |
 
 ## Diller Building on Third
 

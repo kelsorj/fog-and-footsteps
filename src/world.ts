@@ -1,4 +1,4 @@
-import { baySignals } from "./bayHyde"
+import { baySignals, jonesSignals } from "./bayHyde"
 import { varneyFronts } from './varneyFronts'
 import { paintBrannanApproach } from './brannanApproach'
 import { brannanRow } from './brannanRow'
@@ -2991,6 +2991,7 @@ export class CityWorld {
     }
     if (near && key === '-3_-6') chestnutStop(b, block.owned)
     if (near && key === "-3_-7") baySignals(b)
+    if (near && key === "-2_-7") jonesSignals(b)
     if (near && key === "-3_-7") for (let x = -526.45; x < -511.45; x += 2)
       block.colliders.push(this.player.box(x, b.at(x,-1561)+0.4, -1561, 2, 1.5, 0.24))
     if (near && key === "-3_-7") for (const x of [-679,-672.1])
