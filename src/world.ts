@@ -615,6 +615,17 @@ export class Relief extends Elevation {
       const fit = Math.min(1, (x+605)/5, (-590-x)/5, (z+1505)/5, (-1480-z)/5)
       return h + fit * (super.at(-590,z) + 0.14 - h)
     }
+    // Keep the driveway continuous with the top of the Francisco stairs.
+    const driveway = x > -620 && x < -607 && z > -1469 && z < -1451
+    if (driveway) {
+      const fit = Math.min(1, (x+620)/4, (-607-x)/3, (z+1469)/5, (-1451-z)/4)
+      const apron = 44.06 + Math.max(0, -1456-z)*0.06
+      if (x <= -615 || z <= -1460) return h + fit * (apron - h)
+      const mix = Math.min(1, (z+1460)/8, (x+615)/7)
+      const steps = 44.06 - Math.max(0, x+610)*8.06/12
+      const ground = h + mix * (steps-h)
+      return ground + fit * (apron-ground)
+    }
     if (x > -615 && x < -575 && z < -1390 && z > -1460) {
       // Preserve the two street grades across the five-metre relief grid.
       const edge = -592 - Math.max(0, -1438 - z) * 0.87
@@ -2941,6 +2952,7 @@ export class CityWorld {
       if (near) {
         block.colliders.push(this.player.box(-613, b.at(-613, -1457)+1, -1466.5, 6, 4, 5))
         block.colliders.push(this.player.box(-610.2, b.at(-613, -1457), -1460.5, 0.25, 2, 7))
+        block.colliders.push(this.player.box(-610.03, b.at(-613, -1456), -1454.4, 0.34, 2, 4.45))
         for (let x = -609; x < -598; x += 2)
           block.colliders.push(this.player.box(x, b.at(x, -1452), -1452, 2, 3, 0.38))
       }

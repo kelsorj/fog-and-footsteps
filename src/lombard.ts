@@ -1536,12 +1536,17 @@ export function franciscoGarage(b: Batch, near: boolean) {
   front.ledge(0x37472b, 3, y+3, 6.1, 0.29, 0.58)
   garage(front, 3, y, 5.45, 0xa8a29a, false)
   const landing = b.at(-613, -1456) + 0.1
-  const grade = (z: number) => landing + (y-landing)*(-1456-z)/8
-  for (let i = 0; i < 8; i++) {
-    const z = -1456-i
-    b.quad('flat', 0xbcb2a5, [-616,grade(z),z], [-610,grade(z),z], [-610,grade(z-1),z-1], [-616,grade(z-1),z-1])
-    b.quad('flat', 0xb2a797, [-610,grade(z),z], [-610,grade(z-1),z-1], [-610,landing-4,z-1], [-610,landing-4,z])
+  const grade = (z: number) => b.at(-610.2, z)
+  const pole = b.at(-610.3, -1452.4)
+  b.post(0x99856a, -610.3, pole-0.4, -1452.4, 8.8, 0.15)
+  if (near) {
+    b.box(0x515358,-610.75,pole+3.7,-1452.4,1.06,0.24,0.055)
+    b.box(0x515358,-610.3,pole+3.42,-1452.93,0.055,0.24,1.17)
+    b.box(0xe2e1db,-610.3,pole+2.68,-1452.28,0.43,0.65,0.04)
+    b.box(0x45865b,-610.3,pole+2.92,-1452.25,0.4,0.13,0.03)
   }
+  b.box(0x555451,-610.03,landing-2,-1454.4,0.34,5,4.45)
+  b.box(0x77736b,-610.03,landing+0.54,-1454.4,0.45,0.12,4.45)
   b.box(plaster, -610.2, landing-1, -1457, 0.45, 4.3, 0.5)
   b.rod(0x292925, [-610.2, grade(-1457)+0.92, -1457], [-610.2,y+0.92,-1464], 0.08)
   if (near) for (let i = 0; i < 35; i++)
