@@ -20,6 +20,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750102011002',
+    image: 'lombardwhite',
+    title: 'Lombard garden stair',
+    note: 'White stucco, iron balconies, garden stair and tile canopy.',
+    walk: './#walk--758_-1237_0023512',
+    shot: '968079380416820',
+  },
+  {
+    code: '060750102011002',
     image: 'lombardyellow',
     title: 'Lombard west of Hyde',
     note: 'Yellow stucco, fire escape, tile eaves and two garages.',

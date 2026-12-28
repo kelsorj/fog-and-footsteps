@@ -1550,6 +1550,8 @@ Galileo 0001683. Compared [entrance](https://www.mapillary.com/app/?pKey=2518227
 
 Galileo Gymnasium 0001683. Compared [Bay](https://www.mapillary.com/app/?pKey=661656858938619) and [Van Ness](https://www.mapillary.com/app/?pKey=843193393776890) by GoProMAX3M, [hall](https://www.mapillary.com/app/?pKey=982402065664312) and [1925 inscription](https://www.mapillary.com/app/?pKey=2607464006227955) by WavyPanels via Mapillary CC BY-SA 4.0. Roof heights estimated. Ramp and board open.
 
+Lombard 0023512. [East](https://www.mapillary.com/app/?pKey=968079380416820) and [front](https://www.mapillary.com/app/?pKey=2900282123620154) by WavyPanels, [west](https://www.mapillary.com/app/?pKey=788207899165860) by compassdata via Mapillary CC BY-SA 4.0. White stucco, divided lights, balconies and garden stair. Stair dimensions, roof height and hidden elevations estimated.
+
 Lombard 0013919. [East](https://www.mapillary.com/app/?pKey=373481564239076) by MaxwellBB and [west](https://www.mapillary.com/app/?pKey=294961199656213) by DonWhite via Mapillary CC BY-SA 4.0 reveal garages hidden by a truck in 2021. Estimated roof height from sidewalk to accommodate the visible garage level. Side openings, roof height and driveway grades open. Larkin at Lombard already passes curb sampling. Crossing paint unconfirmed.
 
 Lombard 0032105. [June](https://www.mapillary.com/app/?pKey=420052893467644) and [February](https://www.mapillary.com/app/?pKey=3198046253854244) by CartographDots, [August](https://www.mapillary.com/app/?pKey=746363929777261) by compassdata via Mapillary CC BY-SA 4.0. Upper terrace and framework, summer vine. Garage grade, rear elevations and dimensions open.

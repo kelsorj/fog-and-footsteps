@@ -338,6 +338,7 @@ For each linked node, record the result of the visual corner and crossing review
 | Lombard 0080952 and 0033339 | 1,605 | 0 | Bay, arched openings and coral front. |
 | Lombard 0032105 | 1,605 | 0 | Terrace and flowering vine. Garage grade open. |
 | Lombard 0013919 | 1,605 | 0 | Yellow corner, balconies and garages. |
+| Lombard 0023512 | 1,605 | 0 | Garden stair, upper story and balcony rails. |
 
 ## Diller Building on Third
 

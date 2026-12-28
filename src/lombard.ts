@@ -3753,3 +3753,57 @@ export function lombardYellow(b: Batch, lot: Building, near: boolean) {
   }
   return recordProfile(lot,parts)
 }
+
+// White stucco west of Hyde, Mapillary 2900282123620154 and 968079380416820.
+export function lombardWhite(b: Batch, lot: Building, near: boolean) {
+  const parts: Part[]=[], p=lot.p
+  const white=0xe3e4ec, trim=0xf6f4eb, tile=0xb6603b
+  const w=new Wall(b,...p[8],...p[9])
+  const y=b.at(-768,-1247.7), deck=y+9.36
+  shell(b,parts,p,lot.base-5,deck,white)
+  const upper:[number,number][]=[[-773.3,-1248.23],[-763.1,-1247.97],[-763.1,-1259.7],[-773.3,-1259.7]]
+  const attic=new Wall(b,...upper[0],...upper[1])
+  shell(b,parts,upper,deck,deck+2.79,white,tile)
+  hip(attic,attic.len,11.6,deck+2.79,0.58,tile)
+  w.ledge(trim,w.len/2,deck-0.23,w.len,0.32,0.51)
+  w.ledge(tile,w.len/2,deck,w.len,0.14,0.58)
+  for(const u of [2,16.26]) railing(w,u,deck,3.92,0,trim)
+  const pane=(wall:Wall,u:number,h:number,width:number,height:number,balcony=false)=>{
+    windowPane(wall,u,h,width,height,3,0,trim)
+    if(near) for(let j=1;j<6;j++) wall.ledge(trim,u,h+height*j/6,width,0.03,0.035,0.078)
+    if(!balcony) return
+    wall.ledge(white,u,h-0.12,width+0.29,0.19,0.85,0.35)
+    if(near) {
+      railing(wall,u,h,width+0.23,0.74)
+      for(const s of [-1,1]) wall.ledge(0x393837,u+s*(width/2+0.11),h+0.82,0.04,0.045,0.74,0.37)
+    }
+  }
+  for(const u of [1.44,5.1,8.76]) pane(attic,u,deck+0.22,1.45,u===5.1?2.12:1.64,u===5.1)
+  for(const h of [y+3.7,y+6.92]) {
+    for(const u of [2.78,15.67]) pane(w,u,h,1.24,2.17,true)
+    for(const u of [0.74,4.36,5.63,12.73,14,17.57]) pane(w,u,h+0.41,1,1.39)
+  }
+  for(const u of [6.99,10.98]) pane(w,u,y+7.33,1,1.39)
+  garage(w,4.59,y,3.83,trim,true)
+  arch(w,16.94,y-0.25,0.69,2.44,0.26,0.06,trim,0x857d78)
+  for(const u of [12.24,14.6]) pane(w,u,y+1.03,1,1.18)
+  w.face('flat',0x463932,7.97,y+3.26,2.03,2.06,0.06)
+  w.ledge(trim,9,y+5.45,3.51,0.33,1.26,0.57)
+  hip(panel(w,7.19,10.81,1.11),3.62,1.12,y+5.66,0.47,tile,true)
+  w.ledge(white,8.27,y+1.53,3.33,3.5,1.88,0.92)
+  for(let i=0;i<18;i++) {
+    const h=3.25-i*0.18
+    w.ledge(0xd5c7b9,10.06+i*0.28,y+h/2-0.09,0.29,h+0.18,1.68,0.88)
+  }
+  for(let i=0;i<17;i++) {
+    const u=6.72+i*0.46,h=3.36-Math.max(0,u-9.6)*0.61
+    w.ledge(white,u,y+h/2-0.15,0.47,h+0.35,0.23,1.74)
+    b.solid('crown',i%2?0x46522e:0x576438,...w.pt(u,y+h-0.09+0.14*Math.sin(i),1.84),1.19,1.51,0.95)
+    if (near) {
+      const trail=0.38+0.57*Math.sin(3.9*i)**2
+      b.solid('crown',0x39472b,...w.pt(u,y+h-trail,1.99),0.96,1.21,0.79)
+      b.solid('crown',0x68753e,...w.pt(u+0.15,y+h+0.23*Math.cos(3*i),2.13),0.71,0.81,0.62)
+    }
+  }
+  return recordProfile(lot,parts)
+}
