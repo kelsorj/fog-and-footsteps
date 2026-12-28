@@ -20,6 +20,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750102022004',
+    image: 'northviewhomes',
+    title: 'North View Court houses',
+    note: 'Rebuilt blue and red stucco homes with tiled roofs and garages.',
+    walk: './#walk--930_-1548_0054594',
+    shot: '24058994440439665',
+  },
+  {
+    code: '060750102022004',
     image: 'northviewcourt',
     title: 'North View Court at Bay',
     note: 'Added concrete paving, signs and planting at the court entrance.',

@@ -3270,3 +3270,56 @@ export function northViewCourt(b: Batch, owned: Material[]) {
   for (const d of [-2,0,2,4]) shrub(west,-0.84,d,1.32)
   urbanTrees(b,[[-941.24,-1532.68],[-949.96,-1525.36],[-940.67,-1518.27]],0.73)
 }
+
+// South side of Bay on either side of North View Court.
+export function northViewHomes(b: Batch, lot: Building, near: boolean) {
+  const parts: Part[]=[]
+  const blue=lot.id==='0054594'
+  const paint=blue?0x79829c:0xb34f40
+  const trim=blue?0xefe6d7:0xd7b18e
+  const w=blue?new Wall(b,-922.58,-1536.44,-939.65,-1536.38)
+    :new Wall(b,-956.37,-1535.64,-973.82,-1537.76)
+  const y=b.at(w.x,w.z)
+  const top=y+(blue?6.55:6.86)
+  const p=blue?lot.p.slice(6):lot.p.slice(4,13)
+  const outline=blue?[[-922.58,-1536.44] as [number,number],...p]:p
+  shell(b,parts,outline,lot.base-5,top,paint)
+  hip(w,w.len,7.87,top,0.82,0x995340,true)
+  if (near) for (let u=0;u<w.len;u+=0.19)
+    b.rod(0xb46a4f,w.pt(u,top,-0.01),w.pt(u,top-0.04,0.29),0.13)
+  if (blue) {
+    for (const [u,width] of [[2.04,3.2],[8.85,4.42]]) {
+      for (const side of bow(w,parts,u,width,y+2.66,top,paint))
+        windowPane(side,side.len/2,y+3.49,side.len-0.15,1.89,side.len>1.6?3:1,0.06,trim)
+    }
+    garage(w,8.85,y,3.86,0x696473,false)
+    for (let j=0;j<5;j++) w.ledge(trim,8.85,y+j*0.55,3.94,0.048,0.05,0.14)
+    for (let j=0;j<4;j++) w.ledge(trim,6.92+j*1.28,y+1.12,0.054,2.25,0.05,0.14)
+    for (const u of [2.12,5.35]) windowPane(w,u,y+0.91,1.11,1.4,1,0.06,trim)
+    windowPane(w,5.39,y+4.02,1.57,1.39,2,0.06,trim)
+    arch(w,11.99,y+2.92,0.79,1.79,0.43,0.08,paint,0x352627)
+    w.ledge(paint,12.54,y+1.23,3.12,3.36,1.1,0.54)
+    for (let j=0;j<5;j++) w.ledge(trim,11.28+j*0.32,y+3.18,0.12,0.59,0.16,1.03)
+    w.ledge(trim,12.54,y+3.51,3.18,0.09,0.23,1.03)
+    for (let j=0;j<15;j++) {
+      const h=2.91*(1-j/15)
+      w.ledge(paint,14.17+j*0.22,y+h/2-0.19,0.23,h+0.38,1.1,0.57)
+    }
+    b.rod(trim,w.pt(14.07,y+3.48,1.03),w.pt(17.31,y+0.78,1.03),0.09)
+    w.ledge(paint,14.78,y+3.52,0.78,7.74,0.49,0.18)
+    for (const u of [13.73,16.17]) windowPane(w,u,y+4.06,1.02,1.21,2,0.07,trim)
+    for (const u of [1,2.3,3.6,4.9,6,12.96,14.39]) shrub(w,u,0.62,0.94)
+  } else {
+    garage(w,11.45,y,3.07,0x89382e,false)
+    for (const u of [2.41,4.63,10.9,13.03,15.31])
+      windowPane(w,u,y+4.01,1.26,1.76,2,0.06,trim)
+    for (const u of [2.4,15.22]) windowPane(w,u,y+0.71,1.71,1.55,2,0.07,trim)
+    w.face('flat',0x61352c,7.06,y+2.74,1.61,2.58,0.06)
+    for (let j=0;j<16;j++) {
+      const h=2.8*(j+1)/16
+      w.ledge(paint,3.69+j*0.26,y+h/2-0.18,0.27,h+0.36,1.25,0.66)
+    }
+    b.rod(0x392721,w.pt(3.55,y+1,1.27),w.pt(7.72,y+3.64,1.27),0.05)
+  }
+  return recordProfile(lot,parts)
+}

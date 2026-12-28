@@ -325,6 +325,7 @@ For each linked node, record the result of the visual corner and crossing review
 | Bay west of Larkin | 1,605 | 0 | Restored cream window bays and fire escapes. |
 | Bay opposite North View Court | 1,605 | 0 | Rebuilt six garages and paired gates. |
 | North View Court at Bay | 1,605 | 0 | Concrete paving, signs and planting. |
+| North View Court homes | 1,605 | 0 | Rebuilt two stucco fronts, roofs and garages. |
 
 ## Diller Building on Third
 
