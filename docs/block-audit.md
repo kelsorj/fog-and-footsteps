@@ -302,6 +302,7 @@ For each linked node, record the result of the visual corner and crossing review
 | Marriott motor court | 1,605 | 0 | Added garage frontage and shop canopy from 2022 views. |
 | North Point, Columbus and Leavenworth | 1,605 | 0 | Three curb checks pass. Crossing paint still pending. |
 | Leavenworth at North Point | 1,605 | 0 | Restored STOP lettering and two signs from August 2021. |
+| Leavenworth corner homes | 1,605 | 0 | Rebuilt the corner wing of 0004753. |
 
 ## Diller Building on Third
 

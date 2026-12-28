@@ -19,6 +19,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750103001000',
+    image: 'northpointbays',
+    title: 'Leavenworth corner residences',
+    note: 'Raised the corner wing and added projecting bays, balconies and stepped planters.',
+    walk: './#walk--588_-1626_0004753',
+    shot: '116504040726052',
+  },
+  {
     code: '060750101011020',
     image: 'northpointstop',
     title: 'Leavenworth at North Point',

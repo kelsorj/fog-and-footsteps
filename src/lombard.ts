@@ -2330,3 +2330,53 @@ export function bayHotel(b: Batch, lot: Building, near: boolean, owned: Material
   }
   return recordProfile(lot,parts)
 }
+
+// 0004753 spans several connected wings. Only the Leavenworth wing
+// is visible in the two corner views. Retain the lower rear roof.
+export function northPointHomes(b: Batch, lot: Building, near: boolean) {
+  const parts: Part[] = []
+  const sand=0xc4b7a4, dark=0x524b48, cedar=0x915e4a
+  const top=21.1
+  shell(b,parts,lot.p,lot.base-6,lot.top,sand)
+  shell(b,parts,lot.p.slice(0,4),lot.top,top,dark)
+  const face=new Wall(b,...lot.p[0],...lot.p[1])
+  const side=new Wall(b,...lot.p[1],...lot.p[2])
+  const pane=(w:Wall,u:number,y:number,width:number,out:number)=>{
+    w.face('flat',0x28505c,u-width/2,y,width,2.04,out)
+    if (!near) return
+    for (const dx of [-0.5,0,0.5]) w.face('flat',0xbfc2bf,u+dx*width-0.03,y,0.06,2.04,out+0.02)
+    for (const h of [0,0.42,2]) w.face('flat',0xbfc2bf,u-width/2,y+h,width,0.045,out+0.02)
+  }
+  for (let i=2;i<lot.p.length;i++) {
+    const w=new Wall(b,...lot.p[i],...lot.p[(i+1)%lot.p.length])
+    const count=Math.floor(w.len/3.5)
+    for (let j=0;j<count;j++) for (const y of [10.1,13.25])
+      w.face("flat",0x38505b,w.len*(j+0.5)/count-0.82,y,1.64,1.86,0.03)
+  }
+  for (const w of [face,side]) {
+    const front=w===face
+    const pitch=w.len/(front?3:8)
+    for (let i=0;i<(front?3:8);i++) {
+      const u=(i+0.5)*pitch
+      const balcony=!front && i===1
+      const color=balcony?0x272425:[cedar,dark,0x988c81,cedar,dark,sand][i%6]
+      for (let floor=0;floor<3;floor++) {
+        const y=11.2+3.3*floor
+        const depth=balcony?0.08:floor>0 && (i%3===0 || i===2)?0.83:0.15
+        w.ledge(floor===0 && i===0?sand:color,u,y+1.65,pitch,3.3,depth,depth/2)
+        if (balcony) {
+          w.ledge(sand,u,y,pitch,0.16,0.94,0.45)
+          if (near) railing(w,u,y,pitch,0.87)
+          w.face('flat',0x718489,u-1.49,y+1.32,0.48,0.49,0.1)
+        } else pane(w,u,y+0.6,front?1.84:i===0?1.55:2.59,depth+0.04)
+      }
+      if (front) w.ledge(i===2?0x73665b:0x844431,u,9.52,pitch-0.14,3.32,0.12,0.08)
+      else if (i>=2 && near) {
+        const grade=b.at(w.x+w.dx*u,w.z+w.dz*u)
+        w.ledge(0xe0d9cc,u,grade+0.34,pitch,0.8,0.55,0.68)
+        w.ledge(0x35472d,u,grade+0.88,pitch-0.12,0.4,0.49,0.68)
+      }
+    }
+  }
+  return recordProfile(lot,parts)
+}
