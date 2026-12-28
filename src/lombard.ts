@@ -1497,3 +1497,31 @@ export function franciscoGarden(b: Batch, near: boolean, owned: Material[]) {
     b.box(0x696a62,-645,lampY+9.1,-1452.27,0.29,0.14,0.74)
   }
 }
+
+// Francisco below the lattice lot. The tall planting steps down to a
+// gate between white posts. Reuse the ivy and tree materials on this tile.
+export function franciscoHedge(b: Batch, near: boolean) {
+  const w = new Wall(b, -640, -1457, -616, -1457)
+  const trees: [number, number, number][] = []
+  for (let i = 0; i < 10; i++) {
+    const u = 1 + 2 * i
+    const ground = b.at(w.x + u, w.z)
+    const h = 3.6 + 0.38 * Math.sin(i) - (i >= 8 ? 1 : 0)
+    w.ledge(0x263921, u, ground + h/2 - 0.5, 2.03, h + 1, 1.6, -0.7)
+    if (near) {
+      const start = (i % 4) / 4
+      w.face('lookoutIvy', 0x528648, u-1, ground-1, 2.02, h+1, 0.13, [start,0,start+0.25,1])
+      trees.push([w.x + u, -1458.4, h + 2.1])
+    } else b.solid('crown', 0x304629, w.x+u, ground+h, -1458.4, 3.7, 2.9, 3.6, i)
+  }
+  const y = b.at(-618, -1457)
+  for (const u of [20, 23.8]) w.ledge(0xeae5da, u, y+0.18, 0.42, 2.93, 0.46)
+  w.ledge(0x282a26,21.9,y+0.2,3.56,1.18,0.09)
+  w.ledge(0x282a26,21.9,y+1.41,3.56,0.07,0.09)
+  if (near) {
+    for (let i = 0; i < 22; i++) w.ledge(0x282a26,20.22+i*0.16,y+1.1,0.035,0.65,0.04)
+    w.ledge(0x363632,23.8,y+1.22,0.24,0.16,0.04,0.24)
+    trees.push([-638,-1461,9.4],[-631,-1462,8.9],[-623,-1463,10.4],[-621,-1460,7.2],[-627,-1462,9.2])
+    urbanTrees(b, trees, 1)
+  }
+}

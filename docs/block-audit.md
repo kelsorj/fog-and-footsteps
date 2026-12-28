@@ -276,6 +276,7 @@ For each linked node, record the result of the visual corner and crossing review
 | Francisco courtyard | 1,605 | 0 | Updated 0027484 and 0017957. Gate, roof heights and slope open. |
 | Francisco garden wall | 1,605 | 0 | Updated 0017014 facade and planting. Confirm post-construction condition. |
 | Francisco lattice | 1,605 | 0 | Added the garden boundary and side windows east of 0017014. Confirm current lot use. |
+| Francisco hillside hedge | 1,605 | 0 | Restored hedge and gate outside 0009537. House remains unverified. |
 
 ## Diller Building on Third
 

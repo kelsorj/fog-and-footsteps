@@ -2,7 +2,7 @@ import { varneyFronts } from './varneyFronts'
 import { paintBrannanApproach } from './brannanApproach'
 import { brannanRow } from './brannanRow'
 import { brannanReturn, thirdIndustrial } from './brannanCorner'
-import { franciscoGarden, franciscoVilla, franciscoCourt, hydeGables, hydeGarden, hydeDormer, hydeGarage, bayHydeHomes, bayShingles, bayBlueHouse, bayGardenWall, bayCourt, bayApartments, leavenworthApron, lookoutHouse, lookoutGarden, franciscoWall, chestnutStop, chestnutCorner, lombardHouse, lombardBeds, lombardBrick } from './lombard'
+import { franciscoHedge, franciscoGarden, franciscoVilla, franciscoCourt, hydeGables, hydeGarden, hydeDormer, hydeGarage, bayHydeHomes, bayShingles, bayBlueHouse, bayGardenWall, bayCourt, bayApartments, leavenworthApron, lookoutHouse, lookoutGarden, franciscoWall, chestnutStop, chestnutCorner, lombardHouse, lombardBeds, lombardBrick } from './lombard'
 import { obscuresThirdEntry, paintThirdTransit, paintToniStone, toniIsland } from './thirdTransit'
 import { townsendStore } from './townsendStore'
 import { clarenceSide, clarenceWarehouse, unstripedClarence } from './clarenceWarehouse'
@@ -2936,6 +2936,9 @@ export class CityWorld {
       leavenworthApron(b, near)
       lookoutGarden(b, near, block.owned)
       franciscoGarden(b, near, block.owned)
+      franciscoHedge(b, near)
+      if (near) for (let x = -638; x < -616; x += 4)
+        block.colliders.push(this.player.box(x, b.at(x, -1457) + 1, -1457, 4, 4, 0.32))
       if (near) for (let x = -667.5; x < -639; x += 5)
         block.colliders.push(this.player.box(x, b.at(x, -1457) + 1, -1457, 5, 4, 0.25))
       hydeGarden(b, near)
