@@ -19,6 +19,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750103001000',
+    image: 'baytilecorner',
+    title: 'Bay and Leavenworth northeast corner',
+    note: 'Modeled projecting corner bays, red roofs and the lower home next door. Dimensions estimated.',
+    walk: './#walk--590_-1547_0131250',
+    shot: '920922452626522',
+  },
+  {
     code: '060750102021010',
     image: 'bayleavenlights',
     title: 'Bay and Leavenworth signals',

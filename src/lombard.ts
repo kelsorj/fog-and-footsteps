@@ -1945,3 +1945,55 @@ export function bayGlass(b: Batch, lot: Building, near: boolean) {
   }
   return recordProfile(lot,parts)
 }
+
+// Bay, northeast of Leavenworth. The two projected rooms turn the
+// corner above a narrower plinth. A lower garage wing faces uphill.
+export function bayTileCorner(b: Batch, lot: Building, near: boolean) {
+  const parts: Part[] = []
+  const trim = 0xf1f0e8
+  if (lot.id === '0148759') {
+    const w = new Wall(b,-569.38,-1563.51,-560.87,-1563.51)
+    const y = b.at(-564,-1560.8)
+    const paint = 0x454d54
+    shell(b,parts,[...lot.p.slice(0,4),[-566.23,-1560.76],lot.p[7]],y-3,y+5.83,paint)
+    const front = new Wall(b,-566.23,-1560.76,...lot.p[7])
+    garage(front,front.len/2,y,4.62,0x282729,false)
+    windowPane(front,1.1,y+3.48,1.14,1.27,1,0,trim)
+    windowPane(front,3.77,y+3.53,2.32,1.33,3,0,trim)
+    windowPane(w,1.12,y+3.55,0.72,1.05,1,0.13,trim)
+    w.face('flat',0x212121,1.98,y+2.58,1.02,2.28,0.08)
+    stair(w,2.34,y+0.28,1.32,2.35,paint,parts,near)
+    hip(front,front.len,8.1,y+5.83,1.26,0x4e4a44)
+    hip(w,3.27,7.6,y+5.83,0.72,0x4e4a44)
+    return recordProfile(lot,parts)
+  }
+  const w = new Wall(b,-579.15,-1561.43,-570.68,-1561.43)
+  const side = new Wall(b,-579.15,-1571.32,-579.15,-1561.43)
+  const y = b.at(-575,-1560.4)
+  const top = y+9.63
+  const grey = 0x939193, light = 0xc6c4c4, tile = 0xb85d39
+  shell(b,parts,[[-579.15,-1571.32],[w.x,w.z],[-570.68,w.z],...lot.p.slice(9)],y-4,top,grey)
+  const corner = new Wall(b,-579.98,-1560.49,-576.57,-1560.49)
+  shell(b,parts,[lot.p[4],lot.p[5],[-576.57,-1564.12],[-579.98,-1564.12]],y+3.12,top,light)
+  const turn = new Wall(b,-579.98,-1564.12,...lot.p[4])
+  const faces = bow(w,parts,6.59,3.21,y+3.12,top,light)
+  for (const h of [y+3.85,y+7.06]) {
+    for (const wall of [corner,turn]) {
+      windowPane(wall,wall.len/2,h,1.75,1.97,1,0,trim)
+      for (const s of [-1,1]) windowPane(wall,wall.len/2+s*1.22,h,0.64,1.97,1,0,trim)
+    }
+    for (const f of faces) windowPane(f,f.len/2,h,f.len-0.13,1.93,1,0,trim)
+  }
+  w.face('flat',0x343337,5.65,y-0.64,1.86,3.3,0.06)
+  windowPane(w,2.72,y+0.88,0.87,1.14,2,0,trim)
+  windowPane(side,8.27,y+0.7,1.45,1.33,2,0,trim)
+  garage(side,2.16,b.at(side.x,-1569.16),3.53,0xeae7e0,false)
+  for (const f of bow(side,parts,2.18,3.68,y+3.16,y+6.47,light))
+    windowPane(f,f.len/2,y+3.73,f.len-0.12,1.91,1,0,trim)
+  hip(panel(side,0.2,4.2,0.75),4,2.8,y+6.48,0.85,tile)
+  hip(w,w.len,9.9,top,1.18,tile)
+  hip(corner,corner.len,3.76,top,1.32,tile)
+  hip(panel(w,4.94,8.28,0.86),3.34,3.8,top,1.21,tile)
+  w.ledge(0xb9aba0,0.46,top+0.3,0.63,2.94,0.86,-4.58)
+  return recordProfile(lot,parts)
+}

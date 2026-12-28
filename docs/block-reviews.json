@@ -743,5 +743,11 @@
     "checked": "0058324 facade, gable, storefront and fence from Bay and Hyde. Compared 0021100 balcony groups and garages from two Bay views. Compared 0040981 and 0042493 shared stair and garages from two Bay views. Compared 0025738, 0033094 and 0149844 raised garden and garages from two Bay views. Compared 0018136 and 0067975 cottage and porches from two Bay views. Compared 0050092 bays and passage from two Bay views. Compared 0016806 and 0054429 glazing and stepped bays from two Bay views. Compared four approaches to 25536000.",
     "open": "Confirm roof height, obscured Hyde openings, rear and adjacent homes. Rear and roof access of 0021100 remain unresolved. Rear and roof access of 0040981 and 0042493 remain unresolved. Rear and roof access of 0025738, 0033094 and 0149844 remain unresolved. Rear and roof access of 0018136 and 0067975 remain unresolved. Rear and roof access of 0050092 remain unresolved. Rear and roof access of 0016806 and 0054429 remain unresolved. Confirm sign text, utility routing and exact pole offsets.",
     "evidence": "https://www.mapillary.com/app/?pKey=845589603256199"
+  },
+  "060750103001000": {
+    "name": "Bay east of Leavenworth",
+    "checked": "Compared 0131250 and 0148759 from Bay and Leavenworth.",
+    "open": "Confirm upper side windows, rear elevations, roof pitch and remaining homes.",
+    "evidence": "https://www.mapillary.com/app/?pKey=920922452626522"
   }
 }

@@ -289,6 +289,7 @@ For each linked node, record the result of the visual corner and crossing review
 | Bay sage house | 1,605 | 0 | Rebuilt 0050092 street front. Rear unknown. |
 | Bay glazing | 1,605 | 0 | Rebuilt 0016806 and 0054429 street fronts. Rear unknown. |
 | Bay and Leavenworth | 1,605 | 0 | Added signals. Pole offsets estimated. |
+| Bay east of Leavenworth | 1,605 | 0 | Rebuilt corner bays and neighboring garage house. Heights estimated. |
 
 ## Diller Building on Third
 
