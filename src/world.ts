@@ -1,4 +1,4 @@
-import { baySignals, jonesSignals } from "./bayHyde"
+import { baySignals, jonesSignals, jonesPaint } from "./bayHyde"
 import { varneyFronts } from './varneyFronts'
 import { paintBrannanApproach } from './brannanApproach'
 import { brannanRow } from './brannanRow'
@@ -825,6 +825,7 @@ function groundTexture(
   if (curbs) gutters(g, curbs)
   if (x === -750 && z === -1250) lombardBrick(g, near)
   if (near && x === -750 && z === -1750) bayHydePaint(g)
+  if (near && x === -500 && z === -1750) jonesPaint(g)
   if (x === -1250 && (z === -750 || z === -1000)) vanNessPaint(g)
   if (x === 1000 && z === 2750) quadPaving(g, near)
   if ((x === 1000 || x === 1250) && z === 2750) friendPaving(g, near)

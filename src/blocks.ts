@@ -20,6 +20,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750103001000',
+    image: 'bayjonespaint',
+    title: 'Bay at Jones looking west',
+    note: 'Added directional KEEP CLEAR pavement markings on both approaches.',
+    walk: './#walk--425_-1548_0009957',
+    shot: '1317364799983866',
+  },
+  {
+    code: '060750103001000',
     image: 'bayjonesarms',
     title: 'Bay Street at Jones',
     note: 'Added paired curved traffic signal arms. Positions estimated from both approaches.',

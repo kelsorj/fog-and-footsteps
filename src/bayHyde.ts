@@ -89,3 +89,25 @@ export function jonesSignals(b: Batch) {
     }
   }
 }
+
+// Jones crossing, looking west (Mapillary 1317364799983866).
+// The two directions read in opposite order from a single viewpoint.
+export function jonesPaint(g: CanvasRenderingContext2D) {
+  g.save()
+  g.translate(-439.45, -1549.78)
+  g.fillStyle = 'rgba(246,244,228,0.68)'
+  g.textAlign = 'center'
+  g.textBaseline = 'middle'
+  g.font = '48px sans-serif'
+  for (const direction of [-1, 1]) {
+    g.save()
+    g.rotate(direction * Math.PI / 2)
+    g.scale(0.021, 0.053)
+    for (const lane of [1.85, 5.4]) {
+      g.fillText('KEEP', lane / 0.021, 1.52 / 0.053, 122)
+      g.fillText('CLEAR', lane / 0.021, -1.52 / 0.053, 144)
+    }
+    g.restore()
+  }
+  g.restore()
+}
