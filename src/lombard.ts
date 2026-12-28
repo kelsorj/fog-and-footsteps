@@ -2157,3 +2157,50 @@ export function bayCourtLow(b: Batch, lot: Building, near: boolean) {
   board.ledge(rail,4.4,18.97,9,0.13,0.74,0.28)
   return recordProfile(lot,parts)
 }
+
+// Bay and Columbus hotel. The two Bay panoramas show a solid sign
+// wall, a rounded stair tower and projecting four-storey window bays.
+export function bayHotel(b: Batch, lot: Building, near: boolean, owned: Material[]) {
+  const parts: Part[] = []
+  const top = 19.1, cream = 0xe8e2d6
+  shell(b,parts,lot.p,lot.base-5,top,cream,0x858484)
+  const sign = near ? artwork(b,'bayHotelName',256,64,g=>{
+    g.fillStyle='#e8e2d6'
+    g.fillRect(0,0,256,64)
+    g.fillStyle='#9b2033'
+    g.font='bold 59px serif'
+    g.fillText('Marriott',8,53,240)
+  }) : ''
+  if (sign) owned.push(b.materials[sign])
+  for (let i=0;i<lot.p.length;i++) {
+    const w=new Wall(b,...lot.p[i],...lot.p[(i+1)%lot.p.length])
+    if (w.len<0.5) continue
+    const front = i>=64 && i<=90
+    const blank = i===73 || i===74 || i===75
+    const count = Math.max(1,Math.round(w.len/3.8))
+    for (let floor=0;floor<4;floor++) {
+      const y=top-2.95*(4-floor)
+      if (near && front) w.face('flat',0xa69f97,0,y,w.len,0.055,0.02)
+      if (blank || w.len<2.4 || (i===77 && floor>0 && floor<3)) continue
+      for (let j=0;j<count;j++) {
+        if (i===77 && floor===0 && j===0) continue
+        const u=w.len*(j+0.5)/count
+        const width=w.len/count*(front?0.84:0.73)
+        w.face('flat',0x26394a,u-width/2,y+0.69,width,1.85,0.04)
+        if (!near || !front) continue
+        w.ledge(0xaca9a3,u,y+0.67,width+0.12,0.09,0.22)
+        for (const f of [-1,0,1]) w.face('flat',0x536471,u+width*f/4-0.03,y+0.69,0.06,1.85,0.07)
+      }
+    }
+    if (sign && i===78) w.face(sign,0xffffff,0.48,11.96,2.8,0.8,0.12)
+    if (sign && (i===77 || i===69))
+      w.face(sign,0xffffff,w.len/2-1.45,i===77?14.3:15.6,2.9,0.78,0.12)
+  }
+  b.post(cream,-463.35,lot.base-2,-1562.55,top-lot.base+3.1,2.55)
+  if (near) {
+    for (let h=7;h<20;h+=1.68) b.post(0xb5afa6,-463.35,h,-1562.55,0.047,2.57)
+    b.box(0x363c3c,-461.78,8.55,-1562.2,1.4,3.1,0.18)
+    b.box(cream,-461.78,10.16,-1562.1,1.68,0.27,1.05)
+  }
+  return recordProfile(lot,parts)
+}

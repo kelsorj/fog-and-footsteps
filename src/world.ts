@@ -3,7 +3,7 @@ import { varneyFronts } from './varneyFronts'
 import { paintBrannanApproach } from './brannanApproach'
 import { brannanRow } from './brannanRow'
 import { brannanReturn, thirdIndustrial } from './brannanCorner'
-import { bayCourtLow, bayGrilles, bayReliefs, bayTileCorner, bayGlass, baySage, bayPorches, bayTerrace, bayTwins, bayArches, bayGable, bayHydePaint, franciscoGarage, franciscoHedge, franciscoGarden, franciscoVilla, franciscoCourt, hydeGables, hydeGarden, hydeDormer, hydeGarage, bayHydeHomes, bayShingles, bayBlueHouse, bayGardenWall, bayCourt, bayApartments, leavenworthApron, lookoutHouse, lookoutGarden, franciscoWall, chestnutStop, chestnutCorner, lombardHouse, lombardBeds, lombardBrick } from './lombard'
+import { bayHotel, bayCourtLow, bayGrilles, bayReliefs, bayTileCorner, bayGlass, baySage, bayPorches, bayTerrace, bayTwins, bayArches, bayGable, bayHydePaint, franciscoGarage, franciscoHedge, franciscoGarden, franciscoVilla, franciscoCourt, hydeGables, hydeGarden, hydeDormer, hydeGarage, bayHydeHomes, bayShingles, bayBlueHouse, bayGardenWall, bayCourt, bayApartments, leavenworthApron, lookoutHouse, lookoutGarden, franciscoWall, chestnutStop, chestnutCorner, lombardHouse, lombardBeds, lombardBrick } from './lombard'
 import { obscuresThirdEntry, paintThirdTransit, paintToniStone, toniIsland } from './thirdTransit'
 import { townsendStore } from './townsendStore'
 import { clarenceSide, clarenceWarehouse, unstripedClarence } from './clarenceWarehouse'
@@ -1233,6 +1233,7 @@ function architecture(
         (id === '0035749' ? hydeGables(batch, item, near) : undefined) ??
         (id === '0007257' ? hydeDormer(batch, item, near) : undefined) ??
         (id === '0075412' ? hydeGarage(batch, item, near) : undefined) ??
+        (id === "0000587" ? bayHotel(batch, item, near, entry.owned) : undefined) ??
         (id === "0009957" ? bayCourtLow(batch, item, near) : undefined) ??
         (id === "0049625" ? bayGrilles(batch, item, near) : undefined) ??
         (id === "0059082" || id === "0085684" ? bayReliefs(batch, item, near) : undefined) ??

@@ -19,6 +19,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750101011021',
+    image: 'baymarriott',
+    title: 'Marriott at Bay and Columbus',
+    note: 'Rebuilt the cream facade, rounded tower and dark window bays. Rear elevation pending.',
+    walk: './#walk--468_-1546_0000587',
+    shot: '845286706519190',
+  },
+  {
     code: '060750103001000',
     image: 'bayjonespaint',
     title: 'Bay at Jones looking west',

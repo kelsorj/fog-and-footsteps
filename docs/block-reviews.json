@@ -749,5 +749,11 @@
     "checked": "Compared 0131250 and 0148759 from Bay and Leavenworth. Compared 0059082 and 0085684 from opposite Bay approaches. Compared 0049625 from opposite Bay approaches. Compared 0009957 from opposite Bay approaches. Rechecked nodes 25533000, 25534000 and 25535000 against DataSF. Compared both Bay approaches and added two overhead signal arms. Matched KEEP CLEAR direction to the August 2025 westbound view. Letter spacing estimated.",
     "open": "Confirm upper side windows, rear elevations, roof pitch and remaining homes. Confirm rear elevations and roof geometry for both houses. Confirm crossing paint, signals and island tips at Bay and Jones. Confirm rear elevations and billboard dimensions for 0049625. Confirm rear elevations and billboard dimensions for 0009957. Check mast offsets, turn sign and turn lane lettering.",
     "evidence": "https://www.mapillary.com/app/?pKey=920922452626522"
+  },
+  "060750101011021": {
+    "name": "Marriott at Bay and Columbus",
+    "checked": "Compared 0000587 from two Bay panoramas. Rebuilt four floors, tower and sign wall.",
+    "open": "Confirm roof equipment, rear and side glazing, recessed entry and clock. Other buildings pending.",
+    "evidence": "https://www.mapillary.com/app/?pKey=845286706519190"
   }
 }

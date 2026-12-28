@@ -296,6 +296,7 @@ For each linked node, record the result of the visual corner and crossing review
 | Bay, Columbus and Jones | 1,605 | 0 | Rebuilt curb returns and two islands from DataSF. |
 | Bay at Jones | 1,605 | 0 | Paired overhead signals estimated from both approaches. |
 | Bay at Jones | 1,605 | 0 | Added directional KEEP CLEAR markings. |
+| Marriott at Bay and Columbus | 1,605 | 0 | Rebuilt the hotel frontage. Rear and roof remain open. |
 
 ## Diller Building on Third
 
