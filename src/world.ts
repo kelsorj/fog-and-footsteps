@@ -3,7 +3,7 @@ import { varneyFronts } from './varneyFronts'
 import { paintBrannanApproach } from './brannanApproach'
 import { brannanRow } from './brannanRow'
 import { brannanReturn, thirdIndustrial } from './brannanCorner'
-import { bergenHomes, northPointHall, northPointFlats, northPointRow, northPointArches, northPointGable, northPointPair, northPointCottage, northPointHomes, bayHotel, bayCourtLow, bayGrilles, bayReliefs, bayTileCorner, bayGlass, baySage, bayPorches, bayTerrace, bayTwins, bayArches, bayGable, bayHydePaint, franciscoGarage, franciscoHedge, franciscoGarden, franciscoVilla, franciscoCourt, hydeGables, hydeGarden, hydeDormer, hydeGarage, bayHydeHomes, bayShingles, bayBlueHouse, bayGardenWall, bayCourt, bayApartments, leavenworthApron, lookoutHouse, lookoutGarden, franciscoWall, northPointStop, chestnutStop, chestnutCorner, lombardHouse, lombardBeds, lombardBrick } from './lombard'
+import { bergenPair, bergenHomes, northPointHall, northPointFlats, northPointRow, northPointArches, northPointGable, northPointPair, northPointCottage, northPointHomes, bayHotel, bayCourtLow, bayGrilles, bayReliefs, bayTileCorner, bayGlass, baySage, bayPorches, bayTerrace, bayTwins, bayArches, bayGable, bayHydePaint, franciscoGarage, franciscoHedge, franciscoGarden, franciscoVilla, franciscoCourt, hydeGables, hydeGarden, hydeDormer, hydeGarage, bayHydeHomes, bayShingles, bayBlueHouse, bayGardenWall, bayCourt, bayApartments, leavenworthApron, lookoutHouse, lookoutGarden, franciscoWall, northPointStop, chestnutStop, chestnutCorner, lombardHouse, lombardBeds, lombardBrick } from './lombard'
 import { obscuresThirdEntry, paintThirdTransit, paintToniStone, toniIsland } from './thirdTransit'
 import { townsendStore } from './townsendStore'
 import { clarenceSide, clarenceWarehouse, unstripedClarence } from './clarenceWarehouse'
@@ -1244,6 +1244,7 @@ function architecture(
         (id === '0035749' ? hydeGables(batch, item, near) : undefined) ??
         (id === '0007257' ? hydeDormer(batch, item, near) : undefined) ??
         (id === '0075412' ? hydeGarage(batch, item, near) : undefined) ??
+        (id === "0076210" || id === "0104343" ? bergenPair(batch, item, near) : undefined) ??
         (id === "0022756" || id === "0044047" ? bergenHomes(batch, item, near) : undefined) ??
         (id === "0005411" ? northPointHall(batch, item, near) : undefined) ??
         (id === "0012722" || id === "0018420" ? northPointFlats(batch, item, near) : undefined) ??

@@ -20,6 +20,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750102021013',
+    image: 'bergenpair',
+    title: 'Hyde south of Bergen Alley',
+    note: 'Restored the blue and tan bays, oval windows and raised entrances.',
+    walk: './#walk--737_-1577_0076210',
+    shot: '699023041412373',
+  },
+  {
+    code: '060750102021013',
     image: 'bergenhomes',
     title: 'Hyde homes at Bergen Alley',
     note: 'Rebuilt the two upper bays, arched entrance and raised steps opposite the gray house.',

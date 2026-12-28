@@ -313,6 +313,7 @@ For each linked node, record the result of the visual corner and crossing review
 | Hyde at North Point | 1,605 | 0 | Curb test passes. Adjusted all four crossing routes. |
 | Bergen Alley at Hyde | 1,605 | 0 | Aligned alley mouth and both curb returns. |
 | Hyde homes at Bergen | 1,605 | 0 | Rebuilt the two homes flanking the alley. |
+| Hyde south of Bergen | 1,605 | 0 | Restored two projecting bays and oval windows. |
 
 ## Diller Building on Third
 

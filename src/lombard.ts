@@ -2757,13 +2757,7 @@ export function bergenHomes(b: Batch, lot: Building, near: boolean) {
   } else {
     w.face('flat',0x201e20,1.43,floor,1.77,2.86,0.06)
     for (const u of [1.43,3.2]) w.ledge(trim,u,floor+1.4,0.1,2.86,0.13,0.12)
-    if (near) {
-      const oval=(i:number)=>w.pt(0.66+0.39*Math.cos(i*Math.PI/8),floor+2.1+0.56*Math.sin(i*Math.PI/8),0.13)
-      for (let i=0;i<16;i++) {
-        b.triangle('flat',0x292835,w.pt(0.66,floor+2.1,0.13),oval(i),oval(i+1))
-        b.rod(trim,oval(i),oval(i+1),0.085)
-      }
-    }
+    if (near) ovalLight(b,w,0.66,floor,trim)
     windowPane(w,5.31,y+0.09,1.17,0.8,2,0.04,trim)
     windowPane(w,2.4,upper+0.68,1.45,1.94,1,0.05,trim)
   }
@@ -2782,5 +2776,50 @@ export function bergenHomes(b: Batch, lot: Building, near: boolean) {
   const flank=new Wall(b,...lot.p[north?4:8],...lot.p[north?5:9])
   for (let i=1;i<4;i++) for (const h of [floor,upper])
     windowPane(flank,flank.len*i/4,h+0.57,1.31,1.89,2,0.04,trim)
+  return recordProfile(lot,parts)
+}
+
+function ovalLight(b: Batch, w: Wall, u: number, floor: number, trim: number) {
+  const oval=(i:number)=>w.pt(u+0.39*Math.cos(i*Math.PI/8),floor+2.1+0.56*Math.sin(i*Math.PI/8),0.13)
+  for (let i=0;i<16;i++) {
+    b.triangle('flat',0x292835,w.pt(u,floor+2.1,0.13),oval(i),oval(i+1))
+    b.rod(trim,oval(i),oval(i+1),0.085)
+  }
+}
+
+// Matching oval lights flank paired entrances just south of Bergen.
+export function bergenPair(b: Batch, lot: Building, near: boolean) {
+  const parts: Part[]=[]
+  const blue=lot.id==='0076210'
+  const start=blue?13:0
+  const w=new Wall(b,...lot.p[start],...lot.p[start+4])
+  const door=blue?2.13:4.65
+  const grade=b.at(w.x,w.z-door)
+  const floor=grade+1.14, top=floor+9.88
+  const trim=0xeee5d5, paint=blue?0x8496ae:0xb5a983
+  shell(b,parts,lot.p,lot.base-5,top,paint,0x55545a)
+  for (let j=0;j<3;j++) {
+    const y=floor+j*3.25
+    for (let i=start;i<start+4;i++) {
+      const face=new Wall(b,...lot.p[i],...lot.p[i+1])
+      const entry=blue?i===start:i===start+3
+      face.ledge(trim,face.len/2,y,face.len+0.09,0.14,0.23,0.08)
+      if (entry && !j) {
+        const u=blue?door:door-3.76
+        face.face('flat',0x302828,u-0.69,y,1.38,2.8,0.11)
+        face.face('flat',0x574437,u-0.44,y,0.88,2.34,0.13)
+        face.face('flat',0x29333b,u-0.36,y+1.19,0.72,1.02,0.15)
+        continue
+      }
+      const span=entry?1.32:face.len-0.16
+      windowPane(face,face.len/2,y+0.55,span,1.97,span>1.65?2:1,0.06,trim)
+      if (!j && span>1.65) windowPane(face,face.len/2,grade+0.1,1.08,0.72,2,0.05,trim)
+    }
+  }
+  for (const dx of [-0.79,0.79]) w.ledge(trim,door+dx,floor+1.45,0.11,2.9,0.16,0.12)
+  w.ledge(trim,door,floor+2.9,1.82,0.16,0.4,0.16)
+  if (near) ovalLight(b,w,blue?0.62:w.len-0.44,floor,trim)
+  stair(w,door,grade,1.4,1.14,0x57514d,parts,near)
+  w.ledge(trim,w.len/2,top,w.len+0.06,0.19,1.25,0.39)
   return recordProfile(lot,parts)
 }
