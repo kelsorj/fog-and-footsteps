@@ -20,6 +20,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750103001005',
+    image: 'chestnutnorth',
+    title: 'Leavenworth from Chestnut toward Francisco',
+    note: 'Widened the approach to 13.2 m and extended the crossing. The Francisco split remains open.',
+    walk: './#walk--589_-1340',
+    shot: '1069725887021174',
+  },
+  {
+    code: '060750103001005',
     image: 'chestnutstop',
     title: 'Leavenworth northbound at Chestnut',
     note: 'Added the stop sign, utility pole and two curb ramp landings. The intersection remains open for review.',

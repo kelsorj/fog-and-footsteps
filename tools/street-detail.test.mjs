@@ -1050,3 +1050,14 @@ test('Crooked Lombard keeps eight bends, one lane and the shared Montclair junct
   assert.equal(extrema.length, 8)
   assert.ok(roads.some(([name,width]) => name === 'Lombard' && width > 6))
 })
+
+test('Leavenworth north of Chestnut follows both surveyed curbs and carries the full crossing', () => {
+  const { roads, details } = tile('-3_-6')
+  const [, width, [[x]]] = roads.find(([name, , path]) => name === 'Leavenworth' && path[0][1] === -1339.75)
+  assert.ok(Math.abs(x - width / 2 + 593.28) < 0.01)
+  assert.ok(Math.abs(x + width / 2 + 580.08) < 0.01)
+  const crossing = details.marks.findIndex(m => m[1] === -1349.72)
+  assert.ok(crossing >= 0)
+  const [left, , right] = details.paint[crossing]
+  assert.ok(Math.abs(right - left - 12.56) < 0.01)
+})
