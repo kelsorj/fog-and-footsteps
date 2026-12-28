@@ -1072,3 +1072,13 @@ test('Francisco runs alongside lower Leavenworth without a false sidewalk betwee
     assert.ok(Math.abs(lower[i][0] + east / 2 + 580.2) < 0.2)
   }
 })
+
+test('Upper Francisco keeps its surveyed width and offset across streamed copies', () => {
+  for (const key of ['-3_-6', '-4_-6']) {
+    const [, width, path] = tile(key).roads.find(([name,,p]) =>
+      name === 'Francisco' && p[0][0] === -601.04 && p.at(-1)[0] === -734.27)
+    assert.equal(width, 11.7)
+    assert.ok(Math.abs(path[0][1] - width / 2 + 1451.6) < 0.05)
+    assert.ok(Math.abs(path[0][1] + width / 2 + 1439.9) < 0.05)
+  }
+})

@@ -20,6 +20,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750102021018',
+    image: 'franciscosteps',
+    title: 'Francisco steps at Leavenworth',
+    note: 'Added the stair flight, rails and terrace. The stair count and wall height are estimates.',
+    walk: './#walk--591_-1453',
+    shot: '1012937131865305',
+  },
+  {
+    code: '060750102021018',
     image: 'franciscowall',
     title: 'Francisco above Leavenworth',
     note: 'Separated the upper street from lower Leavenworth with a paneled retaining wall. Check the northern end.',

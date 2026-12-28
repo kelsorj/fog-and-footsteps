@@ -713,7 +713,11 @@ export function chestnutCorner(w: Wall, edge: number, base: number, top: number,
     return true
   }
   const door = 3.04
-  for (const [u, span, lift] of [[0.74, 1.48, 0.23], [1.72, 0.48, 0.5], [4.78, 1.46, 0.78]]) {
+  for (const [u, span, lift] of [
+    [0.74, 1.48, 0.23],
+    [1.72, 0.48, 0.5],
+    [4.78, 1.46, 0.78],
+  ]) {
     w.face('flat', stone, u - span / 2, threshold - 0.06, span, lift, 0.03)
     w.ledge(trim, u, threshold + lift - 0.06, span, 0.1, 0.18, 0.06)
   }
@@ -741,7 +745,7 @@ export function chestnutStop(b: Batch, owned: Material[]) {
   const key = artwork(b, 'chestnutStop', 128, 128, (g) => {
     g.beginPath()
     for (let i = 0; i < 8; i++) {
-      const angle = (i + 0.5) * Math.PI / 4
+      const angle = ((i + 0.5) * Math.PI) / 4
       g.lineTo(64 + 66 * Math.cos(angle), 64 + 66 * Math.sin(angle))
     }
     g.closePath()
@@ -768,19 +772,51 @@ export function chestnutStop(b: Batch, owned: Material[]) {
 
 // Lower Leavenworth, WavyPanels 362725882151777 and marker_geo1 1012937131865305.
 export function franciscoWall(b: Batch, near: boolean) {
-  const point = (z:number): [number,number] => [-591.85 - Math.max(0,-1438-z)*0.87,z]
-  for(let z=-1398;z>-1446;z-=2){
-    const w=new Wall(b,...point(z),...point(z-2))
-    const cap=b.at(-595,Math.max(-1438,z))+1.12
-    const foot=b.at(-585,z-2)-1.5
-    w.ledge(0x948b7c,w.len/2,(foot+cap)/2,w.len+0.04,cap-foot,0.44,-0.22)
-    w.face('flat',0x948b7c,0,foot,w.len,cap-foot,0.008)
-    w.face('flat',0x76736f,0,foot,w.len,cap-foot-2.55,0.025)
-    w.ledge(0xb2a695,w.len/2,cap,w.len+0.06,0.19,0.65,-0.12)
-    w.ledge(0xa29887,w.len/2,cap-2.54,w.len,0.13,0.27,0.02)
-    if(near){
-      w.face('flat',0x736c63,0.14,cap-2.13,w.len-0.28,1.72,0.03)
-      w.face('flat',0x8d8477,0.21,cap-2.09,w.len-0.37,1.59,0.05)
+  franciscoSteps(b)
+  const point = (z: number): [number, number] => [-591.85 - Math.max(0, -1438 - z) * 0.87, z]
+  for (let z = -1398; z > -1446; z -= 2) {
+    const w = new Wall(b, ...point(z), ...point(z - 2))
+    const cap = b.at(-595, Math.max(-1438, z)) + 1.12
+    const foot = b.at(-585, z - 2) - 1.5
+    w.ledge(0x948b7c, w.len / 2, (foot + cap) / 2, w.len + 0.04, cap - foot, 0.44, -0.22)
+    w.face('flat', 0x948b7c, 0, foot, w.len, cap - foot, 0.008)
+    w.face('flat', 0x76736f, 0, foot, w.len, cap - foot - 2.55, 0.025)
+    w.ledge(0xb2a695, w.len / 2, cap, w.len + 0.06, 0.19, 0.65, -0.12)
+    w.ledge(0xa29887, w.len / 2, cap - 2.54, w.len, 0.13, 0.27, 0.02)
+    if (near) {
+      w.face('flat', 0x736c63, 0.14, cap - 2.13, w.len - 0.28, 1.72, 0.03)
+      w.face('flat', 0x8d8477, 0.21, cap - 2.09, w.len - 0.37, 1.59, 0.05)
     }
+  }
+}
+
+// Francisco lookout and stairs, Mapillary 128548283365424 and 1887224579373055.
+function franciscoSteps(b: Batch) {
+  const start = -598,
+    end = -610,
+    z = -1450
+  const base = b.at(start, z)
+  const rise = b.at(end, z) - base
+  const count = 44
+  for (let i = 0; i < count; i++) {
+    const x = start - ((i + 0.5) * 12) / count
+    b.box(0xbbb5ac, x, base + (rise * (i + 1)) / count - 0.18, z, 12 / count + 0.01, 0.48, 3.36)
+  }
+  for (const side of [-1, 1]) {
+    const edge = z + side * 1.64
+    b.rod(0x494743, [start, base + 1, edge], [end, base + rise + 1, edge], 0.07)
+    for (let i = 0; i <= 8; i++) b.post(0x494743, start - i * 1.5, base + (rise * i) / 8, edge, 1.02, 0.06)
+  }
+  // Close the terrace behind the parapet where the relief grid turns downhill.
+  b.quad('flat', 0xc3b9a6, [-609, 43.99, -1448.1], [-609, 43.99, -1442.8],
+    [-599, 42.39, -1442.8], [-599, 42.39, -1448.1])
+  const wall = new Wall(b, -598.81, -1446, -598.81, -1448.28)
+  wall.ledge(0x898579, 1.14, 39.4, 2.28, 8, 0.55, -0.2)
+  wall.ledge(0xb6b1a3, 1.14, 43.46, 2.28, 0.19, 0.69, -0.2)
+  for (let i = 0; i < 9; i++) {
+    const x = -599.5 - i
+    const cap = 43.43 + (i + 0.5) * 0.16
+    b.box(0x898579, x, (cap + 35) / 2, -1448.15, 1.01, cap - 35, 0.41)
+    b.box(0xb6b1a3, x, cap, -1448.15, 1.01, 0.14, 0.5)
   }
 }

@@ -596,8 +596,10 @@ export class StreetDetail {
         if (name === 'Leavenworth')
           roads[i] = [name, 11.8, [[-586.1,-1397.61],[-586.25,-1439],[-587.52,-1444.79]]]
         if (name === 'Francisco') {
-          roads[i] = [name, 4.6, [[-593.78,-1397.61],[-593.87,-1437], ...path.slice(3)]]
-          roads.push([name, 8, [[-590,-1439],[-595,-1445]], 1, 'apron'])
+          roads[i] = [name, 4.6, [[-593.78,-1397.61],[-593.87,-1437],[-601.04,-1445.76]]]
+          // The upper block ends at a lookout and steps, not a through lane.
+          roads.push([name, 11.7, [[-601.04,-1445.76],[-734.27,-1445.84]]])
+          roads.push([name, 11.7, [[-587.52,-1445.76],[-602,-1445.76]], 1, 'apron'])
         }
       }
       if (name === 'Berry' && path === berryPath) {
