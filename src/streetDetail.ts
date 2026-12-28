@@ -591,6 +591,15 @@ export class StreetDetail {
           path[0][0] === -587.28 && path[0][1] === -1339.75 && path[1][1] === -1397.61) {
         roads[i] = [name, 13.2, [[-586.68, -1339.75], [-586.71, -1397.61]]]
       }
+      // Parallel streets at different grades share a retaining wall.
+      if (width === 9 && path[0][0] === -587.41 && path[0][1] === -1397.61) {
+        if (name === 'Leavenworth')
+          roads[i] = [name, 11.8, [[-586.1,-1397.61],[-586.25,-1439],[-587.52,-1444.79]]]
+        if (name === 'Francisco') {
+          roads[i] = [name, 4.6, [[-593.78,-1397.61],[-593.87,-1437], ...path.slice(3)]]
+          roads.push([name, 8, [[-590,-1439],[-595,-1445]], 1, 'apron'])
+        }
+      }
       if (name === 'Berry' && path === berryPath) {
         roads[i] = [name, width, path.map(([x,z]) =>
           [x + 0.586 * berry.shift, z + 0.811 * berry.shift]), 1]

@@ -765,3 +765,22 @@ export function chestnutStop(b: Batch, owned: Material[]) {
   b.box(0x514336, -581.35, pole + 9.53, -1329.64, 2.24, 0.13, 0.14)
   for (const x of [-582.24, -580.46]) b.post(0x777875, x, pole + 9.57, -1329.64, 0.19, 0.1)
 }
+
+// Lower Leavenworth, WavyPanels 362725882151777 and marker_geo1 1012937131865305.
+export function franciscoWall(b: Batch, near: boolean) {
+  const point = (z:number): [number,number] => [-591.85 - Math.max(0,-1438-z)*0.87,z]
+  for(let z=-1398;z>-1446;z-=2){
+    const w=new Wall(b,...point(z),...point(z-2))
+    const cap=b.at(-595,Math.max(-1438,z))+1.12
+    const foot=b.at(-585,z-2)-1.5
+    w.ledge(0x948b7c,w.len/2,(foot+cap)/2,w.len+0.04,cap-foot,0.44,-0.22)
+    w.face('flat',0x948b7c,0,foot,w.len,cap-foot,0.008)
+    w.face('flat',0x76736f,0,foot,w.len,cap-foot-2.55,0.025)
+    w.ledge(0xb2a695,w.len/2,cap,w.len+0.06,0.19,0.65,-0.12)
+    w.ledge(0xa29887,w.len/2,cap-2.54,w.len,0.13,0.27,0.02)
+    if(near){
+      w.face('flat',0x736c63,0.14,cap-2.13,w.len-0.28,1.72,0.03)
+      w.face('flat',0x8d8477,0.21,cap-2.09,w.len-0.37,1.59,0.05)
+    }
+  }
+}

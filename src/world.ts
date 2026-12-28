@@ -2,7 +2,7 @@ import { varneyFronts } from './varneyFronts'
 import { paintBrannanApproach } from './brannanApproach'
 import { brannanRow } from './brannanRow'
 import { brannanReturn, thirdIndustrial } from './brannanCorner'
-import { chestnutStop, chestnutCorner, lombardHouse, lombardBeds, lombardBrick } from './lombard'
+import { franciscoWall, chestnutStop, chestnutCorner, lombardHouse, lombardBeds, lombardBrick } from './lombard'
 import { obscuresThirdEntry, paintThirdTransit, paintToniStone, toniIsland } from './thirdTransit'
 import { townsendStore } from './townsendStore'
 import { clarenceSide, clarenceWarehouse, unstripedClarence } from './clarenceWarehouse'
@@ -599,6 +599,14 @@ export class Relief extends Elevation {
   at(x: number, z: number) {
     if (this.district(x, z)) return this.core.at(x, z)
     const h = super.at(x, z)
+    if (x > -605 && x < -575 && z < -1390 && z > -1455) {
+      // Preserve the two street grades across the five-metre relief grid.
+      const edge = -592 - Math.max(0, -1438 - z) * 0.87
+      const mix = Math.min(1, (-1390-z)/10, (z+1455)/7, (x+605)/6, (-575-x)/5)
+      const high = super.at(-595, z)
+      const low = super.at(-585, z)
+      return h + mix * (low + (high-low) * Math.max(0,Math.min(1,edge-x-0.35-Math.min(1.65, Math.max(0, -1436-z)*0.8))) - h)
+    }
     if (x > 725 && x < 755 && z > -580 && z < -560) return sansomePassage(x, z, h)
     if (x >= -222 && x <= -190 && z >= -295 && z <= -253) return ongGrade(x, z, h)
     if (x > -7495 && x < -7341 && z > 6308 && z < 6465) return garageGrade(x, z, h)
@@ -962,6 +970,24 @@ function surface(terrain: Relief, x: number, z: number, material: T.Material) {
         k = i + j * 51
       if (split && onNoriega(u, v) && split(u, v)) continue
       if (grade && onOrtega(u, v) && grade(u, v)) continue
+      // Sample only the retaining wall corridor at the curb grid resolution.
+      if (u >= -605 && u < -575 && v >= -1455 && v < -1390) {
+        for (let dz = 0; dz <= 5; dz++) {
+          for (let dx = 0; dx <= 5; dx++) {
+            const n = positions.length / 3
+            const a = u + dx, c = v + dz
+            const boundary = a === -605 || a === -575 || c === -1455 || c === -1390
+            const t = boundary ? positions[k * 3 + 1] * (1-dx/5) * (1-dz/5)
+              + positions[(k+1)*3+1] * dx/5 * (1-dz/5)
+              + positions[(k+51)*3+1] * (1-dx/5) * dz/5
+              + positions[(k+52)*3+1] * dx/5 * dz/5 : terrain.at(a,c)
+            positions.push(a, t, c)
+            uv.push((a-x)/250, 1-(c-z)/250)
+            if (dx && dz) indices.push(n-7,n-1,n-6,n-6,n-1,n)
+          }
+        }
+        continue
+      }
       if (parkway?.cut(u, v, x, z, terrain, positions, uv, indices)) continue
       if (veterans && macArthurCell(u, v, x, z, terrain, positions, uv, indices)) continue
       if (toll && portalCell(u, v, x, z, terrain, positions, uv, indices)) continue
@@ -2833,6 +2859,12 @@ export class CityWorld {
       block.colliders.push(...noriega.walls(b, x, z, near ? this.player : undefined))
     railDetails(b, this.railways, x, z)
     this.buildings(key, data, near, b, block)
+    if (key === '-3_-6') {
+      franciscoWall(b, near)
+      if (near) block.colliders.push(this.player.wall([
+        [-591.85,-1398],[-591.85,-1438],[-598.81,-1446],[-599.31,-1446],[-592.35,-1438],[-592.35,-1398]
+      ], 30, 43))
+    }
     if (near && key === '-3_-6') chestnutStop(b, block.owned)
     if (key === '-3_-5') lombardBeds(b, near, block.owned)
     if (key === '5_8') {

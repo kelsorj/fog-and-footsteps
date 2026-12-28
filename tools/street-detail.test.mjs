@@ -1061,3 +1061,14 @@ test('Leavenworth north of Chestnut follows both surveyed curbs and carries the 
   const [left, , right] = details.paint[crossing]
   assert.ok(Math.abs(right - left - 12.56) < 0.01)
 })
+
+test('Francisco runs alongside lower Leavenworth without a false sidewalk between them', () => {
+  const { roads } = tile('-3_-6')
+  const [, west, upper] = roads.find(([name,,p]) => name === 'Francisco' && p[0][1] === -1397.61)
+  const [, east, lower] = roads.find(([name,,p]) => name === 'Leavenworth' && p[0][1] === -1397.61)
+  for (const i of [0, 1]) {
+    assert.ok(upper[i][0] + west / 2 >= lower[i][0] - east / 2)
+    assert.ok(Math.abs(upper[i][0] - west / 2 + 596.1) < 0.2)
+    assert.ok(Math.abs(lower[i][0] + east / 2 + 580.2) < 0.2)
+  }
+})

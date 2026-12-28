@@ -19,6 +19,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750102021018',
+    image: 'franciscowall',
+    title: 'Francisco above Leavenworth',
+    note: 'Separated the upper street from lower Leavenworth with a paneled retaining wall. Check the northern end.',
+    walk: './#walk--591_-1453',
+    shot: '1012937131865305',
+  },
+  {
     code: '060750103001005',
     image: 'chestnutnorth',
     title: 'Leavenworth from Chestnut toward Francisco',
