@@ -19,6 +19,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750102021015',
+    image: 'baycourt',
+    title: 'Bay Street courtyard homes',
+    note: 'Rebuilt paired yellow facades, low terraces, garages and the common stair. Verify grade and openings.',
+    walk: './#walk--635_-1554_0135171',
+    shot: '1713842163446454',
+  },
+  {
     code: '060750102021016',
     image: 'baygrilles',
     title: 'Bay Street apartment frontage',

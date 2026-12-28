@@ -995,3 +995,39 @@ export function bayApartments(w: Wall, i: number, base: number, top: number, nea
   else w.face('flat', 0x41484b, 0.14, grade - 0.4, w.len - 0.28, 2.68, 0.025)
   return true
 }
+
+// Bay Street pair seen from both sides of the common stair, October 2026.
+export function bayCourt(w: Wall, id: string, i: number, base: number, top: number, near: boolean) {
+  const east = id === '0135171'
+  const inner = east ? i >= 2 : i <= 6 || i === 9
+  if (inner) top = w.b.at(-631.4, -1538) + 3.56
+  const paint = 0xe6c48d
+  const iron = 0x493e37
+  const grade = w.b.at(w.x + w.dx * w.len / 2, -1538)
+  w.face('flat', paint, 0, base, w.len, top - base)
+  if (east && i === 5 && near) {
+    const y = w.b.at(-631.4, -1538)
+    for (let n = 0; n < 13; n++)
+      w.b.box(0x89513d, -631.4, y + n * 0.17, -1537.94 + n * 0.29, 1.48, 0.2, 0.31, 0)
+    w.b.box(0x974c39, -631.4, y + 2.64, -1538.05, 1.55, 0.16, 0.95, 0)
+  }
+  if (i !== (east ? 1 : 7) && i !== (east ? 5 : 3) && i !== (east ? 3 : 5)) return true
+  const wide = w.len > 4
+  const count = wide ? 2 : 1
+  const span = w.len / count
+  for (let j = 0; j < count; j++) {
+    const u = (j + 0.5) * span
+    garage(w, u, grade, span - 0.2, 0xc9a676, false)
+    if (!wide) continue
+    const pitch = (top - grade - 2.44) / 2
+    for (let level = 0; level < 2; level++) {
+      if (level && j !== (east ? 0 : 1)) continue
+      const y = grade + 2.8 + level * pitch
+      windowPane(w, u, y, 1.32, pitch * 0.68, 2, 0, 0xffefd8)
+      w.ledge(0xcdab78, u, y, 1.7, 0.12, 0.42, 0.17)
+      w.ledge(0xcdab78, u, y + pitch * 0.68 + 0.1, 1.57, 0.09, 0.18, 0.07)
+      if (near) railing(w, u, y, 1.62, 0.35, iron)
+    }
+  }
+  return true
+}

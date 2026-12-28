@@ -2,7 +2,7 @@ import { varneyFronts } from './varneyFronts'
 import { paintBrannanApproach } from './brannanApproach'
 import { brannanRow } from './brannanRow'
 import { brannanReturn, thirdIndustrial } from './brannanCorner'
-import { bayApartments, leavenworthApron, lookoutHouse, lookoutGarden, franciscoWall, chestnutStop, chestnutCorner, lombardHouse, lombardBeds, lombardBrick } from './lombard'
+import { bayCourt, bayApartments, leavenworthApron, lookoutHouse, lookoutGarden, franciscoWall, chestnutStop, chestnutCorner, lombardHouse, lombardBeds, lombardBrick } from './lombard'
 import { obscuresThirdEntry, paintThirdTransit, paintToniStone, toniIsland } from './thirdTransit'
 import { townsendStore } from './townsendStore'
 import { clarenceSide, clarenceWarehouse, unstripedClarence } from './clarenceWarehouse'
@@ -1066,6 +1066,9 @@ function architecture(
   clearance?: Uint32Array,
   renderedDrives?: Set<string>,
 ) {
+  // Paired houses on Bay. Keep the shared stair clear between the garages.
+  if (item.id === '0135171' || item.id === '0142526')
+    item = { ...item, p: item.p.map(([x,z]): Point => [x, z < -1538 ? z + 2.45 : z]) }
   // Leave walking space behind the Bay curb. Keep the surveyed bay rhythm
   // and apply the same approximate setback to roof, facade and collisions.
   if (item.id === '0004480' && item.p[37]?.[1] === -1540.62)
@@ -1726,7 +1729,19 @@ function architecture(
   if (!persistent) {
     const tone = roofTone(tones, id, choose([0xaba69d, 0xd5d0c7, 0x918c84], r))
     const pieces = !shape && section && roofSections(p, section)
-    if (shape) pitchedRoof(batch, shape, tone, plaster, trim)
+    if (id === '0135171' || id === '0142526') {
+      const east = id === '0135171'
+      const edge = east ? 2 : 7
+      const rear: Point = [p[edge][0], p[0][1]]
+      const terrace = batch.at(-631.4, -1538) + 3.56
+      roof(batch, east ? [p[0], p[1], p[2], rear] : [rear, ...p.slice(7)], top, tone, 'roof')
+      roof(batch, east ? [...p.slice(2), rear] : [...p.slice(0, 8), rear], terrace, tone, 'roof')
+      const [a,b] = east ? [p[edge], rear] : [rear, p[edge]]
+      const side = new Wall(batch, ...a, ...b)
+      side.face('flat', 0xe6c48d, 0, terrace, side.len, top - terrace)
+      const back = east ? new Wall(batch, ...rear, ...p[0]) : new Wall(batch, ...p[9], ...rear)
+      back.face("flat", 0xe6c48d, 0, terrace, back.len, top - terrace)
+    } else if (shape) pitchedRoof(batch, shape, tone, plaster, trim)
     else if (pieces) {
       for (const piece of pieces) roof(batch, piece.ring, top, piece.tone, 'roof')
     } else roof(batch, p, top, tone, 'roof')
@@ -1754,6 +1769,7 @@ function architecture(
     const h = top - base
     const mapped = near && photo && matches(photo, a, end)
     if (persistent && !mapped) continue
+    if (!mapped && (id === '0135171' || id === '0142526') && bayCourt(w, id, i, base, top, near)) continue
     if (!mapped && id === '0004480' && bayApartments(w, i, base, top, near)) continue
     if (!mapped && id === '0023796' && lookoutHouse(w, i, base, top, near)) continue
     if (!mapped && id === '0030603' && chestnutCorner(w, i, base, top, near)) continue
