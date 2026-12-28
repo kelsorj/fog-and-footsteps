@@ -2,14 +2,49 @@ import type { Batch } from './geometry'
 
 // Estimated from both Hyde approaches and both Bay approaches.
 // Each far-side pole serves the two intersecting traffic phases.
-export const bayPoles = [
+const hyde = [
   { x: -725.1, z: -1539.1, dx: -1, dz: -1 },
   { x: -744.4, z: -1559.1, dx: 1, dz: 1 },
   { x: -725.1, z: -1559.1, dx: -1, dz: 1 },
   { x: -744.4, z: -1539.1, dx: 1, dz: -1 },
 ]
 
+// Four approaches at Bay and Leavenworth. The traffic phase is keyed
+// to the road node, independently of the estimated pole positions.
+const leavenworth = [
+  { x: -596.7, z: -1558.9, dx: 1, dz: 1 },
+  { x: -578.5, z: -1559.1, dx: -1, dz: 1 },
+  { x: -596.9, z: -1539.1, dx: 1, dz: -1 },
+  { x: -578.7, z: -1539.1, dx: -1, dz: -1 },
+]
+
+export const bayJunctions = [
+  { x: -734.63, z: -1549.14, poles: hyde },
+  { x: -587.76, z: -1549.21, poles: leavenworth },
+]
+export const bayPoles = bayJunctions.flatMap(j => j.poles)
+
 export function baySignals(b: Batch) {
+  // Utility poles and the paired crossarms seen from Leavenworth.
+  for (const [x,z] of [[-577.8,-1539.6],[-597.83,-1566.8]]) {
+    const y = b.at(x,z)
+    b.post(0x614839,x,y-0.2,z,11.6,0.26)
+    for (const h of [9.3,11]) {
+      b.box(0x5b4735,x,y+h,z,2.62,0.13,0.15)
+      for (const d of [-1,0,1]) b.post(0x636966,x+d,y+h,z,0.27,0.1)
+    }
+  }
+  // Keep the span in this tile's near batch. Sag is estimated.
+  const south = b.at(-577.8,-1539.6)
+  const north = b.at(-597.83,-1566.8)
+  for (const offset of [-1, 0, 1]) {
+    const wire = (t: number): [number, number, number] => [
+      -577.8 + offset - 20.03*t,
+      south + (north-south)*t + 11.24 - 2.8*t*(1-t),
+      -1539.6 - 27.2*t,
+    ]
+    for (let i=0; i<6; i++) b.rod(0x312e28,wire(i/6),wire((i+1)/6),0.028)
+  }
   for (const { x, z, dx, dz } of bayPoles) {
     const y = b.at(x, z)
     const tall = dx === dz

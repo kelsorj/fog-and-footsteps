@@ -20,6 +20,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750102021010',
+    image: 'bayleavenlights',
+    title: 'Bay and Leavenworth signals',
+    note: 'Added signals for both streets and utility poles. Positions estimated.',
+    walk: './#walk--570_-1549',
+    shot: '3518982814905779',
+  },
+  {
+    code: '060750102021010',
     image: 'bayglass',
     title: 'Bay Street at Leavenworth',
     note: 'Restored sloping glazing, horizontal siding and the corner bays with stepped crowns. Side garages and balconies estimated.',

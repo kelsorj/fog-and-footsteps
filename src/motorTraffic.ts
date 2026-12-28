@@ -1,4 +1,4 @@
-import { bayPoles } from "./bayHyde"
+import { bayJunctions, bayPoles } from "./bayHyde"
 import { thirdKingSignal } from './kingThird'
 import type { SignalHead } from './streets'
 import { StreetActivity } from './streetActivity'
@@ -363,15 +363,16 @@ export class MotorTraffic {
       this.local.makeRotationY(head.angle).setPosition(head.x, head.y + lens.offset, head.z)
       add(this.signals, this.local, lens.color)
     }
-    if (Math.abs(x+735) < 400 && Math.abs(z+1549) < 400 && this.world.loaded.get("-3_-7")?.near) {
-      const phase = signalPhase(-734.63, -1549.14)
+    if (this.world.loaded.get('-3_-7')?.near) for (const junction of bayJunctions) {
+      if (Math.abs(x-junction.x) > 400 || Math.abs(z-junction.z) > 400) continue
+      const phase = signalPhase(junction.x, junction.z)
       const bay = lenses[this.flow.signal(phase, true)]
-      const hyde = lenses[this.flow.signal(phase, false)]
-      for (const { x, z, dx, dz } of bayPoles) {
+      const crossStreet = lenses[this.flow.signal(phase, false)]
+      for (const { x, z, dx, dz } of junction.poles) {
         const height = this.world.terrain.at(x, z) + 4
         add(this.signals, this.local.makeTranslation(x + dx*0.47, height + bay.offset, z), bay.color)
-        this.local.makeRotationY(Math.PI / 2).setPosition(x, height + hyde.offset, z + dz*0.47)
-        add(this.signals, this.local, hyde.color)
+        this.local.makeRotationY(Math.PI / 2).setPosition(x, height + crossStreet.offset, z + dz*0.47)
+        add(this.signals, this.local, crossStreet.color)
       }
     }
     for (const head of this.heads) {
