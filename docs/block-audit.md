@@ -319,6 +319,7 @@ For each linked node, record the result of the visual corner and crossing review
 | Bay Street twin garages | 1,605 | 0 | Corrected two facades with projecting bays and raised entry. |
 | Bay Street teal house | 1,605 | 0 | Restored teal siding and paired upper bays. |
 | Bay Street raised entries | 1,605 | 0 | Corrected raised entries and replaced two misplaced street trees with garden planting. |
+| Bay Street balcony pair | 1,605 | 0 | Restored projecting balconies and both garage grids. |
 
 ## Diller Building on Third
 

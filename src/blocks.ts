@@ -20,6 +20,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750102021013',
+    image: 'baybalcony',
+    title: 'Bay Street balcony pair',
+    note: 'Restored projecting balconies, arched entrance and both garage grids.',
+    walk: './#walk--839_-1549_0031302',
+    shot: '1498114634702664',
+  },
+  {
+    code: '060750102021013',
     image: 'baystoops',
     title: 'Bay Street raised entries',
     note: 'Restored raised entries, yellow doors, cornices and front garden.',

@@ -3047,6 +3047,37 @@ export function bayStoops(b: Batch, lot: Building, near: boolean) {
     for (const u of [3.37,4.88,6.13]) shrub(w,u,3.49,1.82)
     for (let j=0;j<9;j++) b.solid("crown",j%2?0x715134:0x795a40,
       ...w.pt(5.48+Math.sin(j*2.4)*1.04,y+2.38+0.49*Math.sin(j),3.14+0.52*Math.cos(j*2.4)),1.54,1.39,1.52)
-  } else shrub(w,4.59,2.63,1.03)
+  } else {
+    w.face("flat",0x484540,2.89,y-0.25,3.18,1.96,0.06)
+    for (let j=0;j<4;j++) w.ledge(trim,4.48,y+0.04+j*0.55,3.22,0.06,0.05,0.11)
+    for (let j=0;j<4;j++) w.ledge(trim,2.89+j*1.06,y+0.83,0.06,1.73,0.05,0.11)
+    w.ledge(0x875e19,entry,y+rise+1.09,0.03,2.18,0.03,0.13)
+  }
+  return recordProfile(lot,parts)
+}
+
+// The wide balcony bay begins above the garage, leaving a straight curb-level face.
+export function bayBalcony(b: Batch, lot: Building) {
+  const parts: Part[]=[]
+  const p=lot.p.filter((_,i)=>i!==3 && i!==4)
+  const w=new Wall(b,...p[2],...p[3])
+  const y=b.at(w.x,w.z)
+  const sand=0xc7a994, trim=0xead8c3
+  shell(b,parts,p,lot.base-5,y+10.46,sand,0x665d58)
+  w.face('flat',0x796253,0.17,y-0.34,1.13,2.62,0.07)
+  garage(w,3.62,y,3.98,0x856e60,false)
+  for (let j=0;j<5;j++) w.ledge(trim,3.62,y+0.04+j*0.56,4,0.04,0.04,0.13)
+  for (let j=0;j<5;j++) w.ledge(trim,1.64+j*0.99,y+1.15,0.04,2.36,0.04,0.13)
+  arch(w,6.88,y-0.28,0.78,2.73,0.41,0.09,sand,0x2d2221)
+  for (const u of [6.02,7.71]) shrub(w,u,0.43,0.87)
+  for (const u of [0.86,6.98]) w.ledge(trim,u,y+8.92,0.09,3,0.09,0.04)
+  for (const side of bow(w,parts,3.92,4.34,y+3.14,y+10.61,sand)) {
+    for (const h of [3.28,6.64]) {
+      windowPane(side,side.len/2,y+h,side.len-0.21,2.76,side.len>2?2:1,0.06,trim)
+      side.ledge(0x69524a,side.len/2,y+h,side.len+0.19,0.13,0.46,0.18)
+      railing(side,side.len/2,y+h,side.len+0.15,0.39,0x352e2e)
+    }
+    side.ledge(trim,side.len/2,y+10.58,side.len+0.1,0.1,0.15,0.06)
+  }
   return recordProfile(lot,parts)
 }
