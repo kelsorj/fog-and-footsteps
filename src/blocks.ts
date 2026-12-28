@@ -19,6 +19,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750102021008',
+    image: 'northpointcurbs',
+    title: 'North Point at Columbus',
+    note: 'Rebuilt three junctions and the refuge from surveyed curb lines. Crossing paint pending.',
+    walk: './#walk--533_-1654_0036669',
+    shot: '375183414803296',
+  },
+  {
     code: '060750101011021',
     image: 'marriottgarage',
     title: 'Marriott motor court',

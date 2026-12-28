@@ -300,6 +300,7 @@ For each linked node, record the result of the visual corner and crossing review
 | Marriott on North Point and Jones | 1,605 | 0 | Raised sills and divided the glazing on both sides. |
 | Marriott on Columbus | 1,605 | 0 | Rebuilt canopy and upper bays. Restored Bay clock. |
 | Marriott motor court | 1,605 | 0 | Added garage frontage and shop canopy from 2022 views. |
+| North Point, Columbus and Leavenworth | 1,605 | 0 | Three curb checks pass. Crossing paint still pending. |
 
 ## Diller Building on Third
 

@@ -755,5 +755,11 @@
     "checked": "Compared 0000587 from two Bay panoramas. Rebuilt four floors, tower and sign wall. Compared the central Jones and North Point bays. Adjusted glazing and base height. Compared Columbus lobby and upper bays, restored the clock on Bay using a fixed dial. Compared the garage and adjacent UPS storefront to two June 2022 panoramas.",
     "open": "Confirm roof equipment, garage depth, current signage and obscured upper windows. Garage is a visual facade only. Other buildings pending.",
     "evidence": "https://www.mapillary.com/app/?pKey=845286706519190"
+  },
+  "060750102021008": {
+    "name": "North Point at Columbus",
+    "checked": "Compared North Point and Leavenworth approaches and tested curb proximity at 25573000, 25575000 and 25576000.",
+    "open": "Check crossing stripes, stop markings, poles and buildings. No buildings verified.",
+    "evidence": "https://www.mapillary.com/app/?pKey=375183414803296"
   }
 }

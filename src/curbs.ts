@@ -1,3 +1,4 @@
+import northPoint from "./northPointCurbs.json" with { type: "json" }
 import bayJones from "./bayJonesCurbs.json" with { type: "json" }
 import lanes from './surveyedLanes.json' with { type: 'json' }
 import type { Point } from './geometry'
@@ -174,7 +175,9 @@ export function curbMesh(
   }
   const infill = arcs ? alignArcs(distance, arcs, x, z) : []
   if ((x === -500 || x === -750) && (z === -1750 || z === -1500))
-    fitBayJones(distance, infill, x, z)
+    fitSurvey(distance, infill, x, z, bayJones, -441.22, -1549.79, -61, 33, -33, 68)
+  if (x === -750 && z === -1750)
+    fitSurvey(distance, infill, x, z, northPoint, -557.66, -1654.33, -64, 35, -68, 35)
   crossings.fill(4)
   // Use the full pedestrian routes, before the stripe ends were trimmed.
   // Crossing lines end just inside the road. Carry the center of each
@@ -327,19 +330,21 @@ export function curbMesh(
   if (indices.length) return { positions, indices, profile, gutter, infill }
 }
 
-// DataSF CURBS and ISLANDS relative to node 25535000. The Columbus
-// median and triangular refuge cannot be represented by road widths.
-// Blend back to the road strokes outside all three audit circles.
-function fitBayJones(field: Float32Array, infill: Point[], x: number, z: number) {
-  for (let j = Math.max(0,-1584-z); j <= Math.min(size,-1480-z); j++) {
-    const v = z+j+1549.79
-    for (let i = Math.max(0,-504-x); i <= Math.min(size,-407-x); i++) {
-      const u = x+i+441.22
-      const weight = unit(Math.min(u+61,33-u,v+33,68-v)/9)
+// DataSF CURBS and ISLANDS relative to the Bay and North Point nodes.
+// Blend into road strokes outside each cluster of three survey circles.
+function fitSurvey(
+  field: Float32Array, infill: Point[], x: number, z: number, rings: number[][][],
+  cx: number, cz: number, left: number, right: number, top: number, bottom: number,
+) {
+  for (let j = Math.max(0,Math.ceil(cz+top-z)); j <= Math.min(size,cz+bottom-z); j++) {
+    const v = z+j-cz
+    for (let i = Math.max(0,Math.ceil(cx+left-x)); i <= Math.min(size,cx+right-x); i++) {
+      const u = x+i-cx
+      const weight = unit(Math.min(u-left,right-u,v-top,bottom-v)/9)
       if (!weight) continue
       let inside = false
       let nearest = 36
-      for (const ring of bayJones) {
+      for (const ring of rings) {
         let [a,b] = ring[ring.length-1]
         for (const [c,d] of ring) {
           const dx = c-a, dz = d-b
