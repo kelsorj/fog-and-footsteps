@@ -321,6 +321,7 @@ For each linked node, record the result of the visual corner and crossing review
 | Bay Street raised entries | 1,605 | 0 | Corrected raised entries and replaced two misplaced street trees with garden planting. |
 | Bay Street balcony pair | 1,605 | 0 | Restored projecting balconies and both garage grids. |
 | Bay and Larkin | 1,605 | 0 | Rebuilt corner frontage and fitted survey curbs. |
+| Bay and Larkin northwest | 1,605 | 0 | Rebuilt brick apartments and added signals. |
 
 ## Diller Building on Third
 

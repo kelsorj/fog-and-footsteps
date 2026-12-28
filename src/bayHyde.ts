@@ -19,6 +19,12 @@ const leavenworth = [
 ]
 
 export const bayJunctions = [
+  { x: -880.9, z: -1547.11, poles: [
+    { x: -889.9, z: -1557.1, dx: 1, dz: 1 },
+    { x: -873.3, z: -1557.6, dx: -1, dz: 1 },
+    { x: -889.9, z: -1537, dx: 1, dz: -1 },
+    { x: -873.3, z: -1537.3, dx: -1, dz: -1 },
+  ] },
   { x: -734.63, z: -1549.14, poles: hyde },
   { x: -587.76, z: -1549.21, poles: leavenworth },
 ]
@@ -45,7 +51,12 @@ export function baySignals(b: Batch) {
     ]
     for (let i=0; i<6; i++) b.rod(0x312e28,wire(i/6),wire((i+1)/6),0.028)
   }
+  baySignalPosts(b, false)
+}
+
+export function baySignalPosts(b: Batch, larkin: boolean) {
   for (const { x, z, dx, dz } of bayPoles) {
+    if ((x < -750) !== larkin) continue
     const y = b.at(x, z)
     const tall = dx === dz
     b.post(0x515453, x, y, z, tall ? 7.8 : 5.1, 0.16)

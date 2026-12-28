@@ -3110,3 +3110,54 @@ export function bayLarkinHouse(b: Batch, lot: Building, near: boolean) {
   }
   return recordProfile(lot,parts)
 }
+
+// Northwest corner. Larkin garage thresholds step downhill toward the bay.
+export function bayLarkinBrick(b: Batch, lot: Building, near: boolean) {
+  const parts: Part[]=[]
+  const front=new Wall(b,...lot.p[0],...lot.p[6])
+  const side=new Wall(b,...lot.p[6],...lot.p[17])
+  const y=b.at(front.x,front.z)
+  const brick=0x994d38, trim=0xece5d8, tan=0xc9ac91
+  const top=y+13.45
+  const outline=lot.p.map(([x,z],i): [number,number] => [
+    i>=6 && i<=11 ? -892.76 : x,
+    i<=6 ? -1558.06 : z,
+  ])
+  shell(b,parts,outline,lot.base-5,top,0xc07b58,0x60544b)
+  for (let i=0;i<lot.p.length;i++) {
+    const w=new Wall(b,...outline[i],...outline[(i+1)%outline.length])
+    w.face('flat',brick,0,lot.base-5,w.len,y+3.32-lot.base+5,0.018)
+    if (i<10 || i===11) continue
+    for (let j=0;j<Math.floor(w.len/2.33);j++)
+      for (const h of [3.83,7.05,10.27])
+        windowPane(w,1.18+j*2.33,y+h,1.17,1.88,1,0.07,trim)
+  }
+  for (const u of [2.31,10.93]) {
+    for (const w of bow(new Wall(b,...outline[0],...outline[6]),parts,u,4.37,y+3.22,top,tan,4)) {
+      for (const h of [3.59,6.81,10.03])
+        windowPane(w,w.len/2,y+h,w.len-0.15,2.23,1,0.06,trim)
+      w.ledge(trim,w.len/2,y+3.29,w.len+0.09,0.14,0.24,0.1)
+    }
+  }
+  const recess=new Wall(b,...outline[3],...outline[4])
+  arch(recess,1.95,y-0.29,1.11,2.61,0.46,0.1,brick,0x2c211e)
+  garage(new Wall(b,...outline[1],...outline[2]),1.39,y,2.52,0xb39980,false)
+  for (const h of [3.41,6.63,9.85]) {
+    windowPane(recess,1.94,y+h,0.91,2.25,1,0.07,trim)
+    recess.ledge(0x635756,1.92,y+h,3.78,0.09,1.02,0.48)
+    railing(recess,1.92,y+h,3.74,0.97)
+    if (near && h<9) for (const u of [0.51,1.13])
+      b.rod(0x544b48,recess.pt(u,y+h,1),recess.pt(u+1.94,y+h+3.22,1),0.05)
+  }
+  for (const i of [6,8]) {
+    const w=new Wall(b,...outline[i],...outline[i+1])
+    for (const h of [3.59,6.81,10.03]) windowPane(w,w.len/2,y+h,3.66,2.21,3,0.07,trim)
+  }
+  for (const u of [2.32,5.34,8.36,11.38,14.4]) {
+    const [,,z]=side.pt(u,y)
+    const x=-892.76
+
+    garage(new Wall(b,x,z+1.5,x,z-1.5),1.5,b.at(x,z),2.62,0xb59781,false)
+  }
+  return recordProfile(lot,parts)
+}

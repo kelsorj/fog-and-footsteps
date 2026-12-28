@@ -779,5 +779,11 @@
     "checked": "Compared both approaches and checked curb geometry at node 25578000. Compared 0044047 and 0022756 from both Hyde approaches. Compared 0104343 and 0076210 from both directions. Compared 0111174 and 0073043 from Bay and Hyde. Compared 0024478, 0070156 and 0075083 from Bay. Compared 0013152 and 0027892 from Bay. Compared 0026924 from Bay. Compared 0048932 and 0056130 from Bay. Compared 0031302 and 0048932 from Bay. Compared 0023272 from Bay.",
     "open": "Check facade setbacks, paving and alley end 50104000 where curb survey coverage is insufficient. Check rear roofs, alley glazing, tree positions and stair dimensions. Confirm 0104343 and 0076210 upper floors, roofs and rear walls obscured in street views. Confirm rear rooflines, corner entrance recess, fence and obscured windows. Check balcony stairs, gate details and rear rooflines of the three homes. Confirm stair rail, balcony ironwork and rear roofs on 0013152 and 0027892. Confirm entry depth, cornice details and rear roof on 0026924. Confirm entry depth, cornice details and rear roof on 0048932 and 0056130. Confirm entry depth, cornice details and rear roof on 0031302 and 0048932. Confirm entry depth, cornice details and rear roof on 0023272.",
     "evidence": "https://www.mapillary.com/app/?pKey=2328077318046168"
+  },
+  "060750102022003": {
+    "name": "Bay and Larkin northwest",
+    "checked": "Compared Bay and Larkin faces of 0009566 and signal placement.",
+    "open": "Confirm fire escape, garage thresholds, rear roof and pole offsets.",
+    "evidence": "https://www.mapillary.com/app/?pKey=1145870294267238"
   }
 }

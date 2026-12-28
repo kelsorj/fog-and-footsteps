@@ -19,6 +19,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750102022003',
+    image: 'baylarkinbrick',
+    title: 'Bay and Larkin northwest',
+    note: 'Rebuilt brick apartments and added corner signals.',
+    walk: './#walk--894_-1548_0009566',
+    shot: '1145870294267238',
+  },
+  {
     code: '060750102021013',
     image: 'baylarkinhouse',
     title: 'Bay and Larkin',

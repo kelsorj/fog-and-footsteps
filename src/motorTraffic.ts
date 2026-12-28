@@ -370,7 +370,8 @@ export class MotorTraffic {
         add(this.signals, this.local.makeTranslation(x+dx*0.27,height+lens.offset,z+reach),lens.color)
       }
     }
-    if (this.world.loaded.get('-3_-7')?.near) for (const junction of bayJunctions) {
+    for (const junction of bayJunctions) {
+      if (!this.world.loaded.get(junction.x < -750 ? '-4_-7' : '-3_-7')?.near) continue
       if (Math.abs(x-junction.x) > 400 || Math.abs(z-junction.z) > 400) continue
       const phase = signalPhase(junction.x, junction.z)
       const bay = lenses[this.flow.signal(phase, true)]
