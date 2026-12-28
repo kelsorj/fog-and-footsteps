@@ -20,6 +20,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750102021010',
+    image: 'bayporches',
+    title: 'Bay Street cottage and porches',
+    note: 'Set the cottage behind its garage and restored the neighboring stacked porches and stairways. Heights estimated.',
+    walk: './#walk--646_-1549_0018136',
+    shot: '140666315420875',
+  },
+  {
+    code: '060750102021010',
     image: 'bayterrace',
     title: 'Bay Street hillside garden',
     note: 'Replaced a tall street block with low garages and modeled the raised garden, stairs and two homes. Heights estimated.',

@@ -1,6 +1,6 @@
 import { urbanTrees } from './trees'
 import { Wall, random, type Batch, type Building } from './geometry'
-import { panel, hip, shell, railing, arch, bow, palm, garage, windowPane, type Part } from './houseDetails'
+import { stair, panel, hip, shell, railing, arch, bow, palm, garage, windowPane, type Part } from './houseDetails'
 import { recordProfile } from './surveyLevels'
 import { artwork } from './waterfrontGeometry'
 import type { Material } from 'three'
@@ -1786,6 +1786,59 @@ export function bayTerrace(b: Batch, lot: Building, near: boolean) {
     palm(curb,5.26,-4.4,8.4,1.03)
     palm(curb,7.62,-3.6,7.5,0.98)
     urbanTrees(b,[[-671.3,-1564,7.1],[-673.1,-1566,5.5]],1)
+  }
+  return recordProfile(lot,parts)
+}
+
+// Bay Street setback pair. Separate the garage from the gabled cottage
+// and leave the lower porch open to the driveway next door.
+export function bayPorches(b: Batch, lot: Building, near: boolean) {
+  const parts: Part[] = []
+  const trim = 0xf1ebde
+  if (lot.id === '0018136') {
+    const front = new Wall(b,-657.31,-1560.62,-650.93,-1560.62)
+    const y = b.at(-654,-1560.62)
+    const deck = y+3.97
+    const paint = 0x514d56
+    shell(b,parts,[[-657.31,-1560.62],[-650.93,-1560.62],[-650.93,-1567],[-657.31,-1567]],y-2,deck,paint)
+    garage(front,3.2,y,5.24,0x26242a,false)
+    for (const u of [0.53,5.87]) front.ledge(trim,u,y+1.01,0.13,2.72,0.12,0.08)
+    front.ledge(trim,3.2,y+2.38,5.47,0.14,0.13,0.08)
+    front.ledge(trim,3.2,y+2.71,0.17,0.17,0.12,0.09)
+    const w = panel(front,0,front.len,-6.38)
+    const h = deck+4.22
+    shell(b,parts,[lot.p[0],[-657.31,-1567],[-650.93,-1567],...lot.p.slice(4)],y-1,h,0x50505a)
+    const peak = w.pt(3.19,h+2.18)
+    const ridge = w.pt(3.19,h+2.18,-15)
+    b.triangle('flat',paint,w.pt(0,h),w.pt(w.len,h),peak)
+    b.quad('flat',0x55514f,w.pt(0,h),peak,ridge,w.pt(0,h,-15))
+    b.quad('flat',0x55514f,peak,w.pt(w.len,h),w.pt(w.len,h,-15),ridge)
+    for (const u of [0,w.len]) b.rod(trim,w.pt(u,h,0.09),w.pt(3.19,h+2.18,0.09),0.24)
+    windowPane(w,3.19,h+0.36,0.8,1.06,1,0,trim)
+    for (const u of [1.46,3.24]) windowPane(w,u,deck+0.94,1.12,2.2,1,0,trim)
+    w.face('flat',trim,4.64,deck,1.09,2.82,0.02)
+    w.face('flat',0x28252a,4.75,deck,0.87,2.7,0.04)
+    w.ledge(paint,6.25,deck-0.12,2.65,0.24,0.63,0.3)
+    const foot = b.at(-650.21,-1560.6)
+    stair(w,7.1,foot,1.39,deck-foot,paint,parts,near)
+  } else {
+    const w = new Wall(b,-649.48,-1568.59,-642.8,-1568.59)
+    const y = b.at(-648.8,-1560.9)
+    const paint = 0xd3c9b5
+    const top = y+10.5
+    shell(b,parts,[[-649.48,-1568.59],...lot.p.slice(3,10)],y-2,top,paint)
+    garage(w,3.59,y,4.78,0x6b4937,false)
+    stair(w,0.73,y,1.47,5.74,0xb9b5ad,parts,near)
+    for (const u of [1.39,6.49]) w.ledge(trim,u,y+1.09,0.22,3.35,0.24,1.43)
+    for (const h of [y+2.78,y+5.74]) {
+      w.ledge(trim,3.93,h,5.55,0.23,1.64,0.8)
+      w.face('flat',0x574e42,2.96,h,1.03,2.48,0.04)
+      for (const u of [2.1,5.39]) windowPane(w,u,h+0.64,1.22,1.64,1,0,trim)
+      for (const u of [1.39,2.88,4.23,6.49]) w.ledge(trim,u,h+1.48,0.18,3.02,0.19,1.43)
+      if (near) railing(w,3.93,h,5.46,1.47,trim)
+    }
+    w.ledge(trim,3.4,y+8.82,6.94,0.27,1.92,0.87)
+    w.ledge(trim,3.4,top,6.94,0.23,0.66,0.25)
   }
   return recordProfile(lot,parts)
 }
