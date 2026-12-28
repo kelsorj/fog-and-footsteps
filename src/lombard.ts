@@ -223,8 +223,8 @@ const paints: Record<string, number> = {
   '0078342': 0xf3e6ca,
   '0042184': 0xeae8d8,
   '0015325': 0xf0d79c,
-  '0080952': 0xe6dfcc,
-  '0033339': 0xd6ddd5,
+  '0080952': 0xd99f88,
+  '0033339': 0xb56e56,
 }
 // Looking southeast from the upper turn, Mapillary 1070879093834025.
 // Both projecting bays are in the survey outline. Use the existing faces.
@@ -510,6 +510,10 @@ export function lombardHouse(b: Batch, lot: Building, near: boolean) {
     }
     if (hyde && (i === 3 || i === 4)) {
       hydeCorner(w, i, top, near, parts)
+      continue
+    }
+    if ((id === '0080952' && i === 4) || (id === '0033339' && i === 0)) {
+      southBendFront(w, id, top, parts, near)
       continue
     }
     if (upperPair(w, id, i, top, near) || middleTurn(w, id, i, top, near)) continue
@@ -3621,4 +3625,44 @@ export function lombardMansard(b: Batch, lot: Building, near: boolean) {
   for(let i=0;i<10;i++)
     b.solid('crown',i%2?0xa22b60:0x7d2348,...front.pt(8.45+Math.sin(i)*0.68,eave-4+i*0.58,0.68),1.96,1.8,1.64)
   return recordProfile(lot,parts)
+}
+
+// South bend, Mapillary 801512411199582 and 4797828386916647.
+// Heights relative to the roof keep the three levels aligned on the grade.
+function southBendFront(w: Wall, id: string, top: number, parts: Part[], near: boolean) {
+  const cream=0xf1e5cf, glass=0x38414a, tile=0x8a4734
+  const mid=w.len/2
+  w.ledge(tile,mid,top-0.13,w.len,0.22,0.52,0.15)
+  if (id === '0033339') {
+    for(const drop of [2.4,5.5]) {
+      for(const u of [3.05,7.79]) windowPane(w,u,top-drop,4.52,1.74,4,0.02,cream)
+    }
+    garage(w,3.08,top-8.92,4.65,0x453632,false)
+    if(near) for(const u of [6,7,8,9,10]) shrub(w,u,0.85,3.6+0.5*Math.sin(u))
+    return
+  }
+  const bay=bow(w,parts,1.98,3.43,top-6.52,top-0.31,0xd99f88)
+  for(const side of bay) {
+    for(const drop of [2.77,5.86])
+      windowPane(side,side.len/2,top-drop,side.len-0.11,1.75,side.len>1?2:1)
+    side.ledge(tile,side.len/2,top-0.31,side.len+0.08,0.14,0.26)
+  }
+  windowPane(w,1.97,top-9,3.25,1.73,4)
+  for(const drop of [2.77,5.86,9]) {
+    const y=top-drop
+    arch(w,5.32,y,1.2,1.54,0.47,0.052,cream,glass)
+    windowPane(w,5.32,y,2.4,1.52,4,0.06,cream)
+  }
+  arch(w,8.36,top-9.42,0.82,2.43,0.67,0.08,cream,0x382722)
+  arch(w,8.36,top-5.94,1.02,3.07,0.86,0.08,cream,glass)
+  windowPane(w,8.36,top-5.94,2.05,3.08,3,0.09,cream)
+  if(!near) return
+  for(let i=1;i<6;i++){
+    const a=i*Math.PI/6
+    w.b.rod(cream,w.pt(8.36,top-2.87,0.17),w.pt(8.36+Math.cos(a),top-2.87+0.85*Math.sin(a),0.17),0.035)
+  }
+  for(let u=0.2;u<w.len;u+=0.22)
+    w.ledge(0xaa5e42,u,top-0.1,0.14,0.15,0.52,0.19)
+  for(const u of [7.16,9.56]) w.ledge(0x362f28,u,top-8.1,0.18,0.37,0.2,0.12)
+  for(const u of [4.6,5.6]) shrub(w,u,0.72,1.42)
 }

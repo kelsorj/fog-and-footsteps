@@ -19,6 +19,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750102011008',
+    image: 'southbend',
+    title: 'Lombard south bend',
+    note: 'Peach bay, arched stair window, tile trim and coral ribbon windows.',
+    walk: './#walk--647_-1239_0080952',
+    shot: '801512411199582',
+  },
+  {
     code: '060750102011001',
     image: 'lombardmansard',
     title: 'Lombard north bend',

@@ -335,6 +335,7 @@ For each linked node, record the result of the visual corner and crossing review
 | Bay and Van Ness | 1,605 | 0 | Fitted curbs and islands, yellow stripes and signals. |
 | Fort Mason at Bay | 1,605 | 0 | Fitted entrance, bollards and gates. |
 | Lombard 0038369 | 1,605 | 0 | Mansard and garden. Lower openings obscured. |
+| Lombard 0080952 and 0033339 | 1,605 | 0 | Bay, arched openings and coral front. |
 
 ## Diller Building on Third
 
