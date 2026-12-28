@@ -3,7 +3,7 @@ import { varneyFronts } from './varneyFronts'
 import { paintBrannanApproach } from './brannanApproach'
 import { brannanRow } from './brannanRow'
 import { brannanReturn, thirdIndustrial } from './brannanCorner'
-import { bayPorches, bayTerrace, bayTwins, bayArches, bayGable, bayHydePaint, franciscoGarage, franciscoHedge, franciscoGarden, franciscoVilla, franciscoCourt, hydeGables, hydeGarden, hydeDormer, hydeGarage, bayHydeHomes, bayShingles, bayBlueHouse, bayGardenWall, bayCourt, bayApartments, leavenworthApron, lookoutHouse, lookoutGarden, franciscoWall, chestnutStop, chestnutCorner, lombardHouse, lombardBeds, lombardBrick } from './lombard'
+import { baySage, bayPorches, bayTerrace, bayTwins, bayArches, bayGable, bayHydePaint, franciscoGarage, franciscoHedge, franciscoGarden, franciscoVilla, franciscoCourt, hydeGables, hydeGarden, hydeDormer, hydeGarage, bayHydeHomes, bayShingles, bayBlueHouse, bayGardenWall, bayCourt, bayApartments, leavenworthApron, lookoutHouse, lookoutGarden, franciscoWall, chestnutStop, chestnutCorner, lombardHouse, lombardBeds, lombardBrick } from './lombard'
 import { obscuresThirdEntry, paintThirdTransit, paintToniStone, toniIsland } from './thirdTransit'
 import { townsendStore } from './townsendStore'
 import { clarenceSide, clarenceWarehouse, unstripedClarence } from './clarenceWarehouse'
@@ -1232,6 +1232,7 @@ function architecture(
         (id === '0035749' ? hydeGables(batch, item, near) : undefined) ??
         (id === '0007257' ? hydeDormer(batch, item, near) : undefined) ??
         (id === '0075412' ? hydeGarage(batch, item, near) : undefined) ??
+        (id === "0050092" ? baySage(batch, item, near) : undefined) ??
         (id === "0018136" || id === "0067975" ? bayPorches(batch, item, near) : undefined) ??
         (id === "0025738" || id === "0033094" || id === "0149844" ? bayTerrace(batch, item, near) : undefined) ??
         (id === "0040981" || id === "0042493" ? bayTwins(batch, item, near) : undefined) ??

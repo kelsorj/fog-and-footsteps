@@ -1842,3 +1842,36 @@ export function bayPorches(b: Batch, lot: Building, near: boolean) {
   }
   return recordProfile(lot,parts)
 }
+
+// Sage house between the photographed archway and the cream round bays.
+// Preserve the deep west passage below the projecting upper room.
+export function baySage(b: Batch, lot: Building, near: boolean) {
+  const parts: Part[] = []
+  const w = new Wall(b,-634.16,-1561.17,-626.56,-1561.17)
+  const y = b.at(-630,-1560.8)
+  const top = lot.top
+  const paint = 0x82917a, trim = 0xe1dac6, cap = 0x424739
+  shell(b,parts,[...lot.p.slice(0,7),[-632.08,w.z],lot.p[12]],y-3,top,paint)
+  const back = panel(w,0,2.08,-4.61)
+  back.face('flat',0x282724,0,y-1,2.08,6.92,0.02)
+  w.ledge(paint,1.04,top-2.01,2.08,4.02,4.62,-2.31)
+  w.ledge(cap,1.04,top-4.03,2.08,0.11,4.63,-2.31)
+  garage(w,6.08,y-0.25,2.8,0x33382e,false)
+  arch(w,2.94,y-0.3,0.7,2.8,0.64,0.08,paint,0x191e18)
+  stair(w,2.94,y-0.07,1.24,1.09,0x807e73,parts,near)
+  w.face('flat',0x37342b,3.77,y-0.26,0.84,3.01,0.07)
+  for (const u of [3.72,5.98])
+    windowPane(w,u,top-6.95,1.04,1.96,2,0,trim)
+  w.ledge(cap,4.85,top-7.03,4.04,0.14,0.62,0.3)
+  if (near) railing(w,4.85,top-7,3.88,0.56,trim)
+  for (const u of [1.76,5.86]) {
+    for (const f of bow(w,parts,u,3.36,top-4,top,paint,3)) {
+      windowPane(f,f.len/2,top-3.63,f.len-0.17,1.93,f.len > 1 ? 2 : 1,0,trim)
+      f.ledge(cap,f.len/2,top-3.96,f.len+0.03,0.14,0.18,0.07)
+      f.ledge(cap,f.len/2,top,f.len+0.06,0.24,0.32,0.1)
+      if (near) f.ledge(0x63715d,f.len/2,top-0.56,f.len,0.09,0.15,0.05)
+    }
+  }
+  w.ledge(cap,3.8,top,7.64,0.22,0.42,0.14)
+  return recordProfile(lot,parts)
+}

@@ -286,6 +286,7 @@ For each linked node, record the result of the visual corner and crossing review
 | Bay shared stair | 1,605 | 0 | Rebuilt 0040981 and 0042493 street fronts. Rear unknown. |
 | Bay garden | 1,605 | 0 | Rebuilt 0025738, 0033094 and 0149844 street fronts. Rear unknown. |
 | Bay porches | 1,605 | 0 | Rebuilt 0018136 and 0067975 street fronts. Rear unknown. |
+| Bay sage house | 1,605 | 0 | Rebuilt 0050092 street front. Rear unknown. |
 
 ## Diller Building on Third
 
