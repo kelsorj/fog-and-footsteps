@@ -322,6 +322,7 @@ For each linked node, record the result of the visual corner and crossing review
 | Bay Street balcony pair | 1,605 | 0 | Restored projecting balconies and both garage grids. |
 | Bay and Larkin | 1,605 | 0 | Rebuilt corner frontage and fitted survey curbs. |
 | Bay and Larkin northwest | 1,605 | 0 | Rebuilt brick apartments and added signals. |
+| Bay west of Larkin | 1,605 | 0 | Restored cream window bays and fire escapes. |
 
 ## Diller Building on Third
 

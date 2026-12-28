@@ -782,8 +782,8 @@
   },
   "060750102022003": {
     "name": "Bay and Larkin northwest",
-    "checked": "Compared Bay and Larkin faces of 0009566 and signal placement.",
-    "open": "Confirm fire escape, garage thresholds, rear roof and pole offsets.",
+    "checked": "Compared Bay and Larkin faces of 0009566 and signal placement. Compared 0012183 and 0025238 from Bay.",
+    "open": "Confirm fire escape, garage thresholds, rear roof and pole offsets. Check garage divisions behind parked cars, roof details and North View Court access.",
     "evidence": "https://www.mapillary.com/app/?pKey=1145870294267238"
   }
 }

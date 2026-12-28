@@ -3161,3 +3161,51 @@ export function bayLarkinBrick(b: Batch, lot: Building, near: boolean) {
   }
   return recordProfile(lot,parts)
 }
+
+// Bay west of Larkin. Two brick fronts with three floors of cream bays.
+export function bayCreamBays(b: Batch, lot: Building, near: boolean) {
+  const parts: Part[]=[]
+  const wide=lot.id==='0012183'
+  const i=wide?15:14
+  const w=new Wall(b,...lot.p[i],...lot.p[i+1])
+  const y=b.at(w.x,w.z)
+  const brick=wide?0xa35d41:0xaa674d
+  const cream=wide?0xe6d7c0:0xdbc3ab
+  const trim=0xf6ecde
+  const top=y+13.52
+  shell(b,parts,lot.p,lot.base-5,top,brick,0x64564d)
+  if (wide) {
+    w.face('flat',0x261e1c,0.23,y-0.38,2.41,3.04,0.06)
+    garage(w,5.44,y,4.79,trim,true)
+    garage(w,9.95,y,2.78,trim,true)
+    w.face('flat',trim,11.77,y-0.23,0.93,2.89,0.07)
+  } else {
+    garage(w,2.05,y,2.99,0x867f79,true)
+    garage(w,6.19,y,3.15,0x827970,true)
+  }
+  for (const u of (wide?[1.57,5.86,10.72]:[1.79,6.46])) {
+    for (const side of bow(w,parts,u,wide?2.89:3.18,y+3.12,top,cream)) {
+      const mid=side.len>1.4
+      for (const h of [3.36,6.68,10]) {
+        windowPane(side,side.len/2,y+h,side.len-0.19,2.19,mid&&!wide?2:1,0.06,trim)
+        if (near && wide) for (let k=1;k<5;k++)
+          side.ledge(trim,k*side.len/5,y+h+1.99,0.03,0.34,0.04,0.13)
+        if (mid && h<10) side.ledge(0x966c53,side.len/2,y+h+2.76,0.48,0.15,0.05,0.05)
+      }
+      for (const h of [3.13,13.22,13.51])
+        side.ledge(trim,side.len/2,y+h,side.len+0.09,0.13,0.25,0.11)
+    }
+  }
+  const u=wide?8.29:4.1
+  for (let j=0;j<3;j++) {
+    const h=y+3.25+j*3.32
+    w.ledge(0x968474,u,h,2.63,0.09,1.31,0.73)
+    railing(w,u,h,2.62,1.34,trim)
+    if (!near || j===2) continue
+    for (const dx of [-0.34,0.34])
+      b.rod(trim,w.pt(u-0.73+dx,h,1.39),w.pt(u+0.73+dx,h+3.32,1.39),0.055)
+    for (let k=1;k<12;k++)
+      w.ledge(trim,u-0.73+1.46*k/12,h+3.32*k/12,0.69,0.034,0.09,1.39)
+  }
+  return recordProfile(lot,parts)
+}

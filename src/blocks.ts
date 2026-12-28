@@ -20,6 +20,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750102022003',
+    image: 'baycreambays',
+    title: 'Bay west of Larkin',
+    note: 'Restored cream window bays, paired garage fronts and fire escapes.',
+    walk: './#walk--910_-1548_0012183',
+    shot: '1616703463538575',
+  },
+  {
+    code: '060750102022003',
     image: 'baylarkinbrick',
     title: 'Bay and Larkin northwest',
     note: 'Rebuilt brick apartments and added corner signals.',
