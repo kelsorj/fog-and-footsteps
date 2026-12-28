@@ -3,7 +3,7 @@ import { varneyFronts } from './varneyFronts'
 import { paintBrannanApproach } from './brannanApproach'
 import { brannanRow } from './brannanRow'
 import { brannanReturn, thirdIndustrial } from './brannanCorner'
-import { bayTwins, bayArches, bayGable, bayHydePaint, franciscoGarage, franciscoHedge, franciscoGarden, franciscoVilla, franciscoCourt, hydeGables, hydeGarden, hydeDormer, hydeGarage, bayHydeHomes, bayShingles, bayBlueHouse, bayGardenWall, bayCourt, bayApartments, leavenworthApron, lookoutHouse, lookoutGarden, franciscoWall, chestnutStop, chestnutCorner, lombardHouse, lombardBeds, lombardBrick } from './lombard'
+import { bayTerrace, bayTwins, bayArches, bayGable, bayHydePaint, franciscoGarage, franciscoHedge, franciscoGarden, franciscoVilla, franciscoCourt, hydeGables, hydeGarden, hydeDormer, hydeGarage, bayHydeHomes, bayShingles, bayBlueHouse, bayGardenWall, bayCourt, bayApartments, leavenworthApron, lookoutHouse, lookoutGarden, franciscoWall, chestnutStop, chestnutCorner, lombardHouse, lombardBeds, lombardBrick } from './lombard'
 import { obscuresThirdEntry, paintThirdTransit, paintToniStone, toniIsland } from './thirdTransit'
 import { townsendStore } from './townsendStore'
 import { clarenceSide, clarenceWarehouse, unstripedClarence } from './clarenceWarehouse'
@@ -1232,6 +1232,7 @@ function architecture(
         (id === '0035749' ? hydeGables(batch, item, near) : undefined) ??
         (id === '0007257' ? hydeDormer(batch, item, near) : undefined) ??
         (id === '0075412' ? hydeGarage(batch, item, near) : undefined) ??
+        (id === "0025738" || id === "0033094" || id === "0149844" ? bayTerrace(batch, item, near) : undefined) ??
         (id === "0040981" || id === "0042493" ? bayTwins(batch, item, near) : undefined) ??
         (id === "0021100" ? bayArches(batch, item, near) : undefined) ??
         (id === "0058324" ? bayGable(batch, item, near) : undefined) ??
@@ -2983,6 +2984,8 @@ export class CityWorld {
     }
     if (near && key === '-3_-6') chestnutStop(b, block.owned)
     if (near && key === "-3_-7") baySignals(b)
+    if (near && key === "-3_-7") for (const x of [-679,-672.1])
+      block.colliders.push(this.player.box(x, b.at(-675,-1559.9)+1, -1560.9, 5.4, 3, 0.55))
     if (near && key === "-3_-7")
       block.colliders.push(this.player.box(-714.97, b.at(-722, -1560.5)+1, -1560.54, 5.04, 4, 0.3))
     if (key === '-3_-5') lombardBeds(b, near, block.owned)

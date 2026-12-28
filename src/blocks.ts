@@ -20,6 +20,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750102021010',
+    image: 'bayterrace',
+    title: 'Bay Street hillside garden',
+    note: 'Replaced a tall street block with low garages and modeled the raised garden, stairs and two homes. Heights estimated.',
+    walk: './#walk--679_-1549_0149844',
+    shot: '859239935349257',
+  },
+  {
+    code: '060750102021010',
     image: 'baytwins',
     title: 'Bay Street shared entrance',
     note: 'Matched projecting bays, twin fire escapes and the central entrance stair. Rear remains unverified.',

@@ -1733,3 +1733,59 @@ export function bayTwins(b: Batch, lot: Building, near: boolean) {
   }
   return recordProfile(lot,parts)
 }
+
+// Bay Street raised garden. 0149844 is the street garage below the
+// white house, not a third residential frontage.
+export function bayTerrace(b: Batch, lot: Building, near: boolean) {
+  const parts: Part[] = []
+  const curb = new Wall(b,-681.7,-1560.65,-669.6,-1560.65)
+  const y = b.at(-675,-1559.9)
+  if (lot.id === '0149844') {
+    const w = new Wall(b,...lot.p[3],...lot.p[0])
+    const floor = b.at(-664,-1560)
+    const cap = floor+3.18
+    shell(b,parts,lot.p,floor-2,cap,0xe4dece)
+    for (const u of [2.1,6.05,9.5])
+      garage(w,u,b.at(w.x+u,-1560),u>8 ? 2.76 : 3.56,u>8 ? 0x605f56 : 0xe4e1d8,false)
+    w.ledge(0xf2ebd8,4.1,cap,8.2,0.21,0.47,0.17)
+    w.ledge(0x787e7c,4.1,cap+0.62,8.2,1.26,0.27,-0.52)
+    if (near) railing(w,4.1,cap+1.21,8.2,-0.52,0xf4eee1)
+    return recordProfile(lot,parts)
+  }
+  const red = lot.id === '0025738'
+  const w = red ? new Wall(b,...lot.p[2],...lot.p[3]) : new Wall(b,...lot.p[4],...lot.p[5])
+  const paint = red ? 0x8e4037 : 0xe6e2d8
+  const top = red ? y+10.36 : lot.top-0.85
+  shell(b,parts,lot.p,y-2,top,paint)
+  for (const u of [w.len*0.26,w.len*0.74]) {
+    for (const h of [top-6.05,top-2.86])
+      windowPane(w,u,h,red ? 1.12 : 1.58,red ? 2.08 : 1.51,1,0,0xf2e9d9)
+  }
+  if (!red) {
+    hip(w,w.len,9,top,1.62,0x706d65)
+    w.ledge(0xf5f2e7,w.len/2,top,w.len+0.65,0.32,1.2)
+    w.ledge(paint,5,top+0.69,2.18,1.41,2.3,-1.73)
+    windowPane(w,5,top+0.23,1.62,0.94,2,-0.56)
+    w.ledge(0x68645e,5,top+1.46,2.52,0.16,2.52,-1.7)
+    return recordProfile(lot,parts)
+  }
+  const crest = w.pt(w.len/2,top+0.94)
+  const rear = w.pt(w.len/2,top+0.94,-9)
+  b.triangle('flat',paint,w.pt(0,top),w.pt(w.len,top),crest)
+  b.quad('flat',0x614437,w.pt(0,top),crest,rear,w.pt(0,top,-9))
+  b.quad('flat',0x614437,crest,w.pt(w.len,top),w.pt(w.len,top,-9),rear)
+  for (const u of [0,w.len]) b.rod(0xe6cbb0,w.pt(u,top,0.08),w.pt(w.len/2,top+0.94,0.08),0.12)
+  for (const u of [2.7,9.6]) {
+    curb.ledge(0x998978,u,y-0.46,5.4,5.3,0.55,-0.25)
+    curb.ledge(0xafa08a,u,y+2.2,5.46,0.11,0.64,-0.25)
+    for (let i=0;i<6;i++)
+      b.solid('crown',i%2 ? 0x40562f : 0x354624,...curb.pt(u-2.2+i*0.88,y+2.65,-0.95),1.76,1.6,1.74,i)
+  }
+  for (let i=0;i<17;i++) curb.ledge(0x786e60,6.15,y-0.45+i*0.09,1.54,1.1+i*0.18,0.29,-i*0.28)
+  if (near) {
+    palm(curb,5.26,-4.4,8.4,1.03)
+    palm(curb,7.62,-3.6,7.5,0.98)
+    urbanTrees(b,[[-671.3,-1564,7.1],[-673.1,-1566,5.5]],1)
+  }
+  return recordProfile(lot,parts)
+}
