@@ -20,6 +20,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750103001000',
+    image: 'bayjonesislands',
+    title: 'Bay, Jones and Columbus curbs',
+    note: 'Matched curb returns and two islands to the survey. Signals and street paint pending.',
+    walk: './#walk--425_-1548_0009957',
+    shot: '1317364799983866',
+  },
+  {
+    code: '060750103001000',
     image: 'baycourtlow',
     title: 'Bay Street downhill courtyard',
     note: 'Restored the canopy, inward-facing galleries, railings and billboard structure. Sign copy omitted.',

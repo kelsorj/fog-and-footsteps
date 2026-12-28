@@ -1,3 +1,4 @@
+import bayJones from "./bayJonesCurbs.json" with { type: "json" }
 import lanes from './surveyedLanes.json' with { type: 'json' }
 import type { Point } from './geometry'
 import type { Street, StreetData } from './streetDetail'
@@ -171,7 +172,9 @@ export function curbMesh(
       if (!raised) cut(path[j - 1], path[j], w / 2 + width)
     }
   }
-  const infill = arcs && alignArcs(distance, arcs, x, z)
+  const infill = arcs ? alignArcs(distance, arcs, x, z) : []
+  if ((x === -500 || x === -750) && (z === -1750 || z === -1500))
+    fitBayJones(distance, infill, x, z)
   crossings.fill(4)
   // Use the full pedestrian routes, before the stripe ends were trimmed.
   // Crossing lines end just inside the road. Carry the center of each
@@ -322,4 +325,35 @@ export function curbMesh(
     }
   }
   if (indices.length) return { positions, indices, profile, gutter, infill }
+}
+
+// DataSF CURBS and ISLANDS relative to node 25535000. The Columbus
+// median and triangular refuge cannot be represented by road widths.
+// Blend back to the road strokes outside all three audit circles.
+function fitBayJones(field: Float32Array, infill: Point[], x: number, z: number) {
+  for (let j = Math.max(0,-1584-z); j <= Math.min(size,-1480-z); j++) {
+    const v = z+j+1549.79
+    for (let i = Math.max(0,-504-x); i <= Math.min(size,-407-x); i++) {
+      const u = x+i+441.22
+      const weight = unit(Math.min(u+61,33-u,v+33,68-v)/9)
+      if (!weight) continue
+      let inside = false
+      let nearest = 36
+      for (const ring of bayJones) {
+        let [a,b] = ring[ring.length-1]
+        for (const [c,d] of ring) {
+          const dx = c-a, dz = d-b
+          if ((b>v) !== (d>v) && u < a+(v-b)*dx/dz) inside = !inside
+          const t = unit(((u-a)*dx+(v-b)*dz)/(dx*dx+dz*dz))
+          nearest = Math.min(nearest,(u-a-t*dx)**2+(v-b-t*dz)**2)
+          a = c
+          b = d
+        }
+      }
+      const k = j*stride+i
+      const old = field[k]
+      field[k] += weight*((inside ? 1 : -1)*Math.sqrt(nearest)-old)
+      if (old>0 && field[k]<=0) infill.push([x+i,z+j])
+    }
+  }
 }

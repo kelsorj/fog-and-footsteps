@@ -746,8 +746,8 @@
   },
   "060750103001000": {
     "name": "Bay east of Leavenworth",
-    "checked": "Compared 0131250 and 0148759 from Bay and Leavenworth. Compared 0059082 and 0085684 from opposite Bay approaches. Compared 0049625 from opposite Bay approaches. Compared 0009957 from opposite Bay approaches.",
-    "open": "Confirm upper side windows, rear elevations, roof pitch and remaining homes. Confirm rear elevations and roof geometry for both houses. Bay at Jones curb discrepancy remains open. Confirm rear elevations and billboard dimensions for 0049625. Confirm rear elevations and billboard dimensions for 0009957.",
+    "checked": "Compared 0131250 and 0148759 from Bay and Leavenworth. Compared 0059082 and 0085684 from opposite Bay approaches. Compared 0049625 from opposite Bay approaches. Compared 0009957 from opposite Bay approaches. Rechecked nodes 25533000, 25534000 and 25535000 against DataSF.",
+    "open": "Confirm upper side windows, rear elevations, roof pitch and remaining homes. Confirm rear elevations and roof geometry for both houses. Confirm crossing paint, signals and island tips at Bay and Jones. Confirm rear elevations and billboard dimensions for 0049625. Confirm rear elevations and billboard dimensions for 0009957.",
     "evidence": "https://www.mapillary.com/app/?pKey=920922452626522"
   }
 }
