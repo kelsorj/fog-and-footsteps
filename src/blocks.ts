@@ -20,6 +20,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750101011021',
+    image: 'marriottnorth',
+    title: 'Marriott on North Point',
+    note: 'Raised the window sills, divided the glazing and added alternating projections and hedges.',
+    walk: './#walk--482_-1655_0000587',
+    shot: '773323795097394',
+  },
+  {
+    code: '060750101011021',
     image: 'baymarriott',
     title: 'Marriott at Bay and Columbus',
     note: 'Rebuilt the cream facade, rounded tower and dark window bays. Rear elevation pending.',

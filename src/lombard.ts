@@ -2176,20 +2176,34 @@ export function bayHotel(b: Batch, lot: Building, near: boolean, owned: Material
     const w=new Wall(b,...lot.p[i],...lot.p[(i+1)%lot.p.length])
     if (w.len<0.5) continue
     const front = i>=64 && i<=90
+    // Recessed base and alternating spandrels along North Point and Jones.
+    const north = i<=42
+    const side = north || i>=91
+    if (near && side && w.len>2.4) {
+      const grade = b.at(w.x,w.z)
+      w.ledge(cream,w.len/2,7.95,w.len,0.94,0.49,0.19)
+      if (north) {
+        w.face('flat',0xb7b5ae,0,grade,w.len,Math.max(0.1,7.5-grade),0.02)
+      }
+      if ((!north && w.z>-1612 && w.z<-1580) || (north && w.x>-482 && w.x<-468))
+        w.ledge(0x384427,w.len/2,grade+0.27,w.len+0.67,0.55,0.66,0.47)
+    }
     const blank = i===73 || i===74 || i===75
     const count = Math.max(1,Math.round(w.len/3.8))
     for (let floor=0;floor<4;floor++) {
-      const y=top-2.95*(4-floor)
-      if (near && front) w.face('flat',0xa69f97,0,y,w.len,0.055,0.02)
+      const y=top-(side?2.73:2.95)*(4-floor)
+      if (near && (front || side)) w.face('flat',0xa69f97,0,y,w.len,0.055,0.02)
       if (blank || w.len<2.4 || (i===77 && floor>0 && floor<3)) continue
       for (let j=0;j<count;j++) {
         if (i===77 && floor===0 && j===0) continue
         const u=w.len*(j+0.5)/count
-        const width=w.len/count*(front?0.84:0.73)
-        w.face('flat',0x26394a,u-width/2,y+0.69,width,1.85,0.04)
-        if (!near || !front) continue
+        const width=w.len/count*(front || side?0.84:0.73)
+        w.face('flat',side ? (north?0x345775:0x304440) : 0x26394a,u-width/2,y+0.69,width,1.85,0.04)
+        if (!near || !(front || side)) continue
+        if (north && floor>0 && (Math.round((w.x+456)/3.8)+floor)%2===0)
+          w.ledge(cream,u,y+0.26,w.len,0.79,0.52,0.2)
         w.ledge(0xaca9a3,u,y+0.67,width+0.12,0.09,0.22)
-        for (const f of [-1,0,1]) w.face('flat',0x536471,u+width*f/4-0.03,y+0.69,0.06,1.85,0.07)
+        for (const f of [-1,0,1]) w.face('flat',side ? 0x192837 : 0x536471,u+width*f/4-0.03,y+0.69,side?0.085:0.06,1.85,0.07)
       }
     }
     if (sign && i===78) w.face(sign,0xffffff,0.48,11.96,2.8,0.8,0.12)
