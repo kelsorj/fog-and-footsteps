@@ -19,6 +19,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750101011020',
+    image: 'northpointstop',
+    title: 'Leavenworth at North Point',
+    note: 'Restored the stop sign, right-turn-only panel and STOP pavement lettering.',
+    walk: './#walk--586_-1634_0000327',
+    shot: '251557706632890',
+  },
+  {
     code: '060750102021008',
     image: 'northpointcurbs',
     title: 'North Point at Columbus',

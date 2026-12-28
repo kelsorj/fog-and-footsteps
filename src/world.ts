@@ -3,7 +3,7 @@ import { varneyFronts } from './varneyFronts'
 import { paintBrannanApproach } from './brannanApproach'
 import { brannanRow } from './brannanRow'
 import { brannanReturn, thirdIndustrial } from './brannanCorner'
-import { bayHotel, bayCourtLow, bayGrilles, bayReliefs, bayTileCorner, bayGlass, baySage, bayPorches, bayTerrace, bayTwins, bayArches, bayGable, bayHydePaint, franciscoGarage, franciscoHedge, franciscoGarden, franciscoVilla, franciscoCourt, hydeGables, hydeGarden, hydeDormer, hydeGarage, bayHydeHomes, bayShingles, bayBlueHouse, bayGardenWall, bayCourt, bayApartments, leavenworthApron, lookoutHouse, lookoutGarden, franciscoWall, chestnutStop, chestnutCorner, lombardHouse, lombardBeds, lombardBrick } from './lombard'
+import { bayHotel, bayCourtLow, bayGrilles, bayReliefs, bayTileCorner, bayGlass, baySage, bayPorches, bayTerrace, bayTwins, bayArches, bayGable, bayHydePaint, franciscoGarage, franciscoHedge, franciscoGarden, franciscoVilla, franciscoCourt, hydeGables, hydeGarden, hydeDormer, hydeGarage, bayHydeHomes, bayShingles, bayBlueHouse, bayGardenWall, bayCourt, bayApartments, leavenworthApron, lookoutHouse, lookoutGarden, franciscoWall, northPointStop, chestnutStop, chestnutCorner, lombardHouse, lombardBeds, lombardBrick } from './lombard'
 import { obscuresThirdEntry, paintThirdTransit, paintToniStone, toniIsland } from './thirdTransit'
 import { townsendStore } from './townsendStore'
 import { clarenceSide, clarenceWarehouse, unstripedClarence } from './clarenceWarehouse'
@@ -824,7 +824,18 @@ function groundTexture(
   paintDriveways(g, x, z, approaches, near)
   if (curbs) gutters(g, curbs)
   if (x === -750 && z === -1250) lombardBrick(g, near)
-  if (near && x === -750 && z === -1750) bayHydePaint(g)
+  if (near && x === -750 && z === -1750) {
+    bayHydePaint(g)
+    g.save()
+    g.translate(-585.1,-1640.55)
+    g.scale(0.023,0.057)
+    g.font='bold 48px sans-serif'
+    g.textAlign='center'
+    g.textBaseline='middle'
+    g.fillStyle='rgba(250,248,232,0.83)'
+    g.fillText('STOP',0,0,116)
+    g.restore()
+  }
   if (near && x === -500 && z === -1750) jonesPaint(g)
   if (x === -1250 && (z === -750 || z === -1000)) vanNessPaint(g)
   if (x === 1000 && z === 2750) quadPaving(g, near)
@@ -2992,7 +3003,10 @@ export class CityWorld {
       ], 30, 43))
     }
     if (near && key === '-3_-6') chestnutStop(b, block.owned)
-    if (near && key === "-3_-7") baySignals(b)
+    if (near && key === "-3_-7") {
+      baySignals(b)
+      northPointStop(b, block.owned)
+    }
     if (near && key === "-2_-7") jonesSignals(b)
     if (near && key === "-3_-7") for (let x = -526.45; x < -511.45; x += 2)
       block.colliders.push(this.player.box(x, b.at(x,-1561)+0.4, -1561, 2, 1.5, 0.24))

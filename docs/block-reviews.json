@@ -761,5 +761,11 @@
     "checked": "Compared North Point and Leavenworth approaches and tested curb proximity at 25573000, 25575000 and 25576000.",
     "open": "Check crossing stripes, stop markings, poles and buildings. No buildings verified.",
     "evidence": "https://www.mapillary.com/app/?pKey=375183414803296"
+  },
+  "060750101011020": {
+    "name": "Leavenworth south of North Point",
+    "checked": "Matched northbound STOP lettering and paired signs to WavyPanels 251557706632890, August 2021.",
+    "open": "Confirm current restrictions, traffic behavior, refuge posts, crossing stripes and buildings.",
+    "evidence": "https://www.mapillary.com/app/?pKey=251557706632890"
   }
 }
