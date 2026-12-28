@@ -3323,3 +3323,46 @@ export function northViewHomes(b: Batch, lot: Building, near: boolean) {
   }
   return recordProfile(lot,parts)
 }
+
+// Southeast corner of Bay and Polk. Stairwell openings sit half a floor
+// below the windows on either side of the central Bay Street entrance.
+export function bayPolkHouse(b: Batch, lot: Building, near: boolean) {
+  const parts: Part[]=[]
+  const bay=new Wall(b,...lot.p[4],...lot.p[5])
+  const polk=new Wall(b,...lot.p[5],...lot.p[6])
+  const y=b.at(polk.x,polk.z)
+  const top=y+12.97
+  const brick=0x9e5539, sand=0xc8ab8e, trim=0xeadccc
+  shell(b,parts,lot.p,lot.base-5,top,brick,0x544841)
+  for (const w of [bay,polk]) {
+    const mid=w.len/2
+    w.ledge(sand,mid,top,w.len+0.32,0.21,0.44,0.19)
+    w.ledge(0x80412d,mid,y+2.92,w.len,0.18,0.15,0.07)
+    for (const u of (w===bay?[2,6.5,w.len-6.5,w.len-2]:[2.08,w.len-2.08])) {
+      for (const side of bow(w,parts,u,3.52,y+3,top,sand)) {
+        for (const h of [3.82,6.97,10.12]) {
+          windowPane(side,side.len/2,y+h,side.len-0.21,2.16,side.len>1.5?2:1,0.06,trim)
+          if (near) side.ledge(0xac8c71,side.len/2,y+h-0.42,side.len-0.17,0.48,0.07,0.04)
+        }
+        side.ledge(trim,side.len/2,top,side.len+0.14,0.21,0.42,0.18)
+      }
+    }
+    for (const dx of [-2.43,0,2.43]) {
+      for (const h of [3.83,6.98,10.13])
+        windowPane(w,mid+dx,y+h-(dx===0?0.76:0),1.06,1.89,2,0.07,trim)
+    }
+    if (w===bay) {
+      w.face('flat',0x30231e,mid-0.59,y-0.44,1.18,2.98,0.08)
+      for (const sign of [-1,1]) for (let j=0;j<3;j++)
+        garage(w,mid+sign*(2.85+3.23*j),y,2.94,0xb59176,false)
+    } else {
+      w.face('flat',0x44332b,0.48,y+0.82,1.09,1.13,0.09)
+      for (let j=0;j<4;j++) {
+        const u=3.69+j*3.3
+        const [x,,z]=w.pt(u,y)
+        garage(w,u,b.at(x,z),2.83,0xb59176,false)
+      }
+    }
+  }
+  return recordProfile(lot,parts)
+}

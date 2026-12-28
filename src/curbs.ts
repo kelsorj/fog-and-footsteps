@@ -1,3 +1,4 @@
+import bayPolk from "./bayPolkCurbs.json" with { type: "json" }
 import bayLarkin from "./bayLarkinCurbs.json" with { type: "json" }
 import northPoint from "./northPointCurbs.json" with { type: "json" }
 import hydeNorth from "./hydeNorthCurbs.json" with { type: "json" }
@@ -197,6 +198,8 @@ export function curbMesh(
     fitSurvey(distance, infill, x, z, hydeNorth, -735.01, -1653.68, -32, 32, -32, 32)
   if (x === -1000 && z === -1750)
     fitSurvey(distance, infill, x, z, bayLarkin, -880.9, -1547.11, -32, 32, -32, 32)
+  if ((x === -1000 || x === -1250) && z === -1750)
+    fitSurvey(distance, infill, x, z, bayPolk, -1028.07, -1546.96, -32, 32, -32, 32)
   crossings.fill(4)
   // Use the full pedestrian routes, before the stripe ends were trimmed.
   // Crossing lines end just inside the road. Carry the center of each

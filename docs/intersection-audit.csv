@@ -5390,7 +5390,7 @@ cnn,streets,x,z,status,survey_m,game_m,survey_near_game_pct,game_near_survey_pct
 26698000,FILBERT ST / FRANKLIN ST,-1320.82,-1022.94,discrepancy,96.4,102.6,60.8,57.5,yes,4,0
 26699000,FRANKLIN ST / LOMBARD ST,-1320.92,-1227.41,discrepancy,102.8,108.9,86.3,81.5,yes,3,0
 26700000,CHESTNUT ST / FRANKLIN ST,-1321.03,-1337.13,discrepancy,91.5,101.2,52.0,48.2,unknown,4,0
-26701000,BAY ST / POLK ST,-1028.07,-1546.96,discrepancy,89.9,96.2,55.8,53.3,yes,4,0
+26701000,BAY ST / POLK ST,-1028.07,-1546.96,within-tolerance,89.9,90.3,100.0,100.0,yes,4,0
 26702000,FRANCISCO ST / POLK ST,-1027.91,-1441.07,discrepancy,101.4,108.5,72.9,69.5,yes,4,0
 26703000,BEACH ST / POLK ST,-1028.41,-1756.77,discrepancy,90.7,92.6,74.3,74.3,unknown,3,0
 26704000,NORTH POINT ST / POLK ST,-1028.24,-1651.71,discrepancy,94.7,99.6,63.1,60.2,unknown,4,0
