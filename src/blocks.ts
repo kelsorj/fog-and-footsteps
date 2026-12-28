@@ -20,6 +20,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750102021010',
+    image: 'baytwins',
+    title: 'Bay Street shared entrance',
+    note: 'Matched projecting bays, twin fire escapes and the central entrance stair. Rear remains unverified.',
+    walk: './#walk--703_-1550_0040981',
+    shot: '177219954955647',
+  },
+  {
+    code: '060750102021010',
     image: 'bayarches',
     title: 'Bay Street arched windows',
     note: 'Restored fourteen arched windows, six balconies, garage doors and a palm. Rear remains unverified.',

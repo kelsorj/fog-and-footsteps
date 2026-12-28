@@ -283,6 +283,7 @@ For each linked node, record the result of the visual corner and crossing review
 | Hyde approaches | 1,605 | 0 | Added paired far-side signals on Hyde. |
 | Bay and Hyde northeast | 1,605 | 0 | Rebuilt gabled 0058324. Pitch estimated. |
 | Bay arches | 1,605 | 0 | Rebuilt 0021100 street facade. Rear unknown. |
+| Bay shared stair | 1,605 | 0 | Rebuilt 0040981 and 0042493 street fronts. Rear unknown. |
 
 ## Diller Building on Third
 

@@ -1,6 +1,6 @@
 import { urbanTrees } from './trees'
 import { Wall, random, type Batch, type Building } from './geometry'
-import { hip, shell, railing, arch, bow, palm, garage, windowPane, type Part } from './houseDetails'
+import { panel, hip, shell, railing, arch, bow, palm, garage, windowPane, type Part } from './houseDetails'
 import { recordProfile } from './surveyLevels'
 import { artwork } from './waterfrontGeometry'
 import type { Material } from 'three'
@@ -1677,6 +1677,59 @@ export function bayArches(b: Batch, lot: Building, near: boolean) {
     for (let i=0;i<37;i++) w.ledge(trim,0.1+i*0.33,top-0.91,0.15,0.25,0.4,0.21)
     railing(w,5.6,top,9.2,-0.82,iron)
     palm(w,0.66,2.5,6.26,0.89)
+  }
+  return recordProfile(lot,parts)
+}
+
+// The two mapped lots share a single stair and cornice. Keep their
+// rear outlines and mirror the street details about the common entrance.
+export function bayTwins(b: Batch, lot: Building, near: boolean) {
+  const west = lot.id === '0040981'
+  const dir = west ? -1 : 1
+  const parts: Part[] = []
+  const w = new Wall(b,-698.16,-1560.6,-681.73,-1560.6)
+  const mid = 8.59
+  const y = b.at(-689.57,w.z)
+  const base = y + 2.68
+  const paint = 0xad7054, iron = 0x9b674e, slate = 0x41434a
+  const first = west ? 0 : mid
+  const last = west ? mid : w.len
+  const p = lot.p.filter((_,i)=>i===0 || i >= (west ? 5 : 4))
+  shell(b,parts,p,y-3,base+9.6,paint)
+  w.face('flat',slate,first,y-3,last-first,5.7,0.08)
+  const door = mid + dir*4.83
+  garage(panel(w,0,w.len,0.1),door,b.at(w.x+door,w.z),3.76,0x25282e,false)
+  w.ledge(0x543932,(first+last)/2,base+9.56,last-first,0.22,0.55,0.22)
+  const outer = mid+dir*6.14
+  for (const face of bow(w,parts,outer,3.26,base,base+9.63,paint)) {
+    for (let i=0;i<3;i++) {
+      const h = base+i*3.2
+      windowPane(face,face.len/2,h+0.38,face.len-0.16,2.18,1,0,0xd5b698)
+      face.ledge(0x543932,face.len/2,h+0.2,face.len,0.14,0.18,0.06)
+      if (near && i) face.face('flat',0x724536,0.11,h-0.54,face.len-0.22,0.58,0.04)
+    }
+  }
+  const inner = mid + dir*2.59
+  windowPane(w,inner,base+3.67,2.23,2.12,2,0,0x623f32)
+  for (const face of bow(w,parts,inner,2.78,base+6.2,base+9.55,paint))
+    windowPane(face,face.len/2,base+6.83,face.len-0.1,2.06,1,0,0xe1c5a1)
+  if (west) {
+    w.face('flat',0x201e21,mid-2.57,base,5.14,3.05,0.15)
+    w.ledge(slate,mid,base+3.08,5.64,0.3,0.82,0.42)
+    for (const s of [-1,1]) w.ledge(slate,mid+s*1.1,base+1.44,0.24,3,0.55,0.34)
+    for (let i=0;i<14;i++)
+      w.ledge(0xb8b4ac,mid,y-0.12+i*0.095,2.04,0.45+i*0.19,0.24,2.72-i*0.19)
+    for (const i of [0,6,13]) w.ledge(slate,mid,y+0.5+i*0.19,0.05,0.93,0.05,2.72-i*0.19)
+    b.rod(slate,w.pt(mid,y+0.93,2.75),w.pt(mid,base+0.91,0.14),0.055)
+  }
+  if (near) for (let i=0;i<3;i++) {
+    const h = base+3.2*i
+    const u = mid+dir*(i ? 4.04 : 2)
+    w.ledge(iron,u,h,1.86,0.09,1.17,0.63)
+    railing(w,u,h,1.86,1.16,iron)
+    const end = mid+dir*4.04
+    for (const s of [-0.23,0.23]) b.rod(iron,w.pt(u+s,h,1.23),w.pt(end+s,h+3.2,1.23),0.048)
+    for (let j=1;j<11;j++) w.ledge(iron,u+(end-u)*j/11,h+3.2*j/11,0.48,0.036,0.04,1.23)
   }
   return recordProfile(lot,parts)
 }
