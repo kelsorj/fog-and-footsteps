@@ -2531,3 +2531,52 @@ export function northPointGable(b: Batch, lot: Building, near: boolean) {
   }
   return recordProfile(lot,parts)
 }
+
+// The August 2025 North Point view shows a charcoal roof over the
+// arched windows and horizontal glazing on the next house west.
+export function northPointArches(b: Batch, lot: Building, near: boolean) {
+  const parts: Part[]=[]
+  const trim=0xeeeae1, iron=0x292b30
+  if (lot.id==='0080636') {
+    const w=new Wall(b,...lot.p[2],...lot.p[3])
+    const y=b.at(w.x,w.z)
+    const top=y+9.1
+    shell(b,parts,lot.p,lot.base-4,top,0x818392,0x55555a)
+    garage(w,4.02,y,4.63,trim,true)
+    w.face('flat',0x292526,0.22,y-0.2,1.21,2.71,0.07)
+    for (const h of [3.68,6.85]) {
+      w.ledge(trim,3.35,y+h+0.81,5.31,1.68,0.12,0.07)
+      w.face('flat',0x47626c,0.79,y+h+0.05,5.12,1.5,0.15)
+      for (const u of [1.54,2.39,4.32,5.16])
+        w.ledge(trim,u,y+h+0.81,0.071,1.55,0.08,0.18)
+    }
+    w.ledge(iron,3.32,top,6.73,0.17,0.45,0.18)
+  } else {
+    const w=new Wall(b,...lot.p[3],...lot.p[8])
+    const y=b.at(w.x,w.z)
+    const top=y+9.52
+    const ground=[...lot.p.slice(0,4),...lot.p.slice(8)]
+    shell(b,parts,ground,lot.base-4,y+2.98,0x8f503c)
+    shell(b,parts,lot.p,y+2.98,top,0xe2dcd0,0x525157)
+    garage(w,4.19,y,4.47,trim,true)
+    arch(w,0.9,y-0.12,0.67,2.23,0.36,0.08,0x663c34,0x291e1b)
+    for (let i=3;i<=7;i++) {
+      const bay=new Wall(b,...lot.p[i],...lot.p[i+1])
+      bay.ledge(trim,bay.len/2,top,bay.len+0.15,0.19,0.38,0.08)
+      bay.ledge(0x545254,bay.len/2,top+0.49,bay.len+0.08,0.79,0.41,-0.18)
+      if (i===3 || i===7) continue
+      const n=i===5?2:1
+      const half=bay.len/n*0.43
+      for (let j=0;j<n;j++) for (const h of [3.86,7.01]) {
+        const u=(j+0.5)*bay.len/n
+        if (near) {
+          arch(bay,u,y+h,half,1.42,0.62,0.065,iron,0x425563)
+          bay.ledge(iron,u,y+h+1.42,half*2,0.063,0.08,0.11)
+          bay.ledge(iron,u,y+h+0.71,0.045,1.42,0.08,0.11)
+          bay.ledge(iron,u,y+h,half*2,0.09,0.12,0.11)
+        } else bay.face('flat',0x374958,u-half,y+h,2*half,1.89,0.05)
+      }
+    }
+  }
+  return recordProfile(lot,parts)
+}

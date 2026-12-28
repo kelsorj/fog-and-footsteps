@@ -306,6 +306,7 @@ For each linked node, record the result of the visual corner and crossing review
 | North Point cottage | 1,605 | 0 | Rebuilt gable, dormers and terrace of 0036669. |
 | North Point west of Leavenworth | 1,605 | 0 | Rebuilt the garages, window bays and balconies of 0015186 and 0077196. |
 | North Point gables | 1,605 | 0 | Rebuilt 0079110 frontage and corrected the gable of 0077196. |
+| North Point arched bays | 1,605 | 0 | Rebuilt street elevations of 0090892 and 0080636. |
 
 ## Diller Building on Third
 
