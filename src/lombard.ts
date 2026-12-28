@@ -2823,3 +2823,57 @@ export function bergenPair(b: Batch, lot: Building, near: boolean) {
   w.ledge(trim,w.len/2,top,w.len+0.06,0.19,1.25,0.39)
   return recordProfile(lot,parts)
 }
+
+// Northwest corner of Bay and Hyde. The corner storefront has a
+// single upper floor, unlike the stepped apartment windows next door.
+export function hydeBayShop(b: Batch, lot: Building, near: boolean) {
+  const parts: Part[]=[]
+  const trim=0xf4eee4
+  if (lot.id==='0073043') {
+    const w=new Wall(b,...lot.p[4],...lot.p[5])
+    const y=b.at(w.x,w.z-4)
+    const top=y+9.48
+    shell(b,parts,lot.p,lot.base-5,top,0x995b45,0x58514e)
+    garage(w,3.65,y,2.95,0x372925,false)
+    w.ledge(trim,7.02,y+2.53,2.28,0.11,0.52,0.23)
+    w.face('flat',0x352b24,6.36,y-0.43,1.29,2.87,0.11)
+    for (const h of [2.88,6.11]) {
+      windowPane(w,2.08,y+h,2.55,2.27,3,0.06,0xc8bdae)
+      windowPane(w,4.95,y+h+0.79,2.06,1.48,2,0.06,0xc8bdae)
+      windowPane(w,7.13,y+h+0.79,1.78,1.48,2,0.06,0xc8bdae)
+    }
+  } else {
+    const bay=new Wall(b,...lot.p[4],...lot.p[5])
+    const hyde=new Wall(b,...lot.p[5],...lot.p[0])
+    const y=b.at(-747,-1561)
+    const top=y+8.35, pink=0xc8a9ac
+    shell(b,parts,lot.p.filter((_,i)=>i!==6 && i!==7),lot.base-4,top,pink,0x646063)
+    for (const w of [bay,hyde]) {
+      if (near) for (let h=y-0.6;h<top-0.32;h+=0.23)
+        w.face('flat',0x977f82,0,h,w.len,0.033,0.02)
+      w.ledge(trim,w.len/2,top,w.len+0.43,0.21,0.62,0.2)
+      w.ledge(trim,w.len/2,top-0.52,w.len,0.11,0.37,0.13)
+      w.ledge(trim,w.len/2,y+3.66,w.len,0.14,0.28,0.1)
+      if (near) for (let u=0.35;u<w.len;u+=0.81)
+        w.ledge(trim,u,top-0.26,0.12,0.48,0.41,0.15)
+    }
+    for (const u of [2.14,6.03,8.62]) {
+      windowPane(bay,u,y+4.89,1.12,2.36,1,0.06,trim)
+      bay.ledge(trim,u,y+7.32,1.43,0.15,0.33,0.14)
+    }
+    for (const u of [2.6,6.46,9.7]) {
+      bay.ledge(trim,u,y+2,2.51,2.41,0.15,0.11)
+      bay.face('flat',0x788888,u-1.12,y+0.93,2.24,2.12,0.22)
+    }
+    bay.face('flat',0x394448,11.16,y,1.52,3.35,0.06)
+    windowPane(hyde,2.27,y+0.87,3.27,2.62,3,0.05,trim)
+    hyde.face('flat',0x433c36,6.52,y-0.48,1.33,3.42,0.07)
+    windowPane(hyde,6.09,y+4.94,1.15,2.31,1,0.06,trim)
+    const windows=bow(hyde,parts,2.45,3.94,y+3.72,top,pink)
+    for (const w of windows) {
+      windowPane(w,w.len/2,y+4.68,w.len-0.04,2.36,w.len>1.5?2:1,0.06,trim)
+      for (const h of [3.79,4.56,7.18,8.32]) w.ledge(trim,w.len/2,y+h,w.len+0.11,0.12,0.28,0.08)
+    }
+  }
+  return recordProfile(lot,parts)
+}

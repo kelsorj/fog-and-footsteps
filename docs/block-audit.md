@@ -314,6 +314,7 @@ For each linked node, record the result of the visual corner and crossing review
 | Bergen Alley at Hyde | 1,605 | 0 | Aligned alley mouth and both curb returns. |
 | Hyde homes at Bergen | 1,605 | 0 | Rebuilt the two homes flanking the alley. |
 | Hyde south of Bergen | 1,605 | 0 | Restored two projecting bays and oval windows. |
+| Bay and Hyde northwest corner | 1,605 | 0 | Rebuilt the two-story corner and neighboring garage frontage. |
 
 ## Diller Building on Third
 

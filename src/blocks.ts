@@ -20,6 +20,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750102021013',
+    image: 'hydebayshop',
+    title: 'Bay and Hyde northwest corner',
+    note: 'Restored the two-story pink storefront, projecting bay and adjacent garage facade.',
+    walk: './#walk--737_-1553_0111174',
+    shot: '1444576093513506',
+  },
+  {
+    code: '060750102021013',
     image: 'bergenpair',
     title: 'Hyde south of Bergen Alley',
     note: 'Restored the blue and tan bays, oval windows and raised entrances.',

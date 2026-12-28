@@ -776,8 +776,8 @@
   },
   "060750102021013": {
     "name": "Bergen Alley at Hyde",
-    "checked": "Compared both approaches and checked curb geometry at node 25578000. Compared 0044047 and 0022756 from both Hyde approaches. Compared 0104343 and 0076210 from both directions.",
-    "open": "Check facade setbacks, paving and alley end 50104000 where curb survey coverage is insufficient. Check rear roofs, alley glazing, tree positions and stair dimensions. Confirm 0104343 and 0076210 upper floors, roofs and rear walls obscured in street views.",
+    "checked": "Compared both approaches and checked curb geometry at node 25578000. Compared 0044047 and 0022756 from both Hyde approaches. Compared 0104343 and 0076210 from both directions. Compared 0111174 and 0073043 from Bay and Hyde.",
+    "open": "Check facade setbacks, paving and alley end 50104000 where curb survey coverage is insufficient. Check rear roofs, alley glazing, tree positions and stair dimensions. Confirm 0104343 and 0076210 upper floors, roofs and rear walls obscured in street views. Confirm rear rooflines, corner entrance recess, fence and obscured windows.",
     "evidence": "https://www.mapillary.com/app/?pKey=2328077318046168"
   }
 }
