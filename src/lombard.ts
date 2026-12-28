@@ -1059,3 +1059,40 @@ export function bayGardenWall(b: Batch, near: boolean) {
     }
   }
 }
+
+// Bay west of the planted retaining wall. The garage wing is lower than
+// the house and its upper windows sit back from the sidewalk.
+export function bayBlueHouse(b: Batch, lot: Building, near: boolean) {
+  const parts: Part[] = []
+  const grade = b.at(-675, -1538.5)
+  const base = grade - 2
+  const blue = 0x526777
+  const trim = 0xe5e2d7
+  const eave = grade + 5.9
+  const front = new Wall(b, -662.79, -1538.5, -683.37, -1538.5)
+  shell(b, parts, [[-662.79,-1538.5],[-671,-1538.5],[-671,-1533.39],[-662.79,-1533.39]], base, grade + 3.35, blue)
+  shell(b, parts, [[-671,-1538.5],[-683.37,-1538.5],...lot.p.slice(0, 16)], base, eave, blue, 0x49474a)
+  // Tree canopy rising from the slope behind the garage.
+  for (let n = 0; n < 7; n++) {
+    const x = -663 - n * 1.25
+    b.solid("crown", n % 2 ? 0x344828 : 0x253e24, x, grade + 5.5 + Math.sin(n), -1531, 4.1, 5.6, 5, n)
+  }
+  const upper = new Wall(b, -673.1, -1534.7, -683, -1534.7)
+  shell(b, parts, [[-673.1,-1534.7],[-683,-1534.7],[-683,-1531.2],[-673.1,-1531.2]], eave, eave + 2.38, blue, 0x464449)
+  front.ledge(trim, 14.43, eave, 12.5, 0.15, 0.45, 0.15)
+  upper.ledge(trim, 4.95, eave + 2.38, 10, 0.12, 0.36, 0.12)
+  b.box(0x676472, -677, eave + 2.6, -1532, 0.83, 2.9, 0.78)
+  b.box(0x343136, -677, eave + 4.1, -1532, 1, 0.2, 1)
+  for (const u of [10.75, 18.1])
+    windowPane(front, u, grade + 3.72, 3.68, 1.76, 4, 0, trim)
+  windowPane(upper, 4.1, eave + 0.39, 2.2, 1.56, 3, 0, trim)
+  for (const u of [2.8, 9.2, 12.55, 15.9]) {
+    const y = b.at(-662.79 - u, -1538.5)
+    front.face('flat', 0x22272c, u - 1.61, y - 0.55, 3.22, 2.9, 0.045)
+    if (near) for (let n = 1; n <= 4; n++)
+      front.ledge(0x363d42, u, y + n * 0.46, 3.21, 0.028, 0.04, 0.07)
+  }
+  if (near) for (let n = 0; n < 6; n++)
+    front.ledge(0x445663, 4.1, grade + 2.48 + n * 0.15, 8.2, 0.025, 0.04, 0.03)
+  return recordProfile(lot, parts)
+}

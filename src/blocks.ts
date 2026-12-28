@@ -20,6 +20,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750102021015',
+    image: 'bayblue',
+    title: 'Blue house on Bay Street',
+    note: 'Lowered the garage wing, set back the upper floor and restored broad windows. Verify roof pitch.',
+    walk: './#walk--681_-1554_0015938',
+    shot: '3002385563367017',
+  },
+  {
+    code: '060750102021015',
     image: 'baygarden',
     title: 'Bay Street garden wall',
     note: 'Added the retaining wall, garage doors and planting. Adjusted the slope at the sidewalk. Verify wall heights.',
