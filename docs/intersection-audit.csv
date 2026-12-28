@@ -4416,7 +4416,7 @@ cnn,streets,x,z,status,survey_m,game_m,survey_near_game_pct,game_near_survey_pct
 25578000,BERGEN ALY / HYDE ST,-734.81,-1599.33,within-tolerance,81.7,83.4,100.0,100.0,unknown,0,0
 25579000,CHESTNUT ST / CULEBRA TER,-977.73,-1337.43,discrepancy,63.4,102.5,70.4,44.3,unknown,0,0
 25581000,FRANCISCO ST / LARKIN ST,-883.0,-1428.14,discrepancy,80.3,96.6,8.7,7.3,yes,0,0
-25583000,BAY ST / LARKIN ST,-880.9,-1547.11,discrepancy,95.2,101.9,66.4,63.7,yes,4,0
+25583000,BAY ST / LARKIN ST,-880.9,-1547.11,within-tolerance,95.2,95.6,100.0,100.0,yes,4,0
 25586000,BEACH ST / LARKIN ST,-881.35,-1757.44,discrepancy,88.8,94.5,41.8,40.5,unknown,0,0
 25589000,LARKIN ST / NORTH POINT ST,-881.29,-1651.86,discrepancy,98.1,111.0,56.6,51.0,yes,4,0
 25591000,BEACH ST / TAYLOR ST,-294.7,-1758.35,within-tolerance,105.3,106.1,93.9,93.4,yes,0,0

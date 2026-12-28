@@ -20,6 +20,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750102021013',
+    image: 'baylarkinhouse',
+    title: 'Bay and Larkin',
+    note: 'Matched surveyed curbs and rebuilt the pink corner apartments.',
+    walk: './#walk--859_-1548_0023272',
+    shot: '108794338173470',
+  },
+  {
+    code: '060750102021013',
     image: 'baybalcony',
     title: 'Bay Street balcony pair',
     note: 'Restored projecting balconies, arched entrance and both garage grids.',

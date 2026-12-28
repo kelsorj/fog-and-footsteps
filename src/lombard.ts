@@ -3081,3 +3081,32 @@ export function bayBalcony(b: Batch, lot: Building) {
   }
   return recordProfile(lot,parts)
 }
+
+// Bay and Larkin. Three projections over the recessed garage and gates.
+export function bayLarkinHouse(b: Batch, lot: Building, near: boolean) {
+  const parts: Part[]=[]
+  const w=new Wall(b,...lot.p[10],...lot.p[15])
+  const y=b.at(w.x,w.z)
+  const base=[...lot.p.slice(0,7),[-872.52,-1561.22] as [number,number],[-855.03,-1561.19] as [number,number]]
+  const rose=0xbb897b, plaster=0xd6b4a6, trim=0xf5ece0
+  shell(b,parts,base,lot.base-5,y+3.16,rose)
+  shell(b,parts,lot.p,y+3.16,y+10.15,plaster,0x615452)
+  const ground=new Wall(b,...base[7],...base[8])
+  garage(ground,2.7,y,3.58,plaster,false)
+  for (const u of [6.22,9.72]) {
+    ground.face('flat',0x292327,u-1,y-0.3,2,2.93,0.08)
+    if (near) for (let j=0;j<10;j++)
+      ground.ledge(0x473d39,u-0.89+j*0.2,y+1.28,0.036,2.51,0.04,0.14)
+  }
+  windowPane(ground,14.53,y+0.91,1.87,1.58,1,0.09,trim)
+  for (const u of [4.83,8.19,11.49]) shrub(ground,u,1.96,1.73)
+  for (const i of [7,8,12,14,16]) {
+    const side=new Wall(b,...lot.p[i],...lot.p[i+1])
+    for (const h of [3.83,6.98]) {
+      const strip=i===14
+      windowPane(side,side.len/2,y+h+(strip?0.41:0),side.len-(strip?1.46:0.36),strip?1.01:2.09,strip?4:3,0.08,trim)
+    }
+    if (i!==14) side.ledge(rose,side.len/2,y+9.44,side.len+0.17,0.17,0.45,0.21)
+  }
+  return recordProfile(lot,parts)
+}
