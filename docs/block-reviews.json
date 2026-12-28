@@ -797,5 +797,11 @@
     "checked": "Compared Bay fronts of 0000956 and 0000295.",
     "open": "Check upper gallery, other elevations, actual gate depth, roof and garden.",
     "evidence": "https://www.mapillary.com/app/?pKey=1432082481381457"
+  },
+  "060750102022002": {
+    "name": "Galileo athletic field",
+    "checked": "Compared Bay fronts of 0001683.",
+    "open": "Confirm wall heights, gate depth, field-side annex, roof and other elevations.",
+    "evidence": "https://www.mapillary.com/app/?pKey=251822703455397"
   }
 }

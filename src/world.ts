@@ -3,7 +3,7 @@ import { varneyFronts } from './varneyFronts'
 import { paintBrannanApproach } from './brannanApproach'
 import { brannanRow } from './brannanRow'
 import { brannanReturn, thirdIndustrial } from './brannanCorner'
-import { galileoGate, galileoBayWall, bayPolkArch, bayPolkHouse, northViewHomes, northViewCourt, northViewPaving, bayCreamBays, bayLarkinBrick, bayLarkinHouse, bayBalcony, bayStoops, bayTeal, bayLoggia, bayPastels, hydeBayShop, bergenPair, bergenHomes, northPointHall, northPointFlats, northPointRow, northPointArches, northPointGable, northPointPair, northPointCottage, northPointHomes, bayHotel, bayCourtLow, bayGrilles, bayReliefs, bayTileCorner, bayGlass, baySage, bayPorches, bayTerrace, bayTwins, bayArches, bayGable, bayHydePaint, franciscoGarage, franciscoHedge, franciscoGarden, franciscoVilla, franciscoCourt, hydeGables, hydeGarden, hydeDormer, hydeGarage, bayHydeHomes, bayShingles, bayBlueHouse, bayGardenWall, bayCourt, bayApartments, leavenworthApron, lookoutHouse, lookoutGarden, franciscoWall, northPointStop, chestnutStop, chestnutCorner, lombardHouse, lombardBeds, lombardBrick } from './lombard'
+import { galileoField, galileoGate, galileoBayWall, bayPolkArch, bayPolkHouse, northViewHomes, northViewCourt, northViewPaving, bayCreamBays, bayLarkinBrick, bayLarkinHouse, bayBalcony, bayStoops, bayTeal, bayLoggia, bayPastels, hydeBayShop, bergenPair, bergenHomes, northPointHall, northPointFlats, northPointRow, northPointArches, northPointGable, northPointPair, northPointCottage, northPointHomes, bayHotel, bayCourtLow, bayGrilles, bayReliefs, bayTileCorner, bayGlass, baySage, bayPorches, bayTerrace, bayTwins, bayArches, bayGable, bayHydePaint, franciscoGarage, franciscoHedge, franciscoGarden, franciscoVilla, franciscoCourt, hydeGables, hydeGarden, hydeDormer, hydeGarage, bayHydeHomes, bayShingles, bayBlueHouse, bayGardenWall, bayCourt, bayApartments, leavenworthApron, lookoutHouse, lookoutGarden, franciscoWall, northPointStop, chestnutStop, chestnutCorner, lombardHouse, lombardBeds, lombardBrick } from './lombard'
 import { obscuresThirdEntry, paintThirdTransit, paintToniStone, toniIsland } from './thirdTransit'
 import { townsendStore } from './townsendStore'
 import { clarenceSide, clarenceWarehouse, unstripedClarence } from './clarenceWarehouse'
@@ -1246,6 +1246,7 @@ function architecture(
         (id === '0007257' ? hydeDormer(batch, item, near) : undefined) ??
         (id === '0075412' ? hydeGarage(batch, item, near) : undefined) ??
         (id === "0031302" ? bayBalcony(batch, item) : undefined) ??
+        (id === "0001683" ? galileoField(batch, item, near) : undefined) ??
         (id === "0006211" ? bayPolkArch(batch, item, near) : undefined) ??
         (id === "0009729" ? bayPolkHouse(batch, item, near) : undefined) ??
         (id === "0054594" || id === "0051837" ? northViewHomes(batch, item, near) : undefined) ??

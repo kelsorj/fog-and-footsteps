@@ -19,6 +19,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750102022002',
+    image: 'galileofield',
+    title: 'Galileo athletic field',
+    note: 'Added the field boundary and gate along Bay and the return on Polk.',
+    walk: './#walk--1094_-1548_0001683',
+    shot: '251822703455397',
+  },
+  {
     code: '060750102022005',
     image: 'galileobay',
     title: 'Galileo on Bay Street',

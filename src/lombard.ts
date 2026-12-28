@@ -3479,3 +3479,58 @@ export function galileoGate(w: Wall, i: number, base: number, top: number, near:
     }
   }
 }
+
+// Athletic field across Bay. The east wing sits behind the perimeter wall
+// and below street sightlines. Keep the gate closed as photographed.
+export function galileoField(b: Batch, lot: Building, near: boolean) {
+  const parts: Part[]=[]
+  const p=lot.p
+  const sand=0xd6ac88, cap=0xe2c39e, shadow=0x9f795e
+  const grade=b.at(-1094,-1558)
+  const annex=[p[0],p[1],p[2],[-1105.24,-1585.29] as [number,number]]
+  const main=[annex[3],...p.slice(3),p[0]]
+  shell(b,parts,annex,lot.base-4,grade+1.35,sand,0x805444)
+  shell(b,parts,main,lot.base-4,grade+8.16,0xe4c5aa,0x704737)
+  const hall=new Wall(b,...p[10],...p[11])
+  hall.ledge(cap,hall.len/2,grade+7.88,hall.len,0.28,0.57,0.15)
+  for (let j=0;j<7;j++) {
+    const u=2.2+j*4.4
+    arch(hall,u,grade+2.21,1.78,2.81,1.74,0.1,cap,0xb87962)
+    hall.ledge(cap,u,grade+2.18,3.81,0.21,0.19,0.08)
+  }
+  const bay=new Wall(b,-1105,-1558.42,-1037.8,-1558.42)
+  const polk=new Wall(b,-1037.8,-1558.42,-1037.8,-1583.62)
+  for (const w of [bay,polk]) {
+    const n=Math.round(w.len/7.7)
+    const span=w.len/n
+    for (let j=0;j<n;j++) {
+      const u=(j+0.5)*span
+      const [x,,z]=w.pt(u,0)
+      const y=b.at(x,z)
+      const top=w===bay?grade+3.09:y+2.8
+      w.ledge(sand,u,(y-1.4+top)/2,span+0.03,top-y+1.4,0.39,-0.18)
+      w.ledge(cap,u,top,span+0.05,0.14,0.52,-0.18)
+      w.ledge(sand,u+span/2,top-1.86,0.94,3.73,0.58,-0.17)
+      if (near) for (let k=1;k<=7;k++)
+        w.ledge(shadow,u+span/2,top-0.42*k,0.96,0.033,0.05,0.14)
+    }
+  }
+  bay.ledge(0xba9173,12,grade+2.24,6.3,4.51,0.52,0.19)
+  for (const u of [8.34,15.66]) {
+    bay.ledge(sand,u,grade+2.07,1.89,5.43,0.99,0.33)
+    bay.ledge(cap,u,grade+4.83,2.21,0.25,1.17,0.33)
+    bay.face('flat',0x452d21,u-0.19,grade+1.69,0.38,0.98,0.85)
+    if (near) for (let k=1;k<12;k++) bay.ledge(shadow,u,grade+0.4*k,1.9,0.036,0.04,0.84)
+  }
+  for (const u of [5.62,18.74,64.5]) shrub(bay,u,0.93,1.37)
+  if (near) for (let j=0;j<11;j++)
+    b.solid("crown",j%2?0x973359:0x81214d,...bay.pt(5.69+Math.sin(j*2.3)*0.82,grade+1.06+0.56*Math.cos(j),0.89+Math.sin(j)*0.43),1.37,1.48,1.28)
+  for (const w of [bay,polk]) {
+    const corner=(u:number,v:number):[number,number]=>{
+      const [x,,z]=w.pt(u,0,v)
+      return [x,z]
+    }
+    parts.push({p:[corner(0,0),corner(w.len,0),corner(w.len,-0.39),corner(0,-0.39)],base:lot.base-6,top:grade+3.09})
+  }
+  return recordProfile(lot,parts)
+}
