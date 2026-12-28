@@ -20,6 +20,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750102021013',
+    image: 'bayloggia',
+    title: 'Bay Street twin garages',
+    note: 'Restored arched garages, stacked balconies and the raised blue house next door.',
+    walk: './#walk--804_-1550_0013152',
+    shot: '1806690584064313',
+  },
+  {
+    code: '060750102021013',
     image: 'baypastels',
     title: 'Bay west of Hyde',
     note: 'Rebuilt two paired bay facades and the blue three-story home with stacked balconies.',

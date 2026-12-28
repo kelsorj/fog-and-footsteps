@@ -2921,3 +2921,55 @@ export function bayPastels(b: Batch, lot: Building, near: boolean) {
   }
   return recordProfile(lot,parts)
 }
+
+// Paired garages and recessed balcony stack beside the raised blue cottage.
+export function bayLoggia(b: Batch, lot: Building, near: boolean) {
+  const parts: Part[]=[]
+  const cottage=lot.id==='0027892'
+  const index=cottage?12:6
+  const w=new Wall(b,...lot.p[index],...lot.p[index+1])
+  const y=b.at(w.x,w.z)
+  const trim=0xf5e9d7
+  if (cottage) {
+    const blue=0x526781
+    shell(b,parts,lot.p,lot.base-5,y+8.46,blue,0x49484a)
+    if (near) for (let i=0;i<41;i++)
+      w.ledge(0x455871,w.len/2,y+i*0.2,w.len,0.023,0.024,0.01)
+    garage(w,4.98,y-0.49,3.6,blue,false)
+    stair(w,1.59,y,2.04,2,blue,parts,near)
+    w.face('flat',0x632829,0.89,y+2,1.4,2.37,0.1)
+    for (const u of [1.36,3.59,5.82,4.98]) {
+      const low=u===4.98
+      const h=y+(low?2.76:5.67)
+      const width=low?1.92:1.08
+      windowPane(w,u,h,width,1.86,low?2:1,0.08,trim)
+      w.ledge(trim,u,h+1.98,width+0.4,0.19,0.28,0.12)
+    }
+    w.ledge(trim,1.59,y+4.52,2.43,0.22,0.68,0.31)
+    w.ledge(trim,w.len/2,y+8.28,w.len+0.14,0.24,0.58,0.26)
+  } else {
+    const red=0x884839
+    shell(b,parts,lot.p,lot.base-5,y+9.75,0xd4c5af,0x615651)
+    w.face('flat',red,0,y-0.47,w.len,3.84,0.013)
+    arch(w,5,y-0.23,1.23,2.51,0.56,0.09,red,0x321f1b)
+    w.face("flat",0x69473b,3.91,y-0.21,2.18,1.29,0.14)
+    railing(w,5,y+1.04,2.16,0.16,0x63514a)
+    for (const u of [1.91,8.1]) {
+      garage(w,u,y,3.13,0xd9cabe,true)
+      arch(w,u,y+2.37,1.55,0.03,0.49,0.12,red,0x402f26)
+      for (const side of bow(w,parts,u,2.78,y+3.37,y+9.86,0x968275)) {
+        for (const h of [3.98,7.02])
+          windowPane(side,side.len/2,y+h,side.len-0.1,1.65,side.len>1?2:1,0.04,trim)
+        side.ledge(trim,side.len/2,y+9.8,side.len+0.15,0.18,0.3,0.1)
+      }
+    }
+    for (const h of [3.42,6.51]) {
+      windowPane(w,5,y+h,1.77,2.36,2,0.08,trim)
+      w.ledge(0x71685e,5,y+h,3.52,0.11,0.95,0.46)
+      railing(w,5,y+h,3.46,0.9)
+    }
+    if (near) for (const u of [4.48,4.94])
+      b.rod(0x484744,w.pt(u,y+6.5,0.99),w.pt(u+1.12,y+3.44,0.99),0.04)
+  }
+  return recordProfile(lot,parts)
+}
