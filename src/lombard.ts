@@ -1525,3 +1525,31 @@ export function franciscoHedge(b: Batch, near: boolean) {
     urbanTrees(b, trees, 1)
   }
 }
+
+// Set the garage back from the gate and carry the dark parapet down
+// the south side of the Francisco stair landing.
+export function franciscoGarage(b: Batch, near: boolean) {
+  const y = Math.max(b.at(-616, -1464), b.at(-616, -1457), b.at(-613, -1464)) + 0.1
+  const plaster = 0xeee6dc
+  const front = new Wall(b, -616, -1464, -610, -1464)
+  front.ledge(plaster, 3, y-0.55, 6, 7, 5, -2.5)
+  front.ledge(0x37472b, 3, y+3, 6.1, 0.29, 0.58)
+  garage(front, 3, y, 5.45, 0xa8a29a, false)
+  const landing = b.at(-613, -1456) + 0.1
+  const grade = (z: number) => landing + (y-landing)*(-1456-z)/8
+  for (let i = 0; i < 8; i++) {
+    const z = -1456-i
+    b.quad('flat', 0xbcb2a5, [-616,grade(z),z], [-610,grade(z),z], [-610,grade(z-1),z-1], [-616,grade(z-1),z-1])
+    b.quad('flat', 0xb2a797, [-610,grade(z),z], [-610,grade(z-1),z-1], [-610,landing-4,z-1], [-610,landing-4,z])
+  }
+  b.box(plaster, -610.2, landing-1, -1457, 0.45, 4.3, 0.5)
+  b.rod(0x292925, [-610.2, grade(-1457)+0.92, -1457], [-610.2,y+0.92,-1464], 0.08)
+  if (near) for (let i = 0; i < 35; i++)
+    b.box(0x292925, -610.2, grade(-1457-i*0.2)+0.47, -1457-i*0.2, 0.04, 0.93, 0.04)
+  for (let i = 0; i < 12; i++) {
+    const x = -609.5+i
+    const cap = Math.max(b.at(x, -1452), b.at(-610, -1452) - 0.42*Math.floor(i/3)) + 1.05
+    b.box(0x555451, x, cap-5, -1452, 1.01, 10, 0.38)
+    b.box(0x77736b, x, cap, -1452, 1.02, 0.13, 0.5)
+  }
+}

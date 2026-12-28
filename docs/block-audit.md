@@ -277,6 +277,7 @@ For each linked node, record the result of the visual corner and crossing review
 | Francisco garden wall | 1,605 | 0 | Updated 0017014 facade and planting. Confirm post-construction condition. |
 | Francisco lattice | 1,605 | 0 | Added the garden boundary and side windows east of 0017014. Confirm current lot use. |
 | Francisco hillside hedge | 1,605 | 0 | Restored hedge and gate outside 0009537. House remains unverified. |
+| Francisco garage | 1,605 | 0 | Added garage and stair parapet. Heights estimated. |
 
 ## Diller Building on Third
 

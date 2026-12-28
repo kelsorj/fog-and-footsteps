@@ -20,6 +20,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750102021015',
+    image: 'franciscogarage',
+    title: 'Francisco hillside garage',
+    note: 'Added the recessed garage, driveway railing and stepped parapet. Exact elevations remain unverified.',
+    walk: './#walk--615_-1447',
+    shot: '2039209346283914',
+  },
+  {
+    code: '060750102021015',
     image: 'franciscohedge',
     title: 'Francisco hillside hedge',
     note: 'Added the downhill hedge, tree canopy and black gate between white posts. House remains unverified.',
