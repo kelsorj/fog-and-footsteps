@@ -2877,3 +2877,47 @@ export function hydeBayShop(b: Batch, lot: Building, near: boolean) {
   }
   return recordProfile(lot,parts)
 }
+
+// Bay west of Hyde. The two paired bays are already in the survey rings.
+export function bayPastels(b: Batch, lot: Building, near: boolean) {
+  const parts: Part[]=[]
+  const blue=lot.id==='0024478'
+  const green=lot.id==='0075083'
+  const trim=0xf5efe3
+  const paint=blue?0x6383a0:green?0xcadca0:0xe4e5df
+  const start=blue?2:green?4:6
+  const front=new Wall(b,...lot.p[start],...lot.p[blue?3:start+6])
+  const y=b.at(front.x,front.z)
+  const top=y+(blue?9.18:9.88)
+  if (!blue) {
+    const lower=lot.p.filter((_,i)=>i<=start||i>=start+6)
+    shell(b,parts,lower,lot.base-5,y+2.82,paint)
+  }
+  shell(b,parts,lot.p,blue?lot.base-5:y+2.82,top,paint,0x696564)
+  garage(front,blue?4.53:5.21,y,blue?4.28:2.86,blue?0xd9cdbb:paint,false)
+  front.face('flat',0x403c37,0.39,y-0.31,2.02,2.72,0.09)
+  if (blue) {
+    front.ledge(trim,3.45,top,7,0.19,0.55,0.25)
+    for (const h of [3.14,6.39]) {
+      windowPane(front,1.65,y+h,2,2.18,2,0.07,trim)
+      windowPane(front,5.06,y+h+0.61,2.89,1.57,3,0.07,trim)
+      front.ledge(0x383f47,1.65,y+h,3.16,0.1,1,0.5)
+      if (near) railing(front,1.65,y+h,3.16,0.98)
+    }
+  } else {
+    for (let i=start;i<start+6;i++) {
+      const w=new Wall(b,...lot.p[i],...lot.p[i+1])
+      const middle=(i-start)%3===1
+      for (const h of [3.35,6.62])
+        windowPane(w,w.len/2,y+h,w.len-0.21,2.09,middle?2:1,0.05,0x84847c)
+      for (const h of [2.82,9.46,9.83])
+        w.ledge(trim,w.len/2,y+h,w.len+0.09,0.14,0.26,0.09)
+      if (middle && near) {
+        w.ledge(0xa69c89,w.len/2,y+6,0.49,0.63,0.09,0.05)
+        w.ledge(trim,w.len/2,y+6,0.34,0.51,0.09,0.08)
+      }
+    }
+    if (near) railing(front,1.41,y,1.98,0.16)
+  }
+  return recordProfile(lot,parts)
+}

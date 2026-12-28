@@ -20,6 +20,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750102021013',
+    image: 'baypastels',
+    title: 'Bay west of Hyde',
+    note: 'Rebuilt two paired bay facades and the blue three-story home with stacked balconies.',
+    walk: './#walk--769_-1550_0070156',
+    shot: '1148917117988256',
+  },
+  {
+    code: '060750102021013',
     image: 'hydebayshop',
     title: 'Bay and Hyde northwest corner',
     note: 'Restored the two-story pink storefront, projecting bay and adjacent garage facade.',
