@@ -20,6 +20,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750103001000',
+    image: 'baycourtlow',
+    title: 'Bay Street downhill courtyard',
+    note: 'Restored the canopy, inward-facing galleries, railings and billboard structure. Sign copy omitted.',
+    walk: './#walk--527_-1548_0009957',
+    shot: '1308430824351634',
+  },
+  {
+    code: '060750103001000',
     image: 'baystuccogrid',
     title: 'Bay Street stucco house',
     note: 'Added gridded windows, arched reliefs, recessed steps and a blue garage. Side billboard pending.',

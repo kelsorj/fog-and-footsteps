@@ -2090,3 +2090,70 @@ export function bayGrilles(b: Batch, lot: Building, near: boolean) {
   }
   return recordProfile(lot,parts)
 }
+
+// Bay courtyard west of Jones. The downhill walkways face inward,
+// leaving a blank street wall beneath the deep red-edged canopy.
+export function bayCourtLow(b: Batch, lot: Building, near: boolean) {
+  const parts: Part[] = []
+  const street = new Wall(b,...lot.p[4],...lot.p[5])
+  const wing = new Wall(b,...lot.p[5],...lot.p[6])
+  const rear = new Wall(b,...lot.p[6],...lot.p[7])
+  const end = new Wall(b,...lot.p[8],...lot.p[9])
+  const y = b.at(-532,-1561)
+  const top = y+3.66
+  const blue = 0x778193, red = 0xb56050, rail = 0x444953
+  shell(b,parts,lot.p,lot.base-5,top,blue,0x484647)
+  hip(street,street.len,12,top,1.05,0x494748)
+  const canopy = (w: Wall, h: number, depth: number) => {
+    w.ledge(0x969596,w.len/2,h-0.1,w.len+1.72,0.24,depth,depth/2-0.08)
+    w.ledge(red,w.len/2,h+0.1,w.len+1.74,0.26,depth+0.08,depth/2)
+  }
+  canopy(street,top,0.92)
+  street.ledge(0x52313a,7.53,top-1.01,3.63,1.06,0.13,0.13)
+  street.face('flat',0x374266,5.82,top-1.44,3.42,0.86,0.21)
+  for (const w of [wing,rear,end]) {
+    canopy(w,top,1.58)
+    for (let i=1;i<=3;i++) {
+      const h = top-i*3.06
+      w.ledge(rail,w.len/2,h,w.len,0.16,1.55,0.75)
+      if (near) railing(w,w.len/2,h,w.len,1.46,rail)
+      const n = Math.floor(w.len/3.7)
+      for (let j=0;j<n;j++) {
+        const u = (j+0.5)*w.len/n
+        w.face('flat',0x313540,u-1.58,h,0.86,2.32,0.05)
+        windowPane(w,u+0.54,h+0.78,1.92,1.39,2,0,0x9899a1)
+      }
+    }
+  }
+  if (near) {
+    for (let i=0;i<6;i++) b.post(rail,-534+i*0.81,top+0.48,-1567,1.14,0.25)
+    for (let i=0;i<17;i++) {
+      const h = top-3.06-i*0.18
+      wing.ledge(rail,8+i*0.26,h,0.29,0.14,1.2,2.12)
+      wing.ledge(rail,8+i*0.26,h+0.47,0.04,0.93,0.04,2.68)
+    }
+    b.rod(rail,wing.pt(8,top-2.12,2.68),wing.pt(12.16,top-5,2.68),0.06)
+    urbanTrees(b,[[-518.5,-1565.8,8.4],[-520.2,-1566.3,8.1]],1)
+  }
+  for (let i=0;i<16;i++) {
+    const x = -526.95+i
+    const h = b.at(x,-1561)
+    if (i<8) b.box(blue,x,h-1.66,-1561,1.02,4.1,0.26)
+    if (near) {
+      const z = -1561
+      b.rod(rail,[x-0.5,b.at(x-0.5,z)+1,z],[x+0.5,b.at(x+0.5,z)+1,z],0.066)
+      for (let j=0;j<5;j++) {
+        const u = x-0.5+j/5
+        b.post(rail,u,b.at(u,z)-0.2,z,1.2,0.032)
+      }
+    }
+  }
+  // The advertising changes between captures. Model the board and
+  // supports without inventing a current tenant or message.
+  const board = new Wall(b,-537.12,-1562.6,-537.12,-1571.4)
+  board.ledge(rail,4.4,21.25,8.8,4.02,0.25)
+  board.face('flat',0x293a57,0.08,19.33,8.64,3.84,0.14)
+  for (const u of [0.6,4.4,8.2]) board.ledge(rail,u,17.64,0.14,4,0.16)
+  board.ledge(rail,4.4,18.97,9,0.13,0.74,0.28)
+  return recordProfile(lot,parts)
+}

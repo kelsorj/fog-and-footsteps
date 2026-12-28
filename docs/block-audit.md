@@ -292,6 +292,7 @@ For each linked node, record the result of the visual corner and crossing review
 | Bay east of Leavenworth | 1,605 | 0 | Rebuilt corner bays and neighboring garage house. Heights estimated. |
 | Bay projecting windows | 1,605 | 0 | Restored 0059082 and 0085684 street fronts. Roof heights estimated. |
 | Bay window grilles | 1,605 | 0 | Restored 0049625 street front. Roof heights estimated. |
+| Bay courtyard | 1,605 | 0 | Restored 0009957 street front. Roof heights estimated. |
 
 ## Diller Building on Third
 
