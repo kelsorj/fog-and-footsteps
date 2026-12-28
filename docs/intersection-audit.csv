@@ -4413,7 +4413,7 @@ cnn,streets,x,z,status,survey_m,game_m,survey_near_game_pct,game_near_survey_pct
 25575000,LEAVENWORTH ST / NORTH POINT ST,-587.81,-1653.98,within-tolerance,102.2,101.6,100.0,100.0,unknown,3,0
 25576000,COLUMBUS AVE / LEAVENWORTH ST,-587.93,-1688.8,within-tolerance,83.6,83.4,100.0,100.0,yes,2,0
 25577000,BAY ST / HYDE ST,-734.63,-1549.14,within-tolerance,92.3,92.5,99.3,98.5,yes,4,0
-25578000,BERGEN ALY / HYDE ST,-734.81,-1599.33,discrepancy,81.7,72.7,87.1,97.2,unknown,0,0
+25578000,BERGEN ALY / HYDE ST,-734.81,-1599.33,within-tolerance,81.7,83.4,100.0,100.0,unknown,0,0
 25579000,CHESTNUT ST / CULEBRA TER,-977.73,-1337.43,discrepancy,63.4,102.5,70.4,44.3,unknown,0,0
 25581000,FRANCISCO ST / LARKIN ST,-883.0,-1428.14,discrepancy,80.3,96.6,8.7,7.3,yes,0,0
 25583000,BAY ST / LARKIN ST,-880.9,-1547.11,discrepancy,95.2,101.9,66.4,63.7,yes,4,0

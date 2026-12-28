@@ -793,6 +793,14 @@ export class StreetDetail {
         path[1][0] === 206.89 && path[1][1] === -450.34)
       if (i >= 0) roads.splice(i, 1)
     }
+    if (key === '-3_-7' || key === '-4_-7') {
+      // DataSF places the Bergen mouth at -1599.33. Keep the narrow
+      // passage between the two surveyed buildings beyond the apron.
+      const i = roads.findIndex(([name]) => name === 'Bergen Aly')
+      if (i >= 0) roads[i] = ['Bergen Aly', 2.4, [
+        [-734.81,-1599.33],[-742,-1599.33],[-747.8,-1601.38],[-780.3,-1601.8],
+      ],1]
+    }
     return { roads, details: this.cells.get(key) }
   }
 }

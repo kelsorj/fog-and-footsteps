@@ -773,5 +773,11 @@
     "checked": "Compared 0077196 garage and projecting bay in two June 2022 views. Compared 0079110 from two approaches and added the arched gable to 0077196 from the 2025 view. Compared 0090892 and 0080636 from two North Point approaches, favoring the 2025 roof color. Compared four views of 0025652, 0018227 and 0019122 on North Point. Compared both street approaches for 0012722 and 0018420. Compared both fronts of 0005411 along North Point. Tested node 25574000 against DataSF curbs and adjusted four crossing routes.",
     "open": "Check roof and rear, entry recess, remaining buildings and utilities. Confirm 0079110 rear roof, side openings and stair count. Confirm rear walls and roof profiles of 0090892 and 0080636, and tree placement. Confirm rear walls, roof setbacks and balcony depths for the three rounded bays. Check rear elevations, rooflines and entry recesses for 0012722 and 0018420. Check Hyde elevation, rear roof, lettering, street furniture and current shelter for 0005411. Verify stripe spacing, rail interruptions and poles at Hyde.",
     "evidence": "https://www.mapillary.com/app/?pKey=1377898559679757"
+  },
+  "060750102021013": {
+    "name": "Bergen Alley at Hyde",
+    "checked": "Compared both approaches and checked curb geometry at node 25578000.",
+    "open": "Check facade setbacks, paving and alley end 50104000 where curb survey coverage is insufficient.",
+    "evidence": "https://www.mapillary.com/app/?pKey=2328077318046168"
   }
 }

@@ -19,6 +19,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750102021013',
+    image: 'bergenmouth',
+    title: 'Bergen Alley at Hyde',
+    note: 'Aligned the alley opening with the surveyed curb returns on Hyde.',
+    walk: './#walk--734_-1598_0044047',
+    shot: '2328077318046168',
+  },
+  {
     code: '060750102021007',
     image: 'hydenorthcurbs',
     title: 'Hyde at North Point',

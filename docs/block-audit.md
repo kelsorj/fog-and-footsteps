@@ -311,6 +311,7 @@ For each linked node, record the result of the visual corner and crossing review
 | North Point apartments | 1,605 | 0 | Rebuilt the street fronts of 0012722 and 0018420. |
 | North Point near Hyde | 1,605 | 0 | Separated the two heights and facades of 0005411. |
 | Hyde at North Point | 1,605 | 0 | Curb test passes. Adjusted all four crossing routes. |
+| Bergen Alley at Hyde | 1,605 | 0 | Aligned alley mouth and both curb returns. |
 
 ## Diller Building on Third
 

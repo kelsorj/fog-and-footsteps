@@ -171,10 +171,23 @@ export function curbMesh(
       // The apron already traces a fitted corner. Smoothing it as a
       // second junction would enlarge the pavement beyond its outline.
       stroke(distance, a - x, b - z, u - x, v - z, w / 2, 5, shape ? undefined : bearings, corners && crossings)
+      if (name === 'Bergen Aly' && j === 1) continue
       if (!raised) cut(path[j - 1], path[j], w / 2 + width)
     }
   }
   const infill = arcs ? alignArcs(distance, arcs, x, z) : []
+  // The two surveyed returns at Bergen end before the alley walls.
+  if (x === -750 && z === -1750) {
+    for (let j=144; j<=157; j++) for (let i=4; i<=10; i++) {
+      const k=j*stride+i
+      const dx=i-4.64, dz=Math.abs(j-150.67)
+      if (dz>6.4 || dx>4.56) continue
+      const d=4.56-Math.hypot(Math.max(0,dx),6.46-dz)
+      if (distance[k]>0 && d<=0) infill.push([x+i,z+j])
+      distance[k]=d
+      clearance[k]=Math.min(4,i-4.5)
+    }
+  }
   if ((x === -500 || x === -750) && (z === -1750 || z === -1500))
     fitSurvey(distance, infill, x, z, bayJones, -441.22, -1549.79, -61, 33, -33, 68)
   if (x === -750 && z === -1750)
