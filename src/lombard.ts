@@ -1263,3 +1263,28 @@ export function hydeDormer(b: Batch, lot: Building, near: boolean) {
   }
   return recordProfile(lot, parts)
 }
+
+// Between the dormer and Francisco. The small mapped structure remains
+// behind vegetation. Share the ivy material already loaded on this tile.
+export function hydeGarden(b: Batch, near: boolean) {
+  const w = new Wall(b, -725.16, -1503.04, -725.16, -1472)
+  const low = b.at(-725.16, -1503)
+  w.ledge(0x9a8370, 3.35, low + 0.95, 6.7, 4.3, 0.5)
+  if (near) {
+    const gate = b.at(-725.16, -1495)
+    for (let n = 0; n < 13; n++)
+      w.ledge(0x2b302c, 6.72 + n * 0.16, gate + 1, 0.04, 2.9, 0.05, 0.22)
+    for (const h of [0.5, 2.36]) w.ledge(0x30332f, 7.68, gate + h, 2, 0.055, 0.05, 0.22)
+  }
+  for (let i = 0; i < 11; i++) {
+    const u = 8.66 + i * 2.03
+    const y = b.at(w.x, w.z + u)
+    const h = 3.75 + 0.38 * Math.cos(i)
+    w.ledge(0x25341e, u + 1.02, y + h / 2 - 0.6, 2.06, h + 1.2, 1.04, -0.04)
+    if (near) w.face('lookoutIvy', 0x65995e, u, y - 1.2, 2.04, h + 1.2, 0.68, [i % 4 / 4,0,(i % 4 + 1)/4,1])
+    b.solid('crown', i % 2 ? 0x273f20 : 0x34462b, -723.8, y + h, w.z + u, 4.1, 3.55, 4.2, i)
+  }
+  for (let i = 0; i < 4; i++)
+    w.ledge(0x60772b, 0.85 + i * 1.65, low + 3.65, 1.68, 1.23, 1.55, -0.28, 'crown')
+  if (near) w.face('lookoutIvy', 0xaaff75, 0, low + 3.04, 6.65, 1.25, 0.52, [0,0,1,0.29])
+}

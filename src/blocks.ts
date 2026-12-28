@@ -20,6 +20,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750102021015',
+    image: 'hydeivy',
+    title: 'Hyde Street garden wall',
+    note: 'Added hedge, gate and ivy along the uphill sidewalk. Verify concealed structure.',
+    walk: './#walk--738_-1490',
+    shot: '203487995427645',
+  },
+  {
+    code: '060750102021015',
     image: 'hydedormer',
     title: 'Hyde Street dormer',
     note: 'Added a pitched roof, three dormer windows, chimney and steps. Verify entry and roof dimensions.',
