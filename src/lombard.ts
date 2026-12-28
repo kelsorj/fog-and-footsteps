@@ -2678,3 +2678,57 @@ export function northPointFlats(b: Batch, lot: Building, near: boolean) {
   }
   return recordProfile(lot,parts)
 }
+
+// Survey footprint 0005411 links two very different North Point fronts.
+export function northPointHall(b: Batch, lot: Building, near: boolean) {
+  const parts: Part[]=[]
+  const hall=new Wall(b,...lot.p[1],...lot.p[2])
+  const west=new Wall(b,...lot.p[11],...lot.p[12])
+  const clay=0xa46c59, frame=0x50362e, glass=0x263335
+  const y=b.at(-693,-1666), h=y+5.62
+  const base=b.at(-716,-1666)
+  shell(b,parts,lot.p,lot.base-5,h,clay,0x5f5553)
+  const mid=hall.len/2
+  const peak=hall.pt(mid,h+3.91,0.06)
+  const rear=hall.pt(mid,h+3.91,-6.8)
+  b.triangle("flat",clay,hall.pt(hall.len,h,-6.8),hall.pt(0,h,-6.8),rear)
+  const left=hall.pt(0,h,0.06), right=hall.pt(hall.len,h,0.06)
+  b.triangle('flat',clay,left,right,peak)
+  b.quad('flat',0x645452,left,peak,rear,hall.pt(0,h,-6.8))
+  b.quad('flat',0x645452,peak,right,hall.pt(hall.len,h,-6.8),rear)
+  for (const edge of [left,right]) b.rod(frame,edge,peak,0.18)
+  hall.ledge(clay,mid,h+3.55,3.05,1.92,0.52)
+  hall.ledge(frame,mid,h+4.53,3.46,0.21,0.63)
+  hall.ledge(frame,mid,h+2.68,3.63,0.76,0.23,0.19)
+  for (const i of [-2,-1,0,1,2]) {
+    const u=mid+i*3.37, width=i===0?3.56:2.62
+    const low=y+(Math.abs(i)===2?1.16:-0.22)
+    hall.face('flat',glass,u-width/2,low,width,y+3.48-low,0.05)
+    if (!i) hall.ledge(frame,u,y+3.44,width,0.22,0.81,0.41)
+    if (near) {
+      for (let n=1;n<5;n++) hall.ledge(frame,u+width*(n/5-0.5),(low+y+3.48)/2,0.047,y+3.48-low,0.08,0.1)
+      for (const k of [1.84,2.63,3.36]) hall.ledge(frame,u,y+k,width,0.05,0.09,0.1)
+    }
+    if (Math.abs(i)>1) continue
+    const a=u-width/2, c=u+width/2
+    const sill=y+4.58
+    const lintel=(x:number)=>y+6.97-Math.max(0,Math.abs(x-mid)-1.5)*0.49
+    b.quad('flat',glass,hall.pt(a,sill,0.12),hall.pt(c,sill,0.12),hall.pt(c,lintel(c),0.12),hall.pt(a,lintel(a),0.12))
+    if (near) for (let n=1;n<5;n++) {
+      const x=a+width*n/5
+      hall.ledge(frame,x,(sill+lintel(x))/2,0.06,lintel(x)-sill,0.09,0.18)
+    }
+  }
+  const cap=base+13.95
+  shell(b,parts,lot.p.slice(9,13),h,cap,0xac916d,0x766d62)
+  west.face('flat',0x898887,0,base-4,west.len,9.48,0.05)
+  west.ledge(0x666461,west.len/2,base+5.55,west.len+0.36,0.23,0.78,0.33)
+  for (const u of [5,10,15]) for (let j=0;j<3;j++)
+    for (const dx of [-0.66,0.66]) windowPane(west,u+dx,base+3+j*3.68,1.15,1.95,1,0.11,0x393738)
+  if (near) {
+    west.ledge(0x903d36,10,base+3,4.22,0.17,1.65,1.65)
+    for (const u of [8,12]) west.ledge(0x8c8983,u,base+1.45,0.09,3.1,0.09,2.38)
+    west.ledge(0x564b43,10,base+1.47,4.09,2.91,0.1,0.87)
+  }
+  return recordProfile(lot,parts)
+}

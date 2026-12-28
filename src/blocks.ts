@@ -20,6 +20,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750102021007',
+    image: 'northpointhall',
+    title: 'North Point near Hyde',
+    note: 'Separated the gabled hall from the taller corner wing and restored the window grids.',
+    walk: './#walk--691_-1655_0005411',
+    shot: '2768818549921751',
+  },
+  {
+    code: '060750102021007',
     image: 'northpointflats',
     title: 'North Point apartments',
     note: 'Rebuilt the red and gray facades, paired garages, arched entry and fire escapes.',
