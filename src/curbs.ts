@@ -205,6 +205,14 @@ export function curbMesh(
   // Continue its tangent to the edge of the blend.
   if (x === -1250 && z === -1750)
     fitSurvey(distance, infill, x, z, bayVanNess, -1174.6, -1546.81, -32, 32, -32, 32)
+  // Fort Mason entrance. Surveyed Bay returns, estimated driveway
+  // behind the bollards where the city curb lines stop.
+  if (x === -1250 && z === -1750)
+    fitSurvey(distance, infill, x, z, [
+      [[-38,7.5],[-26,7.5],[-24.6,9],[-23.7,9.3],[12,9.3],[12,38],[-38,38]],
+      [[-38,-9.3],[-7.8,-9.3],[-5.4,-10.1],[-5,-33],[-38,-33]],
+      [[12,-9.3],[9.8,-9.3],[5,-10],[4,-33],[12,-33]],
+    ], -1203.13, -1546.78, -35, 9, -28, 29)
   crossings.fill(4)
   // Use the full pedestrian routes, before the stripe ends were trimmed.
   // Crossing lines end just inside the road. Carry the center of each

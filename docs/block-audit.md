@@ -333,6 +333,7 @@ For each linked node, record the result of the visual corner and crossing review
 | Galileo field | 1,605 | 0 | Field boundary and gate. |
 | Galileo Gymnasium | 1,605 | 0 | Restored windows and inscription. |
 | Bay and Van Ness | 1,605 | 0 | Fitted curbs and islands, yellow stripes and signals. |
+| Fort Mason at Bay | 1,605 | 0 | Fitted entrance, bollards and gates. |
 
 ## Diller Building on Third
 

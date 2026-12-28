@@ -67,6 +67,7 @@ export function baySignals(b: Batch) {
 }
 
 export function baySignalPosts(b: Batch, tile: string) {
+  if (tile === "-5_-7") fortMasonGate(b)
   for (const { x, z, dx, dz } of bayJunctions.filter(j => j.tile === tile).flatMap(j => j.poles)) {
     const y = b.at(x, z)
     const tall = tile !== "-5_-7" && dx === dz
@@ -142,4 +143,26 @@ export function jonesPaint(g: CanvasRenderingContext2D) {
     g.restore()
   }
   g.restore()
+}
+
+// Bay at Fort Mason 21. Position estimated from the opening and street views.
+function fortMasonGate(b: Batch) {
+  for (let i=-2.5; i<=2.5; i++) {
+    const x=-1203.45+i*1.52, z=-1557.3, y=b.at(x,z)
+    const end=Math.abs(i)===2.5
+    b.post(end ? 0xe1bb54 : 0x292926,x,y,z,0.91,0.14)
+    b.post(0xeee5cc,x,y+0.72,z,0.06,0.15)
+  }
+  for (const side of [-1,1]) {
+    const x=-1203.65+side*5, z=-1564, y=b.at(x,z)
+    b.box(0xe7dcc3,x,y+1.1,z,1.1,2.4,1.1)
+    b.box(0xf8efd9,x,y+2.32,z,1.28,0.16,1.28)
+    b.post(0xf6ebd4,x,y+2.4,z,0.38,0.42)
+    b.box(0xe6d9be,x+side*2.2,y+0.78,z,3.6,1.8,0.45)
+    b.box(0xf7ecd3,x+side*2.2,y+1.7,z,3.7,0.13,0.55)
+    for (let i=0;i<9;i++)
+      b.post(0x403830,x-side*(0.58+i*0.31),y,z,1.9,0.045)
+    for (const h of [0.2,1.7])
+      b.box(0x403830,x-side*1.82,y+h,z,2.6,0.07,0.06)
+  }
 }

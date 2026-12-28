@@ -911,6 +911,7 @@ function groundTexture(
         if (lanes > 1) laneLines(g, w, p, lanes)
         continue
       }
+      if (ax === -1204.51 && az === -1594.48) continue // Unmarked Fort Mason gate
       // Only simple spans get a center stripe. Routing endpoints are not crossings.
       if (w < 8 || p.length > 3 || (ax === 1462.34 && az === 2101.8 && bx === 1381.74 && bz === 2095.19) || unstripedClarence(ax, az, bx, bz)) continue
       const a = p[0],

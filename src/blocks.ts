@@ -19,6 +19,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750126022003',
+    image: 'fortbay',
+    title: 'Fort Mason gate at Bay',
+    note: 'Six bollards, cream gateposts and a wider unstriped entrance.',
+    walk: './#walk--1201_-1548',
+    shot: '1733680418486957',
+  },
+  {
     code: '060750102022005',
     image: 'bayvanness',
     title: 'Bay and Van Ness',

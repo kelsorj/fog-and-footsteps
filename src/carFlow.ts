@@ -240,6 +240,7 @@ export class CarFlow {
       return node
     }
     for (const [id, rank, w, path, spaces, [am, pm, mph, source], ends] of rows) {
+      if (id === 15100000) continue // Fort Mason 21 is bollarded at Bay.
       const distances = [0]
       for (let i = 1; i < path.length; i++)
         distances.push(

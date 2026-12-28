@@ -803,5 +803,11 @@
     "checked": "Compared Bay fronts of 0001683. Compared gym windows on both streets and confirmed 1925 inscription.",
     "open": "Confirm wall heights, gate depth, field-side annex, roof and other elevations. Confirm gym roof, display board and ramp.",
     "evidence": "https://www.mapillary.com/app/?pKey=251822703455397"
+  },
+  "060750126022003": {
+    "name": "Fort Mason at Bay",
+    "checked": "Compared three entrance views. Added gateposts and six bollards, fitted Bay curbs and excluded through cars.",
+    "open": "Gate dimensions, driveway returns, landscaping and buildings still need confirmation.",
+    "evidence": "https://www.mapillary.com/app/?pKey=1733680418486957"
   }
 }
