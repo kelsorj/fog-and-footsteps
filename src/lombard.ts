@@ -3708,3 +3708,48 @@ function lombardTerrace(w: Wall, top: number, near: boolean) {
   }
   for(const u of [0.8,1.5,7.4,8.4,9.45,10.2]) shrub(w,u,0.83,2.8+Math.sin(u))
 }
+
+// West of Hyde, Mapillary 294961199656213 and 373481564239076.
+export function lombardYellow(b: Batch, lot: Building, near: boolean) {
+  const parts: Part[]=[]
+  const p=lot.p, top=b.at(-753,-1247.5)+11.86, cream=0xf2e9cf, paint=0xe8c77e
+  shell(b,parts,p,lot.base-5,top,paint,0x996048)
+  for(let i=0;i<p.length;i++) {
+    const w=new Wall(b,...p[i],...p[(i+1)%p.length])
+    if(w.len<3) continue
+    w.ledge(0x994b33,w.len/2,top,w.len+0.55,0.17,0.74)
+    w.ledge(cream,w.len/2,top-0.19,w.len+0.46,0.21,0.62)
+    for(const drop of [2.56,5.77,8.88])
+      w.ledge(0xd5ad69,w.len/2,top-drop,w.len,0.16,0.21)
+    if(i!==2) {
+      for(let u=1.2;u<w.len-0.6;u+=2.87)
+        for(const drop of [2.12,5.04,8.13]) windowPane(w,u,top-drop,1.23,1.44,2)
+      continue
+    }
+    garage(w,2.86,top-11.86,3.89,cream,true)
+    garage(w,8.41,top-11.86,5.76,cream,true)
+    w.face('flat',cream,0.08,top-12.4,0.67,2.83,0.05)
+    for(const drop of [2.12,5.04,8.13]) {
+      for(const u of [0.87,2.13,5.13,9.46,10.93]) {
+        const y=top-drop
+        windowPane(w,u,y,1.09,1.45,2,0.03,cream)
+        if(near) for(const dy of [0.37,0.72]) w.ledge(cream,u,y+dy,1.05,0.035,0.04,0.11)
+      }
+      if(drop===2.12) continue
+      w.ledge(cream,3.41,top-drop-0.19,5.44,0.13,0.94,0.43)
+      if(near) railing(w,3.41,top-drop-0.12,5.38,0.88,cream)
+    }
+    w.ledge(cream,5.21,top-2.32,2.98,0.22,1.11,0.52)
+    if(near) railing(w,5.21,top-2.21,2.9,1.02,cream)
+    for(const u of [1.48,10.12]) w.ledge(0x824433,u,top-2.21,2.4,0.41,0.24,0.09)
+    if(!near) continue
+    for(let u=0.21;u<w.len;u+=0.49) w.ledge(0x976b42,u,top-0.35,0.1,0.19,0.48)
+    for(const h of [2.12,5.16]) {
+      for(const out of [0.26,0.8])
+        b.rod(cream,w.pt(3.14,top-h,out),w.pt(4.84,top-h-3.07,out),0.055)
+      for(let j=0;j<13;j++)
+        w.ledge(cream,3.14+j*1.7/13,top-h-j*3.07/13,0.17,0.05,0.55,0.53)
+    }
+  }
+  return recordProfile(lot,parts)
+}

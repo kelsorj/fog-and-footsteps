@@ -19,6 +19,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750102011002',
+    image: 'lombardyellow',
+    title: 'Lombard west of Hyde',
+    note: 'Yellow stucco, fire escape, tile eaves and two garages.',
+    walk: './#walk--746_-1234_0013919',
+    shot: '373481564239076',
+  },
+  {
     code: '060750102011001',
     image: 'lombardterrace',
     title: 'Lombard blue terrace',
