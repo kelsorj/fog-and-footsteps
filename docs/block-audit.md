@@ -290,6 +290,7 @@ For each linked node, record the result of the visual corner and crossing review
 | Bay glazing | 1,605 | 0 | Rebuilt 0016806 and 0054429 street fronts. Rear unknown. |
 | Bay and Leavenworth | 1,605 | 0 | Added signals. Pole offsets estimated. |
 | Bay east of Leavenworth | 1,605 | 0 | Rebuilt corner bays and neighboring garage house. Heights estimated. |
+| Bay projecting windows | 1,605 | 0 | Restored 0059082 and 0085684 street fronts. Roof heights estimated. |
 
 ## Diller Building on Third
 

@@ -746,8 +746,8 @@
   },
   "060750103001000": {
     "name": "Bay east of Leavenworth",
-    "checked": "Compared 0131250 and 0148759 from Bay and Leavenworth.",
-    "open": "Confirm upper side windows, rear elevations, roof pitch and remaining homes.",
+    "checked": "Compared 0131250 and 0148759 from Bay and Leavenworth. Compared 0059082 and 0085684 from opposite Bay approaches.",
+    "open": "Confirm upper side windows, rear elevations, roof pitch and remaining homes. Confirm rear elevations and roof geometry for both houses. Bay at Jones curb discrepancy remains open.",
     "evidence": "https://www.mapillary.com/app/?pKey=920922452626522"
   }
 }

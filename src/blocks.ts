@@ -20,6 +20,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750103001000',
+    image: 'bayreliefs',
+    title: 'Bay Street paired projections',
+    note: 'Restored the peach and blue homes, including the arched reliefs, projecting windows and garages. Roof heights estimated.',
+    walk: './#walk--564_-1549_0059082',
+    shot: '983167490560470',
+  },
+  {
+    code: '060750103001000',
     image: 'baytilecorner',
     title: 'Bay and Leavenworth northeast corner',
     note: 'Modeled projecting corner bays, red roofs and the lower home next door. Dimensions estimated.',

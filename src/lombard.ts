@@ -1,6 +1,6 @@
 import { urbanTrees } from './trees'
 import { Wall, random, type Batch, type Building } from './geometry'
-import { stair, panel, hip, shell, railing, arch, bow, palm, garage, windowPane, type Part } from './houseDetails'
+import { shrub, stair, panel, hip, shell, railing, arch, bow, palm, garage, windowPane, type Part } from './houseDetails'
 import { recordProfile } from './surveyLevels'
 import { artwork } from './waterfrontGeometry'
 import type { Material } from 'three'
@@ -1995,5 +1995,54 @@ export function bayTileCorner(b: Batch, lot: Building, near: boolean) {
   hip(corner,corner.len,3.76,top,1.32,tile)
   hip(panel(w,4.94,8.28,0.86),3.34,3.8,top,1.21,tile)
   w.ledge(0xb9aba0,0.46,top+0.3,0.63,2.94,0.86,-4.58)
+  return recordProfile(lot,parts)
+}
+
+// Bay west of Jones. Both homes have a single wide projection over
+// the garage, with arched reliefs on the uphill house only.
+export function bayReliefs(b: Batch, lot: Building, near: boolean) {
+  const parts: Part[] = []
+  const uphill = lot.id === '0059082'
+  const w = uphill ? new Wall(b,...lot.p[8],...lot.p[10]) : new Wall(b,...lot.p[9],...lot.p[0])
+  const y = b.at(w.x+w.len/2,w.z)
+  const paint = uphill ? 0xe0bda1 : 0x486e81
+  const cap = uphill ? 0xb38a70 : 0x355768
+  const trim = 0xf4ede1
+  const top = y+9.12
+  shell(b,parts,lot.p.filter((_,i)=>i !== (uphill ? 9 : 10)),y-3,top,paint)
+  const center = uphill ? 4.44 : 3.5
+  garage(w,center,y,uphill ? 3.48 : 3.93,uphill ? 0x948675 : 0x324f61,false)
+  if (uphill) {
+    arch(w,0.93,y-0.38,0.73,4.66,0.78,0.06,cap,0x302722)
+    stair(w,0.93,y+0.26,1.29,1.44,0x756760,parts,near)
+    w.face('flat',0x8c816c,6.58,y-0.86,0.87,2.71,0.05)
+    w.ledge(trim,7.01,y+1.91,1.08,0.08,0.21,0.09)
+    if (near) {
+      shrub(w,2.16,0.59,0.67)
+      shrub(w,6.38,0.46,0.45)
+    }
+    hip(w,w.len,8,top,0.68,0x994b32)
+    hip(panel(w,1.68,7.23,1.04),5.55,4.96,top+0.1,1.66,0xb45b37)
+  } else w.ledge(cap,w.len/2,top,w.len+0.2,0.21,0.74,0.25)
+  const span = uphill ? 5.28 : 5.89
+  const faces = bow(w,parts,center,span,y+2.87,top,paint)
+  for (const f of faces) {
+    const u = f.len/2
+    f.ledge(cap,u,top,f.len+0.08,0.16,0.42,0.16)
+    f.ledge(paint,u,y+2.87,f.len+0.05,0.15,0.21,0.09)
+    for (const h of [y+3.42,y+6.47]) {
+      const width = f.len>2 ? 2.12 : f.len-0.21
+      if (uphill && near) {
+        arch(f,u,h,width/2,1.81,0.49,0.04,cap,paint)
+        f.ledge(cap,u,h+2.16,0.12,0.25,0.08,0.13)
+      }
+      windowPane(f,u,h,width,1.78,width>1.6 ? 2 : 1,0.1,trim)
+      f.ledge(cap,u,h,width+0.12,0.08,0.21,0.16)
+    }
+    if (!uphill) {
+      f.face('flat',cap,0.11,y+5.54,f.len-0.22,0.94,0.025)
+      f.face('flat',paint,0.18,y+5.61,f.len-0.36,0.8,0.04)
+    }
+  }
   return recordProfile(lot,parts)
 }
