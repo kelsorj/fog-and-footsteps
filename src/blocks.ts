@@ -20,6 +20,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750102021013',
+    image: 'bayteal',
+    title: 'Bay Street teal house',
+    note: 'Rebuilt twin projecting bays, teal siding, white cornice and garage.',
+    walk: './#walk--811_-1550_0026924',
+    shot: '1496753658015278',
+  },
+  {
+    code: '060750102021013',
     image: 'bayloggia',
     title: 'Bay Street twin garages',
     note: 'Restored arched garages, stacked balconies and the raised blue house next door.',

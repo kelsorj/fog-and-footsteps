@@ -317,6 +317,7 @@ For each linked node, record the result of the visual corner and crossing review
 | Bay and Hyde northwest corner | 1,605 | 0 | Rebuilt the two-story corner and neighboring garage frontage. |
 | Bay west of Hyde | 1,605 | 0 | Corrected three homes including garages and upper bays. |
 | Bay Street twin garages | 1,605 | 0 | Corrected two facades with projecting bays and raised entry. |
+| Bay Street teal house | 1,605 | 0 | Restored teal siding and paired upper bays. |
 
 ## Diller Building on Third
 

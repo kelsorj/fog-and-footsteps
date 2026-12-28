@@ -2973,3 +2973,38 @@ export function bayLoggia(b: Batch, lot: Building, near: boolean) {
   }
   return recordProfile(lot,parts)
 }
+
+// Bay Street, immediately west of the recessed parking decks.
+export function bayTeal(b: Batch, lot: Building, near: boolean) {
+  const parts: Part[]=[]
+  const p=lot.p.filter((_,i)=>i!==12 && i!==13)
+  const w=new Wall(b,...p[11],...p[12])
+  const y=b.at(w.x,w.z)
+  const teal=0x477273, trim=0xeeeae0
+  shell(b,parts,p,lot.base-5,y+9.62,teal,0x535354)
+  if (near) for (let i=0;i<60;i++)
+    w.ledge(0x385e60,w.len/2,y+i*0.155,w.len,0.016,0.02,0.01)
+  garage(w,6.53,y-0.16,2.21,teal,false)
+  w.face('flat',trim,3.31,y-0.38,1.96,2.73,0.06)
+  w.face('flat',0x251f23,3.45,y-0.39,1.68,2.58,0.09)
+  windowPane(w,1.64,y+0.88,2.07,1.67,2,0.07,trim)
+  windowPane(w,6.52,y+2.12,1.57,0.72,2,0.07,trim)
+  for (const h of [3.42,6.48])
+    windowPane(w,4.24,y+h,1.11,1.62,1,0.07,trim)
+  for (const u of [1.64,6.52]) {
+    for (const side of bow(w,parts,u,2.32,y+3.01,y+9.17,teal)) {
+      for (const h of [3.12,6.18]) {
+        windowPane(side,side.len/2,y+h+0.83,side.len-0.17,1.87,1,0.06,trim)
+        side.ledge(trim,side.len/2,y+h,side.len+0.08,0.14,0.22,0.07)
+        if (near && side.len>1) for (const x of [0.34,0.99]) {
+          side.ledge(trim,x,y+h+0.43,0.52,0.43,0.065,0.05)
+          side.ledge(teal,x,y+h+0.43,0.43,0.34,0.065,0.08)
+        }
+      }
+      side.ledge(trim,side.len/2,y+9.1,side.len+0.12,0.19,0.27,0.1)
+    }
+  }
+  w.ledge(trim,w.len/2,y+9.59,w.len+0.15,0.17,0.75,0.34)
+  for (let i=0;i<10;i++) w.ledge(trim,0.36+i*0.81,y+9.38,0.11,0.32,0.53,0.23)
+  return recordProfile(lot,parts)
+}
