@@ -785,5 +785,11 @@
     "checked": "Compared Bay and Larkin faces of 0009566 and signal placement. Compared 0012183 and 0025238 from Bay. Compared 0007667, 0022335 and 0025238 from Bay.",
     "open": "Confirm fire escape, garage thresholds, rear roof and pole offsets. Check garage divisions behind parked cars, roof details and North View Court access. Court access visible in photo 242568514383996. Check paving, stop signage and gate details.",
     "evidence": "https://www.mapillary.com/app/?pKey=1145870294267238"
+  },
+  "060750102022004": {
+    "name": "North View Court at Bay",
+    "checked": "Compared three views of court paving and entrance planting.",
+    "open": "Check warning lettering, sign position, curb ramps and both houses. Court geometry still disputed.",
+    "evidence": "https://www.mapillary.com/app/?pKey=122776557296893"
   }
 }

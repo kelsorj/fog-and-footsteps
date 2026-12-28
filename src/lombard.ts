@@ -3219,3 +3219,54 @@ export function bayCreamBays(b: Batch, lot: Building, near: boolean) {
   }
   return recordProfile(lot,parts)
 }
+
+// The concrete court remains open to Bay across the surveyed curb line.
+export function northViewPaving(g: CanvasRenderingContext2D) {
+  g.save()
+  g.translate(-945.25,-1539.06)
+  g.rotate(0.0092)
+  g.fillStyle='#a69e90'
+  g.fillRect(-3,0,6,34.6)
+  g.fillStyle='#c8beac'
+  for (let j=0;j<10;j++) for (let i=0;i<2;i++)
+    g.fillRect(i*3-2.96,j*3.46,2.93,3.39)
+  g.fillStyle='#aa4a39'
+  for (const x of [-3.09,2.94]) g.fillRect(x,0,0.16,4.2)
+  g.fillStyle='#e9bd45'
+  for (const x of [-4.28,3.29]) g.fillRect(x,0.12,1,0.62)
+  g.restore()
+}
+
+export function northViewCourt(b: Batch, owned: Material[]) {
+  const sign=new Wall(b,-941.79,-1538.28,-940.79,-1538.28)
+  stopPost(b,owned,sign)
+  const y=b.at(sign.x,sign.z)
+  const warning=artwork(b,'northViewWarning',128,128,g=>{
+    g.translate(64,64)
+    g.rotate(Math.PI/4)
+    g.fillStyle='#e9ad29'
+    g.fillRect(-43,-43,86,86)
+    g.strokeStyle='#302922'
+    g.lineWidth=3
+    g.strokeRect(-39,-39,78,78)
+  })
+  const limit=artwork(b,'northViewSpeed',96,128,g=>{
+    g.fillStyle='#f4f2e9'
+    g.fillRect(0,0,96,128)
+    g.fillStyle='#222'
+    g.textAlign='center'
+    g.font='bold 21px sans-serif'
+    g.fillText('SPEED',48,24)
+    g.fillText('LIMIT',48,47)
+    g.font='bold 68px sans-serif'
+    g.fillText('25',48,112)
+  })
+  owned.push(b.materials[warning],b.materials[limit])
+  new Wall(b,sign.x,sign.z,sign.x-1,sign.z).face(warning,0xffffff,-0.52,y+2.02,1.04,1.04,0.07)
+  new Wall(b,-940.84,-1538.8,-941.84,-1538.8).face(limit,0xffffff,-0.29,y+2.85,0.58,0.77,0.12)
+  b.post(0x504e46,-940.84,b.at(-940.84,-1538.8),-1538.8,7.35,0.16)
+  const west=new Wall(b,-949.75,-1533,-948.75,-1533)
+  palm(west,0,0,5.79,0.81)
+  for (const d of [-2,0,2,4]) shrub(west,-0.84,d,1.32)
+  urbanTrees(b,[[-941.24,-1532.68],[-949.96,-1525.36],[-940.67,-1518.27]],0.73)
+}

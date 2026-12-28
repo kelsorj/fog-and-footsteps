@@ -19,6 +19,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750102022004',
+    image: 'northviewcourt',
+    title: 'North View Court at Bay',
+    note: 'Added concrete paving, signs and planting at the court entrance.',
+    walk: './#walk--952_-1549_0078423',
+    shot: '122776557296893',
+  },
+  {
     code: '060750102022003',
     image: 'baynorthview',
     title: 'Bay opposite North View Court',
