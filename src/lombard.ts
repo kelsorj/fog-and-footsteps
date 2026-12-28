@@ -1288,3 +1288,65 @@ export function hydeGarden(b: Batch, near: boolean) {
     w.ledge(0x60772b, 0.85 + i * 1.65, low + 3.65, 1.68, 1.23, 1.55, -0.28, 'crown')
   if (near) w.face('lookoutIvy', 0xaaff75, 0, low + 3.04, 6.65, 1.25, 0.52, [0,0,1,0.29])
 }
+
+// Francisco entrance and the downhill return on Hyde. Roof depths are
+// estimates from the street silhouettes, keeping the rear footprint.
+export function hydeGables(b: Batch, lot: Building, near: boolean) {
+  const parts: Part[] = []
+  const p = lot.p.map(([x,z], i): [number,number] => [x, i >= 2 && i <= 6 ? z - 2.2 : z])
+  const front = new Wall(b, ...p[2], ...p[6])
+  const side = new Wall(b, ...p[1], ...p[2])
+  const y = b.at(-718.7, -1459)
+  const eave = y + 6.86
+  const paint = 0xeee9e0
+  const stone = 0xc1ac8d
+  const tile = 0x534846
+  const frame = 0x383439
+  shell(b, parts, p, b.at(...p[1]) - 2, eave, paint, tile)
+  function gable(w: Wall, u: number, depth: number) {
+    const peak = eave + 3.55
+    w.ledge(paint, u, y + 3.37, 4.94, 6.92, 0.84, 0.32)
+    b.triangle('flat', paint, w.pt(u-2.47,eave,0.74), w.pt(u+2.47,eave,0.74), w.pt(u,peak,0.74))
+    for (const sign of [-1,1]) {
+      const edge = u + sign * 2.69
+      b.quad('flat', tile, w.pt(edge,eave-0.12,0.96), w.pt(u,peak+0.14,0.96),
+        w.pt(u,peak+0.14,-depth), w.pt(edge,eave-0.12,-depth))
+      w.ledge(paint, u + sign * 2.23, eave - 0.41, 0.29, 1.07, 0.35, 0.78)
+    }
+    windowPane(w, u, eave + 0.54, 0.87, 1.38, 2, 0.76, frame)
+    for (const level of [0.79,4.04]) {
+      for (const dx of [-1.25,0,1.25]) windowPane(w, u+dx, y+level, dx ? 0.99 : 1.18, 1.97, 1, 0.76, frame)
+      w.ledge(paint, u, y+level-0.14, 5, 0.17, 0.33, 0.8)
+    }
+  }
+  for (const u of [2.58,front.len-2.58]) {
+    gable(front, u, 6.9)
+    if (near) for (let n = -2; n <= 2; n++)
+      b.solid('crown', n % 2 ? 0x48582a : 0x354325, ...front.pt(u+n*0.73,y+0.48,1.16), 1.13,1.53,1.1,n)
+  }
+  const mid = front.len/2
+  arch(front, mid, y-0.34, 1.25, 3.01, 0.69, 0.63, stone, 0x382e29)
+  if (near) {
+    for (const dx of [-1.18,1.18]) {
+      front.ledge(stone, mid+dx, y+1.24, 0.2, 3, 0.29, 0.76)
+      front.ledge(stone, mid+dx, y+2.69, 0.37, 0.2, 0.39, 0.78)
+    }
+    for (const dx of [-0.51,0.51]) {
+      front.face('flat', 0x4a3931, mid+dx-0.49, y-0.18, 0.98, 2.8, 0.69)
+      for (const h of [0.23,1.43])
+        front.face('flat', 0x332825, mid+dx-0.38, y+h, 0.76, 0.98, 0.7)
+    }
+  }
+  front.ledge(stone, mid, y+4.67, 0.16, 1.76, 0.19, 0.67)
+  front.ledge(stone, mid, y+4.98, 1.07, 0.16, 0.19, 0.67)
+  gable(side, 3.04, 7.4)
+  for (const u of [6.47,9.64]) windowPane(side,u,y+4.03,1.22,1.87,1,0,frame)
+  for (const u of [8.87,10.22]) windowPane(side,u,y+0.78,1.11,1.91,1,0,frame)
+  side.ledge(paint,side.len/2,y+3.38,side.len,0.16,0.42,0.16)
+  for (let n = 0; n < 7; n++) {
+    const [x,,z] = side.pt(1+n*1.55,0,0.94)
+    const ground = b.at(x,z)
+    b.solid('crown',0x354625,x,ground+0.65,z,2.08,2.35,1.37,n)
+  }
+  return recordProfile(lot, parts)
+}

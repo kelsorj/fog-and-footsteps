@@ -20,6 +20,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750102021015',
+    image: 'hydegables',
+    title: 'Francisco at Hyde',
+    note: 'Rebuilt twin gables, grouped windows, garden beds and arched entrance. Check wall and roof heights.',
+    walk: './#walk--728_-1449_0035749',
+    shot: '591757039078611',
+  },
+  {
+    code: '060750102021015',
     image: 'hydeivy',
     title: 'Hyde Street garden wall',
     note: 'Added hedge, gate and ivy along the uphill sidewalk. Verify concealed structure.',

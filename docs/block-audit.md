@@ -272,6 +272,7 @@ For each linked node, record the result of the visual corner and crossing review
 | Hyde garage above Bay | 1,605 | 0 | Restored 0075412 windows, garage and side gate. Threshold height open. |
 | Hyde dormer | 1,605 | 0 | Rebuilt street wing at 0007257. Roof depth and entry open. |
 | Hyde garden wall | 1,605 | 0 | Restored planting and gate. 0171085 is obscured. |
+| Francisco at Hyde | 1,605 | 0 | Rebuilt 0035749 gables and entrance. Roof joins and setback open. |
 
 ## Diller Building on Third
 
