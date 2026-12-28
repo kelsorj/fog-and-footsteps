@@ -19,6 +19,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750102021007',
+    image: 'northpointgable',
+    title: 'North Point gabled cottage',
+    note: 'Restored the steep roof, red trim, sash windows and raised entrance.',
+    walk: './#walk--620_-1654_0079110',
+    shot: '1522821861524906',
+  },
+  {
     code: '060750102021008',
     image: 'northpointpair',
     title: 'North Point west of Leavenworth',

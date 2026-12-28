@@ -2477,7 +2477,57 @@ export function northPointPair(b: Batch, lot: Building, near: boolean) {
     }
   }
   ground.ledge(trim,ground.len/2,top,ground.len+0.23,0.18,0.83,0.33)
-  if (west) w.ledge(trim,2.15,top,4.6,0.23,0.54,0.21)
+  if (west) {
+    const a=w.pt(-0.15,top,0.31), c=w.pt(4.45,top,0.31)
+    const peak=w.pt(2.15,top+1.85,0.31)
+    const back=w.pt(2.15,top+1.85,-3.8)
+    b.triangle('flat',paint,a,c,peak)
+    b.quad('flat',0x545456,a,peak,back,w.pt(-0.15,top,-3.8))
+    b.quad('flat',0x545456,peak,c,w.pt(4.45,top,-3.8),back)
+    for (const corner of [a,c]) b.rod(trim,corner,peak,0.19)
+    arch(w,2.15,top-0.45,1.19,0.47,0.98,0.36,trim,0x3a4851)
+    w.ledge(trim,2.15,top,3.4,0.11,0.11,0.45)
+    for (const u of [1.8,2.5]) w.ledge(trim,u,top+0.39,0.06,0.93,0.08,0.45)
+  }
   else w.ledge(paint,5.22,top+0.12,3,0.29,1.2,0.39)
+  return recordProfile(lot,parts)
+}
+
+// North Point 0079110. The small entrance projects beyond the
+// sash windows. Run the ridge back over the narrow street wing.
+export function northPointGable(b: Batch, lot: Building, near: boolean) {
+  const parts: Part[]=[]
+  const w=new Wall(b,...lot.p[0],...lot.p[1])
+  const entry=new Wall(b,...lot.p[2],...lot.p[3])
+  const y=b.at(entry.x,entry.z)
+  const wall=0xc7c9c4, red=0x743639, slate=0x525157
+  const eave=y+4.67
+  shell(b,parts,lot.p,lot.base-4,eave,wall,slate)
+  const peak=w.pt(2.73,eave+3.15,1.17)
+  const ridge=w.pt(2.73,eave+3.15,-19)
+  const left=w.pt(-0.14,eave,1.17), right=w.pt(5.67,eave,1.17)
+  b.triangle('flat',wall,left,right,peak)
+  b.quad('flat',slate,left,peak,ridge,w.pt(-0.14,eave,-19))
+  b.quad('flat',slate,peak,right,w.pt(5.67,eave,-19),ridge)
+  for (const p of [left,right]) b.rod(red,p,peak,0.18)
+  w.ledge(red,2.76,eave,5.79,0.19,1.27,0.62)
+  const sash=(u:number,h:number,out:number)=>{
+    w.ledge(red,u,h,1.09,1.87,0.11,out)
+    w.face('flat',0x273239,u-0.44,h-0.83,0.88,1.66,out+0.07)
+    w.ledge(0xe2e0d4,u,h,0.92,0.07,0.07,out+0.09)
+    w.ledge(0xe2e0d4,u,h-0.84,1.04,0.07,0.11,out+0.1)
+  }
+  sash(1.02,y+2.72,0.08)
+  sash(2.53,y+2.72,0.08)
+  sash(2.73,eave+1.1,1.21)
+  arch(entry,0.87,y+0.79,0.58,2.1,0.27,0.07,red,0x482927)
+  if (near) {
+    for (let i=0;i<5;i++) {
+      const h=(5-i)*0.16
+      entry.ledge(0x878079,0.87,y+h/2-0.14,1.41,h+0.28,0.29,0.18+i*0.28)
+    }
+    for (const u of [0.6,0.87,1.14]) for (const h of [2,2.34,2.68])
+      entry.face('flat',0x889897,u-0.11,y+h,0.22,0.28,0.11)
+  }
   return recordProfile(lot,parts)
 }
