@@ -308,6 +308,7 @@ For each linked node, record the result of the visual corner and crossing review
 | North Point gables | 1,605 | 0 | Rebuilt 0079110 frontage and corrected the gable of 0077196. |
 | North Point arched bays | 1,605 | 0 | Rebuilt street elevations of 0090892 and 0080636. |
 | North Point rounded bays | 1,605 | 0 | Rebuilt 0025652, 0018227 and 0019122 street elevations. |
+| North Point apartments | 1,605 | 0 | Rebuilt the street fronts of 0012722 and 0018420. |
 
 ## Diller Building on Third
 

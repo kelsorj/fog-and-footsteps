@@ -2626,3 +2626,55 @@ export function northPointRow(b: Batch, lot: Building, near: boolean) {
   if (near) railing(w,u,top,2.81,0.85,steel)
   return recordProfile(lot,parts)
 }
+
+// North Point, June 2022. The wider red building has eight sashes
+// per floor and a central escape. Its neighbor has offset landings.
+export function northPointFlats(b: Batch, lot: Building, near: boolean) {
+  const parts: Part[]=[]
+  const red=lot.id==='0012722'
+  const index=red?11:9
+  const w=new Wall(b,...lot.p[index],...lot.p[index+1])
+  const y=b.at(w.x+w.len/2,w.z)
+  const trim=0xeee7d8, metal=red?0x373232:0xb6bec0
+  const top=y+12.65
+  shell(b,parts,lot.p,lot.base-4,top,red?0x87483c:0xb3bdbe,0x535152)
+  w.ledge(red?0x493b33:trim,w.len/2,top,w.len+0.14,0.22,0.67,0.23)
+  if (red) {
+    for (const u of [3.14,10.76]) {
+      w.ledge(trim,u,y+1.21,2.83,2.9,0.14,0.04)
+      w.face('flat',0x565456,u-1.29,y-0.27,2.58,2.79,0.13)
+    }
+    for (const u of [0.76,13.14])
+      w.face('flat',0x302a29,u-0.48,y-0.31,0.96,2.61,0.05)
+    arch(w,6.96,y-0.1,0.88,2.29,0.37,0.08,trim,0x251e1c)
+    for (const u of [5.88,8.04]) b.rod(trim,w.pt(u,y+2.45,0.31),w.pt(6.96,y+2.87,0.31),0.15)
+  } else {
+    w.ledge(0x91a5a7,3.77,y+1.25,7.53,3.7,0.7,0.3)
+    const apron=panel(w,0,w.len,0.67)
+    garage(apron,2.82,y,4.71,0xd2ccbd,false)
+    apron.face('flat',0x292b2b,5.47,y-0.22,1.38,2.67,0.05)
+  }
+  for (let j=0;j<3;j++) {
+    const floor=y+3.04+3.12*j
+    if (red) {
+      for (const u of [0.82,2.49,4.03,6.1,7.76,9.88,11.47,13.08]) {
+        windowPane(w,u,floor+0.56,1.25,1.86,1,0.04,trim)
+        if (near) for (const offset of [-0.26,0,0.26])
+          w.ledge(trim,u+offset,floor+1.94,0.035,0.82,0.045,0.13)
+      }
+    } else {
+      windowPane(w,2.16,floor+0.52,2.06,1.84,2,0.04,metal)
+      w.face('flat',0x586064,3.61,floor,3.45,3.12,0.035)
+      windowPane(w,5.48,floor+0.19,1.57,2.07,2,0.06,metal)
+    }
+    if (!near || (red && j===0)) continue
+    const u=red?6.96:5.33
+    w.ledge(metal,u,floor,3.34,0.11,1.02,0.51)
+    railing(w,u,floor,3.34,0.98,metal)
+    const run=red?1.41:-1.81
+    for (const side of [-0.37,0.37])
+      b.rod(metal,w.pt(u+side-run/2,floor,0.55),w.pt(u+side+run/2,floor+3.12,0.55),0.062)
+    for (let n=1;n<10;n++) w.ledge(metal,u+run*(n/10-0.5),floor+0.312*n,0.76,0.04,0.12,0.55)
+  }
+  return recordProfile(lot,parts)
+}
