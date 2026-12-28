@@ -2,7 +2,7 @@ import { varneyFronts } from './varneyFronts'
 import { paintBrannanApproach } from './brannanApproach'
 import { brannanRow } from './brannanRow'
 import { brannanReturn, thirdIndustrial } from './brannanCorner'
-import { leavenworthApron, lookoutHouse, lookoutGarden, franciscoWall, chestnutStop, chestnutCorner, lombardHouse, lombardBeds, lombardBrick } from './lombard'
+import { bayApartments, leavenworthApron, lookoutHouse, lookoutGarden, franciscoWall, chestnutStop, chestnutCorner, lombardHouse, lombardBeds, lombardBrick } from './lombard'
 import { obscuresThirdEntry, paintThirdTransit, paintToniStone, toniIsland } from './thirdTransit'
 import { townsendStore } from './townsendStore'
 import { clarenceSide, clarenceWarehouse, unstripedClarence } from './clarenceWarehouse'
@@ -1750,6 +1750,7 @@ function architecture(
     const h = top - base
     const mapped = near && photo && matches(photo, a, end)
     if (persistent && !mapped) continue
+    if (!mapped && id === "0004480" && bayApartments(w, i, base, top, near)) continue
     if (!mapped && id === '0023796' && lookoutHouse(w, i, base, top, near)) continue
     if (!mapped && id === '0030603' && chestnutCorner(w, i, base, top, near)) continue
     if (!mapped && townsendReturns(w,id,i,base,top,near)) continue

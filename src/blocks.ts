@@ -20,6 +20,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750102021016',
+    image: 'bayflats',
+    title: 'Leavenworth apartments near Bay',
+    note: 'Replaced repeated entry doors with garage bays, wider windows, rails and fire escapes. Bay frontage remains open.',
+    walk: './#walk--590_-1531_0004480',
+    shot: '1718912466244196',
+  },
+  {
+    code: '060750102021016',
     image: 'bayleaven',
     title: 'Bay at Leavenworth',
     note: 'Widened Bay to match surveyed curbs and realigned the crosswalks. Corner homes remain open.',

@@ -935,3 +935,32 @@ export function leavenworthApron(b: Batch, near: boolean) {
   b.rod(0x555559, [-599, y + 1, -1499.98], [-602.84, y + 3.28, -1499.98], 0.06)
   for (let i = 0; i <= 12; i += 4) b.post(0x555559, -599 - i * 0.32, y + 0.19 * i, -1499.98, 1, 0.05)
 }
+
+// Leavenworth frontage at Bay. Keep the surveyed angled and square bays.
+export function bayApartments(w: Wall, i: number, base: number, top: number, near: boolean) {
+  if (i < 13 || i > 36) return false
+  const u = w.len / 2
+  const grade = w.b.at(w.x + u * w.dx, w.z + u * w.dz)
+  const bay = w.len > 2.5
+  const escape = i === 23 || i === 25
+  const paint = bay ? 0xaebbc3 : 0xe3e4df
+  w.face('flat', paint, 0, base, w.len, top - base)
+  if (!bay) return true
+  const floors = Math.max(2, Math.round((top - grade - 2.5) / 3))
+  const pitch = (top - grade - 2.5) / floors
+  for (let j = 1; j <= floors; j++) {
+    const y = top - j * pitch + 0.42
+    windowPane(w, u, y, w.len - 0.46, pitch * 0.63, 3, 0, 0xe6e5df)
+    if (!near) continue
+    if (escape && j > 1) {
+      for (const x of [u - 0.28, u + 0.28]) w.ledge(0xd3d5d4, x, y + pitch / 2, 0.05, pitch, 0.05, 0.9)
+      for (let n = 1; n < 10; n++) w.ledge(0xd3d5d4, u, y + pitch * n / 10, 0.56, 0.035, 0.05, 0.9)
+    }
+    const depth = escape ? 0.82 : 0.14
+    w.ledge(paint, u, y - 0.08, w.len, 0.16, depth, depth / 2)
+    railing(w, u, y, w.len - 0.2, depth, escape ? 0xcaccc9 : 0x565b60)
+  }
+  if (near && (i === 25 || i === 28 || i === 32 || i === 13)) garage(w, u, grade, w.len - 0.26, 0xc7cbcf, false)
+  else w.face('flat', 0x41484b, 0.14, grade - 0.4, w.len - 0.28, 2.68, 0.025)
+  return true
+}

@@ -262,6 +262,7 @@ For each linked node, record the result of the visual corner and crossing review
 | Leavenworth north of Francisco | 1,605 | 0 | Revised 0023796 and ivy along the slope. Terrace shape and sign details remain open. |
 | Leavenworth hillside garages | 1,605 | 0 | Cleared two garage openings at 0059032. Thresholds and garden steps remain open. |
 | Bay at Leavenworth | 1,605 | 0 | Widened Bay and adjusted crossings. Hyde and Leavenworth now pass curb checks. Columbus remains open. |
+| Leavenworth apartments near Bay | 1,605 | 0 | Reworked 0004480 street frontage. Bay side and garage spacing open. |
 
 ## Diller Building on Third
 
