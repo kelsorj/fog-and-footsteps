@@ -19,6 +19,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750102022003',
+    image: 'baypolkarch',
+    title: 'Bay and Polk northeast',
+    note: 'Restored the arched entrance, red awning, projecting windows and fire escapes.',
+    walk: './#walk--1030_-1546_0006211',
+    shot: '543062513916238',
+  },
+  {
     code: '060750102022004',
     image: 'baypolksignals',
     title: 'Bay and Polk crossings',

@@ -3366,3 +3366,58 @@ export function bayPolkHouse(b: Batch, lot: Building, near: boolean) {
   }
   return recordProfile(lot,parts)
 }
+
+// Bay and Polk northeast. Straighten the footprint below the upper bays so
+// the garage, arched entrance and downhill basement follow the street wall.
+export function bayPolkArch(b: Batch, lot: Building, near: boolean) {
+  const parts: Part[]=[]
+  const p=lot.p.filter((_,i)=>i<=7 || i===15 || i===18)
+  const bay=new Wall(b,...p[8],...p[9])
+  const polk=new Wall(b,...p[7],...p[8])
+  const y=b.at(bay.x,bay.z)
+  const paint=0xdab49a, trim=0xf4e1c7, stone=0xb08b71
+  const top=y+23.61
+  shell(b,parts,p,lot.base-7,top,paint,0x655b55)
+  for (const w of [bay,polk]) {
+    const front=w===bay
+    w.ledge(trim,w.len/2,top,w.len+0.22,0.27,0.55,0.21)
+    w.face('flat',trim,0,lot.base-7,w.len,y+7.83-lot.base,0.035)
+    if (!front) w.ledge(stone,w.len/2,y+0.85,w.len,0.11,0.15,0.07)
+    const bays=front?[2.34,15.42]:[2.63,10.56,19.24,27.93]
+    for (const u of bays) {
+      const faces=bow(w,parts,u,3.61,y+4.18,top,paint)
+      for (const side of faces) {
+        for (let j=0;j<6;j++) {
+          const h=y+4.75+j*3.14
+          windowPane(side,side.len/2,h,Math.min(1.18,side.len-0.13),2.12,near?2:1,0.05,trim)
+          side.ledge(stone,side.len/2,h-0.04,side.len+0.08,0.14,0.26,0.12)
+        }
+      }
+    }
+    for (const u of (front?[5.65,6.84,9.09,10.28,12.46,13.54]:[5.62,7.43,13.11,14.42,16.25,21.99,23.4,25.18])) {
+      for (let j=0;j<6;j++) {
+        const h=y+4.75+j*3.14
+        windowPane(w,u,h,1.07,2.12,near?2:1,0.06,trim)
+        w.ledge(stone,u,h-0.05,1.26,0.12,0.24,0.11)
+      }
+    }
+    const ladder=front?13.22:16.44
+    for (let j=0;j<6;j++) {
+      const h=y+4.32+j*3.14
+      w.ledge(stone,ladder,h,3.11,0.11,1.19,0.64)
+      railing(w,ladder,h,3.08,1.19,stone)
+      if (near && j<5) {
+        for (const dx of [-0.36,0.36])
+          b.rod(stone,w.pt(ladder+dx-0.78,h,1.24),w.pt(ladder+dx+0.78,h+3.14,1.24),0.058)
+        for (let k=1;k<11;k++) w.ledge(stone,ladder-0.78+k*0.156,h+k*0.314,0.73,0.04,0.09,1.24)
+      }
+    }
+  }
+  garage(bay,2.32,y,3.19,0xb6997c,false)
+  arch(bay,9.72,y-0.24,1.53,3.36,1.65,0.14,trim,0x402b26)
+  arch(bay,9.72,y+3.03,1.33,0.24,1.23,0.29,stone,0x9b2431)
+  bay.ledge(0x971f2a,9.72,y+3.09,2.73,0.32,1.16,0.64)
+  for (const [w,u] of [[bay,6.21],[bay,15.5],[polk,2.63],[polk,10.56],[polk,19.24],[polk,27.93]] as const)
+    windowPane(w,u,y+1.19,1.14,2.13,2,0.12,stone)
+  return recordProfile(lot,parts)
+}
