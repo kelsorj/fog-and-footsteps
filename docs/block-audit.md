@@ -336,6 +336,7 @@ For each linked node, record the result of the visual corner and crossing review
 | Fort Mason at Bay | 1,605 | 0 | Fitted entrance, bollards and gates. |
 | Lombard 0038369 | 1,605 | 0 | Mansard and garden. Lower openings obscured. |
 | Lombard 0080952 and 0033339 | 1,605 | 0 | Bay, arched openings and coral front. |
+| Lombard 0032105 | 1,605 | 0 | Terrace and flowering vine. Garage grade open. |
 
 ## Diller Building on Third
 

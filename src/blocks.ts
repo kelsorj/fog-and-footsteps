@@ -19,6 +19,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750102011001',
+    image: 'lombardterrace',
+    title: 'Lombard blue terrace',
+    note: 'Upper terrace, ironwork, pale blue walls and climbing flowers.',
+    walk: './#walk--656_-1231_0032105',
+    shot: '420052893467644',
+  },
+  {
     code: '060750102011008',
     image: 'southbend',
     title: 'Lombard south bend',

@@ -216,7 +216,7 @@ const paints: Record<string, number> = {
   '0009299': 0x997f6c,
   '0016872': 0x918b83,
   '0017533': 0xeed7a5,
-  '0032105': 0x9ab5c5,
+  '0032105': 0xb3cedd,
   '0021655': 0xe3e0ce,
   '0046886': 0xc78058,
   '0067998': 0xbabdc1,
@@ -514,6 +514,10 @@ export function lombardHouse(b: Batch, lot: Building, near: boolean) {
     }
     if ((id === '0080952' && i === 4) || (id === '0033339' && i === 0)) {
       southBendFront(w, id, top, parts, near)
+      continue
+    }
+    if (id === '0032105' && i === 4) {
+      lombardTerrace(w,top,near)
       continue
     }
     if (upperPair(w, id, i, top, near) || middleTurn(w, id, i, top, near)) continue
@@ -3665,4 +3669,42 @@ function southBendFront(w: Wall, id: string, top: number, parts: Part[], near: b
     w.ledge(0xaa5e42,u,top-0.1,0.14,0.15,0.52,0.19)
   for(const u of [7.16,9.56]) w.ledge(0x362f28,u,top-8.1,0.18,0.37,0.2,0.12)
   for(const u of [4.6,5.6]) shrub(w,u,0.72,1.42)
+}
+
+// North of the bend, Mapillary 420052893467644 and 3198046253854244.
+// The winter view exposes the framework behind the seasonal vine.
+function lombardTerrace(w: Wall, top: number, near: boolean) {
+  const frame=0x35383c, white=0xf1f1e6, blue=0x91b6cd
+  const floor=top-3.32
+  w.ledge(white,w.len/2,top-0.12,w.len,0.25,0.4)
+  w.ledge(blue,w.len/2,floor-0.18,w.len,0.36,1.36,0.6)
+  w.ledge(white,w.len/2,floor,w.len,0.13,1.43,0.62)
+  for(const u of [2.1,5.48,8.85]) windowPane(w,u,floor+0.12,2.91,2.48,3)
+  windowPane(w,4.34,top-6.62,4.07,2.22,4)
+  windowPane(w,4.34,top-7.99,4.07,1.18,6)
+  windowPane(w,9.02,top-6.35,1.36,1.9,2)
+  garage(w,4.34,top-10.43,3.72,white,false)
+  if(!near) return
+  railing(w,w.len/2,floor,w.len,1.26,frame)
+  for(const u of [0.16,2.24,4.34,6.44,8.56,10.74]) {
+    w.ledge(frame,u,floor+1.43,0.064,2.88,0.068,1.26)
+    w.ledge(frame,u,floor+2.86,0.08,0.08,1.34,0.65)
+    if(u<8) w.ledge(frame,u,floor-2.36,0.067,4.72,0.067,0.27)
+  }
+  w.ledge(frame,w.len/2,floor+2.86,w.len,0.09,0.09,1.26)
+  for(const drop of [6.71,8.06]) {
+    w.ledge(frame,4.34,top-drop,4.3,0.08,0.07,0.28)
+    for(const sign of [-1,1])
+      w.b.rod(frame,w.pt(4.34,top-drop,0.27),w.pt(4.34+sign*2.1,top-drop+1.03,0.27),0.045)
+  }
+  // Woody climber on the west pier, with trailers along two beams.
+  for(let i=0;i<44;i++) {
+    const stem=i<24
+    const u=stem ? 0.68+0.47*Math.cos(i*2.4)+i*0.065 : 1.4+(i%10)*0.49
+    const h=stem ? top-9.25+i*0.4 : top-(i<34?2.65:6.58)+0.35*Math.sin(i*1.7)
+    const out=h>floor-0.4?1.42:0.63
+    w.b.solid('crown',i%3===0?0x83274b:0x354929,...w.pt(u,h,out),1.48,1.65,1.13)
+    w.b.solid('crown',i%2?0xb53167:0x93234f,...w.pt(u+0.12,h+0.21,out+0.33),1.12,1.17,0.79)
+  }
+  for(const u of [0.8,1.5,7.4,8.4,9.45,10.2]) shrub(w,u,0.83,2.8+Math.sin(u))
 }
