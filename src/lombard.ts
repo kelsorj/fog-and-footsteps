@@ -2732,3 +2732,55 @@ export function northPointHall(b: Batch, lot: Building, near: boolean) {
   }
   return recordProfile(lot,parts)
 }
+
+// Hyde at Bergen. Bays overhang the entry storey on both sides of
+// the alley. Only the north house has the double bow and high stoop.
+export function bergenHomes(b: Batch, lot: Building, near: boolean) {
+  const parts: Part[]=[]
+  const north=lot.id==='0022756'
+  const first=north?7:0, last=north?13:3
+  const w=new Wall(b,...lot.p[first],...lot.p[last])
+  const entry=north?6.58:2.32
+  const y=b.at(w.x,w.z-entry)
+  const rise=north?2.16:1.03
+  const floor=y+rise, upper=floor+3.64, top=upper+3.47
+  const paint=north?0x784a43:0x464952, trim=0xeee3ce
+  const lower=lot.p.filter((_,i)=>i<=first || i>=last)
+  shell(b,parts,lower,lot.base-5,upper,paint)
+  shell(b,parts,lot.p,upper,top,paint,0x565457)
+  stair(w,entry,y,1.5,rise,0x504945,parts,near)
+  if (north) {
+    arch(w,entry,floor,1,1.86,1,0.09,trim,0x261d1b)
+    for (const dx of [-1.2,1.2]) w.ledge(trim,entry+dx,floor+1.76,0.14,3.52,0.24,0.12)
+    w.face('flat',trim,4.08,y-0.12,1,1.94,0.08)
+    windowPane(w,2.18,y+0.31,1.91,1.28,3,0.04,trim)
+  } else {
+    w.face('flat',0x201e20,1.43,floor,1.77,2.86,0.06)
+    for (const u of [1.43,3.2]) w.ledge(trim,u,floor+1.4,0.1,2.86,0.13,0.12)
+    if (near) {
+      const oval=(i:number)=>w.pt(0.66+0.39*Math.cos(i*Math.PI/8),floor+2.1+0.56*Math.sin(i*Math.PI/8),0.13)
+      for (let i=0;i<16;i++) {
+        b.triangle('flat',0x292835,w.pt(0.66,floor+2.1,0.13),oval(i),oval(i+1))
+        b.rod(trim,oval(i),oval(i+1),0.085)
+      }
+    }
+    windowPane(w,5.31,y+0.09,1.17,0.8,2,0.04,trim)
+    windowPane(w,2.4,upper+0.68,1.45,1.94,1,0.05,trim)
+  }
+  const u=north?2.45:5.58
+  windowPane(w,u,floor+0.48,2.51,2.27,3,0.07,trim)
+  w.ledge(trim,w.len/2,floor,w.len,0.105,0.17,0.07)
+  w.ledge(trim,u,floor+2.85,2.85,0.15,0.29,0.13)
+  for (let i=first;i<last;i++) {
+    const bayWall=new Wall(b,...lot.p[i],...lot.p[i+1])
+    const span=bayWall.len
+    if (north || i!==0)
+      windowPane(bayWall,span/2,upper+0.58,span-0.11,2.12,span>1.8?2:1,0.06,trim)
+    for (const h of [upper,top-0.25,top])
+      bayWall.ledge(trim,span/2,h,span+0.1,0.13,0.32,0.1)
+  }
+  const flank=new Wall(b,...lot.p[north?4:8],...lot.p[north?5:9])
+  for (let i=1;i<4;i++) for (const h of [floor,upper])
+    windowPane(flank,flank.len*i/4,h+0.57,1.31,1.89,2,0.04,trim)
+  return recordProfile(lot,parts)
+}
