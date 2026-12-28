@@ -19,6 +19,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750102011001',
+    image: 'lombardmansard',
+    title: 'Lombard north bend',
+    note: 'Slate mansard, paired dormers, ochre walls and flowering vines.',
+    walk: './#walk--671_-1233_0038369',
+    shot: '829117828275954',
+  },
+  {
     code: '060750126022003',
     image: 'fortbay',
     title: 'Fort Mason gate at Bay',

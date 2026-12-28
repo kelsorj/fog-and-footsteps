@@ -3578,3 +3578,47 @@ export function galileoField(b: Batch, lot: Building, near: boolean, owned: Mate
   }
   return recordProfile(lot,parts)
 }
+
+// North switchback, 0038369. The garden obscures the lower openings.
+// Preserve the mapped ridge height and recess on the downhill side.
+export function lombardMansard(b: Batch, lot: Building, near: boolean) {
+  const parts: Part[]=[]
+  const p=lot.p, top=lot.top, eave=top-2.52
+  const trim=0x302b2b, slate=0x686568
+  shell(b,parts,p,lot.base-5,eave,0xd7bf94,slate)
+  const cap: [number,number][]=p.map(([x,z])=>[x+(-660.8-x)*0.19,z+(-1258-z)*0.15])
+  shell(b,parts,cap,eave,top,slate,slate)
+  for (let i=0;i<p.length;i++) {
+    const j=(i+1)%p.length
+    const w=new Wall(b,...p[i],...p[j])
+    const high=new Wall(b,...cap[i],...cap[j])
+    b.quad('flat',slate,w.pt(0,eave),w.pt(w.len,eave),high.pt(high.len,top),high.pt(0,top))
+    w.ledge(trim,w.len/2,eave,w.len+0.26,0.23,0.38)
+    if (w.len<3) continue
+    const count=i===5?3:Math.floor(w.len/2.55)
+    for(let k=0;k<count;k++) {
+      const u=w.len*(k+0.5)/count
+      for(const h of [2.68,5.94,9.2]) {
+        if(near) windowPane(w,u,eave-h,1.39,1.91,2,0.03,trim)
+        else w.face('flat',0x343337,u-0.69,eave-h,1.38,1.91,0.04)
+      }
+    }
+    if(near) for(let u=0.45;u<w.len;u+=1.48)
+      w.ledge(trim,u,eave-0.23,0.16,0.34,0.31,0.08)
+    for(const u of (count>=5?[3.3,w.len-3.3]:[w.len/2])) {
+      w.ledge(trim,u,eave+0.94,3.08,1.8,1.05,-0.43)
+      for(const offset of [-0.72,0.72])
+        windowPane(w,u+offset,eave+0.23,1.24,1.45,2,0.13,trim)
+      w.ledge(trim,u,eave+1.87,3.22,0.14,1.1,-0.39)
+    }
+  }
+  const front=new Wall(b,...p[5],...p[0])
+  for(let i=0;i<7;i++) {
+    const u=0.45+i*1.25
+    shrub(front,u,0.91,3.8+Math.sin(i)*0.45)
+    b.solid('crown',i%2?0x496133:0x607440,...front.pt(u,eave-3.5+0.48*Math.cos(i*2),1.16+0.32*Math.sin(i)),2.65,3.35+0.6*Math.sin(i),2.1)
+  }
+  for(let i=0;i<10;i++)
+    b.solid('crown',i%2?0xa22b60:0x7d2348,...front.pt(8.45+Math.sin(i)*0.68,eave-4+i*0.58,0.68),1.96,1.8,1.64)
+  return recordProfile(lot,parts)
+}

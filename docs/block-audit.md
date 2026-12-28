@@ -334,6 +334,7 @@ For each linked node, record the result of the visual corner and crossing review
 | Galileo Gymnasium | 1,605 | 0 | Restored windows and inscription. |
 | Bay and Van Ness | 1,605 | 0 | Fitted curbs and islands, yellow stripes and signals. |
 | Fort Mason at Bay | 1,605 | 0 | Fitted entrance, bollards and gates. |
+| Lombard 0038369 | 1,605 | 0 | Mansard and garden. Lower openings obscured. |
 
 ## Diller Building on Third
 

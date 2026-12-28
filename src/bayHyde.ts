@@ -70,7 +70,8 @@ export function baySignalPosts(b: Batch, tile: string) {
   if (tile === "-5_-7") fortMasonGate(b)
   for (const { x, z, dx, dz } of bayJunctions.filter(j => j.tile === tile).flatMap(j => j.poles)) {
     const y = b.at(x, z)
-    const tall = tile !== "-5_-7" && dx === dz
+    // At Larkin both lamps stand on the east side of the crossing.
+    const tall = tile === "-4_-7" ? dx === -1 : tile !== "-5_-7" && dx === dz
     b.post(0x515453, x, y, z, tall ? 7.8 : 5.1, 0.16)
     b.post(0x494946, x, y, z, 0.6, 0.32)
     if (tall) {
