@@ -737,5 +737,11 @@
     "checked": "Compared 0059032 uphill and downhill. Lowered the terrain at the garage openings and added driveway paving, steps, railing and garden.",
     "open": "Verify thresholds, stair dimensions and planting. Bay and Leavenworth passes the curb check. Updated 0004480 windows, garages and fire escapes. Bay sidewalk and parking screens restored. Check setback, panel dimensions, openings, ladder spacing and paint.",
     "evidence": "https://www.mapillary.com/app/?pKey=1461202995538038"
+  },
+  "060750102021010": {
+    "name": "Bay and Hyde northeast corner",
+    "checked": "0058324 facade, gable, storefront and fence from Bay and Hyde.",
+    "open": "Confirm roof height, obscured Hyde openings, rear and adjacent homes.",
+    "evidence": "https://www.mapillary.com/app/?pKey=845589603256199"
   }
 }

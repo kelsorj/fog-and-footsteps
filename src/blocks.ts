@@ -19,6 +19,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750102021010',
+    image: 'baygable',
+    title: 'Bay and Hyde corner home',
+    note: 'Rebuilt the gable, projecting bay, recessed entry and side fence. Pitch estimated.',
+    walk: './#walk--715_-1548_0058324',
+    shot: '845589603256199',
+  },
+  {
     code: '060750102021015',
     image: 'hydeapproach',
     title: 'Hyde approaching Bay',

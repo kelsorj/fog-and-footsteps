@@ -1579,3 +1579,59 @@ export function bayHydePaint(g: CanvasRenderingContext2D) {
   }
   g.restore()
 }
+
+// Northeast corner of Bay and Hyde. Keep the surveyed plan,
+// with a full gable over two storeys instead of three flat storeys.
+export function bayGable(b: Batch, lot: Building, near: boolean) {
+  const parts: Part[] = []
+  const [east, backEast, backWest, west] = lot.p
+  const front = new Wall(b, ...west, ...east)
+  const side = new Wall(b, ...backWest, ...west)
+  const y = b.at(-722, -1560.5)
+  const eave = y + 7.55
+  const brown = 0x976f59, trim = 0xe7cfad, tile = 0x993f2c
+  shell(b, parts, lot.p, y-3, eave, brown)
+  // Photo-derived pitch leaves space above the attic window.
+  const crest = Math.max(lot.top, eave+3.95)
+  const peak = front.pt(front.len/2, crest, 0.3)
+  const ridge = front.pt(front.len/2, crest, -side.len-0.3)
+  for (const w of [front,new Wall(b,...backEast,...backWest)]) {
+    b.triangle('flat', brown, w.pt(0,eave), w.pt(w.len,eave), w.pt(w.len/2,crest))
+    w.ledge(trim,w.len/2,eave,w.len+0.5,0.16,0.5,0.12)
+  }
+  for (const u of [-0.25,front.len+0.25]) {
+    const a = front.pt(u,eave,0.3), c = front.pt(u,eave,-side.len-0.3)
+    if (u < 0) b.quad('flat',tile,a,peak,ridge,c)
+    else b.quad('flat',tile,peak,a,c,ridge)
+    b.rod(trim,a,peak,0.18)
+    b.rod(0x613529,a,c,0.17)
+  }
+  windowPane(front,4.38,eave+0.48,1.49,1.58,2,0,trim)
+  for (const w of [front,side]) {
+    w.face('flat',0xd7c4ac,0,y-3,w.len,6.63,0.012)
+    w.ledge(trim,w.len/2,y+3.64,w.len,0.14,0.2,0.07)
+    if (near) for (let i=0;i<11;i++)
+      w.ledge(0x815c47,w.len/2,y+3.85+i*0.33,w.len,0.027,0.035,0.02)
+  }
+  for (const f of bow(front,parts,2.65,3.05,y+3.65,eave,brown))
+    windowPane(f,f.len/2,y+4.31,f.len-0.08,2.58,1,0,trim)
+  windowPane(front,6.78,y+4.47,1.57,2.41,1,0,trim)
+  windowPane(front,4.95,y+0.56,4.19,2.21,3,0,0x4d453c)
+  front.face('flat',0x43322a,0.32,y-0.44,1.74,3.66,0.05)
+  front.ledge(trim,1.18,y+3.3,2.4,0.17,0.92,0.42)
+  front.ledge(trim,0.19,y+1.29,0.23,3.98,0.23,0.82)
+  for (const u of [3,7.6,11.6]) {
+    windowPane(side,u,y+4.52,1.74,2.16,2,0,trim)
+    side.face('flat',0x214336,u-1.57,y+0.51,3.14,2.31,0.06)
+  }
+  side.ledge(trim,15.95,y+1.44,0.22,4.33,0.21,0.11)
+  for (const u of [3,7.6,11.6])
+    side.ledge(0x766149,u,y+1.65,0.09,2.35,0.09,0.12)
+  const fence = new Wall(b,...east,-712.45,east[1])
+  fence.ledge(0x867e6e,2.5,y-0.55,5,2.65,0.3)
+  fence.ledge(0x352b24,2.5,y+1.68,5,1.83,0.18)
+  fence.ledge(0x334326,2.5,y+2.65,5,0.54,0.92,-0.45)
+  if (near) for (let i=0;i<32;i++)
+    fence.ledge(0x513c2d,0.09+i*0.155,y+1.68,0.13,1.82,0.04,0.1)
+  return recordProfile(lot,parts)
+}
