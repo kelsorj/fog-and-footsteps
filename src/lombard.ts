@@ -1031,3 +1031,31 @@ export function bayCourt(w: Wall, id: string, i: number, base: number, top: numb
   }
   return true
 }
+
+// The grade behind the paired homes is retained behind garages on Bay.
+export function bayGardenWall(b: Batch, near: boolean) {
+  const limits = [-641.82, -648.2, -655.1, -662.79]
+  for (let i = 0; i < 3; i++) {
+    const x = limits[i]
+    const width = x - limits[i + 1]
+    const w = new Wall(b, x, -1538.2, limits[i + 1], -1538.2)
+    const y = b.at(x - width / 2, -1538.2)
+    const h = [2.85, 3.05, 4.35][i]
+    b.box([0x945f50, 0x756c62, 0x777d7b][i], x - width / 2, y + h / 2 - 0.5, -1536.2, width, h + 1, 4)
+    w.ledge(0xaaa297, width / 2, y + h, width, 0.13, 0.32, 0.04)
+    if (i !== 1) {
+      const count = i === 0 ? 1 : 2
+      for (let j = 0; j < count; j++) {
+        const u = width * (j + 0.5) / count
+        const span = i === 0 ? 3.5 : 3.2
+        w.face('flat', 0x39454b, u - span / 2, y - 0.4, span, 2.65, 0.04)
+        if (near) for (let k = 1; k < 5; k++)
+          w.ledge(0x283337, u, y + k * 0.45, span, 0.024, 0.04, 0.06)
+      }
+    }
+    for (let n = 0; n < 4; n++) {
+      const u = x - width * (n + 0.5) / 4
+      b.solid('crown', n % 2 ? 0x284224 : 0x354d27, u, y + h + 1.3 + Math.sin(u), -1534.9, 4, 5, 5, n + i)
+    }
+  }
+}

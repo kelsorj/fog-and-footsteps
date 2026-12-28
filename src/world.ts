@@ -2,7 +2,7 @@ import { varneyFronts } from './varneyFronts'
 import { paintBrannanApproach } from './brannanApproach'
 import { brannanRow } from './brannanRow'
 import { brannanReturn, thirdIndustrial } from './brannanCorner'
-import { bayCourt, bayApartments, leavenworthApron, lookoutHouse, lookoutGarden, franciscoWall, chestnutStop, chestnutCorner, lombardHouse, lombardBeds, lombardBrick } from './lombard'
+import { bayGardenWall, bayCourt, bayApartments, leavenworthApron, lookoutHouse, lookoutGarden, franciscoWall, chestnutStop, chestnutCorner, lombardHouse, lombardBeds, lombardBrick } from './lombard'
 import { obscuresThirdEntry, paintThirdTransit, paintToniStone, toniIsland } from './thirdTransit'
 import { townsendStore } from './townsendStore'
 import { clarenceSide, clarenceWarehouse, unstripedClarence } from './clarenceWarehouse'
@@ -599,6 +599,11 @@ export class Relief extends Elevation {
   at(x: number, z: number) {
     if (this.district(x, z)) return this.core.at(x, z)
     const h = super.at(x, z)
+    // Keep the Bay sidewalk and garage thresholds below the planted bank.
+    if (x > -674 && x < -617 && z > -1545 && z < -1530) {
+      const fit = Math.min(1, (x + 674) / 7, (-617 - x) / 4, (z + 1545) / 4, (-1530 - z) / 5)
+      return h + fit * (super.at(x, -1543) + 0.14 - h)
+    }
     // The five-metre relief grid carries the hillside through both
     // garage openings at 0059032. Follow the street across the apron.
     if (x > -605 && x < -590 && z > -1505 && z < -1480) {
@@ -2906,6 +2911,10 @@ export class CityWorld {
       block.colliders.push(...noriega.walls(b, x, z, near ? this.player : undefined))
     railDetails(b, this.railways, x, z)
     this.buildings(key, data, near, b, block)
+    if (key === '-3_-7') {
+      bayGardenWall(b, near)
+      if (near) block.colliders.push(this.player.box(-652.3, b.at(-652.3, -1538) + 1.5, -1537.2, 20.9, 5, 2))
+    }
     if (key === '-3_-6') {
       franciscoWall(b, near)
       leavenworthApron(b, near)
