@@ -2,7 +2,7 @@ import { varneyFronts } from './varneyFronts'
 import { paintBrannanApproach } from './brannanApproach'
 import { brannanRow } from './brannanRow'
 import { brannanReturn, thirdIndustrial } from './brannanCorner'
-import { hydeGables, hydeGarden, hydeDormer, hydeGarage, bayHydeHomes, bayShingles, bayBlueHouse, bayGardenWall, bayCourt, bayApartments, leavenworthApron, lookoutHouse, lookoutGarden, franciscoWall, chestnutStop, chestnutCorner, lombardHouse, lombardBeds, lombardBrick } from './lombard'
+import { franciscoCourt, hydeGables, hydeGarden, hydeDormer, hydeGarage, bayHydeHomes, bayShingles, bayBlueHouse, bayGardenWall, bayCourt, bayApartments, leavenworthApron, lookoutHouse, lookoutGarden, franciscoWall, chestnutStop, chestnutCorner, lombardHouse, lombardBeds, lombardBrick } from './lombard'
 import { obscuresThirdEntry, paintThirdTransit, paintToniStone, toniIsland } from './thirdTransit'
 import { townsendStore } from './townsendStore'
 import { clarenceSide, clarenceWarehouse, unstripedClarence } from './clarenceWarehouse'
@@ -599,6 +599,11 @@ export class Relief extends Elevation {
   at(x: number, z: number) {
     if (this.district(x, z)) return this.core.at(x, z)
     const h = super.at(x, z)
+    // Blend the driveway into Francisco without carrying the bank through the gate.
+    if (x > -713 && x < -695 && z > -1466 && z < -1451) {
+      const fit = Math.min(1, (x+713)/3, (-695-x)/3, (z+1466)/4, (-1451-z)/2)
+      return h + fit * (super.at(-704,-1451) + 0.12 - h)
+    }
     // Keep the Bay sidewalk and garage thresholds below the planted bank.
     if (x > -728 && x < -617 && z > -1545 && z < -1530) {
       const fit = Math.min(1, (x + 728) / 5, (-617 - x) / 4, (z + 1545) / 4, (-1530 - z) / 5)
@@ -1209,6 +1214,7 @@ function architecture(
           if (!batch.materials[key]) wallMaterial(batch, entry, key, face, 0xcebc9e)
           return true
         }) : undefined) ??
+        (id === '0027484' || id === '0017957' ? franciscoCourt(batch, item, near) : undefined) ??
         (id === '0035749' ? hydeGables(batch, item, near) : undefined) ??
         (id === '0007257' ? hydeDormer(batch, item, near) : undefined) ??
         (id === '0075412' ? hydeGarage(batch, item, near) : undefined) ??
@@ -2370,6 +2376,7 @@ export class CityWorld {
               : key === '-13_-3' ? trees.map(([x, z]): Point =>
                 x === -3175.6 && z === -698.4 ? [-3179.25, -699.4]
                   : x === -3183.1 && z === -698.9 ? [-3183.1, -699.7] : [x, z]).map(bakerEastTree).map(bakerTree)
+              : key === '-3_-6' ? trees.filter(([x,z]) => Math.abs(x+705.5) > 2 || Math.abs(z+1453.1) > 2)
               // Both Bay views show an unobstructed entrance.
               : key === '-3_-7' ? trees.filter(([x, z]) => Math.abs(x + 695.3) > 2 || Math.abs(z + 1539.4) > 2)
               // The Clay gate is flanked by shrubs. No trunk blocks the entrance.

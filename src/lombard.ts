@@ -1350,3 +1350,63 @@ export function hydeGables(b: Batch, lot: Building, near: boolean) {
   }
   return recordProfile(lot, parts)
 }
+
+// Francisco east of Hyde. The projecting upper rooms sit behind a gated
+// driveway. Their angled sides follow the survey outline.
+export function franciscoCourt(b: Batch, lot: Building, near: boolean) {
+  const parts: Part[] = []
+  const p = lot.p
+  const left = lot.id === '0027484'
+  const y = b.at(p[2][0] + 4, -1456)
+  const cream = 0xe1d4bf
+  const iron = 0x373530
+  if (!left) {
+    const w = new Wall(b, ...p[2], ...p[3])
+    shell(b, parts, p, y - 2, y + 9.4, cream)
+    w.ledge(cream, w.len / 2, y + 9.28, w.len + 0.34, 0.32, 0.75)
+    for (const u of [2.43, 7.3]) {
+      for (const h of [3.68, 6.46]) {
+        windowPane(w, u, y + h, 1.57, 1.83, 2, 0, 0xfff2df)
+        for (const sign of [-1, 1]) w.ledge(0x33433d, u + sign * 1.12, y + h + 0.91, 0.62, 1.82, 0.07, 0.07)
+      }
+    }
+    const gate = new Wall(b, -697.33, -1456.2, -687.48, -1456.2)
+    gate.ledge(0xe6e4d8, 6.7, y + 1.09, 6.3, 2.85, 0.14)
+    if (near) for (let n = 0; n < 37; n++)
+      gate.ledge(0xbab7a9, 3.6 + n * 0.17, y + 1.09, 0.022, 2.85, 0.04, 0.09)
+    gate.ledge(0x304626, 1.8, y + 1.21, 3.6, 3.4, 1.1, -0.5)
+  } else {
+    const top = y + 10.84
+    shell(b, parts, [p[0],p[1],p[2],p[5],...p.slice(6)], y - 2, y + 2.93, 0x81644b)
+    shell(b, parts, p, y + 2.92, top, 0xd1bba5)
+    garage(new Wall(b, ...p[2], ...p[5]), 4.68, y, 5.48, 0x926d4e, false)
+    for (const i of [2,3,4]) {
+      const w = new Wall(b, ...p[i], ...p[i+1])
+      w.ledge(cream, w.len / 2, y + 3, w.len, 0.19, 0.36, 0.11)
+      const count = i === 3 ? 2 : 1
+      for (let j = 0; j < count; j++) {
+        const u = w.len * (j + 0.5) / count
+        windowPane(w, u, y + 3.42, 1.39, 3.06, 2, 0, iron)
+        if (near) railing(w, u, y + 3.4, 1.65, 0.24, iron)
+        if (i === 2 || (i === 3 && !j)) {
+          w.ledge(cream, u, y + 7.72, w.len / count, 0.22, 0.32, 0.13)
+          windowPane(w, u, y + 7.85, 2.14, 2.75, 2, 0.03, 0x70665a)
+          w.ledge(0x93a6a5, u, y+10.67, 2.25, 0.11, 0.88, 0.36)
+        } else windowPane(w, u, y + 7.56, 1.4, 2.31, 2, 0, iron)
+      }
+    }
+    const gate = new Wall(b, -711.84, -1456.2, -697.33, -1456.2)
+    const sill = b.at(-704, -1456.2)
+    gate.ledge(iron, 7.25, sill + 1.67, 14.5, 0.07, 0.07)
+    if (near) for (let n = 0; n <= 90; n++)
+      gate.ledge(iron, n * 0.16, sill + 0.58, 0.028, 2.2, 0.04)
+    for (const u of [3.8,12.96]) {
+      gate.ledge(0x35441f, u, y + 1, 1.72, 2.73, 1.57, -0.69)
+      b.solid('crown', 0x50622c, ...gate.pt(u,y+0.41,0.49), 2.22,1.18,1.7,u)
+    }
+  }
+  const x = left ? -711.84 : -697.33
+  const end = left ? -697.33 : -687.48
+  parts.push({p:[[x,-1456.2],[end,-1456.2],[end,-1456.34],[x,-1456.34]],base:y-1,top:y+1.9})
+  return recordProfile(lot, parts)
+}
