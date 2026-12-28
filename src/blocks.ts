@@ -20,6 +20,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750102021010',
+    image: 'bayglass',
+    title: 'Bay Street at Leavenworth',
+    note: 'Restored sloping glazing, horizontal siding and the corner bays with stepped crowns. Side garages and balconies estimated.',
+    walk: './#walk--614_-1547_0016806',
+    shot: '1176054661605756',
+  },
+  {
+    code: '060750102021010',
     image: 'baysage',
     title: 'Bay Street sage house',
     note: 'Modeled twin projecting bays, a balcony and arched entrance beside the passage. Height estimated.',
