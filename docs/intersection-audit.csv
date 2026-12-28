@@ -4409,7 +4409,7 @@ cnn,streets,x,z,status,survey_m,game_m,survey_near_game_pct,game_near_survey_pct
 25571000,FRANCISCO ST / HYDE ST,-734.27,-1447.98,within-tolerance,90.6,91.4,100.0,100.0,unknown,0,0
 25572000,FRANCISCO ST / LEAVENWORTH ST,-587.52,-1444.79,within-tolerance,101.6,102.1,98.9,97.7,unknown,0,0
 25573000,COLUMBUS AVE / NORTH POINT ST,-557.66,-1654.33,within-tolerance,61.1,61.0,100.0,100.0,yes,4,0
-25574000,HYDE ST / NORTH POINT ST,-735.01,-1653.68,discrepancy,95.1,102.7,60.1,56.6,yes,4,0
+25574000,HYDE ST / NORTH POINT ST,-735.01,-1653.68,within-tolerance,95.1,94.5,100.0,100.0,yes,4,0
 25575000,LEAVENWORTH ST / NORTH POINT ST,-587.81,-1653.98,within-tolerance,102.2,101.6,100.0,100.0,unknown,3,0
 25576000,COLUMBUS AVE / LEAVENWORTH ST,-587.93,-1688.8,within-tolerance,83.6,83.4,100.0,100.0,yes,2,0
 25577000,BAY ST / HYDE ST,-734.63,-1549.14,within-tolerance,92.3,92.5,99.3,98.5,yes,4,0

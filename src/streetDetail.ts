@@ -231,6 +231,16 @@ const paintInsets = new Map(
 paintInsets.set('1192.59,1421.23,1185.85,1426.17,0',[1.23,1.23])
 const crossingFits = new Map((junctionCrossings as CrossingFit[]).map((fit) => [fit[0].join(), fit]))
 
+// Hyde and North Point. Extend walking routes beyond the surveyed
+// returns so the ramps reach the sidewalk. Stop paint inside the curb.
+const hydeNorthFits: CrossingFit[] = [
+  [[-744.2,-1648.4,-744.1,-1658.7,0],[-747,-1645.4,-747,-1661.8,0],[1.1,1.1]],
+  [[-729.8,-1646.3,-740.2,-1646.5,0],[-728.1,-1641.5,-741.7,-1641.5,0],[1.1,1.1]],
+  [[-726.5,-1658.9,-726.3,-1648.5,0],[-723,-1662,-723,-1645.6,0],[1.1,1.1]],
+  [[-739.2,-1664.3,-730.9,-1664.3,0],[-742.8,-1666,-727.4,-1666,0],[1.1,1.1]],
+]
+for (const fit of hydeNorthFits) crossingFits.set(fit[0].join(), fit)
+
 // Chestnut north crossing spans the surveyed 13.2 m approach.
 for (const fit of chestnutCrossings as CrossingFit[]) crossingFits.set(fit[0].join(), fit)
 for (const fit of bayCrossings as CrossingFit[]) crossingFits.set(fit[0].join(), fit)

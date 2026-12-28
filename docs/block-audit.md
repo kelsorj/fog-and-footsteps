@@ -310,6 +310,7 @@ For each linked node, record the result of the visual corner and crossing review
 | North Point rounded bays | 1,605 | 0 | Rebuilt 0025652, 0018227 and 0019122 street elevations. |
 | North Point apartments | 1,605 | 0 | Rebuilt the street fronts of 0012722 and 0018420. |
 | North Point near Hyde | 1,605 | 0 | Separated the two heights and facades of 0005411. |
+| Hyde at North Point | 1,605 | 0 | Curb test passes. Adjusted all four crossing routes. |
 
 ## Diller Building on Third
 

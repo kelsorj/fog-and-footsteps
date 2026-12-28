@@ -20,6 +20,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750102021007',
+    image: 'hydenorthcurbs',
+    title: 'Hyde at North Point',
+    note: 'Fit four corners and extended crossing routes to the surveyed sidewalks.',
+    walk: './#walk--734_-1632',
+    shot: '1454081613586809',
+  },
+  {
+    code: '060750102021007',
     image: 'northpointhall',
     title: 'North Point near Hyde',
     note: 'Separated the gabled hall from the taller corner wing and restored the window grids.',
