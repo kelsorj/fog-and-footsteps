@@ -1635,3 +1635,48 @@ export function bayGable(b: Batch, lot: Building, near: boolean) {
     fence.ledge(0x513c2d,0.09+i*0.155,y+1.68,0.13,1.82,0.04,0.1)
   return recordProfile(lot,parts)
 }
+
+// Bay east of Hyde. The arched openings are grouped 2–3–2 on both floors.
+export function bayArches(b: Batch, lot: Building, near: boolean) {
+  const parts: Part[] = []
+  const w = new Wall(b, ...lot.p[12], ...lot.p[13])
+  const y = b.at(-705,-1560.5)
+  const top = lot.top
+  const iron = 0x272325, trim = 0xbba995, brick = 0x995e49
+  shell(b, parts, lot.p, y-3, top, brick, 0x75645c)
+  arch(w,-0.99,y-0.48,0.99,2.55,0.95,0.05,trim,0x3e302a)
+  for (const u of [-1.91,-0.08]) w.ledge(trim,u,y+0.95,0.2,2.92,0.41,0.09)
+  for (const u of [2.05,6.03]) garage(w,u,y,3.07,0x4d362b,false)
+  arch(w,10.02,y-0.35,1.51,2.68,0.65,0.07,0x824834,0x35231d)
+  for (const u of [9.42,10.62]) windowPane(w,u,y+0.42,1.01,1.76,2,0.1,0x795443)
+  for (const floor of [top-8.27,top-4.83]) {
+    for (const center of [2.05,6.03,10.02]) {
+      const middle = center === 6.03
+      const span = middle ? 3.82 : 2.92
+      for (const delta of middle ? [-1.23,0,1.23] : [-0.72,0.72]) {
+        const u = center + delta
+        arch(w,u,floor,0.53,2.04,0.51,0.07,trim,0x394149)
+        if (near) {
+          windowPane(w,u,floor,1.05,2.08,2,0.09,trim)
+          w.ledge(trim,u,floor+2.27,0.045,0.48,0.045,0.12)
+        }
+      }
+      w.ledge(iron,center,floor,span,0.12,0.58,0.27)
+      if (near) {
+        railing(w,center,floor,span,0.54,iron)
+        for (const sign of [-1,1]) {
+          const u = center+sign*(span/2-0.19)
+          b.rod(iron,w.pt(u,floor-0.42,0.04),w.pt(u,floor,0.51),0.06)
+        }
+      }
+    }
+  }
+  w.ledge(trim,6.03,top-0.7,12.38,0.25,0.78,0.32)
+  w.ledge(0x754838,6.03,top-0.47,12.62,0.17,0.92,0.39)
+  if (near) {
+    for (let i=0;i<37;i++) w.ledge(trim,0.1+i*0.33,top-0.91,0.15,0.25,0.4,0.21)
+    railing(w,5.6,top,9.2,-0.82,iron)
+    palm(w,0.66,2.5,6.26,0.89)
+  }
+  return recordProfile(lot,parts)
+}

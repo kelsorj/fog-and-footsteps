@@ -20,6 +20,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750102021010',
+    image: 'bayarches',
+    title: 'Bay Street arched windows',
+    note: 'Restored fourteen arched windows, six balconies, garage doors and a palm. Rear remains unverified.',
+    walk: './#walk--696_-1549_0021100',
+    shot: '666111621846457',
+  },
+  {
+    code: '060750102021010',
     image: 'baygable',
     title: 'Bay and Hyde corner home',
     note: 'Rebuilt the gable, projecting bay, recessed entry and side fence. Pitch estimated.',
