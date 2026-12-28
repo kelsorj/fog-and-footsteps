@@ -1,6 +1,6 @@
 import { urbanTrees } from './trees'
 import { Wall, random, type Batch, type Building } from './geometry'
-import { shell, railing, arch, bow, palm, garage, windowPane, type Part } from './houseDetails'
+import { hip, shell, railing, arch, bow, palm, garage, windowPane, type Part } from './houseDetails'
 import { recordProfile } from './surveyLevels'
 import { artwork } from './waterfrontGeometry'
 import type { Material } from 'three'
@@ -1408,5 +1408,44 @@ export function franciscoCourt(b: Batch, lot: Building, near: boolean) {
   const x = left ? -711.84 : -697.33
   const end = left ? -697.33 : -687.48
   parts.push({p:[[x,-1456.2],[end,-1456.2],[end,-1456.34],[x,-1456.34]],base:y-1,top:y+1.9})
+  return recordProfile(lot, parts)
+}
+
+// The August 2022 view shows the finished pale wall over June's brickwork.
+// Leave the temporary street works out of the permanent scene.
+export function franciscoVilla(b: Batch, lot: Building, near: boolean) {
+  const parts: Part[] = []
+  const p = lot.p
+  const y = b.at(-675, -1457)
+  const eave = y + 8.35
+  const slate = 0x555559
+  const trim = 0x201f22
+  shell(b, parts, p, Math.min(y, lot.base) - 3, eave, slate, trim)
+  const main = new Wall(b, ...p[8], ...p[9])
+  const wing = new Wall(b, ...p[6], ...p[7])
+  hip(main, main.len, 8.4, eave, 1.71, trim, true)
+  main.ledge(trim, main.len / 2, eave, main.len + 1.12, 0.19, 1.15, 0.37)
+  wing.ledge(trim, 0.14, eave, 5.78, 0.21, 4.25, -1.25)
+  for (const u of [0.58, 1.59]) {
+    windowPane(wing, u, y + 2.04, 0.92, 2.51, 1, 0, trim)
+    windowPane(wing, u, y + 5.84, 0.76, 1.94, 1, 0, trim)
+  }
+  for (const u of [2.97, 3.97, 4.97]) windowPane(main, u, y + 2.1, 0.94, 2.77, 1, 0, trim)
+  windowPane(main, 3.97, y + 5.62, 1.98, 1.98, 2, 0, trim)
+  main.ledge(trim, 3.97, y + 7.7, 2.45, 0.19, 0.35, 0.12)
+  for (const sign of [-1,1])
+    b.rod(trim, main.pt(3.97,y+8.18,0.16), main.pt(3.97+sign*1.21,y+7.73,0.16), 0.095)
+  const fence = new Wall(b, -683.5,-1456.95,-670,-1456.95)
+  fence.ledge(0xd3cdc3, 6.75, y + 0.56, 13.5, 3.47, 0.27)
+  parts.push({p:[[-683.5,-1457.1],[-683.5,-1456.8],[-670,-1456.8],[-670,-1457.1]],base:y-1,top:y+2.29})
+  if (near) {
+    railing(wing, 0.79, y + 5.07, 3.12, 0.38, trim)
+    wing.ledge(trim, 0.79, y + 5.04, 3.2, 0.14, 0.54, 0.2)
+    for (let j = 0; j < 12; j++) {
+      const u = 6 + j * 0.62
+      const [x,,z] = fence.pt(u,0,0.44)
+      b.solid('crown', j % 2 ? 0x34462c : 0x243a23, x,b.at(x,z)+0.23,z,0.87,0.77,0.74,j)
+    }
+  }
   return recordProfile(lot, parts)
 }

@@ -20,6 +20,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750102021015',
+    image: 'franciscovilla',
+    title: 'Francisco garden wall and villa',
+    note: 'Added the dark facade, deep eaves, balcony and pale wall. Verify the hidden entrance and roof.',
+    walk: './#walk--682_-1451_0017014',
+    shot: '794402961992701',
+  },
+  {
+    code: '060750102021015',
     image: 'franciscogate',
     title: 'Francisco courtyard east of Hyde',
     note: 'Rebuilt the gated driveway, tall windows, railings and neighboring shutters. Verify driveway slope.',
