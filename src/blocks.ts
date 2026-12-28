@@ -19,6 +19,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750102021015',
+    image: 'lookoutivy',
+    title: 'Leavenworth north of the Francisco steps',
+    note: 'Replaced repeated doors with ivy, pale stucco and small balconies. Check the terrace profile and planting.',
+    walk: './#walk--591_-1458_0023796',
+    shot: '1830025007916760',
+  },
+  {
     code: '060750102021018',
     image: 'franciscosteps',
     title: 'Francisco steps at Leavenworth',

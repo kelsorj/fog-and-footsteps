@@ -2,7 +2,7 @@ import { varneyFronts } from './varneyFronts'
 import { paintBrannanApproach } from './brannanApproach'
 import { brannanRow } from './brannanRow'
 import { brannanReturn, thirdIndustrial } from './brannanCorner'
-import { franciscoWall, chestnutStop, chestnutCorner, lombardHouse, lombardBeds, lombardBrick } from './lombard'
+import { lookoutHouse, lookoutGarden, franciscoWall, chestnutStop, chestnutCorner, lombardHouse, lombardBeds, lombardBrick } from './lombard'
 import { obscuresThirdEntry, paintThirdTransit, paintToniStone, toniIsland } from './thirdTransit'
 import { townsendStore } from './townsendStore'
 import { clarenceSide, clarenceWarehouse, unstripedClarence } from './clarenceWarehouse'
@@ -1744,6 +1744,7 @@ function architecture(
     const h = top - base
     const mapped = near && photo && matches(photo, a, end)
     if (persistent && !mapped) continue
+    if (!mapped && id === '0023796' && lookoutHouse(w, i, base, top, near)) continue
     if (!mapped && id === '0030603' && chestnutCorner(w, i, base, top, near)) continue
     if (!mapped && townsendReturns(w,id,i,base,top,near)) continue
     if (near && !mapped && id === '0021146' && i === 6 &&
@@ -2867,6 +2868,11 @@ export class CityWorld {
     this.buildings(key, data, near, b, block)
     if (key === '-3_-6') {
       franciscoWall(b, near)
+      lookoutGarden(b, near, block.owned)
+      if (near) {
+        block.colliders.push(this.player.box(-597.3, 36, -1477, 0.5, 12, 16))
+        block.colliders.push(this.player.box(-596.6, 36, -1460.6, 0.5, 12, 16.8))
+      }
       if (near) block.colliders.push(this.player.wall([
         [-599,-1448.38],[-608,-1448.38],[-608,-1447.95],[-599,-1447.95]
       ], 34, 46))

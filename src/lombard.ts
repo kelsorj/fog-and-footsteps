@@ -1,5 +1,5 @@
 import { urbanTrees } from './trees'
-import { Wall, type Batch, type Building } from './geometry'
+import { Wall, random, type Batch, type Building } from './geometry'
 import { shell, railing, arch, bow, palm, garage, windowPane, type Part } from './houseDetails'
 import { recordProfile } from './surveyLevels'
 import { artwork } from './waterfrontGeometry'
@@ -808,8 +808,14 @@ function franciscoSteps(b: Batch) {
     for (let i = 0; i <= 8; i++) b.post(0x494743, start - i * 1.5, base + (rise * i) / 8, edge, 1.02, 0.06)
   }
   // Close the terrace behind the parapet where the relief grid turns downhill.
-  b.quad('flat', 0xc3b9a6, [-609, 43.99, -1448.1], [-609, 43.99, -1442.8],
-    [-599, 42.39, -1442.8], [-599, 42.39, -1448.1])
+  b.quad(
+    'flat',
+    0xc3b9a6,
+    [-609, 43.99, -1448.1],
+    [-609, 43.99, -1442.8],
+    [-599, 42.39, -1442.8],
+    [-599, 42.39, -1448.1],
+  )
   const wall = new Wall(b, -598.81, -1446, -598.81, -1448.28)
   wall.ledge(0x898579, 1.14, 39.4, 2.28, 8, 0.55, -0.2)
   wall.ledge(0xb6b1a3, 1.14, 43.46, 2.28, 0.19, 0.69, -0.2)
@@ -819,4 +825,80 @@ function franciscoSteps(b: Batch) {
     b.box(0x898579, x, (cap + 35) / 2, -1448.15, 1.01, cap - 35, 0.41)
     b.box(0xb6b1a3, x, cap, -1448.15, 1.01, 0.14, 0.5)
   }
+}
+
+// The garden side is mostly blank. The east windows and small balconies
+// sit above the ivy screen (Mapillary 1830025007916760 and 1468905831332070).
+export function lookoutHouse(w: Wall, i: number, base: number, top: number, near: boolean) {
+  if (i < 1 || i > 10) return false
+  const stucco = 0xefe8db,
+    iron = 0x293337
+  w.face('flat', stucco, 0, base - 3, w.len, top - base + 3)
+  if (i === 1) {
+    for (const u of [2.4, 8.6]) windowPane(w, u, top - 1.97, 1.26, 1.41, 2, 0, iron)
+    w.ledge(stucco, 3.95, top - 5.2, 7.9, 1.02, 1.26, 0.55)
+    return true
+  }
+  if (w.len < 1.5) return true
+  const count = Math.ceil(w.len / 3.8)
+  for (let j = 0; j < count; j++) {
+    const u = (w.len * (j + 0.5)) / count
+    for (const y of [top - 2.5, top - 5.7, top - 8.9]) windowPane(w, u, y, 1.38, 1.83, 2, 0, iron)
+    if (i === 4 || i === 8) {
+      w.ledge(stucco, u, top - 2.62, 1.74, 0.18, 0.91, 0.4)
+      if (near) railing(w, u, top - 2.54, 1.72, 0.83, iron)
+    }
+  }
+  return true
+}
+
+export function lookoutGarden(b: Batch, near: boolean, owned: Material[]) {
+  const ivy = new Wall(b, -597.3, -1469, -597.3, -1485)
+  const bank = new Wall(b, -596.6, -1452.2, -596.6, -1469)
+  ivy.ledge(0x363826, 8, 35, 16, 10, 0.5)
+  bank.ledge(0x77736a, 8.4, 34.8, 16.8, 6.4, 0.54)
+  bank.ledge(0x394525, 8.4, 38.8, 16.8, 2, 0.6)
+  for (let i = 0; i < 10; i++) {
+    const z = -1453.2 - i * 1.61
+    b.solid('crown', i % 2 ? 0x354725 : 0x273921, -599.4, 39.3 + Math.sin(i), z, 4.6, 3.8, 3.2, i)
+    b.solid('crown', i % 3 ? 0x384929 : 0x483039, -602, 41 + Math.cos(i), z, 5.1, 5.6, 4.9, i)
+  }
+  if (!near) return
+  const rng = random(23796)
+  const key = artwork(b, 'lookoutIvy', 512, 384, (g) => {
+    const colors = ['#37331d', '#422327', '#516030', '#3a411f', '#734137', '#353e20']
+    for (let i = 0; i < 2100; i++) {
+      const x = rng() * 526 - 7,
+        y = rng() * 398 - 7
+      g.fillStyle = colors[Math.floor(rng() * colors.length)]
+      for (let j = 0; j < 14; j++) {
+        g.globalAlpha = 0.5 + rng() * 0.5
+        g.beginPath()
+        g.ellipse(
+          x + rng() * 18 - 9,
+          y + rng() * 18 - 9,
+          1.2 + rng() * 2,
+          2 + rng() * 3,
+          rng() * 3,
+          0,
+          2 * Math.PI,
+        )
+        g.fill()
+      }
+    }
+  })
+  owned.push(b.materials[key])
+  ivy.face(key, 0x907978, 0, 30, 16, 10.22, 0.28)
+  bank.face(key, 0x68705a, 0, 35.45, 16.8, 4.36, 0.34)
+  for (const [x, z] of [
+    [-594, -1454.6],
+    [-593.8, -1476.4],
+  ]) {
+    const y = b.at(x, z)
+    b.post(0x767a76, x, y - 0.1, z, 2.92, 0.054)
+    b.box(0xd2d4cc, x, y + 2.61, z, 0.34, 0.49, 0.04, 0.41)
+    b.box(0x99332d, x + 0.011, y + 2.76, z + 0.025, 0.31, 0.06, 0.02, 0.41)
+  }
+  new Wall(b, -599.9, -1469, -597.3, -1469).face(key, 0x907978, 0, 31, 2.6, 9.2, 0)
+  palm(ivy, 16.8, 1.3, 11, 0.94)
 }
