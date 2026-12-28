@@ -1460,7 +1460,9 @@ Francisco garage and landing from [GoProMAX3M](https://www.mapillary.com/app/?pK
 
 Driveway slope and signpost placement estimated from [GoProMAX3M](https://www.mapillary.com/app/?pKey=2039209346283914) and [WavyPanels](https://www.mapillary.com/app/?pKey=2987537994816299) via Mapillary CC BY-SA 4.0. Sign lettering unresolved.
 
-Bay and Hyde rail clearance paint and estimated signal positions from [GoProMAX3M](https://www.mapillary.com/app/?pKey=826693898408500) and [GoProMAX3M](https://www.mapillary.com/app/?pKey=521485879881232) via Mapillary CC BY-SA 4.0. Node 25577000 passes curb comparison. Hyde approach signals remain open.
+Bay and Hyde rail clearance paint and estimated signal positions from [GoProMAX3M](https://www.mapillary.com/app/?pKey=826693898408500) and [GoProMAX3M](https://www.mapillary.com/app/?pKey=521485879881232) via Mapillary CC BY-SA 4.0. Node 25577000 passes curb comparison. See follow-up below.
+
+Hyde approach signal layout estimated from [marker_geo1](https://www.mapillary.com/app/?pKey=1863471571557771) and [marker_geo1](https://www.mapillary.com/app/?pKey=1897829161576542) via Mapillary CC BY-SA 4.0. Node 25577000 passes curb comparison. Pole positions and turn signage unverified.
 
 Sixteen modeled home exteriors retain their surveyed outlines and roof heights. Open items include slopes, planting, entry levels, rooflines, window placement and other homes. The share of modeled edges within one metre of city curbs declined at all three nodes. Keep all three open and check the survey against the interior garden edges. No building credit.
 

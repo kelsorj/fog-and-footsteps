@@ -143,7 +143,7 @@ export class MotorTraffic {
       this.layer,
       new T.CylinderGeometry(0.148, 0.148, 0.02, 12).rotateZ(Math.PI / 2),
       new T.MeshBasicMaterial(),
-      heads.length + 1 + bayPoles.length,
+      heads.length + 1 + 2 * bayPoles.length,
     )
     this.streetActivity = new StreetActivity(scene)
     this.decks = deckCars(world.decks)
@@ -364,10 +364,14 @@ export class MotorTraffic {
       add(this.signals, this.local, lens.color)
     }
     if (Math.abs(x+735) < 400 && Math.abs(z+1549) < 400 && this.world.loaded.get("-3_-7")?.near) {
-      const lens = lenses[this.flow.signal(signalPhase(-734.63,-1549.14), true)]
-      for (const pole of bayPoles) {
-        const height = this.world.terrain.at(pole.x,pole.z) + 4 + lens.offset
-        add(this.signals, this.local.makeTranslation(pole.x + pole.facing*0.47, height, pole.z), lens.color)
+      const phase = signalPhase(-734.63, -1549.14)
+      const bay = lenses[this.flow.signal(phase, true)]
+      const hyde = lenses[this.flow.signal(phase, false)]
+      for (const { x, z, dx, dz } of bayPoles) {
+        const height = this.world.terrain.at(x, z) + 4
+        add(this.signals, this.local.makeTranslation(x + dx*0.47, height + bay.offset, z), bay.color)
+        this.local.makeRotationY(Math.PI / 2).setPosition(x, height + hyde.offset, z + dz*0.47)
+        add(this.signals, this.local, hyde.color)
       }
     }
     for (const head of this.heads) {

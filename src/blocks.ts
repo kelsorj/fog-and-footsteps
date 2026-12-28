@@ -20,6 +20,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750102021015',
+    image: 'hydeapproach',
+    title: 'Hyde approaching Bay',
+    note: 'Added signal heads for both Hyde approaches and moved poles back from the crossings. Pole positions estimated.',
+    walk: './#walk--735_-1567',
+    shot: '1863471571557771',
+  },
+  {
+    code: '060750102021015',
     image: 'bayhyderails',
     title: 'Bay and Hyde cable crossing',
     note: 'Added directional KEEP CLEAR markings across the rails and two Bay traffic lights. Pole positions estimated.',
