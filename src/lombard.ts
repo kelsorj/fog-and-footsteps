@@ -3008,3 +3008,45 @@ export function bayTeal(b: Batch, lot: Building, near: boolean) {
   for (let i=0;i<10;i++) w.ledge(trim,0.36+i*0.81,y+9.38,0.11,0.32,0.53,0.23)
   return recordProfile(lot,parts)
 }
+
+// Bay Street east of Larkin. Both entries sit above the sidewalk.
+export function bayStoops(b: Batch, lot: Building, near: boolean) {
+  const parts: Part[]=[]
+  const yellow=lot.id==='0048932'
+  const i=yellow?6:0
+  const w=new Wall(b,...lot.p[i],...lot.p[i+1])
+  const y=b.at(w.x,w.z)
+  const paint=yellow?0xd7d4c8:0xc3afa1
+  const trim=0xf4eee4
+  const top=y+(yellow?9.13:8.72)
+  shell(b,parts,lot.p,lot.base-5,top,paint,0x595656)
+  if (near) for (let k=0;k<39;k++)
+    w.ledge(yellow?0xbcb9ab:0xab9488,w.len/2,y+0.6+k*0.19,w.len,0.018,0.022,0.01)
+  const entry=yellow?1.54:1.33
+  const rise=yellow?1.96:1.57
+  stair(w,entry,y,2.13,rise,0x797777,parts,near)
+  w.face('flat',0x382f2a,entry-1,y+rise,2,2.54,0.06)
+  w.face('flat',yellow?0xeeb915:0x41352f,entry-0.9,y+rise,1.8,2.18,0.1)
+  for (const side of [-1,1]) {
+    w.ledge(trim,entry+side*1.04,y+rise+1.28,0.17,2.56,0.29,0.16)
+    b.rod(trim,w.pt(entry+side*1.04,y+rise+0.89),w.pt(entry+side*1.04,y+1.03,Math.round(rise/0.18)*0.26),0.13)
+  }
+  w.ledge(trim,entry,y+rise+2.64,2.79,0.2,0.96,0.46)
+  for (const u of (yellow?[1.46,3.32,4.96]:[1.28,4.21,5.44])) {
+    for (const h of u<2?[5.23]:[2.01,5.23]) {
+      windowPane(w,u,y+h,1.1,2.09,1,0.06,trim)
+      w.ledge(trim,u,y+h+2.19,1.41,0.14,0.26,0.1)
+    }
+  }
+  for (const h of [top-0.72,top-0.44,top])
+    w.ledge(trim,w.len/2,h,w.len+0.19,0.13,0.65,0.28)
+  for (let j=0;j<9;j++) w.ledge(trim,(j+0.5)*w.len/9,top-0.23,0.11,0.42,0.58,0.25)
+  if (!yellow) {
+    w.ledge(trim,w.len/2,top+0.24,3.18,0.51,0.23,0.14)
+    w.ledge(0x524842,4.8,y+0.38,4.15,1.04,0.22,4.38)
+    for (const u of [3.37,4.88,6.13]) shrub(w,u,3.49,1.82)
+    for (let j=0;j<9;j++) b.solid("crown",j%2?0x715134:0x795a40,
+      ...w.pt(5.48+Math.sin(j*2.4)*1.04,y+2.38+0.49*Math.sin(j),3.14+0.52*Math.cos(j*2.4)),1.54,1.39,1.52)
+  } else shrub(w,4.59,2.63,1.03)
+  return recordProfile(lot,parts)
+}
