@@ -275,6 +275,7 @@ For each linked node, record the result of the visual corner and crossing review
 | Francisco at Hyde | 1,605 | 0 | Rebuilt 0035749 gables and entrance. Roof joins and setback open. |
 | Francisco courtyard | 1,605 | 0 | Updated 0027484 and 0017957. Gate, roof heights and slope open. |
 | Francisco garden wall | 1,605 | 0 | Updated 0017014 facade and planting. Confirm post-construction condition. |
+| Francisco lattice | 1,605 | 0 | Added the garden boundary and side windows east of 0017014. Confirm current lot use. |
 
 ## Diller Building on Third
 

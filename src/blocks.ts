@@ -20,6 +20,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750102021015',
+    image: 'franciscolattice',
+    title: 'Francisco lattice fence',
+    note: 'Added lattice, garden gate, hedge and villa side windows. Verify the lot after construction.',
+    walk: './#walk--655_-1451',
+    shot: '683609103483062',
+  },
+  {
+    code: '060750102021015',
     image: 'franciscovilla',
     title: 'Francisco garden wall and villa',
     note: 'Added the dark facade, deep eaves, balcony and pale wall. Verify the hidden entrance and roof.',

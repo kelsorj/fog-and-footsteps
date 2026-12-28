@@ -1422,6 +1422,10 @@ export function franciscoVilla(b: Batch, lot: Building, near: boolean) {
   const trim = 0x201f22
   shell(b, parts, p, Math.min(y, lot.base) - 3, eave, slate, trim)
   const main = new Wall(b, ...p[8], ...p[9])
+  const garden = new Wall(b, ...p[9], ...p[10])
+  for (const u of [1.25, 2.64, 5.2, 7.66, 9.04, 11.54, 12.92])
+    for (const level of [2.04, 5.76]) windowPane(garden, u, y + level, 1.11, 2.17, 1, 0, trim)
+  garden.ledge(trim, garden.len / 2, eave, garden.len, 0.22, 0.96, 0.32)
   const wing = new Wall(b, ...p[6], ...p[7])
   hip(main, main.len, 8.4, eave, 1.71, trim, true)
   main.ledge(trim, main.len / 2, eave, main.len + 1.12, 0.19, 1.15, 0.37)
@@ -1448,4 +1452,48 @@ export function franciscoVilla(b: Batch, lot: Building, near: boolean) {
     }
   }
   return recordProfile(lot, parts)
+}
+
+// The open lot beside the villa has a lattice screen. Farther downhill
+// the hedge breaks for a dark gate under a mature tree.
+export function franciscoGarden(b: Batch, near: boolean, owned: Material[]) {
+  const w = new Wall(b, -670, -1457, -640, -1457)
+  const wood = 0x635343
+  const lattice = near ? artwork(b, 'franciscoLattice', 128, 128, (g) => {
+    g.strokeStyle = '#715f4e'
+    g.lineWidth = 4
+    for (let i = -128; i <= 256; i += 16) {
+      g.beginPath()
+      g.moveTo(i,0)
+      g.lineTo(i+128,128)
+      g.moveTo(i,0)
+      g.lineTo(i-128,128)
+      g.stroke()
+    }
+  }) : 'flat'
+  if (near) owned.push(b.materials[lattice])
+  for (let i = 0; i < 6; i++) {
+    const u = i * 2.32
+    const y = b.at(w.x + u + 1.16, w.z)
+    w.face(lattice, near ? 0xffffff : wood, u, y - 0.29, 2.32, 2.64, 0.03)
+    w.ledge(wood, u, y + 1, 0.1, 2.92, 0.11, 0.05)
+    w.ledge(wood, u + 1.16, y + 2.35, 2.32, 0.08, 0.11, 0.05)
+  }
+  const gate = b.at(-648.5, w.z)
+  w.ledge(0x43372f, 21.5, gate + 0.76, 5, 2.25, 0.2)
+  for (const u of [19,24]) w.ledge(wood, u, gate + 0.9, 0.26, 2.56, 0.32)
+  for (const u of [14.4,16,17.6,18.5,24.8,26.4,28,29.6]) {
+    const x = w.x + u
+    const y = b.at(x, w.z)
+    w.ledge(0x344b27,u,y+1,1.84,3.45,1.1,-0.48)
+    if (near) w.face('lookoutIvy',0x66994c,u-0.92,y-0.55,1.84,3.33,0.09,[0,0,0.35,0.67])
+    if (!near) b.solid('crown',0x334c29,x,y+2.87,-1458.14,3.34,2.76,3.44,u)
+  }
+  if (near) {
+    urbanTrees(b, [[-652,-1459,10],[-643,-1459,7],[-654,-1458,5],[-646,-1459,6]], 1)
+    const lampY = b.at(-645, -1454.7)
+    b.post(0x827e70, -645, lampY, -1454.7, 8.4, 0.12)
+    b.rod(0x827e70, [-645,lampY+8.4,-1454.7], [-645,lampY+9.1,-1452.4], 0.07)
+    b.box(0x696a62,-645,lampY+9.1,-1452.27,0.29,0.14,0.74)
+  }
 }
