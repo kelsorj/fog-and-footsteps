@@ -20,6 +20,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750102022003',
+    image: 'baynorthview',
+    title: 'Bay opposite North View Court',
+    note: 'Rebuilt the six garages, paired gates and projecting windows.',
+    walk: './#walk--930_-1548_0022335',
+    shot: '24058994440439665',
+  },
+  {
+    code: '060750102022003',
     image: 'baycreambays',
     title: 'Bay west of Larkin',
     note: 'Restored cream window bays, paired garage fronts and fire escapes.',

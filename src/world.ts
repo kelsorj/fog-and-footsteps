@@ -1245,7 +1245,7 @@ function architecture(
         (id === '0007257' ? hydeDormer(batch, item, near) : undefined) ??
         (id === '0075412' ? hydeGarage(batch, item, near) : undefined) ??
         (id === "0031302" ? bayBalcony(batch, item) : undefined) ??
-        (id === "0012183" || id === "0025238" ? bayCreamBays(batch, item, near) : undefined) ??
+        (id === "0012183" || id === "0025238" || id === "0022335" || id === "0007667" ? bayCreamBays(batch, item, near) : undefined) ??
         (id === "0009566" ? bayLarkinBrick(batch, item, near) : undefined) ??
         (id === "0023272" ? bayLarkinHouse(batch, item, near) : undefined) ??
         (id === "0048932" || id === "0056130" ? bayStoops(batch, item, near) : undefined) ??

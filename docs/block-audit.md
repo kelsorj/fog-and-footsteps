@@ -323,6 +323,7 @@ For each linked node, record the result of the visual corner and crossing review
 | Bay and Larkin | 1,605 | 0 | Rebuilt corner frontage and fitted survey curbs. |
 | Bay and Larkin northwest | 1,605 | 0 | Rebuilt brick apartments and added signals. |
 | Bay west of Larkin | 1,605 | 0 | Restored cream window bays and fire escapes. |
+| Bay opposite North View Court | 1,605 | 0 | Rebuilt six garages and paired gates. |
 
 ## Diller Building on Third
 
