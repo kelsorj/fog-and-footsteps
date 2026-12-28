@@ -2380,3 +2380,61 @@ export function northPointHomes(b: Batch, lot: Building, near: boolean) {
   }
   return recordProfile(lot,parts)
 }
+
+// North Point gable and Leavenworth dining terrace, 0036669.
+export function northPointCottage(b: Batch, lot: Building, near: boolean) {
+  const parts: Part[] = []
+  const rose=0xc1697a, trim=0xf1e5d9, slate=0x55545a
+  const front=new Wall(b,...lot.p[2],...lot.p[3])
+  const side=new Wall(b,...lot.p[3],...lot.p[4])
+  const eave=15.58
+  shell(b,parts,lot.p,lot.base-4,eave,rose,slate)
+  const peak=front.pt(3,19.03,0.18)
+  const back=front.pt(3,19.03,-18)
+  const a=front.pt(-0.2,eave,0.18), c=front.pt(6.2,eave,0.18)
+  b.triangle('flat',rose,a,c,peak)
+  b.quad('flat',slate,a,peak,back,front.pt(-0.2,eave,-18))
+  b.quad('flat',slate,peak,c,front.pt(6.2,eave,-18),back)
+  for (const p of [a,c]) b.rod(trim,p,peak,0.21)
+  side.ledge(trim,8.9,eave,18,0.22,0.5)
+  const glass=(w:Wall,u:number,y:number,width:number,h:number,out=0.05)=>{
+    w.ledge(trim,u,y,width+0.22,h+0.2,0.12,out)
+    w.face('flat',0x384549,u-width/2,y-h/2,width,h,out+0.08)
+    if (width>1) w.ledge(trim,u,y,0.05,h,0.06,out+0.1)
+    else w.ledge(trim,u,y,width,0.055,0.06,out+0.1)
+  }
+  glass(front,3,16.64,0.78,1.58,0.26)
+  glass(front,3.94,13.49,2.0,1.43)
+  front.ledge(0x775242,1,13.03,1.21,2.38,0.13,0.08)
+  front.ledge(0x703344,1,14.65,1.5,0.61,0.78,0.38)
+  const grade=b.at(front.x,front.z)
+  for (let i=0;i<7;i++) {
+    const h=(12.0-grade)*(7-i)/7
+    front.ledge(0x73665f,1,grade+h/2-0.1,1.43,h+0.2,0.29,0.18+i*0.28)
+  }
+  glass(side,6.12,13.56,0.54,1.72)
+  glass(side,7.98,13.95,0.42,1.05)
+  for (const u of [5.3,7.14]) glass(side,u,11.22,1.24,0.96)
+  for (const [u,width] of [[5.85,1.42],[8.75,3.04]]) {
+    side.ledge(rose,u,16.26,width,1.6,1.8,-0.48)
+    side.ledge(trim,u,17.11,width+0.22,0.15,2.15,-0.48)
+    glass(side,u,16.26,width*0.65,1.09,0.45)
+  }
+  side.ledge(0x514747,10.74,12.69,4.2,0.21,2.9,1.67)
+  if (near) for (const u of [3.76,7.1]) {
+    const [x,,z]=side.pt(u,0,2.2)
+    const y=b.at(x,z)
+    b.post(0x453b34,x,y,z,2.48,0.055)
+    b.post(0x89583a,x,y+0.69,z,0.08,1.05)
+    for (const offset of [-0.84,0.84]) {
+      side.ledge(0x885638,u+offset,y+0.44,0.43,0.09,0.44,2.2)
+      side.ledge(0x885638,u+offset*1.22,y+0.48,0.07,0.93,0.44,2.2)
+      side.ledge(0x684534,u+offset*0.82,y+0.21,0.06,0.42,0.42,2.2)
+    }
+    for (let i=0;i<16;i++) {
+      const rim=(n:number)=>side.pt(u+1.1*Math.cos(n*Math.PI/8),y+2.15,2.2+1.1*Math.sin(n*Math.PI/8))
+      b.triangle('flat',i%2?trim:0x494843,rim(i),rim(i+1),side.pt(u,y+2.5,2.2))
+    }
+  }
+  return recordProfile(lot,parts)
+}

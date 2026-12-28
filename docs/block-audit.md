@@ -303,6 +303,7 @@ For each linked node, record the result of the visual corner and crossing review
 | North Point, Columbus and Leavenworth | 1,605 | 0 | Three curb checks pass. Crossing paint still pending. |
 | Leavenworth at North Point | 1,605 | 0 | Restored STOP lettering and two signs from August 2021. |
 | Leavenworth corner homes | 1,605 | 0 | Rebuilt the corner wing of 0004753. |
+| North Point cottage | 1,605 | 0 | Rebuilt gable, dormers and terrace of 0036669. |
 
 ## Diller Building on Third
 
