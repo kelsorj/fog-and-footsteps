@@ -298,6 +298,7 @@ For each linked node, record the result of the visual corner and crossing review
 | Bay at Jones | 1,605 | 0 | Added directional KEEP CLEAR markings. |
 | Marriott at Bay and Columbus | 1,605 | 0 | Rebuilt the hotel frontage. Rear and roof remain open. |
 | Marriott on North Point and Jones | 1,605 | 0 | Raised sills and divided the glazing on both sides. |
+| Marriott on Columbus | 1,605 | 0 | Rebuilt canopy and upper bays. Restored Bay clock. |
 
 ## Diller Building on Third
 

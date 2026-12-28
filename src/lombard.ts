@@ -2175,6 +2175,53 @@ export function bayHotel(b: Batch, lot: Building, near: boolean, owned: Material
   for (let i=0;i<lot.p.length;i++) {
     const w=new Wall(b,...lot.p[i],...lot.p[(i+1)%lot.p.length])
     if (w.len<0.5) continue
+    if (i===61) {
+      // Columbus, facing the garage. Keep the windows above the
+      // continuous canopy separate from the recessed lobby glazing.
+      const pitch = w.len/9
+      w.ledge(cream,w.len/2,11.35,w.len,0.84,1.66,0.75)
+      w.ledge(0xb9664b,2,11.35,4,0.94,2.55,1.2)
+      for (let j=0;j<9;j++) {
+        const u=(j+0.5)*pitch
+        const grade=b.at(w.x+w.dx*u,w.z+w.dz*u)
+        const door=j===3 || j===1
+        w.face('flat',j===0?0x403d36:0x374447,u-pitch*0.34,grade,pitch*0.68,10.95-grade,0.04)
+        if (near && j>0) {
+          if (door) w.face('flat',0xc4b9ac,u-1,grade,2,2.43,0.06)
+          w.ledge(0x252629,u,grade+1.6,0.07,3.2,0.13,0.09)
+          w.ledge(0x252629,u,grade+2.43,2.6,0.07,0.13,0.09)
+          if (!door) w.ledge(0x535039,u,grade+0.37,pitch-0.26,0.74,0.9,1.25)
+        }
+        for (let k=0;k<3;k++) {
+          const y=11.77+k*2.44
+          const out=(j+k)%2?0.12:0.79
+          w.ledge(cream,u,y+1.22,pitch-0.03,2.44,out,out/2)
+          w.face('flat',0x405961,u-1.17,y+0.37,2.34,1.71,out+0.03)
+          if (near) for (const f of [-1,0,1])
+            w.face('flat',0x202c36,u+f*0.58-0.04,y+0.37,0.08,1.71,out+0.05)
+        }
+      }
+      continue
+    }
+    if (i===77 && near) {
+      const dial=artwork(b,'bayHotelClock',128,128,g=>{
+        g.fillStyle='#e8e2d6'
+        g.fillRect(0,0,128,128)
+        g.strokeStyle='#333335'
+        g.lineWidth=7
+        g.beginPath()
+        g.arc(64,64,58,0,2*Math.PI)
+        g.stroke()
+        g.lineWidth=4
+        g.beginPath()
+        g.moveTo(29,48)
+        g.lineTo(64,64)
+        g.lineTo(108,69)
+        g.stroke()
+      })
+      owned.push(b.materials[dial])
+      w.face(dial,0xffffff,w.len/2-0.81,15.3,1.62,1.62,0.1)
+    }
     const front = i>=64 && i<=90
     // Recessed base and alternating spandrels along North Point and Jones.
     const north = i<=42
@@ -2193,7 +2240,7 @@ export function bayHotel(b: Batch, lot: Building, near: boolean, owned: Material
     for (let floor=0;floor<4;floor++) {
       const y=top-(side?2.73:2.95)*(4-floor)
       if (near && (front || side)) w.face('flat',0xa69f97,0,y,w.len,0.055,0.02)
-      if (blank || w.len<2.4 || (i===77 && floor>0 && floor<3)) continue
+      if (blank || w.len<2.4 || (i===77 && floor>0)) continue
       for (let j=0;j<count;j++) {
         if (i===77 && floor===0 && j===0) continue
         const u=w.len*(j+0.5)/count
