@@ -1,3 +1,4 @@
+import { bayPoles } from "./bayHyde"
 import { thirdKingSignal } from './kingThird'
 import type { SignalHead } from './streets'
 import { StreetActivity } from './streetActivity'
@@ -142,7 +143,7 @@ export class MotorTraffic {
       this.layer,
       new T.CylinderGeometry(0.148, 0.148, 0.02, 12).rotateZ(Math.PI / 2),
       new T.MeshBasicMaterial(),
-      heads.length + 1,
+      heads.length + 1 + bayPoles.length,
     )
     this.streetActivity = new StreetActivity(scene)
     this.decks = deckCars(world.decks)
@@ -361,6 +362,13 @@ export class MotorTraffic {
       const lens = lenses[this.flow.signal(signalPhase(1264.63, 1764.62), false)]
       this.local.makeRotationY(head.angle).setPosition(head.x, head.y + lens.offset, head.z)
       add(this.signals, this.local, lens.color)
+    }
+    if (Math.abs(x+735) < 400 && Math.abs(z+1549) < 400 && this.world.loaded.get("-3_-7")?.near) {
+      const lens = lenses[this.flow.signal(signalPhase(-734.63,-1549.14), true)]
+      for (const pole of bayPoles) {
+        const height = this.world.terrain.at(pole.x,pole.z) + 4 + lens.offset
+        add(this.signals, this.local.makeTranslation(pole.x + pole.facing*0.47, height, pole.z), lens.color)
+      }
     }
     for (const head of this.heads) {
       if (Math.abs(x - head.x) > 400 || Math.abs(z - head.z) > 400) continue

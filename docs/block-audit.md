@@ -279,6 +279,7 @@ For each linked node, record the result of the visual corner and crossing review
 | Francisco hillside hedge | 1,605 | 0 | Restored hedge and gate outside 0009537. House remains unverified. |
 | Francisco garage | 1,605 | 0 | Added garage and stair parapet. Heights estimated. |
 | Francisco landing | 1,605 | 0 | Regraded driveway and modeled sign pole. |
+| Bay and Hyde | 1,605 | 0 | Added Bay signals and directional KEEP CLEAR markings. |
 
 ## Diller Building on Third
 

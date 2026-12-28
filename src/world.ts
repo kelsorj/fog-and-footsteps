@@ -1,8 +1,9 @@
+import { baySignals } from "./bayHyde"
 import { varneyFronts } from './varneyFronts'
 import { paintBrannanApproach } from './brannanApproach'
 import { brannanRow } from './brannanRow'
 import { brannanReturn, thirdIndustrial } from './brannanCorner'
-import { franciscoGarage, franciscoHedge, franciscoGarden, franciscoVilla, franciscoCourt, hydeGables, hydeGarden, hydeDormer, hydeGarage, bayHydeHomes, bayShingles, bayBlueHouse, bayGardenWall, bayCourt, bayApartments, leavenworthApron, lookoutHouse, lookoutGarden, franciscoWall, chestnutStop, chestnutCorner, lombardHouse, lombardBeds, lombardBrick } from './lombard'
+import { bayHydePaint, franciscoGarage, franciscoHedge, franciscoGarden, franciscoVilla, franciscoCourt, hydeGables, hydeGarden, hydeDormer, hydeGarage, bayHydeHomes, bayShingles, bayBlueHouse, bayGardenWall, bayCourt, bayApartments, leavenworthApron, lookoutHouse, lookoutGarden, franciscoWall, chestnutStop, chestnutCorner, lombardHouse, lombardBeds, lombardBrick } from './lombard'
 import { obscuresThirdEntry, paintThirdTransit, paintToniStone, toniIsland } from './thirdTransit'
 import { townsendStore } from './townsendStore'
 import { clarenceSide, clarenceWarehouse, unstripedClarence } from './clarenceWarehouse'
@@ -823,6 +824,7 @@ function groundTexture(
   paintDriveways(g, x, z, approaches, near)
   if (curbs) gutters(g, curbs)
   if (x === -750 && z === -1250) lombardBrick(g, near)
+  if (near && x === -750 && z === -1750) bayHydePaint(g)
   if (x === -1250 && (z === -750 || z === -1000)) vanNessPaint(g)
   if (x === 1000 && z === 2750) quadPaving(g, near)
   if ((x === 1000 || x === 1250) && z === 2750) friendPaving(g, near)
@@ -2977,6 +2979,7 @@ export class CityWorld {
       ], 30, 43))
     }
     if (near && key === '-3_-6') chestnutStop(b, block.owned)
+    if (near && key === "-3_-7") baySignals(b)
     if (key === '-3_-5') lombardBeds(b, near, block.owned)
     if (key === '5_8') {
       const [footprint, patio] = channelCorner(b, near)

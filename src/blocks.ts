@@ -20,6 +20,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750102021015',
+    image: 'bayhyderails',
+    title: 'Bay and Hyde cable crossing',
+    note: 'Added directional KEEP CLEAR markings across the rails and two Bay traffic lights. Pole positions estimated.',
+    walk: './#walk--751_-1550',
+    shot: '826693898408500',
+  },
+  {
+    code: '060750102021015',
     image: 'franciscolanding',
     title: 'Francisco stair landing',
     note: 'Regraded the driveway and added the signpost and parapet return. Exact elevations remain unverified.',

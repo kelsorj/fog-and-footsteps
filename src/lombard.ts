@@ -1558,3 +1558,24 @@ export function franciscoGarage(b: Batch, near: boolean) {
     b.box(0x77736b, x, cap, -1452, 1.02, 0.13, 0.5)
   }
 }
+
+// Bay looking east and west at the Hyde cable tracks, Mapillary
+// 826693898408500 and 521485879881232. Reuse the road texture.
+export function bayHydePaint(g: CanvasRenderingContext2D) {
+  g.save()
+  g.translate(-734.63, -1549.14)
+  g.rotate(Math.PI / 2)
+  g.fillStyle = 'rgba(250,247,230,0.89)'
+  g.textAlign = 'center'
+  g.textBaseline = 'middle'
+  g.font = 'bold 48px sans-serif'
+  g.scale(0.032, 0.066)
+  for (const side of [-1,1]) {
+    g.save()
+    if (side < 0) g.rotate(Math.PI)
+    g.fillText('KEEP', 3.2/0.032, 4.95/0.066, 106)
+    g.fillText('CLEAR', 3.2/0.032, -5/0.066, 138)
+    g.restore()
+  }
+  g.restore()
+}
