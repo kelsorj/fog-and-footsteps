@@ -3,7 +3,7 @@ import { varneyFronts } from './varneyFronts'
 import { paintBrannanApproach } from './brannanApproach'
 import { brannanRow } from './brannanRow'
 import { brannanReturn, thirdIndustrial } from './brannanCorner'
-import { bakerOliveHouse, bakerIvoryHouse, bakerBlueHouse, polkFranciscoCorner, franklinFranciscoCorner, scottCorner, bakerStops, polkStops, lombardArcade, lombardWhite, lombardYellow, lombardMansard, galileoField, galileoGate, galileoBayWall, bayPolkArch, bayPolkHouse, northViewHomes, northViewCourt, northViewPaving, bayCreamBays, bayLarkinBrick, bayLarkinHouse, bayBalcony, bayStoops, bayTeal, bayLoggia, bayPastels, hydeBayShop, bergenPair, bergenHomes, northPointHall, northPointFlats, northPointRow, northPointArches, northPointGable, northPointPair, northPointCottage, northPointHomes, bayHotel, bayCourtLow, bayGrilles, bayReliefs, bayTileCorner, bayGlass, baySage, bayPorches, bayTerrace, bayTwins, bayArches, bayGable, bayHydePaint, franciscoGarage, franciscoHedge, franciscoGarden, franciscoVilla, franciscoCourt, hydeGables, hydeGarden, hydeDormer, hydeGarage, bayHydeHomes, bayShingles, bayBlueHouse, bayGardenWall, bayCourt, bayApartments, leavenworthApron, lookoutHouse, lookoutGarden, franciscoWall, northPointStop, chestnutStop, chestnutCorner, lombardHouse, lombardBeds, lombardBrick } from './lombard'
+import { jonesFranciscoStop, bakerOliveHouse, bakerIvoryHouse, bakerBlueHouse, polkFranciscoCorner, franklinFranciscoCorner, scottCorner, bakerStops, polkStops, lombardArcade, lombardWhite, lombardYellow, lombardMansard, galileoField, galileoGate, galileoBayWall, bayPolkArch, bayPolkHouse, northViewHomes, northViewCourt, northViewPaving, bayCreamBays, bayLarkinBrick, bayLarkinHouse, bayBalcony, bayStoops, bayTeal, bayLoggia, bayPastels, hydeBayShop, bergenPair, bergenHomes, northPointHall, northPointFlats, northPointRow, northPointArches, northPointGable, northPointPair, northPointCottage, northPointHomes, bayHotel, bayCourtLow, bayGrilles, bayReliefs, bayTileCorner, bayGlass, baySage, bayPorches, bayTerrace, bayTwins, bayArches, bayGable, bayHydePaint, franciscoGarage, franciscoHedge, franciscoGarden, franciscoVilla, franciscoCourt, hydeGables, hydeGarden, hydeDormer, hydeGarage, bayHydeHomes, bayShingles, bayBlueHouse, bayGardenWall, bayCourt, bayApartments, leavenworthApron, lookoutHouse, lookoutGarden, franciscoWall, northPointStop, chestnutStop, chestnutCorner, lombardHouse, lombardBeds, lombardBrick } from './lombard'
 import { obscuresThirdEntry, paintThirdTransit, paintToniStone, toniIsland } from './thirdTransit'
 import { townsendStore } from './townsendStore'
 import { clarenceSide, clarenceWarehouse, unstripedClarence } from './clarenceWarehouse'
@@ -965,6 +965,10 @@ function groundTexture(
         g.stroke()
         continue
       }
+      // Unstriped residential approaches at Jones and Francisco.
+      if ((ax === -383.45 && bx === -440.89 && bz === -1444.68) ||
+          (ax === -440.86 && bx === -440.89 && bz === -1444.68) ||
+          (ax === -440.89 && az === -1444.68 && bx === -440.85)) continue
       // Residential approach from Jones, WavyPanels 419140206164555.
       if (ax === -440.89 && az === -1444.68 && bx === -511.09) continue
       // No center stripe on Francisco either side of Polk.
@@ -3107,6 +3111,7 @@ export class CityWorld {
       ], 30, 43))
     }
     if (near && key === '-3_-6') chestnutStop(b, block.owned)
+    if (near && key === "-2_-6") jonesFranciscoStop(b, block.owned)
     if (near && key === "-5_-6") polkFranciscoCorner(b, block.owned)
     if (near && key === "-6_-6") franklinFranciscoCorner(b, block.owned)
     if (near && key === "-11_-6") scottCorner(b, block.owned)

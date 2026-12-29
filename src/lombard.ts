@@ -4092,3 +4092,8 @@ export function bakerOliveHouse(b: Batch, lot: Building, near: boolean) {
   w.ledge(clay, w.len / 2, top - 0.06, w.len + 0.05, 0.16, 0.36)
   return recordProfile(lot, parts)
 }
+
+// Westbound stop at Jones, compassdata 1276558083146143.
+export function jonesFranciscoStop(b: Batch, owned: Material[]) {
+  stopPost(b, owned, new Wall(b, -429.8, -1451.4, -429.8, -1452.4))
+}

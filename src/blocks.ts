@@ -19,6 +19,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750103001003',
+    image: 'jonesfrancisco',
+    title: 'Jones and Francisco',
+    note: 'Fitted curbs, removed yellow stripes and restored the westbound stop sign.',
+    walk: './#walk--422_-1447_0027315',
+    shot: '1276558083146143',
+  },
+  {
     code: '060750102022007',
     image: 'bretfrancisco',
     title: 'Bret Harte Terrace and Francisco',

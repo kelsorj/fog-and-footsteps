@@ -917,5 +917,11 @@
     "checked": "Fitted curb returns and adjusted parking and center stripe.",
     "open": "Survey stops on the north arm. Verify current paint, parking and surrounding buildings.",
     "evidence": "https://www.mapillary.com/app/?pKey=419140206164555"
+  },
+  "060750103001003": {
+    "name": "Jones at Francisco",
+    "checked": "Fitted curb returns and restored the westbound stop and removed center stripes.",
+    "open": "Verify current paint, parking and surrounding buildings.",
+    "evidence": "https://www.mapillary.com/app/?pKey=1276558083146143"
   }
 }
