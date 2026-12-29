@@ -869,5 +869,11 @@
     "checked": "Compared Richardson from Francisco and fitted adjacent Lyon curbs.",
     "open": "Verify Richardson signals, pole offsets, ramp positions, stripe spacing and neighboring buildings.",
     "evidence": "https://www.mapillary.com/app/?pKey=199263089242375"
+  },
+  "060750127003003": {
+    "name": "Lyon at Richardson",
+    "checked": "Compared five views. Fitted the east curb, island and pedestrian crossings.",
+    "open": "Verify west edge, Gorgas, Richardson signals, pole offsets, ramp positions, stripe spacing and neighboring buildings.",
+    "evidence": "https://www.mapillary.com/app/?pKey=6087506401368996"
   }
 }

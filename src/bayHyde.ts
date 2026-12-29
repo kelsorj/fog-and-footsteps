@@ -44,6 +44,13 @@ const broderick = [
   { x:-2927.8, z:-1213.3, dx:-1, dz:-1 },
 ]
 
+// Lyon and the northbound highway share the triangular refuge.
+const lyon = [
+  { x:-3206.1, z:-1520.5, dx:1, dz:1 },
+  { x:-3185.5, z:-1503.2, dx:-1, dz:1 },
+  { x:-3198.4, z:-1511.6, dx:-1, dz:-1 },
+]
+
 const francisco = [
   { x:-3180.2, z:-1447.9, dx:1, dz:1 },
   { x:-3169.1, z:-1433.1, dx:1, dz:-1 },
@@ -82,6 +89,7 @@ export const bayJunctions = [
     { x: -873.3, z: -1537.3, dx: -1, dz: -1 },
   ] },
   { tile: "-3_-7", x: -734.63, z: -1549.14, poles: hyde },
+  { tile: "-13_-7", x: -3196.01, z: -1496.74, poles: lyon, arms: [{ ...lyon[0], reach: 8 }] },
   { tile: "-13_-6", x: -3154.73, z: -1440.04, poles: francisco, arms: signalArms(francisco) },
   { tile: "-13_-6", x: -3067.5, z: -1335.69, poles: bakerChestnut, arms: signalArms(bakerChestnut) },
   { tile: "-12_-5", x: -2938.15, z: -1226.22, poles: broderick, arms: signalArms(broderick) },
@@ -127,7 +135,7 @@ export function baySignalPosts(b: Batch, tile: string) {
   for (const junction of bayJunctions) {
     if (junction.tile !== tile || !junction.arms) continue
     bayMasts(b, junction.arms)
-    if (junction.poles === bakerChestnut || junction.poles === francisco) continue
+    if (junction.poles === bakerChestnut || junction.poles === francisco || junction.poles === lyon) continue
     const center = junction.x
     for (const side of [-1,1]) {
       // The west divider curves toward Richardson and has no hedge.

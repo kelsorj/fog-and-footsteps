@@ -348,6 +348,7 @@ For each linked node, record the result of the visual corner and crossing review
 | Lombard and Broderick and Richardson | 1,605 | 0 | Rebuilt the fork and divider. |
 | Chestnut, Baker and Richardson | 1,605 | 0 | Fitted four connected nodes and seven crossings. |
 | Francisco and Richardson | 1,605 | 0 | Fitted two nodes and five crossing spans. |
+| Lyon and Richardson | 1,605 | 0 | Restored the island. Both nodes remain open. |
 
 ## Diller Building on Third
 

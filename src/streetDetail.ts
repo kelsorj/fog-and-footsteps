@@ -341,6 +341,12 @@ const franciscoFits: CrossingFit[] = [
 ]
 for (const fit of franciscoFits) crossingFits.set(fit[0].join(), fit)
 
+const lyonFits: CrossingFit[] = [
+  [[-3198.4,-1511.1,-3191.6,-1504,0],[-3197.5,-1509.6,-3186.1,-1498.9,0],[1.15,1.65]],
+  [[-3214.8,-1495.7,-3202.5,-1512.5,0],[-3216.5,-1493.7,-3202.5,-1512.5,0],[1.65,1.1]],
+]
+for (const fit of lyonFits) crossingFits.set(fit[0].join(), fit)
+
 // Distance along an approach to the outer edge of its crossing. Do not
 // mistake a cross street's parallel markings for a stop line.
 export function crossingEdge([x, z]: Point, [u, v]: Point, marks: Mark[] = []) {
@@ -682,6 +688,9 @@ export class StreetDetail {
     // Keep the routing endpoints at the junctions. Offset only the
     // pavement and parking, using the same normal on every streamed copy.
     for (const [i, [name, width, path]] of roads.entries()) {
+      // Lyon runs east of the traffic island before returning to the block grid.
+      if (name === 'Lyon' && path[0][0] === -3196.01 && path[0][1] === -1496.74)
+        roads[i] = [name, width, [path[0], [-3191.6,-1507], [-3190.6,-1534], path[1]]]
       // Bay's surveyed curbs stay about 16.1 m apart either side of Leavenworth.
       if (name === 'Bay' && width === 14 && path.length === 2 &&
           path.some(([x, z]) => x === -587.76 && z === -1549.21))

@@ -19,6 +19,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750127003003',
+    image: 'lyonrichardson',
+    title: 'Lyon and Richardson',
+    note: 'Restored the refuge and shifted Lyon east around it.',
+    walk: './#walk--3196_-1496_0047476',
+    shot: '6087506401368996',
+  },
+  {
     code: '060750601002033',
     image: 'franciscorichardson',
     title: 'Francisco and Richardson',

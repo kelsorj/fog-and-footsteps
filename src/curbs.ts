@@ -1,3 +1,4 @@
+import lyonRichardson from "./lyonRichardson.json" with { type: "json" }
 import lyonFrancisco from "./lyonFrancisco.json" with { type: "json" }
 import franciscoRichardson from "./franciscoRichardson.json" with { type: "json" }
 import chestnutRichardson from "./chestnutRichardson.json" with { type: "json" }
@@ -234,6 +235,20 @@ export function curbMesh(
     fitSurvey(distance, infill, x, z, goughLombard, -1467.58, -1227.33, -32, 32, -32, 32)
   if (x === -2000 && (z === -1500 || z === -1250))
     fitSurvey(distance, infill, x, z, buchananLombard, -1907.61, -1227.04, -32, 32, -32, 32)
+  // Retain the unsurveyed Presidio edge. Widen the survey only at the
+  // triangular island, then follow the diagonal median southeast.
+  if (x === -3250 && (z === -1500 || z === -1750)) {
+    const fit = (left: number, top: number, bottom: number) =>
+      fitSurvey(distance, infill, x, z, lyonRichardson, -3196.01, -1496.74, left, 44, top, bottom)
+    fit(-2, -54, 20)
+    fit(-21, -40, 6)
+    fit(1, 10, 24)
+    fit(4, 16, 28)
+    fit(8, 22, 34)
+    // The highway mask would otherwise erase the pedestrian island at Lyon.
+    for (let j = Math.max(0, -1538-z); j <= Math.min(size, -1495-z); j++)
+      for (let i = -3212-x; i <= -3184-x; i++) clearance[j*stride+i] = 4
+  }
   // The Gorgas approach has estimated ends at the Presidio survey boundary.
   if (x === -3250 && z === -1500) {
     fitSurvey(distance, infill, x, z, lyonFrancisco, -3197.78, -1439.93, -20, 32, -32, 32)
