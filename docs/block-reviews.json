@@ -899,5 +899,11 @@
     "checked": "Compared four views and corrected curbs, crossings and parking.",
     "open": "Verify signal phasing, pole offsets, ramp positions, stripe spacing and neighboring buildings.",
     "evidence": "https://www.mapillary.com/app/?pKey=825629175316888"
+  },
+  "060750127003002": {
+    "name": "Baker corner home 0150512",
+    "checked": "Compared three street views and matched both facades of 0150512.",
+    "open": "Verify roof outline, concealed ground floor and entry setbacks.",
+    "evidence": "https://www.mapillary.com/app/?pKey=549439390377556"
   }
 }

@@ -19,6 +19,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750127003002',
+    image: 'bakerbluehouse',
+    title: 'Baker and Francisco southeast home',
+    note: 'Rebuilt blue stucco walls, white bays, tile cap, garage and gate.',
+    walk: './#walk--3079_-1441_0150512',
+    shot: '549439390377556',
+  },
+  {
     code: '060750129012007',
     image: 'vannessfrancisco',
     title: 'Van Ness and Francisco',

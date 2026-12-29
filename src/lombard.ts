@@ -3913,3 +3913,61 @@ export function lombardArcade(b: Batch, lot: Building, near: boolean) {
   }
   return recordProfile(lot,parts)
 }
+
+// Baker and Francisco, southeast corner. GoProMAX3M, 9 June 2022,
+// 1214932152711782 (Francisco) and 3368587476716089 (Baker).
+export function bakerBlueHouse(b: Batch, lot: Building, near: boolean) {
+  const p = lot.p, parts: Part[] = []
+  const blue = 0xa7cce4, trim = 0xf6f3ea, clay = 0xa34f37
+  const top = lot.top, floor = lot.base, belt = top - 6.04
+  // The survey traces both projections. Keep the ground walls behind them.
+  shell(b, parts, [p[0], p[1], p[6], p[8]], floor - 5, top, blue, 0x928b80)
+  const front = new Wall(b, ...p[6], ...p[8])
+  const side = new Wall(b, ...p[1], ...p[6])
+  for (const w of [front, side]) {
+    w.ledge(trim, w.len / 2, belt, w.len + 0.12, 0.13, 0.26)
+    w.ledge(clay, w.len / 2, top, w.len + 0.07, 0.12, 0.21)
+  }
+  // Baker's segmented garage and peaked gate sit on opposite sides.
+  front.face('flat', 0x536c7b, 0.59, floor - 0.27, 2.93, 2.53, 0.025)
+  front.face('flat', 0x98bdd6, 0.65, floor - 0.27, 2.81, 2.47, 0.04)
+  for (let i = 1; i <= 4; i++) front.face('flat', 0x7999ae, 0.65, floor + i * 0.44, 2.81, 0.033, 0.054)
+  const door = front.len - 1.35
+  arch(front, door, floor - 0.12, 0.89, 1.96, 0.49, 0.073, trim, 0x292830, true)
+  if (near) {
+    for (let i = -4; i <= 4; i++) front.ledge(0x494650, door + i * 0.18, floor + 1, 0.034, 2.1, 0.04, 0.12)
+    front.ledge(trim, door, floor + 0.055, 1.92, 0.12, 0.38, 0.15)
+  }
+  const mid = front.len / 2
+  for (const face of bow(front, parts, mid, 3.84, belt, top - 3.56, blue)) {
+    windowPane(face, face.len / 2, top - 5.55, face.len - 0.19, 1.77, 1, 0, trim)
+    face.ledge(trim, face.len / 2, belt, face.len + 0.09, 0.16, 0.25)
+  }
+  hip(panel(front, mid - 2, mid + 2, 0.74), 4, 1.06, top - 3.51, 0.41, clay)
+  for (const du of [-1.36, 0, 1.36]) {
+    const span = du ? 0.77 : 1.72
+    windowPane(front, mid + du, top - 2.62, span, 1.56, 1, 0, trim)
+    if (near) arch(front, mid + du, top - 0.97, span / 2, 0.04, du ? 0.23 : 0.44, 0.054, trim, blue)
+  }
+  front.ledge(blue, mid, top + 0.08, 3.96, 0.34, 0.26)
+  front.ledge(trim, mid, top + 0.26, 4.04, 0.07, 0.31)
+  shell(b, parts, p.slice(2, 6), belt, top, blue, clay)
+  for (const i of [2, 3, 4]) {
+    const w = new Wall(b, ...p[i], ...p[i + 1])
+    for (const drop of [2.13, 5.46]) windowPane(w, w.len / 2, top - drop, w.len - 0.21, drop === 2.13 ? 1.56 : 1.95, 1, 0, trim)
+    w.ledge(trim, w.len / 2, belt, w.len + 0.09, 0.15, 0.23)
+    w.ledge(clay, w.len / 2, top, w.len + 0.08, 0.15, 0.31)
+  }
+  for (const u of [2, side.len - 1.87]) {
+    windowPane(side, u, top - 2.28, 1.18, 1.49, 1, 0, trim)
+    windowPane(side, u, top - 5.37, u === 2 ? 2.17 : 1.18, 1.67, u === 2 ? 2 : 1, 0, trim)
+    windowPane(side, u, floor + 0.74, 1.1, 1.3, 1, 0, trim)
+    if (near) {
+      arch(side, u, top - 0.75, 0.56, 0.04, 0.31, 0.05, trim, blue)
+      for (let i = -3; i <= 3; i++) side.ledge(trim, u + i * 0.14, floor + 1.39, 0.035, 1.31, 0.04, 0.11)
+    }
+  }
+  if (near) for (const u of [1.2, 2.7, 4.2, 6.4, 7.9, 9.4, 10.6])
+    shrub(side, u, 0.64, u === 7.9 ? 1.68 : 0.89)
+  return recordProfile(lot, parts)
+}
