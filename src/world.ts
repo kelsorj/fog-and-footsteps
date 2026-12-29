@@ -3,7 +3,7 @@ import { varneyFronts } from './varneyFronts'
 import { paintBrannanApproach } from './brannanApproach'
 import { brannanRow } from './brannanRow'
 import { brannanReturn, thirdIndustrial } from './brannanCorner'
-import { bakerBlueHouse, polkFranciscoCorner, franklinFranciscoCorner, scottCorner, bakerStops, polkStops, lombardArcade, lombardWhite, lombardYellow, lombardMansard, galileoField, galileoGate, galileoBayWall, bayPolkArch, bayPolkHouse, northViewHomes, northViewCourt, northViewPaving, bayCreamBays, bayLarkinBrick, bayLarkinHouse, bayBalcony, bayStoops, bayTeal, bayLoggia, bayPastels, hydeBayShop, bergenPair, bergenHomes, northPointHall, northPointFlats, northPointRow, northPointArches, northPointGable, northPointPair, northPointCottage, northPointHomes, bayHotel, bayCourtLow, bayGrilles, bayReliefs, bayTileCorner, bayGlass, baySage, bayPorches, bayTerrace, bayTwins, bayArches, bayGable, bayHydePaint, franciscoGarage, franciscoHedge, franciscoGarden, franciscoVilla, franciscoCourt, hydeGables, hydeGarden, hydeDormer, hydeGarage, bayHydeHomes, bayShingles, bayBlueHouse, bayGardenWall, bayCourt, bayApartments, leavenworthApron, lookoutHouse, lookoutGarden, franciscoWall, northPointStop, chestnutStop, chestnutCorner, lombardHouse, lombardBeds, lombardBrick } from './lombard'
+import { bakerIvoryHouse, bakerBlueHouse, polkFranciscoCorner, franklinFranciscoCorner, scottCorner, bakerStops, polkStops, lombardArcade, lombardWhite, lombardYellow, lombardMansard, galileoField, galileoGate, galileoBayWall, bayPolkArch, bayPolkHouse, northViewHomes, northViewCourt, northViewPaving, bayCreamBays, bayLarkinBrick, bayLarkinHouse, bayBalcony, bayStoops, bayTeal, bayLoggia, bayPastels, hydeBayShop, bergenPair, bergenHomes, northPointHall, northPointFlats, northPointRow, northPointArches, northPointGable, northPointPair, northPointCottage, northPointHomes, bayHotel, bayCourtLow, bayGrilles, bayReliefs, bayTileCorner, bayGlass, baySage, bayPorches, bayTerrace, bayTwins, bayArches, bayGable, bayHydePaint, franciscoGarage, franciscoHedge, franciscoGarden, franciscoVilla, franciscoCourt, hydeGables, hydeGarden, hydeDormer, hydeGarage, bayHydeHomes, bayShingles, bayBlueHouse, bayGardenWall, bayCourt, bayApartments, leavenworthApron, lookoutHouse, lookoutGarden, franciscoWall, northPointStop, chestnutStop, chestnutCorner, lombardHouse, lombardBeds, lombardBrick } from './lombard'
 import { obscuresThirdEntry, paintThirdTransit, paintToniStone, toniIsland } from './thirdTransit'
 import { townsendStore } from './townsendStore'
 import { clarenceSide, clarenceWarehouse, unstripedClarence } from './clarenceWarehouse'
@@ -1308,6 +1308,7 @@ function architecture(
         (id === '0007257' ? hydeDormer(batch, item, near) : undefined) ??
         (id === '0075412' ? hydeGarage(batch, item, near) : undefined) ??
         (id === "0031302" ? bayBalcony(batch, item) : undefined) ??
+        (id === "0157356" ? bakerIvoryHouse(batch, item, near) : undefined) ??
         (id === "0150512" ? bakerBlueHouse(batch, item, near) : undefined) ??
         (id === "0002342" ? lombardArcade(batch, item, near) : undefined) ??
         (id === "0023512" ? lombardWhite(batch, item, near) : undefined) ??
@@ -2597,6 +2598,7 @@ export class CityWorld {
                 // The four arcade palms replace generic curb trees.
                 !(key === '5_6' && x >= 1304 && x <= 1329 && Math.abs(z - (1716.4 - (x - 1305.9) * 0.72)) < 3.21) &&
                 !(key === '5_6' && x === 1459.8 && z === 1600.3) &&
+                !(key === '-13_-6' && x === -3075.2 && z === -1417.4) && // small Baker frontage tree below
                 !(key === '-5_-3' && x === -1020.1 && z === -522.8) && // polkPacific palms
                 // The Bradford curb has a tall palm beside the blue gable.
                 !(key === '-4_21' && x === -889.2 && z === 5475) &&

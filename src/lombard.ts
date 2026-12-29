@@ -3989,3 +3989,54 @@ export function bakerBlueHouse(b: Batch, lot: Building, near: boolean) {
     shrub(side, u, 0.64, u === 7.9 ? 1.68 : 0.89)
   return recordProfile(lot, parts)
 }
+
+// Immediately south of the blue corner house. GoProMAX3M, June 2022,
+// 692113878900324 and 3368587476716089. The two bays have different spans.
+export function bakerIvoryHouse(b: Batch, lot: Building, near: boolean) {
+  const parts: Part[] = [], p = lot.p
+  const cream = 0xf3e5cb, trim = 0xfff8ea, tile = 0x934a36
+  const y = lot.base, top = lot.top
+  // The mapped point between the two front edges is the projecting bay.
+  shell(b, parts, [p[0], p[1], p[2], p[3], p[4], p[6]], y - 5, top, cream, 0x9a8e7f)
+  const w = new Wall(b, ...p[4], ...p[6])
+  const mid = w.len / 2
+  arch(w, 1.03, y - 0.09, 0.76, 1.96, 0.27, 0.062, trim, 0x40312d)
+  w.ledge(trim, 1.03, y + 0.08, 1.64, 0.16, 0.37, 0.15)
+  garage(w, 3.23, y, 2.48, 0xede4d3, false)
+  w.face('flat', 0xb5aea4, 4.78, y - 0.14, 0.85, 2.16, 0.033)
+  w.face('flat', trim, 4.83, y - 0.14, 0.75, 2.06, 0.057)
+  if (near) {
+    for (const u of [0.56, 1.03, 1.5]) w.ledge(trim, u, y + 1.1, 0.045, 1.96, 0.05, 0.12)
+    for (const h of [0.36, 1.86]) w.ledge(trim, 1.03, y + h, 1.45, 0.055, 0.05, 0.12)
+    w.ledge(0x968774, 5.41, y + 0.95, 0.055, 0.14, 0.06, 0.1)
+    for (const u of [2.39, 3.23, 4.07]) w.face('flat', 0xc5b4a0, u - 0.31, y + 1.83, 0.62, 0.26, 0.08)
+  }
+  w.ledge(tile, mid, top - 0.07, w.len, 0.13, 0.32)
+  w.ledge(cream, mid, top + 0.04, 3.54, 0.32, 0.41)
+  for (const sign of [-1, 1]) {
+    const a = w.pt(mid + sign * 1.77, top + 0.18, 0.21)
+    const apex = w.pt(mid, top + 0.43, 0.21)
+    const center = w.pt(mid, top + 0.18, 0.21)
+    b.triangle('flat', cream, sign < 0 ? a : center, sign < 0 ? center : a, apex)
+    b.rod(trim, a, apex, 0.084)
+  }
+  for (const upper of [false, true]) {
+    const width = upper ? 2.58 : 4.32
+    const base = top - (upper ? 3.04 : 6.11)
+    const cap = base + (upper ? 2.28 : 2.63)
+    const faces = bow(w, parts, mid, width, base, cap, cream, upper ? 3 : 4)
+    for (const face of faces) {
+      const span = face.len - 0.23
+      windowPane(face, face.len / 2, base + 0.19, span, upper ? 1.57 : 1.74, 2, 0.018, trim)
+      face.ledge(trim, face.len / 2, base, face.len + 0.07, 0.13, 0.26)
+      if (near) face.ledge(trim, face.len / 2, base + 1.02, span, 0.048, 0.055, 0.08)
+    }
+    hip(panel(w, mid - width / 2, mid + width / 2, 0.76), width, 1.05, cap, 0.32, tile)
+  }
+  if (near) {
+    const x = -3075.2, z = -1417.4, ground = b.at(x,z)
+    b.post(0x594736,x,ground,z,1.4,0.09)
+    b.solid('crown',0x425532,x,ground+1.54,z,1.72,1.55,1.86)
+  }
+  return recordProfile(lot, parts)
+}
