@@ -948,7 +948,7 @@ function groundTexture(
       }
       if (ax === -1204.51 && az === -1594.48) continue // Unmarked Fort Mason gate
       // End the stripe west of the Richardson refuge.
-      if (ax === -2981.56 && az === -1238.69 && bx === -3084.93) {
+      if (ax === -2981.56 && az === -1238.69 && bx === -2991.96) {
         g.lineWidth = 0.18
         g.strokeStyle = '#d9a33e'
         draw([[-3008, -1231.35], [-3071.93, -1231.21]])
