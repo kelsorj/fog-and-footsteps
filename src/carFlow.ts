@@ -393,6 +393,10 @@ export class CarFlow {
         if ((r.id === 145000 || r.id === 146000) && station > 0) continue
         // These spaces overlap surveyed curbs at the Richardson fork.
         if ((r.id === 11009101 && station === 935) || (r.id === 11009201 && station === 168) || (r.id === 8466000 && station === 369)) continue
+        // Richardson narrows beside the surveyed Baker and Chestnut islands.
+        if (r.id === 11009101 && station > 0 && station <= 367) continue
+        if (r.id === 11009201 && station >= 740 && station <= 978) continue
+        if (r.id === 11010201 || (r.id === 11010202 && station > 0 && station <= 502)) continue
         // Eastbound Brannan has a bike lane and turn pocket at Second.
         if (r.id === 3074000 && station < 0) continue
         // Keep car bodies clear of the two covered Brannan parklet bays.

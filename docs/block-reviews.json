@@ -863,5 +863,11 @@
     "checked": "Compared the connected Richardson and Baker junctions. Fitted ten curb polygons.",
     "open": "Verify Richardson signals, pole offsets, ramp positions, stripe spacing and neighboring buildings.",
     "evidence": "https://www.mapillary.com/app/?pKey=652908989843605"
+  },
+  "060750601002033": {
+    "name": "Francisco at Richardson",
+    "checked": "Compared Richardson from Francisco and fitted adjacent Lyon curbs.",
+    "open": "Verify Richardson signals, pole offsets, ramp positions, stripe spacing and neighboring buildings.",
+    "evidence": "https://www.mapillary.com/app/?pKey=199263089242375"
   }
 }

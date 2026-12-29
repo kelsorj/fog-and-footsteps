@@ -331,6 +331,16 @@ const bakerChestnutFits: CrossingFit[] = [
 for (const fit of bakerChestnutFits) crossingFits.set(fit[0].join(), fit)
 
 
+// The northern crossing runs in two sections on either side of the median.
+const franciscoFits: CrossingFit[] = [
+  [[-3162.4,-1432.1,-3135.9,-1434.7,0],[-3164,-1430.9,-3126,-1430.4,0],[1.65,4.8]],
+  [[-3152.9,-1450.2,-3160,-1450.3,0],[-3147,-1450.2,-3164,-1450.3,0],[1.65,0.7]],
+  [[-3166.2,-1450.5,-3177.3,-1450.7,0],[-3164,-1450.3,-3180,-1450.4,0],[0.7,1.65]],
+  [[-3176.8,-1444.2,-3170.2,-1435.8,0],[-3179.5,-1447.5,-3168.7,-1433.2,0],[1.65,1.65]],
+  [[-3134.3,-1436.4,-3139.7,-1444.3,0],[-3126,-1430.3,-3144,-1446.9,0],[3,1.65]],
+]
+for (const fit of franciscoFits) crossingFits.set(fit[0].join(), fit)
+
 // Distance along an approach to the outer edge of its crossing. Do not
 // mistake a cross street's parallel markings for a stop line.
 export function crossingEdge([x, z]: Point, [u, v]: Point, marks: Mark[] = []) {

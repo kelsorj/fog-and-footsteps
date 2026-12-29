@@ -19,6 +19,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750601002033',
+    image: 'franciscorichardson',
+    title: 'Francisco and Richardson',
+    note: 'Aligned median tips, signal poles and five crosswalk spans.',
+    walk: './#walk--3130_-1438_0000109',
+    shot: '199263089242375',
+  },
+  {
     code: '060750128013004',
     image: 'bakerchestnut',
     title: 'Chestnut, Baker and Richardson',
