@@ -38,6 +38,12 @@ export const bayJunctions = [
     { x: -873.3, z: -1537.3, dx: -1, dz: -1 },
   ] },
   { tile: "-3_-7", x: -734.63, z: -1549.14, poles: hyde },
+  { tile: "-5_-5", x: -1174.55, z: -1227.49, poles: [
+    { x: -1192, z: -1241, dx: 1, dz: 1 },
+    { x: -1157, z: -1240.6, dx: -1, dz: 1 },
+    { x: -1191.4, z: -1213.8, dx: 1, dz: -1 },
+    { x: -1157.8, z: -1223.5, dx: -1, dz: -1 },
+  ] },
   { tile: "-3_-7", x: -587.76, z: -1549.21, poles: leavenworth },
 ]
 export const bayPoles = bayJunctions.flatMap(j => j.poles)

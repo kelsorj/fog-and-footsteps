@@ -19,6 +19,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750102011004',
+    image: 'vanlombard',
+    title: 'Lombard and Van Ness',
+    note: 'Surveyed corners, four crossings, signals and vehicle stops.',
+    walk: './#walk--1151_-1235_0029452',
+    shot: '794215175348985',
+  },
+  {
     code: '060750102011002',
     image: 'lombardarcade',
     title: 'Lombard arched entrance',

@@ -821,5 +821,11 @@
     "checked": "Compared three views of 26691000. Fitted all four corners and crossings, added stop signs and KEEP CLEAR.",
     "open": "Verify pole offsets, ramp positions, stripe spacing and neighboring buildings.",
     "evidence": "https://www.mapillary.com/app/?pKey=1109327963008521"
+  },
+  "060750102011004": {
+    "name": "Lombard at Van Ness",
+    "checked": "Compared three views of 26696000. Fitted all four corners and crossings, added signals and vehicle stops.",
+    "open": "Verify pole offsets, ramp positions, stripe spacing and neighboring buildings.",
+    "evidence": "https://www.mapillary.com/app/?pKey=794215175348985"
   }
 }

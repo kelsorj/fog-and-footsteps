@@ -1,3 +1,4 @@
+import vanLombard from "./vanLombard.json" with { type: "json" }
 import polkLombard from "./polkLombard.json" with { type: "json" }
 import bayVanNess from "./bayVanNessCurbs.json" with { type: "json" }
 import bayPolk from "./bayPolkCurbs.json" with { type: "json" }
@@ -217,6 +218,9 @@ export function curbMesh(
   // Lombard at Polk spans both tile seams.
   if ((x === -1250 || x === -1000) && (z === -1500 || z === -1250))
     fitSurvey(distance, infill, x, z, polkLombard, -1027.83, -1232.69, -32, 32, -32, 32)
+  // Asymmetric Lombard approaches and north refuge at Van Ness.
+  if (x === -1250 && (z === -1500 || z === -1250))
+    fitSurvey(distance, infill, x, z, vanLombard, -1174.55, -1227.49, -32, 32, -32, 32)
   crossings.fill(4)
   // Use the full pedestrian routes, before the stripe ends were trimmed.
   // Crossing lines end just inside the road. Carry the center of each
