@@ -3809,6 +3809,17 @@ export function lombardWhite(b: Batch, lot: Building, near: boolean) {
   return recordProfile(lot,parts)
 }
 
+// Northbound Scott, Mapillary 196357429574366.
+export function scottCorner(b: Batch, owned: Material[]) {
+  stopPost(b, owned, new Wall(b, -2635, -1429.4, -2634, -1429.4))
+  for (const [x,z,side] of [[-2634.3,-1428,-1],[-2648.1,-1454,1]]) {
+    const y = b.at(x,z)
+    b.post(0x696962,x,y-0.1,z,9.1,0.18)
+    b.rod(0x757572,[x,y+8.9,z],[x+side*2.9,y+9.45,z],0.09)
+    b.box(0x666a65,x+side*3,y+9.45,z,0.93,0.17,0.36)
+  }
+}
+
 // Baker stops at Francisco. Reuse one sign texture for both approaches.
 export function bakerStops(b: Batch, owned: Material[]) {
   const key = stopPost(b, owned, new Wall(b, -3078.1, -1431.8, -3077.1, -1431.8))

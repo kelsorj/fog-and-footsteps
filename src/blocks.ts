@@ -19,6 +19,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750126011004',
+    image: 'scottfrancisco',
+    title: 'Scott, Francisco and Alhambra',
+    note: 'Fitted four corners and parallel crosswalks and shifted three parking spaces.',
+    walk: './#walk--2657_-1441_0076676',
+    shot: '1298162717671794',
+  },
+  {
     code: '060750127002003',
     image: 'bakerfrancisco',
     title: 'Baker and Francisco',

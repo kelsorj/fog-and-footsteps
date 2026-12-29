@@ -17,6 +17,9 @@ export const stanford = { id: 12068000, width: 6.8, shift: 0.6 }
 export const berry = { id: 2953000, width: 10.8, shift: 1.9 }
 
 export function parkingOffset(id: number, width: number, side: number, distance: number) {
+  // Scott's east curb sits inside the nominal road width at Alhambra.
+  if (id === 11716000 && side > 0 && distance === 88.6) return 4.39
+  if (id === 11717000 && side > 0 && (distance === 14.7 || distance === 20.6)) return 4.33
   // Keep the two nearest west-side stalls inside the surveyed Baker curb.
   if (id === 2638000 && side < 0 && (distance === 21 || distance === 29)) return -4.32
   if (id === berry.id && width === berry.width) return berry.shift + side * (width / 2 - 1.21)

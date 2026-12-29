@@ -356,6 +356,15 @@ const bakerFranciscoFits: CrossingFit[] = [
 ]
 for (const fit of bakerFranciscoFits) crossingFits.set(fit[0].join(), fit)
 
+// June 2022 panoramas show parallel lines on all four approaches.
+const scottFranciscoFits: CrossingFit[] = [
+  [[-2636.7,-1451.2,-2645.1,-1450.8,1],[-2635,-1451.2,-2647.5,-1450.8,1],[0.6,0.6]],
+  [[-2636.6,-1433.9,-2645,-1434.1,1],[-2634.6,-1432.3,-2647.8,-1432.5,1],[0.85,0.85]],
+  [[-2651.4,-1437,-2651.4,-1445.3,0],[-2651.4,-1434.4,-2651.4,-1446.8,1],[0.6,0.6]],
+  [[-2634.3,-1445.1,-2633.9,-1436.7,0],[-2632.2,-1447.4,-2631.8,-1434.2,1],[0.9,0.9]],
+]
+for (const fit of scottFranciscoFits) crossingFits.set(fit[0].join(), fit)
+
 // Distance along an approach to the outer edge of its crossing. Do not
 // mistake a cross street's parallel markings for a stop line.
 export function crossingEdge([x, z]: Point, [u, v]: Point, marks: Mark[] = []) {

@@ -881,5 +881,11 @@
     "checked": "Compared four views and corrected curbs, crossings and parking.",
     "open": "Verify Francisco stop controls, pole offsets, ramp positions, stripe spacing and neighboring buildings.",
     "evidence": "https://www.mapillary.com/app/?pKey=3368587476716089"
+  },
+  "060750126011004": {
+    "name": "Scott at Francisco",
+    "checked": "Compared four views and corrected curbs, crossings and parking.",
+    "open": "Verify remaining stop controls, pole offsets, ramp positions, stripe spacing and neighboring buildings.",
+    "evidence": "https://www.mapillary.com/app/?pKey=1298162717671794"
   }
 }

@@ -350,6 +350,7 @@ For each linked node, record the result of the visual corner and crossing review
 | Francisco and Richardson | 1,605 | 0 | Fitted two nodes and five crossing spans. |
 | Lyon and Richardson | 1,605 | 0 | Restored the island. Both nodes remain open. |
 | Baker and Francisco | 1,605 | 0 | Fitted four corners and crossings. |
+| Scott, Francisco and Alhambra | 1,605 | 0 | Fitted four corners and crossings. |
 
 ## Diller Building on Third
 
