@@ -349,6 +349,7 @@ For each linked node, record the result of the visual corner and crossing review
 | Chestnut, Baker and Richardson | 1,605 | 0 | Fitted four connected nodes and seven crossings. |
 | Francisco and Richardson | 1,605 | 0 | Fitted two nodes and five crossing spans. |
 | Lyon and Richardson | 1,605 | 0 | Restored the island. Both nodes remain open. |
+| Baker and Francisco | 1,605 | 0 | Fitted four corners and crossings. |
 
 ## Diller Building on Third
 

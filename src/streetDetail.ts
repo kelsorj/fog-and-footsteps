@@ -347,6 +347,15 @@ const lyonFits: CrossingFit[] = [
 ]
 for (const fit of lyonFits) crossingFits.set(fit[0].join(), fit)
 
+// Baker is offset about half a metre east of the routing node.
+const bakerFranciscoFits: CrossingFit[] = [
+  [[-3094.7,-1436,-3094.8,-1444.4,0],[-3094.7,-1433.9,-3094.8,-1446.5,0],[1.65,1.65]],
+  [[-3089.1,-1449.7,-3080.7,-1449.6,0],[-3090.8,-1449.7,-3078.2,-1449.6,0],[1.65,1.65]],
+  [[-3089.1,-1432,-3080.8,-1432,0],[-3091,-1431.7,-3078,-1431.7,0],[1.65,1.65]],
+  [[-3075.6,-1444.4,-3075.7,-1436,0],[-3075.6,-1446.6,-3075.7,-1433.8,0],[1.65,1.65]],
+]
+for (const fit of bakerFranciscoFits) crossingFits.set(fit[0].join(), fit)
+
 // Distance along an approach to the outer edge of its crossing. Do not
 // mistake a cross street's parallel markings for a stop line.
 export function crossingEdge([x, z]: Point, [u, v]: Point, marks: Mark[] = []) {

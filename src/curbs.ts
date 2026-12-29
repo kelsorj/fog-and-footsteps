@@ -1,3 +1,4 @@
+import bakerFrancisco from "./bakerFrancisco.json" with { type: "json" }
 import lyonRichardson from "./lyonRichardson.json" with { type: "json" }
 import lyonFrancisco from "./lyonFrancisco.json" with { type: "json" }
 import franciscoRichardson from "./franciscoRichardson.json" with { type: "json" }
@@ -249,6 +250,8 @@ export function curbMesh(
     for (let j = Math.max(0, -1538-z); j <= Math.min(size, -1495-z); j++)
       for (let i = -3212-x; i <= -3184-x; i++) clearance[j*stride+i] = 4
   }
+  if (x === -3250 && z === -1500)
+    fitSurvey(distance, infill, x, z, bakerFrancisco, -3084.97, -1440.22, -32, 32, -32, 32)
   // The Gorgas approach has estimated ends at the Presidio survey boundary.
   if (x === -3250 && z === -1500) {
     fitSurvey(distance, infill, x, z, lyonFrancisco, -3197.78, -1439.93, -20, 32, -32, 32)

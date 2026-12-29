@@ -3809,6 +3809,18 @@ export function lombardWhite(b: Batch, lot: Building, near: boolean) {
   return recordProfile(lot,parts)
 }
 
+// Baker stops at Francisco. Reuse one sign texture for both approaches.
+export function bakerStops(b: Batch, owned: Material[]) {
+  const key = stopPost(b, owned, new Wall(b, -3078.1, -1431.8, -3077.1, -1431.8))
+  stopPost(b, owned, new Wall(b, -3090.8, -1452.1, -3091.8, -1452.1), key)
+  for (const [x,z,side] of [[-3077.4,-1430.9,-1],[-3091.3,-1453.4,1]]) {
+    const y = b.at(x,z)
+    b.post(0x757776,x,y-0.1,z,9.1,0.17)
+    b.rod(0x797b78,[x,y+8.9,z],[x+side*2.9,y+9.45,z],0.09)
+    b.box(0x666a65,x+side*3,y+9.45,z,0.93,0.17,0.36)
+  }
+}
+
 // Approximate positions from the four-way stop at Polk and Lombard.
 export function polkStops(b: Batch, owned: Material[]) {
   const key = stopPost(b,owned,new Wall(b,-1040,-1224.45,-1040,-1223.45))

@@ -875,5 +875,11 @@
     "checked": "Compared five views. Fitted the east curb, island and pedestrian crossings.",
     "open": "Verify west edge, Gorgas, Richardson signals, pole offsets, ramp positions, stripe spacing and neighboring buildings.",
     "evidence": "https://www.mapillary.com/app/?pKey=6087506401368996"
+  },
+  "060750127002003": {
+    "name": "Baker at Francisco",
+    "checked": "Compared four views and corrected curbs, crossings and parking.",
+    "open": "Verify Francisco stop controls, pole offsets, ramp positions, stripe spacing and neighboring buildings.",
+    "evidence": "https://www.mapillary.com/app/?pKey=3368587476716089"
   }
 }

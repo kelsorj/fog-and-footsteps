@@ -389,6 +389,8 @@ export class CarFlow {
     for (const r of next) {
       const fraction = occupancy(minutes, r.rank)
       for (const station of r.spaces) {
+        // The Lyon refuge occupies these two west-side spaces.
+        if (r.id === 8583000 && (station === -308 || station === -368)) continue
         if (r.id === 7358000) continue
         if ((r.id === 145000 || r.id === 146000) && station > 0) continue
         // These spaces overlap surveyed curbs at the Richardson fork.

@@ -19,6 +19,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750127002003',
+    image: 'bakerfrancisco',
+    title: 'Baker and Francisco',
+    note: 'Fitted four corners, crossings and Baker stop signs.',
+    walk: './#walk--3088_-1423_0071879',
+    shot: '3368587476716089',
+  },
+  {
     code: '060750127003003',
     image: 'lyonrichardson',
     title: 'Lyon and Richardson',
