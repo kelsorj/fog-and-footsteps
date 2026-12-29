@@ -812,8 +812,8 @@
   },
   "060750102011002": {
     "name": "Lombard west of Hyde",
-    "checked": "Compared 0013919 in six views. Rebuilt yellow frontage with tile edge, iron stairs, two garage doors and balconies. Compared three views of 0023512, rebuilt stepped upper story, balconies, entry and garden stair.",
-    "open": "Confirm roof elevation relative to sidewalk, side and rear openings, driveway slopes and stair dimensions. Verify 0023512 stair dimensions, roof profile and hidden elevations.",
+    "checked": "Compared 0013919 in six views. Rebuilt yellow frontage with tile edge, iron stairs, two garage doors and balconies. Compared three views of 0023512, rebuilt stepped upper story, balconies, entry and garden stair. Compared 0002342 entrance and wings from three angles.",
+    "open": "Confirm roof elevation relative to sidewalk, side and rear openings, driveway slopes and stair dimensions. Verify 0023512 stair dimensions, roof profile and hidden elevations. Confirm 0002342 garage slopes, roof height and courtyard elevations.",
     "evidence": "https://www.mapillary.com/app/?pKey=373481564239076"
   },
   "060750102011003": {

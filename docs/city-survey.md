@@ -1552,6 +1552,8 @@ Galileo Gymnasium 0001683. Compared [Bay](https://www.mapillary.com/app/?pKey=66
 
 Lombard at Polk 26691000. [East](https://www.mapillary.com/app/?pKey=1109327963008521), [west](https://www.mapillary.com/app/?pKey=589928212865219) and [south](https://www.mapillary.com/app/?pKey=753605465894639) by compassdata via Mapillary CC BY-SA 4.0. Both curb sample directions now 100% within one metre. Signs and stripe spacing approximate. Check ramps and exact pole positions.
 
+Lombard 0002342. [East](https://www.mapillary.com/app/?pKey=976732793596930), [center](https://www.mapillary.com/app/?pKey=201973456169998) and [west](https://www.mapillary.com/app/?pKey=742375657577740) by DonWhite via Mapillary CC BY-SA 4.0. Entrance arches, cream walls, tile and garages. Roof height, driveway slopes and courtyard elevations estimated.
+
 Lombard 0023512. [East](https://www.mapillary.com/app/?pKey=968079380416820) and [front](https://www.mapillary.com/app/?pKey=2900282123620154) by WavyPanels, [west](https://www.mapillary.com/app/?pKey=788207899165860) by compassdata via Mapillary CC BY-SA 4.0. White stucco, divided lights, balconies and garden stair. Stair dimensions, roof height and hidden elevations estimated.
 
 Lombard 0013919. [East](https://www.mapillary.com/app/?pKey=373481564239076) by MaxwellBB and [west](https://www.mapillary.com/app/?pKey=294961199656213) by DonWhite via Mapillary CC BY-SA 4.0 reveal garages hidden by a truck in 2021. Estimated roof height from sidewalk to accommodate the visible garage level. Side openings, roof height and driveway grades open. Larkin at Lombard already passes curb sampling. Crossing paint unconfirmed.

@@ -3816,3 +3816,65 @@ export function polkStops(b: Batch, owned: Material[]) {
   stopPost(b,owned,new Wall(b,-1020.2,-1220.5,-1019.2,-1220.5),key)
   stopPost(b,owned,new Wall(b,-1035.3,-1244.8,-1036.3,-1244.8),key)
 }
+
+// DonWhite 201973456169998, 976732793596930 and 742375657577740.
+// Both garage pairs follow their own driveway grade below the common sill.
+export function lombardArcade(b: Batch, lot: Building, near: boolean) {
+  const p=lot.p, parts: Part[]=[]
+  const stucco=0xe5d2bb, trim=0xf4ebda, tile=0xa55839
+  const y=b.at(-813.6,-1249.2), top=y+8.86
+  shell(b,parts,p,lot.base-8,top,stucco,0xb2977d)
+  for(let i=0;i<p.length;i++) {
+    const w=new Wall(b,...p[i],...p[(i+1)%p.length])
+    if(w.len<2.4) continue
+    const mid=w.len/2
+    if(i>6 && i<70) {
+      for(let u=1.28;u<w.len-0.59;u+=2.72)
+        for(const drop of [2.55,5.78,9]) windowPane(w,u,top-drop,1.43,1.73,2)
+      continue
+    }
+    w.ledge(trim,mid,top-0.18,w.len,0.25,0.39)
+    w.ledge(trim,mid,y+5.18,w.len,0.16,0.29)
+    if(i!==76) w.ledge(trim,mid,y+2.02,w.len,0.23,0.36)
+    if(i===76) {
+      arch(w,mid,y-0.5,1.22,2.1,0.93,0.08,trim,0x3f342d)
+      arch(w,mid,y+3.12,1.25,1.03,0.83,0.08,trim,0x514138)
+      w.ledge(trim,mid,y+3.04,w.len,0.16,0.34)
+      for(const side of [-1,1]) {
+        w.ledge(trim,mid+side*1.25,y+0.75,0.24,2.02,0.28,0.14)
+        w.ledge(0x46372d,mid+side*1.62,y+2.23,0.16,0.59,0.21,0.16)
+      }
+    }
+    const count=i===76?1:Math.max(1,Math.round(w.len/1.85))
+    for(let j=0;j<count;j++) {
+      const u=w.len*(j+0.5)/count, span=Math.min(2.4,w.len/count-0.34)
+      windowPane(w,u,y+5.87,span,1.82,3,0,trim)
+      if(i===76) continue
+      windowPane(w,u,y+2.56,span,2.15,4,0,trim)
+      if(near) for(const h of [3,3.43,3.86,4.28])
+        w.ledge(trim,u,y+h,span,0.035,0.044,0.09)
+    }
+    if(i===74 || i===0) windowPane(w,mid,y+0.12,2.15,1.79,4)
+    if(i===70 || i===2 || i===4) {
+      const [x,,z]=w.pt(mid,0,0.41)
+      const floor=b.at(x,z)
+      const doors=i===70?2:1
+      for(let j=0;j<doors;j++) garage(w,i===70?5.18+j*3.38:mid,floor,3.13,0xb9a690,false)
+    }
+    if(i===72 || i===2 || i===76) {
+      hip(panel(w,0,w.len,0.28),w.len,3.8,top,0.56,tile,true)
+      if(near) for(let u=0.12;u<w.len;u+=0.34)
+        w.ledge(0x90553c,u,top-0.21,0.12,0.2,0.58,0.13)
+    }
+  }
+  for(const x of [-820.1,-806.9]) {
+    const ground=b.at(x,-1246.8)
+    b.box(stucco,x,ground+0.23,-1246.8,4.85,0.64,1.5)
+    b.post(0x68503a,x,ground,-1246.8,5.67,0.29)
+    for(let i=0;i<7;i++) {
+      const a=i*2.4
+      b.solid('crown',i%2?0x445239:0x56673b,x+1.51*Math.cos(a),ground+5.21+i*0.49,-1246.8+1.18*Math.sin(a),3.1,3.55,2.84)
+    }
+  }
+  return recordProfile(lot,parts)
+}

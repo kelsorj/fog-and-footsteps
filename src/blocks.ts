@@ -19,6 +19,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750102011002',
+    image: 'lombardarcade',
+    title: 'Lombard arched entrance',
+    note: 'Twin arches, cream stucco, tiled eaves and driveway garages.',
+    walk: './#walk--815_-1235_0002342',
+    shot: '201973456169998',
+  },
+  {
     code: '060750102011003',
     image: 'polklombard',
     title: 'Lombard and Polk',
