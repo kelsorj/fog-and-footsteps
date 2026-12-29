@@ -887,5 +887,11 @@
     "checked": "Compared four views and corrected curbs, crossings and parking.",
     "open": "Verify remaining stop controls, pole offsets, ramp positions, stripe spacing and neighboring buildings.",
     "evidence": "https://www.mapillary.com/app/?pKey=1298162717671794"
+  },
+  "060750129012006": {
+    "name": "Franklin at Francisco",
+    "checked": "Compared four views and corrected curbs, crossings and parking.",
+    "open": "Verify remaining stop controls, pole offsets, ramp positions, stripe spacing and neighboring buildings.",
+    "evidence": "https://www.mapillary.com/app/?pKey=151906890892959"
   }
 }

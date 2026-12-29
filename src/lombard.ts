@@ -3809,6 +3809,18 @@ export function lombardWhite(b: Batch, lot: Building, near: boolean) {
   return recordProfile(lot,parts)
 }
 
+// Franklin looking north and south, Mapillary 1821915562220862 and 1569444424943593.
+export function franklinFranciscoCorner(b: Batch, owned: Material[]) {
+  const key = stopPost(b, owned, new Wall(b, -1313.1, -1428.9, -1312.1, -1428.9))
+  stopPost(b, owned, new Wall(b, -1329.3, -1454.2, -1330.3, -1454.2), key)
+  for (const [x,z,side] of [[-1312.1,-1431.8,-1],[-1330,-1432,1],[-1330,-1452,1],[-1312,-1452.7,-1]]) {
+    const y = b.at(x,z)
+    b.post(0x848584,x,y-0.1,z,9.1,0.18)
+    b.rod(0x858685,[x,y+8.9,z],[x+side*2.9,y+9.45,z],0.09)
+    b.box(0x666a65,x+side*3,y+9.45,z,0.93,0.17,0.36)
+  }
+}
+
 // Northbound Scott, Mapillary 196357429574366.
 export function scottCorner(b: Batch, owned: Material[]) {
   stopPost(b, owned, new Wall(b, -2635, -1429.4, -2634, -1429.4))

@@ -365,6 +365,15 @@ const scottFranciscoFits: CrossingFit[] = [
 ]
 for (const fit of scottFranciscoFits) crossingFits.set(fit[0].join(), fit)
 
+// Francisco widens east of Franklin. Land each crossing on its own curb pair.
+const franklinFranciscoFits: CrossingFit[] = [
+  [[-1331.4,-1445.4,-1331.4,-1437,0],[-1332.7,-1448,-1332.7,-1435.7,0],[1.25,1.25]],
+  [[-1325.4,-1450.9,-1317,-1451.1,0],[-1329.2,-1452.2,-1313,-1452.5,0],[1.35,1.35]],
+  [[-1311.9,-1445.4,-1311.9,-1437,0],[-1309.7,-1449.6,-1309.7,-1434.2,0],[1.25,1.25]],
+  [[-1325.4,-1434.2,-1317,-1434.3,0],[-1329.2,-1431.3,-1313,-1431.4,0],[1.35,1.35]],
+]
+for (const fit of franklinFranciscoFits) crossingFits.set(fit[0].join(), fit)
+
 // Distance along an approach to the outer edge of its crossing. Do not
 // mistake a cross street's parallel markings for a stop line.
 export function crossingEdge([x, z]: Point, [u, v]: Point, marks: Mark[] = []) {
