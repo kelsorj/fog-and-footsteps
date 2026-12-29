@@ -19,6 +19,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750129012007',
+    image: 'vannessfrancisco',
+    title: 'Van Ness and Francisco',
+    note: 'Restored two median ends, yellow crossings and signals.',
+    walk: './#walk--1170_-1457_0009399',
+    shot: '825629175316888',
+  },
+  {
     code: '060750129012006',
     image: 'franklinfrancisco',
     title: 'Franklin and Francisco',

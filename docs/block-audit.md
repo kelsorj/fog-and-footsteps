@@ -352,6 +352,7 @@ For each linked node, record the result of the visual corner and crossing review
 | Baker and Francisco | 1,605 | 0 | Fitted four corners and crossings. |
 | Scott, Francisco and Alhambra | 1,605 | 0 | Fitted four corners and crossings. |
 | Franklin and Francisco | 1,605 | 0 | Fitted four corners and crossings. |
+| Van Ness and Francisco | 1,605 | 0 | Fitted four corners and crossings. |
 
 ## Diller Building on Third
 

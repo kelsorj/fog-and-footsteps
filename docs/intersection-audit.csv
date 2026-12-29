@@ -5395,7 +5395,7 @@ cnn,streets,x,z,status,survey_m,game_m,survey_near_game_pct,game_near_survey_pct
 26703000,BEACH ST / POLK ST,-1028.41,-1756.77,discrepancy,90.7,92.6,74.3,74.3,unknown,3,0
 26704000,NORTH POINT ST / POLK ST,-1028.24,-1651.71,discrepancy,94.7,99.6,63.1,60.2,unknown,4,0
 26705000,BAY ST / VAN NESS AVE,-1174.6,-1546.81,within-tolerance,81.9,80.9,100.0,100.0,yes,3,0
-26706000,FRANCISCO ST / VAN NESS AVE,-1174.43,-1441.14,discrepancy,93.0,27.8,9.1,29.1,yes,5,0
+26706000,FRANCISCO ST / VAN NESS AVE,-1174.43,-1441.14,within-tolerance,93.0,93.8,100.0,100.0,yes,5,0
 26708000,NORTH POINT ST / VAN NESS AVE,-1174.77,-1651.56,partial,76.0,23.0,2.6,0.0,yes,2,0
 26709000,GOUGH ST / UNION ST,-1467.28,-918.07,within-tolerance,101.9,103.7,100.0,100.0,yes,4,0
 26710000,FILBERT ST / GOUGH ST,-1467.38,-1022.81,within-tolerance,105.8,106.6,100.0,100.0,yes,4,0

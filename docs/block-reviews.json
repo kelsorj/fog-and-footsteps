@@ -893,5 +893,11 @@
     "checked": "Compared four views and corrected curbs, crossings and parking.",
     "open": "Verify remaining stop controls, pole offsets, ramp positions, stripe spacing and neighboring buildings.",
     "evidence": "https://www.mapillary.com/app/?pKey=151906890892959"
+  },
+  "060750129012007": {
+    "name": "Van Ness at Francisco",
+    "checked": "Compared four views and corrected curbs, crossings and parking.",
+    "open": "Verify signal phasing, pole offsets, ramp positions, stripe spacing and neighboring buildings.",
+    "evidence": "https://www.mapillary.com/app/?pKey=825629175316888"
   }
 }

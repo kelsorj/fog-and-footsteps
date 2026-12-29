@@ -389,6 +389,11 @@ export class CarFlow {
     for (const r of next) {
       const fraction = occupancy(minutes, r.rank)
       for (const station of r.spaces) {
+        // Exclude curb overlaps and two Francisco stalls inside Van Ness.
+        if ((r.id === 13171101 && station === 126) || (r.id === 13171201 && station === 822) ||
+            (r.id === 13172101 && (station === 825 || station === 885)) ||
+            (r.id === 13172201 && (station === 155 || station === 214 || station === 274)) ||
+            (r.id === 5770000 && (station === -1329 || station === 1328))) continue
         // The Lyon refuge occupies these two west-side spaces.
         if (r.id === 8583000 && (station === -308 || station === -368)) continue
         if (r.id === 7358000) continue

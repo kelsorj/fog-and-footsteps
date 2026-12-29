@@ -374,6 +374,16 @@ const franklinFranciscoFits: CrossingFit[] = [
 ]
 for (const fit of franklinFranciscoFits) crossingFits.set(fit[0].join(), fit)
 
+// Francisco at Van Ness. Keep the east crossing continuous across its two records.
+const vanNessFranciscoFits: CrossingFit[] = [
+  [[-1162,-1434.5,-1189.1,-1434.4,0],[-1159.4,-1433.4,-1189.9,-1433.3,0],[1.35,1.35]],
+  [[-1159.2,-1437.6,-1159,-1445.3,0],[-1157,-1435.8,-1157,-1444.8,0],[1.25,0]],
+  [[-1159,-1446.5,-1158.9,-1449.8,0],[-1157,-1444.8,-1157,-1448.3,0],[0,1.15]],
+  [[-1191.1,-1452.5,-1161.5,-1452,0],[-1189.7,-1451.1,-1159.3,-1450.5,0],[1.55,1.45]],
+  [[-1193.9,-1445.3,-1193.8,-1437.2,0],[-1192.6,-1449.7,-1192.6,-1434.3,0],[1.3,1.3]],
+]
+for (const fit of vanNessFranciscoFits) crossingFits.set(fit[0].join(), fit)
+
 // Distance along an approach to the outer edge of its crossing. Do not
 // mistake a cross street's parallel markings for a stop line.
 export function crossingEdge([x, z]: Point, [u, v]: Point, marks: Mark[] = []) {
@@ -1015,6 +1025,7 @@ export function paintCrossings(g: CanvasRenderingContext2D, cell?: Detail) {
     const centerX = (x + u) / 2
     const centerZ = (z + v) / 2
     if (
+      (Math.abs(centerX + 1174.43) < 20 && Math.abs(centerZ + 1441.14) < 13) || // Francisco and Van Ness
       (Math.abs(centerX + 1173.87) < 22 && Math.abs(centerZ + 601.97) < 15) || // Broadway and Van Ness
       (Math.abs(centerX + 440.12) < 14 && Math.abs(centerZ - 0.29) < 14) || // California and Jones
       (Math.abs(centerX + 8659.19) < 14 && Math.abs(centerZ - 4652.45) < 14) || // 40th and Vicente

@@ -51,6 +51,13 @@ const lyon = [
   { x:-3198.4, z:-1511.6, dx:-1, dz:-1 },
 ]
 
+const vanNessFrancisco = [
+  { x:-1190.6, z:-1452.1, dx:1, dz:1 },
+  { x:-1158.4, z:-1451.8, dx:-1, dz:1 },
+  { x:-1190.4, z:-1431.4, dx:1, dz:-1 },
+  { x:-1158.4, z:-1432, dx:-1, dz:-1 },
+]
+
 const francisco = [
   { x:-3180.2, z:-1447.9, dx:1, dz:1 },
   { x:-3169.1, z:-1433.1, dx:1, dz:-1 },
@@ -89,6 +96,7 @@ export const bayJunctions = [
     { x: -873.3, z: -1537.3, dx: -1, dz: -1 },
   ] },
   { tile: "-3_-7", x: -734.63, z: -1549.14, poles: hyde },
+  { tile: "-5_-6", x: -1174.43, z: -1441.14, poles: vanNessFrancisco, arms: signalArms(vanNessFrancisco) },
   { tile: "-13_-7", x: -3196.01, z: -1496.74, poles: lyon, arms: [{ ...lyon[0], reach: 8 }] },
   { tile: "-13_-6", x: -3154.73, z: -1440.04, poles: francisco, arms: signalArms(francisco) },
   { tile: "-13_-6", x: -3067.5, z: -1335.69, poles: bakerChestnut, arms: signalArms(bakerChestnut) },
@@ -135,6 +143,14 @@ export function baySignalPosts(b: Batch, tile: string) {
   for (const junction of bayJunctions) {
     if (junction.tile !== tile || !junction.arms) continue
     bayMasts(b, junction.arms)
+    if (junction.poles === vanNessFrancisco) {
+      // South median tree visible looking down Van Ness from Francisco.
+      const x = -1174.8, z = -1421.5, y = b.at(x,z)
+      b.post(0x584536,x,y,z,5.6,0.32)
+      b.solid('crown',0x435833,x,y+6,z,6.2,5.1,6.5)
+      b.solid('crown',0x52683e,x+1.2,y+7,z+1,4.8,4.5,5)
+      continue
+    }
     if (junction.poles === bakerChestnut || junction.poles === francisco || junction.poles === lyon) continue
     const center = junction.x
     for (const side of [-1,1]) {
