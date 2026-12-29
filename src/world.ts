@@ -3058,7 +3058,7 @@ export class CityWorld {
       baySignals(b)
       northPointStop(b, block.owned)
     }
-    if (near && (key === "-4_-7" || key === "-5_-7" || key === "-5_-5")) baySignalPosts(b, key)
+    if (near && (key === "-4_-7" || key === "-5_-7" || key === "-5_-5" || key === "-6_-5")) baySignalPosts(b, key)
     if (near && key === "-5_-7") bayMasts(b, westBayArms)
     if (near && key === "-4_-7") northViewCourt(b, block.owned)
     if (near && key === "-2_-7") bayMasts(b, jonesArms)

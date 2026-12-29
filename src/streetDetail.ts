@@ -240,6 +240,14 @@ const hydeNorthFits: CrossingFit[] = [
   [[-739.2,-1664.3,-730.9,-1664.3,0],[-742.8,-1666,-727.4,-1666,0],[1.1,1.1]],
 ]
 // Bay and Van Ness. Extend the walking paths onto the surveyed returns.
+// Franklin and Lombard. The east stripes clear the median nose at +10.65 m.
+const frankLombardFits: CrossingFit[] = [
+  [[-1312.7,-1241.8,-1311.9,-1218.1,0],[-1311.9,-1242.4,-1311.9,-1212.9,0],[1.65,1.65]],
+  [[-1325.1,-1242.9,-1316.8,-1243.1,0],[-1330.3,-1243,-1311.6,-1243,0],[1.65,1.65]],
+  [[-1329.5,-1214.2,-1314.8,-1214.6,0],[-1330.4,-1212.5,-1311.5,-1212.5,0],[1.65,1.65]],
+]
+for (const fit of frankLombardFits) crossingFits.set(fit[0].join(), fit)
+
 const vanLombardFits: CrossingFit[] = [
   [[-1159,-1226.9,-1159.2,-1241.1,0],[-1156.4,-1223.9,-1156.4,-1240.5,0],[1.65,1.65]],
   [[-1177,-1219.7,-1161.8,-1223.7,0],[-1177.1,-1219.6,-1158.6,-1221.8,0],[0,1.65]],

@@ -18,6 +18,17 @@ const leavenworth = [
   { x: -578.7, z: -1539.1, dx: -1, dz: -1 },
 ]
 
+const franklin = [
+  { x:-1331.7, z:-1241.5, dx:1, dz:1 },
+  { x:-1310.2, z:-1241.5, dx:-1, dz:1 },
+  { x:-1331.7, z:-1214, dx:1, dz:-1 },
+  { x:-1310.2, z:-1214, dx:-1, dz:-1 },
+]
+export const franklinArms = [
+  { ...franklin[0], reach: 7.5 },
+  { ...franklin[3], reach: -7.5 },
+]
+
 export const bayJunctions = [
   { tile: '-5_-7', x: -1028.07, z: -1546.96, poles: [
     { x: -1037.1, z: -1556.7, dx: 1, dz: 1 },
@@ -38,6 +49,7 @@ export const bayJunctions = [
     { x: -873.3, z: -1537.3, dx: -1, dz: -1 },
   ] },
   { tile: "-3_-7", x: -734.63, z: -1549.14, poles: hyde },
+  { tile: "-6_-5", x: -1320.92, z: -1227.41, poles: franklin },
   { tile: "-5_-5", x: -1174.55, z: -1227.49, poles: [
     { x: -1192, z: -1241, dx: 1, dz: 1 },
     { x: -1157, z: -1240.6, dx: -1, dz: 1 },
@@ -74,6 +86,23 @@ export function baySignals(b: Batch) {
 
 export function baySignalPosts(b: Batch, tile: string) {
   if (tile === "-5_-7") fortMasonGate(b)
+  if (tile === "-6_-5") {
+    bayMasts(b, franklinArms)
+    for (const side of [-1,1]) {
+      const z=side<0?-1227.57:-1227.79
+      const x=-1320.92+side*12
+      const y=b.at(x,z)
+      b.post(0x666865,x,y,z,8.6,0.18)
+      for(const sign of [-1,1]) {
+        b.rod(0x696b69,[x,y+8.52,z],[x,y+9.23,z+sign*3.1],0.095)
+        b.box(0x666a65,x,y+9.23,z+sign*3.1,0.37,0.17,0.94)
+      }
+      for(let i=0;i<19;i++) {
+        const u=x+side*(i+0.9)
+        b.solid('crown',i%2?0x465331:0x526035,u,b.at(u,z)+0.39,z,1.42,0.73,0.96)
+      }
+    }
+  }
   for (const { x, z, dx, dz } of bayJunctions.filter(j => j.tile === tile).flatMap(j => j.poles)) {
     const y = b.at(x, z)
     // At Larkin both lamps stand on the east side of the crossing.

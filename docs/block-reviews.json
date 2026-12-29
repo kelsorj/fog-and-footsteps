@@ -827,5 +827,11 @@
     "checked": "Compared three views of 26696000. Fitted all four corners and crossings, added signals and vehicle stops.",
     "open": "Verify pole offsets, ramp positions, stripe spacing and neighboring buildings.",
     "evidence": "https://www.mapillary.com/app/?pKey=794215175348985"
+  },
+  "060750129011004": {
+    "name": "Lombard at Franklin",
+    "checked": "Compared three views of 26699000. Fitted all four corners and three crossings, added signals and vehicle stops.",
+    "open": "Verify pole offsets, ramp positions, stripe spacing and neighboring buildings.",
+    "evidence": "https://www.mapillary.com/app/?pKey=438264141826503"
   }
 }

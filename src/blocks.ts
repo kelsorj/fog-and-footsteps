@@ -19,6 +19,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750129011004',
+    image: 'franklombard',
+    title: 'Lombard and Franklin',
+    note: 'Surveyed corners, three crossings, signals and vehicle stops.',
+    walk: './#walk--1298_-1235_0005273',
+    shot: '438264141826503',
+  },
+  {
     code: '060750102011004',
     image: 'vanlombard',
     title: 'Lombard and Van Ness',
