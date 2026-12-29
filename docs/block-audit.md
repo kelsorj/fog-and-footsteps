@@ -355,6 +355,8 @@ For each linked node, record the result of the visual corner and crossing review
 | Van Ness and Francisco | 1,605 | 0 | Fitted four corners and crossings. |
 | Baker and Francisco southeast home | 1,605 | 0 | Rebuilt both street facades of 0150512. Five checks pending. |
 
+Baker 0154947. Compared [front](https://www.mapillary.com/app/?pKey=195061619683523) by GoProMAX3M and [north](https://www.mapillary.com/app/?pKey=541871680594294) by WavyPanels via Mapillary CC BY-SA 4.0. Kept surveyed height. Verify entry depth, driveway paving and roof. No verified count change.
+
 Baker 0157356. Compared [front](https://www.mapillary.com/app/?pKey=3368587476716089) and [north](https://www.mapillary.com/app/?pKey=692113878900324) by GoProMAX3M and [south](https://www.mapillary.com/app/?pKey=541871680594294) by WavyPanels via Mapillary CC BY-SA 4.0. Rebuilt two bays and the entrance. Roof and setback checks remain open. No verified count change.
 
 Baker corner home 0150512. Compared [Baker](https://www.mapillary.com/app/?pKey=692113878900324), [Francisco](https://www.mapillary.com/app/?pKey=1214932152711782) and [corner](https://www.mapillary.com/app/?pKey=549439390377556) by GoProMAX3M, June 2022, Mapillary CC BY-SA 4.0. Kept mapped height. Verify roof outline, ground-floor details behind shrubs and the gate setback. No verified building added.

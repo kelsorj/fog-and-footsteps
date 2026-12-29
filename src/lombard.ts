@@ -4040,3 +4040,55 @@ export function bakerIvoryHouse(b: Batch, lot: Building, near: boolean) {
   }
   return recordProfile(lot, parts)
 }
+
+// Baker south of Francisco. WavyPanels 541871680594294 and GoProMAX3M
+// 3368587476716089 show a continuous two-storey bay over the garage.
+export function bakerOliveHouse(b: Batch, lot: Building, near: boolean) {
+  const parts: Part[] = [], p = lot.p
+  const paint = 0xb2ae96, trim = 0xf7f2e5, clay = 0x9f5039
+  const w = new Wall(b, ...p[4], ...p[5])
+  const floor = lot.base, top = lot.top, belt = top - 5.99
+  shell(b, parts, p, floor - 5, top, paint, 0x938977)
+  // Narrow utility door, flat sectional garage, then a recessed entry.
+  w.face('flat', trim, 0.22, floor - 0.22, 0.98, 2.25, 0.035)
+  w.face('flat', 0x999585, 0.29, floor - 0.22, 0.84, 2.18, 0.055)
+  w.face('flat', trim, 1.47, floor - 0.29, 2.71, 2.62, 0.035)
+  w.face('flat', 0xc3bda9, 1.56, floor - 0.29, 2.53, 2.51, 0.055)
+  for (let i = 1; i < 4; i++)
+    w.face('flat', 0x8a8575, 1.56, floor + i * 0.55, 2.53, 0.026, 0.068)
+  arch(w, 5.27, floor - 0.13, 0.81, 2.01, 0.31, 0.048, paint, 0x302824)
+  w.ledge(0xb09e89, 5.27, floor + 0.05, 1.6, 0.12, 0.36, 0.15)
+  if (near) {
+    w.ledge(0x635845, 1, floor + 0.94, 0.045, 0.14, 0.06, 0.085)
+    w.ledge(0x4a4641, 0.71, floor + 2.26, 0.15, 0.24, 0.16, 0.1)
+    for (const u of [4.64, 5.52, 5.7]) w.ledge(0x907969, u, floor + 1.11, 0.046, 1.97, 0.05, 0.097)
+    for (let i = 0; i < 4; i++) {
+      const d = 0.55 + i * 0.35
+      const [x, , z] = w.pt(5.26, 0, d)
+      w.ledge(0x97634d, 5.26, b.at(x, z) + 0.016, 1.56, 0.038, 0.34, d)
+    }
+  }
+  const outline: [number, number][] = [[1.39, -0.02], [1.39, 0.28], [2.48, 0.84],
+    [3.72, 0.84], [4.81, 0.28], [4.81, -0.02]]
+  const bay = outline.map(([u, d]): [number, number] => {
+    const [x, , z] = w.pt(u, 0, d)
+    return [x, z]
+  })
+  shell(b, parts, bay, belt, top, paint, 0x938977)
+  w.ledge(paint, 3.1, belt, 3.39, 0.12, 0.51, 0.245)
+  w.ledge(paint, 3.1, belt, 1.91, 0.12, 0.37, 0.65)
+  for (let i = 1; i <= 3; i++) {
+    const face = new Wall(b, ...bay[i], ...bay[i + 1])
+    for (const drop of [2.06, 5.42]) {
+      const y = top - drop, h = drop === 2.06 ? 1.46 : 1.76
+      windowPane(face, face.len / 2, y, face.len - 0.16, h, 1, 0.015, trim)
+      if (near) face.ledge(trim, face.len / 2, y + h * 0.56, face.len - 0.25, 0.043, 0.05, 0.078)
+    }
+    face.ledge(0xebe3cf, face.len / 2, top - 0.19, face.len + 0.05, 0.12, 0.28)
+    face.ledge(clay, face.len / 2, top - 0.06, face.len + 0.09, 0.16, 0.39)
+    if (near) for (let u = 0.08; u < face.len; u += 0.18)
+      b.rod(0xb76745, face.pt(u, top + 0.06, -0.08), face.pt(u, top - 0.04, 0.22), 0.115)
+  }
+  w.ledge(clay, w.len / 2, top - 0.06, w.len + 0.05, 0.16, 0.36)
+  return recordProfile(lot, parts)
+}

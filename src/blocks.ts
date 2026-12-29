@@ -20,6 +20,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750127003002',
+    image: 'bakerolivehouse',
+    title: 'Olive bay windows on Baker',
+    note: 'Rebuilt olive stucco, two-story bay, garage and arched entrance.',
+    walk: './#walk--3088_-1415_0154947',
+    shot: '195061619683523',
+  },
+  {
+    code: '060750127003002',
     image: 'bakerivoryhouse',
     title: 'Baker south of Francisco',
     note: 'Rebuilt ivory facade, two tiled bays, garage and gated entrance.',
