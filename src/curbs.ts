@@ -1,3 +1,4 @@
+import bretFrancisco from "./bretFrancisco.json" with { type: "json" }
 import polkFrancisco from "./polkFrancisco.json" with { type: "json" }
 import vanNessFrancisco from "./vanNessFrancisco.json" with { type: "json" }
 import franklinFrancisco from "./franklinFrancisco.json" with { type: "json" }
@@ -264,6 +265,9 @@ export function curbMesh(
     fitSurvey(distance, infill, x, z, vanNessFrancisco, -1174.43, -1441.14, -32, 32, -32, 32)
   if ((x === -1250 || x === -1000) && z === -1500)
     fitSurvey(distance, infill, x, z, polkFrancisco, -1027.91, -1441.07, -32, 32, -32, 32)
+  // Survey lines end ten metres into Bret Harte. Blend out north of the returns.
+  if ((x === -750 || x === -500) && z === -1500)
+    fitSurvey(distance, infill, x, z, bretFrancisco, -511.09, -1444.74, -32, 32, -19, 32)
   // The Gorgas approach has estimated ends at the Presidio survey boundary.
   if (x === -3250 && z === -1500) {
     fitSurvey(distance, infill, x, z, lyonFrancisco, -3197.78, -1439.93, -20, 32, -32, 32)

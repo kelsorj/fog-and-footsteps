@@ -4376,7 +4376,7 @@ cnn,streets,x,z,status,survey_m,game_m,survey_near_game_pct,game_near_survey_pct
 25529000,HOUSTON ST / JONES ST,-440.86,-1393.69,within-tolerance,85.2,79.8,90.3,96.9,unknown,0,0
 25530000,LEAVENWORTH ST / LOMBARD ST,-587.51,-1234.84,discrepancy,89.8,122.0,82.3,61.3,yes,4,0
 25531000,CHESTNUT ST / LEAVENWORTH ST,-587.28,-1339.75,within-tolerance,104.7,105.5,100.0,100.0,yes,4,0
-25532000,BRET HARTE TER / FRANCISCO ST,-511.09,-1444.74,discrepancy,75.7,98.2,95.4,75.8,unknown,0,0
+25532000,BRET HARTE TER / FRANCISCO ST,-511.09,-1444.74,discrepancy,75.7,95.4,100.0,80.6,unknown,0,0
 25533000,BAY ST / COLUMBUS AVE,-471.38,-1549.85,within-tolerance,71.3,76.6,100.0,100.0,yes,4,0
 25534000,COLUMBUS AVE / JONES ST,-440.85,-1513.25,within-tolerance,150.8,186.4,100.0,100.0,yes,1,0
 25535000,BAY ST / JONES ST,-441.22,-1549.79,within-tolerance,90.0,88.9,100.0,100.0,yes,4,0

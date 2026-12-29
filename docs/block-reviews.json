@@ -911,5 +911,11 @@
     "checked": "Compared four views and corrected curbs, crossings and vehicle stops.",
     "open": "Verify sign lettering, pole offsets, ramp positions, stripe spacing and neighboring buildings.",
     "evidence": "https://www.mapillary.com/app/?pKey=780979929811886"
+  },
+  "060750102022007": {
+    "name": "Bret Harte at Francisco",
+    "checked": "Fitted curb returns and adjusted parking and center stripe.",
+    "open": "Survey stops on the north arm. Verify current paint, parking and surrounding buildings.",
+    "evidence": "https://www.mapillary.com/app/?pKey=419140206164555"
   }
 }

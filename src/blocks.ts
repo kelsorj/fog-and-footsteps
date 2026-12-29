@@ -19,6 +19,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750102022007',
+    image: 'bretfrancisco',
+    title: 'Bret Harte Terrace and Francisco',
+    note: 'Adjusted curbs and parking and removed the yellow stripe toward Jones.',
+    walk: './#walk--481_-1450_0140407',
+    shot: '419140206164555',
+  },
+  {
     code: '060750127003002',
     image: 'bakerolivehouse',
     title: 'Olive bay windows on Baker',

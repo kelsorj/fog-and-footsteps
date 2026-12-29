@@ -965,6 +965,8 @@ function groundTexture(
         g.stroke()
         continue
       }
+      // Residential approach from Jones, WavyPanels 419140206164555.
+      if (ax === -440.89 && az === -1444.68 && bx === -511.09) continue
       // No center stripe on Francisco either side of Polk.
       if (az === -1441.07 && ax === -1027.91 && bx === -1174.43 ||
           ax === -942.73 && bx === -1027.91 && bz === -1441.07) continue

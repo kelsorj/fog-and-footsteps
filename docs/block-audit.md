@@ -355,6 +355,8 @@ For each linked node, record the result of the visual corner and crossing review
 | Van Ness and Francisco | 1,605 | 0 | Fitted four corners and crossings. |
 | Baker and Francisco southeast home | 1,605 | 0 | Rebuilt both street facades of 0150512. Five checks pending. |
 
+Bret Harte Terrace at Francisco 25532000. [East](https://www.mapillary.com/app/?pKey=419140206164555) by WavyPanels via Mapillary CC BY-SA 4.0. Used raw GPS as the computed camera was inside a block. Survey stops ten metres up Bret Harte. Survey to game agreement rose from 95.4% to 100%, reverse from 75.8% to 80.6%. Still open. Separately, retain the split at 35077000 pending reconciliation of the straight survey with [street imagery](https://www.mapillary.com/app/?pKey=814099733151885).
+
 Baker 0154947. Compared [front](https://www.mapillary.com/app/?pKey=195061619683523) by GoProMAX3M and [north](https://www.mapillary.com/app/?pKey=541871680594294) by WavyPanels via Mapillary CC BY-SA 4.0. Kept surveyed height. Verify entry depth, driveway paving and roof. No verified count change.
 
 Baker 0157356. Compared [front](https://www.mapillary.com/app/?pKey=3368587476716089) and [north](https://www.mapillary.com/app/?pKey=692113878900324) by GoProMAX3M and [south](https://www.mapillary.com/app/?pKey=541871680594294) by WavyPanels via Mapillary CC BY-SA 4.0. Rebuilt two bays and the entrance. Roof and setback checks remain open. No verified count change.
