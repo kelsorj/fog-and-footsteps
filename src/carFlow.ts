@@ -391,6 +391,8 @@ export class CarFlow {
       for (const station of r.spaces) {
         if (r.id === 7358000) continue
         if ((r.id === 145000 || r.id === 146000) && station > 0) continue
+        // These spaces overlap surveyed curbs at the Richardson fork.
+        if ((r.id === 11009101 && station === 935) || (r.id === 11009201 && station === 168) || (r.id === 8466000 && station === 369)) continue
         // Eastbound Brannan has a bike lane and turn pocket at Second.
         if (r.id === 3074000 && station < 0) continue
         // Keep car bodies clear of the two covered Brannan parklet bays.

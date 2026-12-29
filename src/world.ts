@@ -844,6 +844,13 @@ function groundTexture(
     g.fillRect(-1895.5,-1239.31,0.28,10.97)
     g.restore()
   }
+  if (near && x === -3000 && z === -1250) {
+    g.save()
+    g.fillStyle = 'rgba(250,248,232,0.84)'
+    g.fillRect(-2950.6,-1225.77,0.28,10.88)
+    g.fillRect(-2926,-1238.78,0.28,11.73)
+    g.restore()
+  }
   // Setback stop bars on both Lombard approaches to Gough.
   if (near && x === -1500 && z === -1250) {
     g.save()
@@ -940,6 +947,14 @@ function groundTexture(
         continue
       }
       if (ax === -1204.51 && az === -1594.48) continue // Unmarked Fort Mason gate
+      // End the stripe west of the Richardson refuge.
+      if (ax === -2981.56 && az === -1238.69 && bx === -3084.93) {
+        g.lineWidth = 0.18
+        g.strokeStyle = '#d9a33e'
+        draw([[-3008, -1231.35], [-3071.93, -1231.21]])
+        g.stroke()
+        continue
+      }
       // Only simple spans get a center stripe. Routing endpoints are not crossings.
       if (w < 8 || p.length > 3 || (ax === 1462.34 && az === 2101.8 && bx === 1381.74 && bz === 2095.19) || unstripedClarence(ax, az, bx, bz)) continue
       const a = p[0],
@@ -3073,7 +3088,7 @@ export class CityWorld {
       baySignals(b)
       northPointStop(b, block.owned)
     }
-    if (near && (key === "-4_-7" || key === "-5_-7" || key === "-5_-5" || key === "-6_-5" || key === "-8_-5")) baySignalPosts(b, key)
+    if (near && (key === "-4_-7" || key === "-5_-7" || key === "-5_-5" || key === "-6_-5" || key === "-8_-5" || key === "-12_-5")) baySignalPosts(b, key)
     if (near && key === "-5_-7") bayMasts(b, westBayArms)
     if (near && key === "-4_-7") northViewCourt(b, block.owned)
     if (near && key === "-2_-7") bayMasts(b, jonesArms)

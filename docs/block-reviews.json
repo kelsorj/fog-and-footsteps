@@ -845,5 +845,17 @@
     "checked": "Compared three views of 26737000. Fitted all four corners and four crossings, added signals and vehicle stops.",
     "open": "Verify pole offsets, ramp positions, stripe spacing and neighboring buildings.",
     "evidence": "https://www.mapillary.com/app/?pKey=237758878745763"
+  },
+  "060750128013001": {
+    "name": "Lombard at Broderick",
+    "checked": "Compared the connected Richardson and Broderick junctions. Fitted nine curb polygons.",
+    "open": "Verify Richardson signals, pole offsets, ramp positions, stripe spacing and neighboring buildings.",
+    "evidence": "https://www.mapillary.com/app/?pKey=2941245322783171"
+  },
+  "060750128013003": {
+    "name": "Lombard at Richardson",
+    "checked": "Compared the connected Richardson and Broderick junctions. Fitted nine curb polygons.",
+    "open": "Verify Richardson signals, pole offsets, ramp positions, stripe spacing and neighboring buildings.",
+    "evidence": "https://www.mapillary.com/app/?pKey=385064989701161"
   }
 }

@@ -19,6 +19,22 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750128013003',
+    image: 'richardsoncurve',
+    title: 'Lombard and Richardson',
+    note: 'Fitted the fork, curved divider, crossings and vehicle stops.',
+    walk: './#walk--2957_-1232_0010699',
+    shot: '385064989701161',
+  },
+  {
+    code: '060750128013001',
+    image: 'brodericklombard',
+    title: 'Lombard and Broderick',
+    note: 'Fitted the fork, curved divider, crossings and Broderick signals.',
+    walk: './#walk--2958_-1220_0003385',
+    shot: '2941245322783171',
+  },
+  {
     code: '060750129022002',
     image: 'buchananlombard',
     title: 'Lombard and Buchanan',

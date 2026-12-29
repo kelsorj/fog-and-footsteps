@@ -37,6 +37,13 @@ const buchanan = [
   { x:-1896.6, z:-1214.1, dx:-1, dz:-1 },
 ]
 
+const broderick = [
+  { x:-2948.5, z:-1242.4, dx:1, dz:1 },
+  { x:-2927.9, z:-1240.9, dx:-1, dz:1 },
+  { x:-2948.6, z:-1212.5, dx:1, dz:-1 },
+  { x:-2927.8, z:-1213.3, dx:-1, dz:-1 },
+]
+
 function signalArms(poles: typeof franklin) {
   return [{ ...poles[0], reach: 7.5 }, { ...poles[3], reach: -7.5 }]
 }
@@ -61,6 +68,7 @@ export const bayJunctions = [
     { x: -873.3, z: -1537.3, dx: -1, dz: -1 },
   ] },
   { tile: "-3_-7", x: -734.63, z: -1549.14, poles: hyde },
+  { tile: "-12_-5", x: -2938.15, z: -1226.22, poles: broderick, arms: signalArms(broderick) },
   { tile: "-8_-5", x: -1907.61, z: -1227.04, poles: buchanan, arms: signalArms(buchanan) },
   { tile: "-6_-5", x: -1467.58, z: -1227.33, poles: gough, arms: signalArms(gough) },
   { tile: "-6_-5", x: -1320.92, z: -1227.41, poles: franklin, arms: signalArms(franklin) },
@@ -105,6 +113,8 @@ export function baySignalPosts(b: Batch, tile: string) {
     bayMasts(b, junction.arms)
     const center = junction.x
     for (const side of [-1,1]) {
+      // The west divider curves toward Richardson and has no hedge.
+      if (junction.poles === broderick && side < 0) continue
       const z=junction.z-(side<0?0.16:0.38)
       const x=center+side*12
       const y=b.at(x,z)

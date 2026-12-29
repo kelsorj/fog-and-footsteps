@@ -1,3 +1,4 @@
+import richardsonBroderick from "./richardsonBroderick.json" with { type: "json" }
 import buchananLombard from "./buchananLombard.json" with { type: "json" }
 import goughLombard from "./goughLombard.json" with { type: "json" }
 import frankLombard from "./frankLombard.json" with { type: "json" }
@@ -230,6 +231,9 @@ export function curbMesh(
     fitSurvey(distance, infill, x, z, goughLombard, -1467.58, -1227.33, -32, 32, -32, 32)
   if (x === -2000 && (z === -1500 || z === -1250))
     fitSurvey(distance, infill, x, z, buchananLombard, -1907.61, -1227.04, -32, 32, -32, 32)
+  // One survey across the fork keeps the curved divider continuous.
+  if ((x === -3250 || x === -3000) && (z === -1500 || z === -1250))
+    fitSurvey(distance, infill, x, z, richardsonBroderick, -2960, -1232, -60, 56, -44, 40)
   crossings.fill(4)
   // Use the full pedestrian routes, before the stripe ends were trimmed.
   // Crossing lines end just inside the road. Carry the center of each
