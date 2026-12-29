@@ -248,6 +248,15 @@ const frankLombardFits: CrossingFit[] = [
 ]
 for (const fit of frankLombardFits) crossingFits.set(fit[0].join(), fit)
 
+// Keep both crossings inside the planted islands at Gough.
+const goughLombardFits: CrossingFit[] = [
+  [[-1478.4,-1216.8,-1478.6,-1239.6,0],[-1476.3,-1213.5,-1476.3,-1241.8,0],[1.65,1.65]],
+  [[-1461.1,-1217.5,-1461.2,-1241.4,0],[-1459,-1213.5,-1459,-1241.85,0],[1.65,1.65]],
+  [[-1471.8,-1242.9,-1463.5,-1243.1,0],[-1475.4,-1243,-1459.7,-1243,0],[1.65,1.65]],
+  [[-1476.2,-1215,-1464,-1215.2,0],[-1475.4,-1212.2,-1459.7,-1212.2,0],[1.65,1.65]],
+]
+for (const fit of goughLombardFits) crossingFits.set(fit[0].join(), fit)
+
 const vanLombardFits: CrossingFit[] = [
   [[-1159,-1226.9,-1159.2,-1241.1,0],[-1156.4,-1223.9,-1156.4,-1240.5,0],[1.65,1.65]],
   [[-1177,-1219.7,-1161.8,-1223.7,0],[-1177.1,-1219.6,-1158.6,-1221.8,0],[0,1.65]],

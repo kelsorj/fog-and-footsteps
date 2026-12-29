@@ -343,6 +343,7 @@ For each linked node, record the result of the visual corner and crossing review
 | Lombard 0002342 | 1,605 | 0 | Arched entrance, tile and garages. |
 | Lombard and Van Ness | 1,605 | 0 | Fitted four corners and crossings. |
 | Lombard and Franklin | 1,605 | 0 | Fitted four corners and three crossings. |
+| Lombard and Gough | 1,605 | 0 | Fitted four corners and four crossings. |
 
 ## Diller Building on Third
 

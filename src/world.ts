@@ -837,6 +837,14 @@ function groundTexture(
     g.fillText('STOP',0,0,116)
     g.restore()
   }
+  // Setback stop bars on both Lombard approaches to Gough.
+  if (near && x === -1500 && z === -1250) {
+    g.save()
+    g.fillStyle = 'rgba(250,248,232,0.84)'
+    g.fillRect(-1479.94,-1226.53,0.28,10.87)
+    g.fillRect(-1455.55,-1239.56,0.28,10.87)
+    g.restore()
+  }
   // Eastbound Lombard at Polk, Mapillary 1109327963008521.
   if (near && x === -1250 && z === -1250) {
     g.save()
