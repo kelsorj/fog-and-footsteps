@@ -839,5 +839,11 @@
     "checked": "Compared three views of 26715000. Fitted all four corners and four crossings, added signals and vehicle stops.",
     "open": "Verify pole offsets, ramp positions, stripe spacing and neighboring buildings.",
     "evidence": "https://www.mapillary.com/app/?pKey=329323045642878"
+  },
+  "060750129022002": {
+    "name": "Lombard at Buchanan",
+    "checked": "Compared three views of 26737000. Fitted all four corners and four crossings, added signals and vehicle stops.",
+    "open": "Verify pole offsets, ramp positions, stripe spacing and neighboring buildings.",
+    "evidence": "https://www.mapillary.com/app/?pKey=237758878745763"
   }
 }

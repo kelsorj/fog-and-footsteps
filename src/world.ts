@@ -837,6 +837,13 @@ function groundTexture(
     g.fillText('STOP',0,0,116)
     g.restore()
   }
+  if (near && x === -2000 && z === -1250) {
+    g.save()
+    g.fillStyle = 'rgba(250,248,232,0.84)'
+    g.fillRect(-1920,-1226.31,0.28,10.68)
+    g.fillRect(-1895.5,-1239.31,0.28,10.97)
+    g.restore()
+  }
   // Setback stop bars on both Lombard approaches to Gough.
   if (near && x === -1500 && z === -1250) {
     g.save()
@@ -3066,7 +3073,7 @@ export class CityWorld {
       baySignals(b)
       northPointStop(b, block.owned)
     }
-    if (near && (key === "-4_-7" || key === "-5_-7" || key === "-5_-5" || key === "-6_-5")) baySignalPosts(b, key)
+    if (near && (key === "-4_-7" || key === "-5_-7" || key === "-5_-5" || key === "-6_-5" || key === "-8_-5")) baySignalPosts(b, key)
     if (near && key === "-5_-7") bayMasts(b, westBayArms)
     if (near && key === "-4_-7") northViewCourt(b, block.owned)
     if (near && key === "-2_-7") bayMasts(b, jonesArms)

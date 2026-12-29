@@ -1,3 +1,4 @@
+import buchananLombard from "./buchananLombard.json" with { type: "json" }
 import goughLombard from "./goughLombard.json" with { type: "json" }
 import frankLombard from "./frankLombard.json" with { type: "json" }
 import vanLombard from "./vanLombard.json" with { type: "json" }
@@ -227,6 +228,8 @@ export function curbMesh(
     fitSurvey(distance, infill, x, z, frankLombard, -1320.92, -1227.41, -32, 32, -32, 32)
   if ((x === -1500 || x === -1750) && (z === -1500 || z === -1250))
     fitSurvey(distance, infill, x, z, goughLombard, -1467.58, -1227.33, -32, 32, -32, 32)
+  if (x === -2000 && (z === -1500 || z === -1250))
+    fitSurvey(distance, infill, x, z, buchananLombard, -1907.61, -1227.04, -32, 32, -32, 32)
   crossings.fill(4)
   // Use the full pedestrian routes, before the stripe ends were trimmed.
   // Crossing lines end just inside the road. Carry the center of each

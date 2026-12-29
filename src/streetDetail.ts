@@ -257,6 +257,15 @@ const goughLombardFits: CrossingFit[] = [
 ]
 for (const fit of goughLombardFits) crossingFits.set(fit[0].join(), fit)
 
+// Buchanan flares north of Lombard. The south corners have distinct radii.
+const buchananLombardFits: CrossingFit[] = [
+  [[-1911.8,-1242,-1903.4,-1242,0],[-1916.5,-1242.5,-1898.2,-1242.5,0],[1.65,1.65]],
+  [[-1898.8,-1240.2,-1898.9,-1216,0],[-1899,-1241.5,-1899,-1212.6,0],[1.65,1.65]],
+  [[-1901,-1214,-1914,-1214.4,0],[-1899.5,-1212,-1915.3,-1212,0],[1.65,1.65]],
+  [[-1916.6,-1216.1,-1916.5,-1239.6,0],[-1916.2,-1213.3,-1916.2,-1241.5,0],[1.65,1.65]],
+]
+for (const fit of buchananLombardFits) crossingFits.set(fit[0].join(), fit)
+
 const vanLombardFits: CrossingFit[] = [
   [[-1159,-1226.9,-1159.2,-1241.1,0],[-1156.4,-1223.9,-1156.4,-1240.5,0],[1.65,1.65]],
   [[-1177,-1219.7,-1161.8,-1223.7,0],[-1177.1,-1219.6,-1158.6,-1221.8,0],[0,1.65]],

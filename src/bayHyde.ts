@@ -30,12 +30,16 @@ const gough = [
   { x:-1477.7, z:-1214, dx:1, dz:-1 },
   { x:-1457.4, z:-1214.1, dx:-1, dz:-1 },
 ]
-export const lombardArms = [
-  { ...gough[0], reach: 7.5 },
-  { ...gough[3], reach: -7.5 },
-  { ...franklin[0], reach: 7.5 },
-  { ...franklin[3], reach: -7.5 },
+const buchanan = [
+  { x:-1917.6, z:-1241.1, dx:1, dz:1 },
+  { x:-1897.4, z:-1241.1, dx:-1, dz:1 },
+  { x:-1917.8, z:-1214.1, dx:1, dz:-1 },
+  { x:-1896.6, z:-1214.1, dx:-1, dz:-1 },
 ]
+
+function signalArms(poles: typeof franklin) {
+  return [{ ...poles[0], reach: 7.5 }, { ...poles[3], reach: -7.5 }]
+}
 
 export const bayJunctions = [
   { tile: '-5_-7', x: -1028.07, z: -1546.96, poles: [
@@ -57,8 +61,9 @@ export const bayJunctions = [
     { x: -873.3, z: -1537.3, dx: -1, dz: -1 },
   ] },
   { tile: "-3_-7", x: -734.63, z: -1549.14, poles: hyde },
-  { tile: "-6_-5", x: -1467.58, z: -1227.33, poles: gough },
-  { tile: "-6_-5", x: -1320.92, z: -1227.41, poles: franklin },
+  { tile: "-8_-5", x: -1907.61, z: -1227.04, poles: buchanan, arms: signalArms(buchanan) },
+  { tile: "-6_-5", x: -1467.58, z: -1227.33, poles: gough, arms: signalArms(gough) },
+  { tile: "-6_-5", x: -1320.92, z: -1227.41, poles: franklin, arms: signalArms(franklin) },
   { tile: "-5_-5", x: -1174.55, z: -1227.49, poles: [
     { x: -1192, z: -1241, dx: 1, dz: 1 },
     { x: -1157, z: -1240.6, dx: -1, dz: 1 },
@@ -95,13 +100,12 @@ export function baySignals(b: Batch) {
 
 export function baySignalPosts(b: Batch, tile: string) {
   if (tile === "-5_-7") fortMasonGate(b)
-  if (tile === "-6_-5") {
-    bayMasts(b, lombardArms)
-    for (const center of [-1320.92,-1467.58]) lombardMedian(b,center)
-  }
-  function lombardMedian(b: Batch, center: number) {
+  for (const junction of bayJunctions) {
+    if (junction.tile !== tile || !junction.arms) continue
+    bayMasts(b, junction.arms)
+    const center = junction.x
     for (const side of [-1,1]) {
-      const z=side<0?-1227.57:-1227.79
+      const z=junction.z-(side<0?0.16:0.38)
       const x=center+side*12
       const y=b.at(x,z)
       b.post(0x666865,x,y,z,8.6,0.18)
