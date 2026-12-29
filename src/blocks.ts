@@ -19,6 +19,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750102022006',
+    image: 'polkfrancisco',
+    title: 'Polk and Francisco',
+    note: 'Fitted corners, four yellow crossings and four-way stop signs.',
+    walk: './#walk--1011_-1443_0006447',
+    shot: '780979929811886',
+  },
+  {
     code: '060750127003002',
     image: 'bakerbluehouse',
     title: 'Baker and Francisco southeast home',

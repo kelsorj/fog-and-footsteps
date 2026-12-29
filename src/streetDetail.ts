@@ -384,6 +384,15 @@ const vanNessFranciscoFits: CrossingFit[] = [
 ]
 for (const fit of vanNessFranciscoFits) crossingFits.set(fit[0].join(), fit)
 
+// Francisco's curb pair is offset north of the routing line at Polk.
+const polkFranciscoFits: CrossingFit[] = [
+  [[-1021.5,-1445.6,-1021.5,-1437.2,0],[-1017.8,-1448.5,-1017.8,-1435.9,0],[1.35,1.35]],
+  [[-1038.9,-1437.9,-1038.8,-1445.3,0],[-1038.9,-1435.9,-1038.8,-1448.4,0],[1.35,1.35]],
+  [[-1023.7,-1435.1,-1032.1,-1435,0],[-1020.6,-1434.1,-1035.2,-1434,0],[1.35,1.35]],
+  [[-1032.1,-1451.7,-1023.7,-1451.8,0],[-1035,-1451.7,-1020.8,-1451.8,0],[1.35,1.35]],
+]
+for (const fit of polkFranciscoFits) crossingFits.set(fit[0].join(), fit)
+
 // Distance along an approach to the outer edge of its crossing. Do not
 // mistake a cross street's parallel markings for a stop line.
 export function crossingEdge([x, z]: Point, [u, v]: Point, marks: Mark[] = []) {
@@ -1052,7 +1061,8 @@ export function paintCrossings(g: CanvasRenderingContext2D, cell?: Detail) {
       continue
     }
     // Bay and Polk, Mapillary 904511770956882. Broad yellow bars on all four arms.
-    if (Math.abs(centerX + 1028.07) < 14 && Math.abs(centerZ + 1546.96) < 14) {
+    if ((Math.abs(centerX + 1028.07) < 14 && Math.abs(centerZ + 1546.96) < 14) ||
+        (Math.abs(centerX + 1027.91) < 14 && Math.abs(centerZ + 1441.07) < 14)) {
       g.fillStyle = '#eabb56'
       const bars = Math.max(2, Math.round(length / 1.85))
       for (let i=0; i<bars; i++) g.fillRect(0.75+i*(length-2.14)/(bars-1), -1.5, 0.64, 3)

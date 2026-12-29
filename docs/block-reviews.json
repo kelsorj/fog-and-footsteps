@@ -905,5 +905,11 @@
     "checked": "Compared three street views and matched both facades of 0150512.",
     "open": "Verify roof outline, concealed ground floor and entry setbacks.",
     "evidence": "https://www.mapillary.com/app/?pKey=549439390377556"
+  },
+  "060750102022006": {
+    "name": "Polk at Francisco",
+    "checked": "Compared four views and corrected curbs, crossings and vehicle stops.",
+    "open": "Verify sign lettering, pole offsets, ramp positions, stripe spacing and neighboring buildings.",
+    "evidence": "https://www.mapillary.com/app/?pKey=780979929811886"
   }
 }

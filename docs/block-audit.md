@@ -356,6 +356,7 @@ For each linked node, record the result of the visual corner and crossing review
 | Baker and Francisco southeast home | 1,605 | 0 | Rebuilt both street facades of 0150512. Five checks pending. |
 
 Baker corner home 0150512. Compared [Baker](https://www.mapillary.com/app/?pKey=692113878900324), [Francisco](https://www.mapillary.com/app/?pKey=1214932152711782) and [corner](https://www.mapillary.com/app/?pKey=549439390377556) by GoProMAX3M, June 2022, Mapillary CC BY-SA 4.0. Kept mapped height. Verify roof outline, ground-floor details behind shrubs and the gate setback. No verified building added.
+| Polk and Francisco | 1,605 | 0 | Fitted four corners and crossings. |
 
 ## Diller Building on Third
 

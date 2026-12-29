@@ -3844,6 +3844,24 @@ export function bakerStops(b: Batch, owned: Material[]) {
   }
 }
 
+// Polk and Francisco, west and south views 209004494412222 and 1305750681285308.
+export function polkFranciscoCorner(b: Batch, owned: Material[]) {
+  const key = stopPost(b, owned, new Wall(b, -1040.6, -1435.2, -1040.6, -1434.2))
+  stopPost(b, owned, new Wall(b, -1015.4, -1448.5, -1015.4, -1449.5), key)
+  stopPost(b, owned, new Wall(b, -1020.4, -1431.3, -1019.4, -1431.3), key)
+  stopPost(b, owned, new Wall(b, -1035.3, -1453.6, -1036.3, -1453.6), key)
+  for (const [x,z,side] of [[-1038.2,-1434.8,1],[-1018,-1449.6,-1]]) {
+    const y = b.at(x,z)
+    b.post(0x797978,x,y-0.1,z,9.1,0.18)
+    b.rod(0x858685,[x,y+8.9,z],[x+side*2.9,y+9.45,z],0.09)
+    b.box(0x666a65,x+side*3,y+9.45,z,0.93,0.17,0.36)
+  }
+  const x = -1020.35, z = -1430.3, y = b.at(x,z)
+  b.post(0xede9df,x,y,z,0.88,0.23)
+  b.post(0xe8e4de,x,y+0.7,z,0.1,0.31)
+  b.rod(0xf1ede3,[x-0.21,y+0.5,z],[x+0.21,y+0.5,z],0.13)
+}
+
 // Approximate positions from the four-way stop at Polk and Lombard.
 export function polkStops(b: Batch, owned: Material[]) {
   const key = stopPost(b,owned,new Wall(b,-1040,-1224.45,-1040,-1223.45))
