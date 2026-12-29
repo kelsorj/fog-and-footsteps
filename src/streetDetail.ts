@@ -318,6 +318,19 @@ for (const fit of churchFits) crossingFits.set(fit[0].join(), fit)
 // original marks so the white pair on Jones and Taylor stripes stay distinct.
 for (const fit of pacificCrossings as CrossingFit[]) crossingFits.set(fit[0].join(), fit)
 
+// Keep the diagonal crossing connected to the small Baker refuge.
+const bakerChestnutFits: CrossingFit[] = [
+  [[-3080.7,-1373.3,-3089.1,-1382.2,0],[-3078.6,-1374,-3091.7,-1386,0],[1.65,1.1]],
+  [[-3062,-1345.9,-3088,-1342.5,0],[-3059,-1346.2,-3098.8,-1344.6,0],[1.65,1.65]],
+  [[-3089.1,-1339.9,-3079.8,-1329.3,0],[-3098.6,-1344.8,-3077,-1326.4,0],[4.6,3.2]],
+  [[-3090.1,-1327.3,-3081.1,-1325.1,0],[-3092,-1327,-3077.5,-1325,0],[1.65,1]],
+  [[-3075,-1326.8,-3048.3,-1329.5,0],[-3076,-1325.7,-3036,-1324.3,0],[1,1.65]],
+  [[-3046.4,-1332.8,-3053.8,-1341.8,0],[-3035.6,-1325,-3056.9,-1343.6,0],[4,1.65]],
+  [[-3089.4,-1339.9,-3092.8,-1331.5,0],[-3099.7,-1343.8,-3094.7,-1327.7,0],[1.65,1.65]],
+]
+for (const fit of bakerChestnutFits) crossingFits.set(fit[0].join(), fit)
+
+
 // Distance along an approach to the outer edge of its crossing. Do not
 // mistake a cross street's parallel markings for a stop line.
 export function crossingEdge([x, z]: Point, [u, v]: Point, marks: Mark[] = []) {

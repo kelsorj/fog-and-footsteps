@@ -857,5 +857,11 @@
     "checked": "Compared the connected Richardson and Broderick junctions. Fitted nine curb polygons.",
     "open": "Verify Richardson signals, pole offsets, ramp positions, stripe spacing and neighboring buildings.",
     "evidence": "https://www.mapillary.com/app/?pKey=385064989701161"
+  },
+  "060750128013004": {
+    "name": "Chestnut at Richardson",
+    "checked": "Compared the connected Richardson and Baker junctions. Fitted ten curb polygons.",
+    "open": "Verify Richardson signals, pole offsets, ramp positions, stripe spacing and neighboring buildings.",
+    "evidence": "https://www.mapillary.com/app/?pKey=652908989843605"
   }
 }

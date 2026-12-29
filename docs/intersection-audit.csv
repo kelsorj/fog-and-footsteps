@@ -5652,7 +5652,7 @@ cnn,streets,x,z,status,survey_m,game_m,survey_near_game_pct,game_near_survey_pct
 26996000,JEFFERSON ST / SCOTT ST,-2641.61,-1859.75,discrepancy,93.7,94.8,76.6,75.4,unknown,0,0
 26997000,PRADO ST / SCOTT ST,-2641.65,-1826.72,within-tolerance,94.8,94.7,100.0,100.0,unknown,0,0
 26998000,DIVISADERO ST / JEFFERSON ST,-2790.17,-1859.62,within-tolerance,101.3,101.9,100.0,100.0,unknown,0,0
-26999000,CHESTNUT ST / RICHARDSON AVE,-3067.5,-1335.69,discrepancy,96.3,50.1,24.5,49.6,yes,2,0
+26999000,CHESTNUT ST / RICHARDSON AVE,-3067.5,-1335.69,within-tolerance,96.3,107.2,100.0,100.0,yes,2,0
 27000000,LOMBARD ST / RICHARDSON AVE,-2981.56,-1238.69,within-tolerance,121.9,133.2,100.0,100.0,yes,1,0
 27001000,BAKER ST / LOMBARD ST,-3084.93,-1231.18,discrepancy,97.7,94.4,71.6,74.4,yes,4,0
 27002000,BRODERICK ST / FRANCISCO ST,-2938.38,-1440.34,within-tolerance,106.0,106.1,100.0,100.0,unknown,0,0
@@ -5661,8 +5661,8 @@ cnn,streets,x,z,status,survey_m,game_m,survey_near_game_pct,game_near_survey_pct
 27005000,BAKER ST / FRANCISCO ST,-3084.97,-1440.22,discrepancy,106.5,110.1,73.1,71.0,yes,4,0
 27006000,BAY ST / BRODERICK ST,-2938.49,-1544.88,within-tolerance,106.2,106.1,100.0,100.0,unknown,0,0
 27007000,BAKER ST / BAY ST,-3084.51,-1544.78,within-tolerance,94.2,94.4,100.0,100.0,yes,0,0
-27008000,BAKER ST / CHESTNUT ST,-3084.95,-1335.68,discrepancy,92.5,72.3,43.3,59.6,yes,3,0
-27009000,RICHARDSON AVE,-3084.75,-1347.91,discrepancy,108.3,55.6,16.3,31.9,yes,1,0
+27008000,BAKER ST / CHESTNUT ST,-3084.95,-1335.68,within-tolerance,92.5,105.2,100.0,100.0,yes,3,0
+27009000,RICHARDSON AVE,-3084.75,-1347.91,within-tolerance,108.3,131.6,100.0,100.0,yes,1,0
 27010000,BAKER ST / BAY ST,-3084.94,-1586.37,within-tolerance,93.2,93.7,100.0,100.0,yes,2,0
 27011000,BRODERICK ST / NORTH POINT ST,-2938.6,-1650.04,within-tolerance,106.8,106.4,100.0,100.0,unknown,0,0
 27012000,BEACH ST / DIVISADERO ST,-2790.0,-1754.77,within-tolerance,101.9,101.6,100.0,100.0,yes,4,0
@@ -6768,7 +6768,7 @@ cnn,streets,x,z,status,survey_m,game_m,survey_near_game_pct,game_near_survey_pct
 30771000,BELDEN ST / PINE ST,455.73,107.06,within-tolerance,102.0,103.3,100.0,100.0,yes,0,0
 30820000,BROADWAY / NORMANDIE TER,-2713.18,-600.88,discrepancy,89.9,91.6,81.1,79.7,unknown,0,0
 30821000,LYON ST / VALLEJO ST,-3223.28,-707.11,discrepancy,91.0,61.2,37.5,55.2,unknown,0,0
-30822000,BAKER ST / RICHARDSON AVE,-3084.89,-1365.1,discrepancy,136.5,61.4,16.8,35.1,yes,1,0
+30822000,BAKER ST / RICHARDSON AVE,-3084.89,-1365.1,within-tolerance,136.5,168.6,99.9,100.0,yes,1,0
 30823000,JEFFERSON ST / LYON ST,-3181.28,-1859.29,discrepancy,76.2,60.0,61.8,78.0,unknown,0,0
 30824000,DICHA ALY / LUPINE AVE,-3655.15,309.98,discrepancy,43.8,79.8,86.2,48.3,unknown,0,0
 32825000,GEARY BLVD / LYON ST,-3231.46,549.44,discrepancy,122.4,44.9,17.8,47.5,yes,1,0

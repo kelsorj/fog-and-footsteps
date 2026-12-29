@@ -1,3 +1,4 @@
+import chestnutRichardson from "./chestnutRichardson.json" with { type: "json" }
 import richardsonBroderick from "./richardsonBroderick.json" with { type: "json" }
 import buchananLombard from "./buchananLombard.json" with { type: "json" }
 import goughLombard from "./goughLombard.json" with { type: "json" }
@@ -231,6 +232,9 @@ export function curbMesh(
     fitSurvey(distance, infill, x, z, goughLombard, -1467.58, -1227.33, -32, 32, -32, 32)
   if (x === -2000 && (z === -1500 || z === -1250))
     fitSurvey(distance, infill, x, z, buchananLombard, -1907.61, -1227.04, -32, 32, -32, 32)
+  // Baker and Chestnut share the same pair of Richardson islands.
+  if (x === -3250 && z === -1500)
+    fitSurvey(distance, infill, x, z, chestnutRichardson, -3076, -1350, -60, 60, -60, 52)
   // One survey across the fork keeps the curved divider continuous.
   if ((x === -3250 || x === -3000) && (z === -1500 || z === -1250))
     fitSurvey(distance, infill, x, z, richardsonBroderick, -2960, -1232, -60, 56, -44, 40)

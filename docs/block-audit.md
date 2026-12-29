@@ -346,6 +346,7 @@ For each linked node, record the result of the visual corner and crossing review
 | Lombard and Gough | 1,605 | 0 | Fitted four corners and four crossings. |
 | Lombard and Buchanan | 1,605 | 0 | Fitted four corners and four crossings. |
 | Lombard and Broderick and Richardson | 1,605 | 0 | Rebuilt the fork and divider. |
+| Chestnut, Baker and Richardson | 1,605 | 0 | Fitted four connected nodes and seven crossings. |
 
 ## Diller Building on Third
 
