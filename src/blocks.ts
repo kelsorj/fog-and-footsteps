@@ -19,6 +19,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750102021012',
+    image: 'beachpharmacy',
+    title: 'Beach and Larkin pharmacy',
+    note: 'Replaced generic windows with brick, stepped storefront glazing and corner signs from 2022 photographs.',
+    walk: './#walk--878_-1755_0003363',
+    shot: '1767279376985069',
+  },
+  {
     code: '060750127003002',
     image: 'bakergable',
     title: 'White gabled house on Baker',

@@ -1,6 +1,6 @@
 import { urbanTrees } from './trees'
 import { Wall, random, type Batch, type Building } from './geometry'
-import { shrub, stair, panel, hip, shell, railing, arch, bow, palm, garage, windowPane, type Part } from './houseDetails'
+import { point, shrub, stair, panel, hip, shell, railing, arch, bow, palm, garage, windowPane, type Part } from './houseDetails'
 import { recordProfile } from './surveyLevels'
 import { artwork } from './waterfrontGeometry'
 import type { Material } from 'three'
@@ -768,6 +768,13 @@ function stopPost(b: Batch, owned: Material[], sign: Wall, shared?: string) {
   })
   if (!shared) owned.push(b.materials[key])
   b.post(0x505150, sign.x, y - 0.15, sign.z, 2.99, 0.06)
+  // The lettering texture is double-sided. Cover its reverse with the
+  // unpainted octagon, slightly behind the printed face and ahead of the pole.
+  const rim = (i: number) => {
+    const angle = (i + 0.5) * Math.PI / 4
+    return sign.pt(0.426 * Math.cos(angle), y + 2.54 + 0.426 * Math.sin(angle), 0.032)
+  }
+  for (let i = 1; i < 7; i++) b.triangle('flat', 0x92928c, rim(0), rim(i + 1), rim(i))
   sign.face(key, 0xffffff, -0.4, y + 2.14, 0.8, 0.8, 0.044)
   sign.ledge(0x992423, 0, y + 2.04, 0.45, 0.14, 0.04, 0.045)
   return key
@@ -4166,5 +4173,94 @@ export function bakerGableHouse(b: Batch, lot: Building, near: boolean) {
     const wing = panel(w, u - 0.65, u + 0.65, 0.06)
     hip(wing, wing.len, 1.26, eave - 0.12, 0.39, clay)
   }
+  return recordProfile(lot, parts)
+}
+
+// Beach at Larkin, 0003363. GoProMAX3M panoramas 808499353587416,
+// 1767279376985069 and 840446023833236, June 2022. The cream fascia
+// ends partway uphill. Setbacks and opening widths are estimates.
+export function beachPharmacy(b: Batch, lot: Building, near: boolean, owned: Material[]) {
+  const parts: Part[] = []
+  const p: [number, number][] = [
+    lot.p[0], [-851.81, -1746.87], [-871.78, -1746.90], [-871.94, -1707.79],
+  ]
+  const front = new Wall(b, ...p[1], ...p[2])
+  const side = new Wall(b, ...p[2], ...p[3])
+  const y = b.at(side.x - 1, side.z - 1)
+  const top = Math.max(lot.top, y + 8.7)
+  const iron = 0x252526, brick = 0xa35f48, trim = 0xd3b99d
+  shell(b, parts, p, y - 3, top, brick, 0x67605b)
+  const logo = artwork(b, 'beachPharmacy', 512, 64, g => {
+    g.fillStyle = '#b11627'
+    g.font = 'bold 62px Arial'
+    g.fillText('♥CVS', 3, 53, 185)
+    g.fillStyle = '#fffafa'
+    g.shadowColor = '#583e37'
+    g.shadowOffsetY = 3
+    g.fillText('pharmacy', 190, 51, 315)
+  })
+  owned.push(b.materials[logo])
+  for (const w of [front, side]) {
+    const span = w === front ? w.len : 15.3
+    w.face('brick', 0xffe2d1, 0, y - 3, w.len, top-y+3, 0.014, [0,0,w.len/2.2,(top-y+3)/2.2])
+    w.ledge(0x604e44, w.len / 2, top, w.len, 0.14, 0.29, 0.075)
+    w.ledge(brick, span / 2, top + 0.22, span, 0.47, 0.34, 0.05)
+    w.ledge(0x804835, span / 2, top + 0.46, span, 0.1, 0.51, 0.08)
+    w.face('flat', trim, 0, top - 2.41, span, 1.73, 0.04)
+    for (const h of [-3.36, -2.43, -0.66, 0.16])
+      w.ledge(0x824738, span / 2, top + h, span, 0.105, 0.19, 0.064)
+    w.face(logo, 0xffffff, span / 2 - 4.53, top - 2.13, 9.06, 1.13, 0.135)
+  }
+  function glass(w: Wall, u: number, width: number, floor: number, height: number, panes: number) {
+    w.face('flat', iron, u, floor, width, height, 0.052)
+    for (let i = 0; i < panes; i++) {
+      const x = u + width * i / panes + 0.06
+      const span = width / panes - 0.12
+      w.face('flat', 0x273a40, x, floor + 0.08, span, height - 0.16, 0.071)
+      if (near && height > 2) {
+        w.face('flat', 0x475f67, x, floor + height - 0.82, span, 0.73, 0.08)
+        w.face('flat', iron, x, floor + height - 0.89, span, 0.07, 0.09)
+      }
+    }
+    w.ledge(iron, u + width / 2, floor + height, width + 0.11, 0.09, 0.23, 0.11)
+  }
+  glass(front, 1.74, 5.48, y + 0.61, 2.88, 3)
+  glass(front, 8.98, 2.52, y + 0.39, 3.1, 1)
+  glass(front, 12.27, 3.23, y - 0.18, 3.67, 2)
+  glass(front, 16.06, 3.68, y - 0.18, 3.67, 3)
+  front.ledge(iron, 17.9, y + 3.54, 3.97, 0.16, 1.07, 0.51)
+  if (near) {
+    // The pair of red blade signs frames the corner entrance.
+    const blade = artwork(b, 'beachBlade', 256, 128, g => {
+      g.fillStyle = '#b72632'
+      g.fillRect(0, 0, 256, 128)
+      g.fillStyle = '#fffafa'
+      g.font = 'bold 66px Arial'
+      g.fillText('♥CVS', 18, 78, 220)
+    })
+    owned.push(b.materials[blade])
+    for (const w of [front, side]) {
+      const u = w === front ? w.len - 0.48 : 0.48
+      w.ledge(0xa32129, u, y + 3.94, 0.13, 0.6, 1.2, 0.6)
+      for (const sign of [-1,1]) {
+        const x = u + sign * 0.07
+        const edge = new Wall(b, ...point(w,x,sign > 0 ? 1.2 : 0), ...point(w,x,sign > 0 ? 0 : 1.2))
+        edge.face(blade, 0xffffff, 0, y + 3.64, 1.2, 0.6)
+      }
+    }
+    for (const u of [17.25, 18.49]) {
+      front.ledge(iron, u, y + 1.17, 1.22, 0.12, 0.06, 0.11)
+      front.ledge(0xb7b5ac, u, y + 1.23, 0.98, 0.035, 0.06, 0.15)
+    }
+  }
+  glass(side, 2.02, 3.43, y + 0.74, 2.69, 2)
+  glass(side, 9.12, 4.73, y + 2.04, 1.39, 2)
+  glass(side, 16.38, 2.35, top - 3.8, 2.41, 1)
+  glass(side, 16.38, 2.35, top - 7.28, 3.14, 1)
+  glass(side, 21.15, 4.22, top - 4.07, 2.63, 2)
+  const floor = b.at(side.x - 1, side.z + 29)
+  glass(side, 27, 4.14, floor - 0.27, 3.14, 3)
+  side.ledge(iron, 29.07, floor + 2.97, 4.55, 0.47, 1.26, 0.58)
+  glass(side, 33.24, 4.58, floor + 0.52, 2.34, 2)
   return recordProfile(lot, parts)
 }
