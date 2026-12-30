@@ -19,6 +19,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750101011011',
+    image: 'wharfinn',
+    title: 'Wharf Inn at Beach and Mason',
+    note: 'Rebuilt the open parking level, slatted frontage and two exterior corridors.',
+    walk: './#walk--158_-1760_0002712',
+    shot: '111572075005247',
+  },
+  {
     code: '060750101011006',
     image: 'zkgallery',
     title: 'ZK Gallery at Jefferson and Taylor',

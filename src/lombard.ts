@@ -4828,3 +4828,86 @@ export function zkGallery(w: Wall, edge: number, base: number, top: number, near
     }
   }
 }
+
+// Wharf Inn, Beach and Mason. The guestrooms sit over open parking.
+// GoProMAX3M 111572075005247, 186841397219401 and 117140424375305.
+export function wharfInn(b: Batch, lot: Building, near: boolean, owned: Material[]) {
+  const parts: Part[] = []
+  const p = lot.p
+  const front = new Wall(b,...p[14],...p[15])
+  const side = new Wall(b,...p[15],...p[16])
+  const y = b.at(-159,-1788), deck = y+2.84, top = deck+6.25
+  const cream = 0xe5decb, rail = 0xad8442, navy = 0x203859
+  const upper = [...p]
+  upper[15] = point(side,0,-1.53)
+  upper[16] = point(side,side.len,-1.53)
+  upper.length = 17
+  shell(b,parts,upper,deck,top,cream,0x91897d)
+  const core = [point(side,9,-6),point(side,19,-6),point(side,19,-11),point(side,9,-11)]
+  shell(b,parts,core,y-1,deck,0xa19d90)
+  for (const d of [-0.55,-12.5]) {
+    for (const u of [0.42,7,14,20,28,34,39]) {
+      side.ledge(0x969187,u,y+1.26,0.44,3.13,0.51,d)
+    }
+  }
+  side.ledge(0x726c63,20,deck-0.18,40,0.38,15.5,-7.72)
+  for (const u of [-24,-17,-10,-5]) for (const d of [-38,-26])
+    front.ledge(0x969187,u,y+1.26,0.44,3.13,0.51,d)
+  const rooms = panel(side,0,side.len,-1.53)
+  for (let floor=0;floor<2;floor++) {
+    const h = deck+floor*3.08
+    side.ledge(cream,side.len/2,h,side.len,0.35,1.87,-0.72)
+    for (let j=0;j<10;j++) {
+      const u = j*side.len/10
+      rooms.face('flat',0x617896,u+0.23,h+0.14,0.93,2.28,0.05)
+      rooms.face('flat',0x455565,u+1.39,h+0.54,2.31,1.84,0.05)
+      rooms.face('flat',0x91a2aa,u+1.39,h+1.99,2.31,0.39,0.071)
+      for (const dx of [1.39,2.53,3.67]) rooms.face('flat',cream,u+dx,h+0.54,0.055,1.85,0.09)
+      side.ledge(cream,u+0.08,h+1.53,0.12,3.06,0.17,0.04)
+    }
+    if (near) railing(side,side.len/2,h+0.17,side.len,0.09,rail)
+    else side.ledge(rail,side.len/2,h+0.66,side.len,0.7,0.09,0.09)
+  }
+  side.ledge(navy,side.len/2,top,side.len,0.22,2.04,-0.59)
+  for (const i of [0,2,10,12,13]) {
+    const wall = new Wall(b,...upper[i],...upper[i+1])
+    const count = Math.floor(wall.len/3.6)
+    for (let j=0;j<count;j++) for (const h of [0.72,3.8])
+      wall.face('flat',0x465566,(j+0.5)*wall.len/count-1.12,deck+h,2.24,1.62,0.04)
+  }
+  front.ledge(cream,front.len/2,deck+3.11,front.len,6.22,0.27)
+  front.ledge(navy,front.len/2,deck,front.len,0.27,0.53)
+  if (near) {
+    for (let u=0.6;u<16;u+=0.94) shrub(side,u,-0.36,1.83+0.17*Math.sin(u))
+    for (let u=1;u<14;u++) shrub(front,u,-0.52,1.6)
+    for(let u=0.11;u<front.len;u+=0.19)
+      front.ledge(0xf7f2e9,u,deck+3.08,0.095,6.12,0.17,0.18)
+    const logo = artwork(b,'wharfInnName',512,160,g=>{
+      g.fillStyle='#192945'
+      g.font='italic bold 90px Georgia'
+      g.textAlign='center'
+      g.fillText('Wharf Inn',256,108,500)
+    })
+    const parking = artwork(b,'wharfParking',512,112,g=>{
+      g.fillStyle='#202538'
+      g.fillRect(0,0,512,112)
+      g.fillStyle='#fff9eb'
+      g.font='bold 51px Georgia'
+      g.textAlign='center'
+      g.fillText('FREE PARKING',256,73,485)
+    })
+    owned.push(b.materials[logo],b.materials[parking])
+    front.face(logo,0xffffff,5.2,deck+2.68,9.7,3,0.32)
+    front.face(parking,0xffffff,10.12,deck+0.3,5.22,1.18,0.33)
+    side.face(parking,0xffffff,0.23,deck+0.19,4.72,1.04,0.22)
+    side.ledge(navy,22.1,deck+3.03,1.45,5.92,2.49,1.18)
+    for (const depth of [0.3,0.59,0.88])
+      side.ledge(0xab3d35,22.1,deck+3,1.73,5.76,0.11,depth)
+    for (const sign of [-1,1]) {
+      const u = 22.1+sign*0.76
+      const blade = new Wall(b,...point(side,u,sign<0?0:2.4),...point(side,u,sign<0?2.4:0))
+      blade.face(parking,0xffffff,0.08,deck+0.55,2.22,0.51)
+    }
+  }
+  return recordProfile(lot,parts)
+}

@@ -334,7 +334,7 @@ test('the Brannan turn pocket and bicycle crossing stay clear of parking', () =>
 })
 
 test('Beach and Jones parking stays on the side opposite the F tracks', () => {
-  for (const id of [7602000,2842000,2841000]) {
+  for (const id of [7602000,2842000,2841000,2840000]) {
     const road = rows.find(([key]) => key === id)
     const flow = new CarFlow([road])
     const [x,z] = road[3][0]

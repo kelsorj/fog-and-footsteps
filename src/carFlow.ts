@@ -392,7 +392,7 @@ export class CarFlow {
         // Jefferson, Powell to Jones: F track on the north side.
         if ((r.id === 7457000 || r.id === 7456000 || r.id === 7455000) && station > 0) continue
         // F outbound track occupies the south curb of Beach and west curb of Jones.
-        if (station < 0 && (r.id === 7602000 || r.id === 2842000 || r.id === 2841000)) continue
+        if (station < 0 && (r.id === 7602000 || r.id === 2842000 || r.id === 2841000 || r.id === 2840000)) continue
         // South crossing at Beach and Leavenworth.
         if (r.id === 8274000 && (station === -583 || station === 575)) continue
         // Columbus mouth and the painted island on Beach.
