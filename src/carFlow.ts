@@ -389,6 +389,8 @@ export class CarFlow {
     for (const r of next) {
       const fraction = occupancy(minutes, r.rank)
       for (const station of r.spaces) {
+        // South crossing at Beach and Leavenworth.
+        if (r.id === 8274000 && (station === -583 || station === 575)) continue
         // Columbus mouth and the painted island on Beach.
         if (r.id === 2844000 && Math.abs(station) > 400) continue
         // Beach at Polk: keep the museum cycle lane and crossings clear.

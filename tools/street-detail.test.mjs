@@ -1116,3 +1116,9 @@ test('Beach and Hyde crossings retain the two oblique approaches and reach both 
   assert.equal(marks.filter(([x,z,u,v]) => Math.min(Math.abs(u-x), Math.abs(v-z)) > 4).length, 2)
   assert.ok(marks.every(([x,z,u,v]) => Math.hypot(u-x,v-z) > 14))
 })
+
+test('Beach and Leavenworth crossings span all four surveyed approaches', () => {
+  const marks = map.marks.filter(([x,z]) => Math.hypot(x+588.05,z+1758.67) < 15)
+  assert.equal(marks.length, 4)
+  assert.ok(marks.every(([x,z,u,v]) => Math.hypot(u-x,v-z) > 11.5))
+})

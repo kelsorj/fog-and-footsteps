@@ -1005,6 +1005,18 @@ function groundTexture(
         }
         continue
       }
+      // Beach east of Leavenworth is unstriped, with double yellow on the south arm.
+      if (bx === -588.05 && bz === -1758.67) {
+        if (ax === -587.93) {
+          g.strokeStyle = '#d9a33e'
+          g.lineWidth = 0.13
+          for (const dx of [-0.14,0.14]) {
+            draw([[-587.96+dx,-1703],[-588.03+dx,-1747.3]])
+            g.stroke()
+          }
+        }
+        continue
+      }
       // Beach and Columbus. Keep the paired stripes out of the broad diagonal mouth.
       if ((ax === -647.68 && az === -1758.85) || (bx === -647.68 && bz === -1758.85)) {
         const length = Math.hypot(bx-ax,bz-az)
@@ -3175,7 +3187,7 @@ export class CityWorld {
       ], 30, 43))
     }
     if (near && key === '-3_-6') chestnutStop(b, block.owned)
-    if (near && (key === '-3_-7' || key === '-4_-7' || key === '-5_-7')) beachStops(b, block.owned, key)
+    if (near && (key === '-3_-8' || key === '-3_-7' || key === '-4_-7' || key === '-5_-7')) beachStops(b, block.owned, key)
     if (near && key === '-5_-8') {
       for (const x of [-1052,-1047,-1043,-1037,-1032,-1027,-1022,-1014,-1009,-1004])
         b.post(0xf3f2e9, x, b.at(x,-1760.25), -1760.25, 0.84, 0.09)

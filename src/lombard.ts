@@ -4107,7 +4107,16 @@ export function jonesFranciscoStop(b: Batch, owned: Material[]) {
 
 // Northbound stops beside the south crossings at Aquatic Park.
 export function beachStops(b: Batch, owned: Material[], key: string) {
-  const [x,z] = key === '-3_-7' ? [-623.9,-1749.9] : key === '-4_-7' ? [-874.42,-1747.9] : [-1020.87,-1746.8]
+  if (key === '-3_-8') {
+    stopPost(b, owned, new Wall(b,-594.48,-1770.7,-595.48,-1770.7))
+    return
+  }
+  if (key === '-3_-7') {
+    const shared = stopPost(b, owned, new Wall(b,-581.6,-1747,-580.6,-1747))
+    stopPost(b, owned, new Wall(b,-623.9,-1749.9,-622.9,-1749.9), shared)
+    return
+  }
+  const [x,z] = key === '-4_-7' ? [-874.42,-1747.9] : [-1020.87,-1746.8]
   stopPost(b, owned, new Wall(b,x,z,x+1,z))
 }
 

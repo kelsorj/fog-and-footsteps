@@ -19,6 +19,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750102021007',
+    image: 'beachleavenworth',
+    title: 'Leavenworth Street at Beach Street',
+    note: 'Fitted the curbs to the survey, shifted parking and restored all four crosswalks.',
+    walk: './#walk--573_-1760_0001271',
+    shot: '129800783220231',
+  },
+  {
     code: '060750102021006',
     image: 'beachcolumbus',
     title: 'Columbus Avenue at Beach Street',

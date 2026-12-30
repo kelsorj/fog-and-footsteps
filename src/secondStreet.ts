@@ -17,6 +17,7 @@ export const stanford = { id: 12068000, width: 6.8, shift: 0.6 }
 export const berry = { id: 2953000, width: 10.8, shift: 1.9 }
 
 export function parkingOffset(id: number, width: number, side: number, distance: number) {
+  if (id === 8275000 && side > 0 && distance <= 32.7) return 4.24
   // Surveyed curb lines at Beach and Columbus include parked cars.
   if (id === 4308000) {
     if (side < 0) return distance >= 60 ? -7.85 : -8.25
