@@ -1,3 +1,5 @@
+import { aquaticSeats } from './aquaticSeats'
+import { aquaticSand, gradeAquaticBeach } from './aquaticBeach'
 import { aquaticPark, speaker } from './aquaticPark'
 import { ghirardelli } from './ghirardelli'
 import { baySignalPosts, baySignals, bayMasts, jonesArms, westBayArms, jonesPaint } from "./bayHyde"
@@ -692,6 +694,7 @@ function groundTexture(
   if (x >= -2500 && x <= -2000 && z >= 8250 && z <= 8750) sunnydaleGround(g)
   streetGround(g, block.details)
   land.paint(g, x, z)
+  if (z === -2000 && x >= -1250 && x <= -750) aquaticSand(g)
   housingGround(g, x, z)
   if (x >= 250 && x <= 750 && z >= 8000 && z <= 8250) griffithGround(g, land.spaces.data.griffith)
   if (x >= -5750 && x <= -5250 && z >= 1250 && z <= 1500) concoursePaving(g)
@@ -2353,6 +2356,7 @@ export class CityWorld {
     const tunnels = new ParkwayTunnels(streetData.parkwayTunnels,streetData.parkway)
     this.terrain = new Relief(info.grid, relief, player.terrain, tunnels)
     this.waterfront = new Waterfront(scene, this.terrain, finish, waterfront, player, this.tide)
+    gradeAquaticBeach(this.terrain)
     stocktonGrade(this.terrain)
     gradeTelegraphHill(this.terrain)
     gradeCoast(this.terrain, landscapes.west.shore)
@@ -3077,6 +3081,7 @@ export class CityWorld {
       block.colliders.push(...noriega.walls(b, x, z, near ? this.player : undefined))
     railDetails(b, this.railways, x, z)
     this.buildings(key, data, near, b, block)
+    if (key === '-5_-8' || key === '-4_-8') aquaticSeats(b, key, near)
     if (key === '-3_-7') {
       bayGardenWall(b, near)
       if (near) block.colliders.push(this.player.box(-652.3, b.at(-652.3, -1538) + 1.5, -1537.2, 20.9, 5, 2))

@@ -19,6 +19,15 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750102021004',
+    image: 'aquaticshore',
+    title: 'Aquatic Park beach and bleachers',
+    note: 'Restored the sand slope and three seating banks. Aisles and individual step heights remain approximate.',
+    walk: './#walk--964_-1758',
+    reference: 'https://parkplanning.nps.gov/showFile.cfm?projectID=43036&sfid=145528#page=72',
+    referenceLabel: 'NPS report ↗',
+  },
+  {
     code: '060750102022000',
     image: 'ghsquare',
     title: 'Ghirardelli Square',
