@@ -4097,3 +4097,9 @@ export function bakerOliveHouse(b: Batch, lot: Building, near: boolean) {
 export function jonesFranciscoStop(b: Batch, owned: Material[]) {
   stopPost(b, owned, new Wall(b, -429.8, -1451.4, -429.8, -1452.4))
 }
+
+// Northbound stops beside the south crossings at Aquatic Park.
+export function beachStops(b: Batch, owned: Material[], key: string) {
+  const [x,z] = key === '-4_-7' ? [-874.42,-1747.9] : [-1020.87,-1746.8]
+  stopPost(b, owned, new Wall(b,x,z,x+1,z))
+}

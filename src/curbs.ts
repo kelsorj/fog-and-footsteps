@@ -1,3 +1,5 @@
+import beachLarkin from "./beachLarkin.json" with { type: "json" }
+import beachPolk from "./beachPolk.json" with { type: "json" }
 import jonesFrancisco from "./jonesFrancisco.json" with { type: "json" }
 import bretFrancisco from "./bretFrancisco.json" with { type: "json" }
 import polkFrancisco from "./polkFrancisco.json" with { type: "json" }
@@ -271,6 +273,12 @@ export function curbMesh(
     fitSurvey(distance, infill, x, z, bretFrancisco, -511.09, -1444.74, -32, 32, -19, 32)
   if (x === -500 && z === -1500)
     fitSurvey(distance, infill, x, z, jonesFrancisco, -440.89, -1444.68, -32, 32, -32, 32)
+  if (z === -2000 || z === -1750) {
+    if (x === -1000)
+      fitSurvey(distance, infill, x, z, beachLarkin, -881.35, -1757.44, -32, 32, -32, 32)
+    if (x === -1250 || x === -1000)
+      fitSurvey(distance, infill, x, z, beachPolk, -1028.41, -1756.77, -32, 32, -32, 32)
+  }
   // The Gorgas approach has estimated ends at the Presidio survey boundary.
   if (x === -3250 && z === -1500) {
     fitSurvey(distance, infill, x, z, lyonFrancisco, -3197.78, -1439.93, -20, 32, -32, 32)

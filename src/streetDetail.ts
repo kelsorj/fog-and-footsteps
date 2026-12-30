@@ -393,6 +393,17 @@ const polkFranciscoFits: CrossingFit[] = [
 ]
 for (const fit of polkFranciscoFits) crossingFits.set(fit[0].join(), fit)
 
+// Beach Street: parallel lines at Larkin, zebra crossings at Polk.
+const beachFits: CrossingFit[] = [
+  [[-885.5,-1750.2,-877.2,-1750.3,1],[-887.7,-1747.3,-874.7,-1747.3,1],[0.25,0.25]],
+  [[-891.1,-1753.2,-891.2,-1761.6,1],[-892,-1750.6,-892,-1765.9,1],[0.2,0.2]],
+  [[-874.5,-1753.3,-874.5,-1761.7,1],[-871,-1750.5,-871,-1766,1],[0.2,0.2]],
+  [[-1039,-1760.9,-1038.9,-1752.5,0],[-1040.5,-1762.3,-1040.5,-1750.5,0],[1.1,1.1]],
+  [[-1021.8,-1752.6,-1021.8,-1761,0],[-1017.2,-1750.55,-1017.2,-1763.3,0],[1.1,1.1]],
+  [[-1032.6,-1749.3,-1024.2,-1749.3,0],[-1035.3,-1746.7,-1021.5,-1746.7,0],[1.1,1.1]],
+]
+for (const fit of beachFits) crossingFits.set(fit[0].join(), fit)
+
 // Distance along an approach to the outer edge of its crossing. Do not
 // mistake a cross street's parallel markings for a stop line.
 export function crossingEdge([x, z]: Point, [u, v]: Point, marks: Mark[] = []) {

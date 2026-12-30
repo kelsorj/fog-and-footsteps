@@ -7,7 +7,7 @@ import { varneyFronts } from './varneyFronts'
 import { paintBrannanApproach } from './brannanApproach'
 import { brannanRow } from './brannanRow'
 import { brannanReturn, thirdIndustrial } from './brannanCorner'
-import { jonesFranciscoStop, bakerOliveHouse, bakerIvoryHouse, bakerBlueHouse, polkFranciscoCorner, franklinFranciscoCorner, scottCorner, bakerStops, polkStops, lombardArcade, lombardWhite, lombardYellow, lombardMansard, galileoField, galileoGate, galileoBayWall, bayPolkArch, bayPolkHouse, northViewHomes, northViewCourt, northViewPaving, bayCreamBays, bayLarkinBrick, bayLarkinHouse, bayBalcony, bayStoops, bayTeal, bayLoggia, bayPastels, hydeBayShop, bergenPair, bergenHomes, northPointHall, northPointFlats, northPointRow, northPointArches, northPointGable, northPointPair, northPointCottage, northPointHomes, bayHotel, bayCourtLow, bayGrilles, bayReliefs, bayTileCorner, bayGlass, baySage, bayPorches, bayTerrace, bayTwins, bayArches, bayGable, bayHydePaint, franciscoGarage, franciscoHedge, franciscoGarden, franciscoVilla, franciscoCourt, hydeGables, hydeGarden, hydeDormer, hydeGarage, bayHydeHomes, bayShingles, bayBlueHouse, bayGardenWall, bayCourt, bayApartments, leavenworthApron, lookoutHouse, lookoutGarden, franciscoWall, northPointStop, chestnutStop, chestnutCorner, lombardHouse, lombardBeds, lombardBrick } from './lombard'
+import { beachStops, jonesFranciscoStop, bakerOliveHouse, bakerIvoryHouse, bakerBlueHouse, polkFranciscoCorner, franklinFranciscoCorner, scottCorner, bakerStops, polkStops, lombardArcade, lombardWhite, lombardYellow, lombardMansard, galileoField, galileoGate, galileoBayWall, bayPolkArch, bayPolkHouse, northViewHomes, northViewCourt, northViewPaving, bayCreamBays, bayLarkinBrick, bayLarkinHouse, bayBalcony, bayStoops, bayTeal, bayLoggia, bayPastels, hydeBayShop, bergenPair, bergenHomes, northPointHall, northPointFlats, northPointRow, northPointArches, northPointGable, northPointPair, northPointCottage, northPointHomes, bayHotel, bayCourtLow, bayGrilles, bayReliefs, bayTileCorner, bayGlass, baySage, bayPorches, bayTerrace, bayTwins, bayArches, bayGable, bayHydePaint, franciscoGarage, franciscoHedge, franciscoGarden, franciscoVilla, franciscoCourt, hydeGables, hydeGarden, hydeDormer, hydeGarage, bayHydeHomes, bayShingles, bayBlueHouse, bayGardenWall, bayCourt, bayApartments, leavenworthApron, lookoutHouse, lookoutGarden, franciscoWall, northPointStop, chestnutStop, chestnutCorner, lombardHouse, lombardBeds, lombardBrick } from './lombard'
 import { obscuresThirdEntry, paintThirdTransit, paintToniStone, toniIsland } from './thirdTransit'
 import { townsendStore } from './townsendStore'
 import { clarenceSide, clarenceWarehouse, unstripedClarence } from './clarenceWarehouse'
@@ -827,6 +827,12 @@ function groundTexture(
   }
   g.lineCap = 'round'
   paintDriveways(g, x, z, approaches, near)
+  if (curbs && x === -1000 && (z === -1750 || z === -2000)) {
+    // Extend the road texture under the surveyed Larkin returns.
+    g.fillStyle = '#46474b'
+    g.fillRect(-895, -1766.1, 28, 15.9)
+    g.fillRect(-889.2, -1751, 16, 4)
+  }
   if (curbs) gutters(g, curbs)
   if (x === -1000 && z === -1750) northViewPaving(g)
   if (x === -750 && z === -1250) lombardBrick(g, near)
@@ -984,6 +990,16 @@ function groundTexture(
           (p[p.length-1][0] === -2640.84 && p[p.length-1][1] === -1441.2)) continue
       // The four residential approaches at Baker and Francisco are unstriped.
       if ((ax === -3084.97 && az === -1440.22) || (bx === -3084.97 && bz === -1440.22)) continue
+      // Double yellow east of the museum (marker_geo1 1185712847223945).
+      if (ax === -881.35 && bx === -1028.41) {
+        g.strokeStyle = '#d9a33e'
+        g.lineWidth = 0.13
+        for (const dz of [-0.14,0.14]) {
+          draw([[-1014.8,-1756.83+dz],[-894.5,-1757.38+dz]])
+          g.stroke()
+        }
+        continue
+      }
       // Only simple spans get a center stripe. Routing endpoints are not crossings.
       if (w < 8 || p.length > 3 || (ax === 1462.34 && az === 2101.8 && bx === 1381.74 && bz === 2095.19) || unstripedClarence(ax, az, bx, bz)) continue
       const a = p[0],
@@ -1000,6 +1016,17 @@ function groundTexture(
       g.stroke()
     }
     if (x >= -6000 && x <= -5750 && z >= -250 && z <= 1000) parkPresidioLines(g, block.r)
+    if (x === -1250 && z === -2000) {
+      // Museum bike lane. Leave breaks for the two Beach Street zebras.
+      g.save()
+      for (const [start, end] of [[-1055,-1042.4],[-1038.6,-1019.1],[-1015.3,-1002]]) {
+        g.fillStyle = '#528365'
+        g.fillRect(start,-1762.2,end-start,1.65)
+        g.fillStyle = '#edece0'
+        for (const z of [-1760.6,-1760.04]) g.fillRect(start,z,end-start,0.12)
+      }
+      g.restore()
+    }
     if (x === 1250 && z === 1250) paintSecondBikeLane(g)
     if ((x === 1000 || x === 1250) && (z === 1500 || z === 1750)) paintThirdKing(g)
     if (x === 1000 && z === 1500) {
@@ -2526,6 +2553,8 @@ export class CityWorld {
             data.details = details
             const trees = streetTrees(this.planting, key, data.t)
             const planted = key === '-25_8' || key === '-22_9' ? irvingTrees(key, trees)
+              // Duplicate points in the protected lane at the museum entrance.
+              : key === '-5_-8' ? trees.filter(([x,z]) => x !== -1032.2 || z !== -1763.2)
               // Match the two existing trunks to the Vallejo frontage east of Lyon.
               : key === '-13_-3' ? trees.map(([x, z]): Point =>
                 x === -3175.6 && z === -698.4 ? [-3179.25, -699.4]
@@ -3121,6 +3150,11 @@ export class CityWorld {
       ], 30, 43))
     }
     if (near && key === '-3_-6') chestnutStop(b, block.owned)
+    if (near && (key === '-4_-7' || key === '-5_-7')) beachStops(b, block.owned, key)
+    if (near && key === '-5_-8') {
+      for (const x of [-1052,-1047,-1043,-1037,-1032,-1027,-1022,-1014,-1009,-1004])
+        b.post(0xf3f2e9, x, b.at(x,-1760.25), -1760.25, 0.84, 0.09)
+    }
     if (near && key === "-2_-6") jonesFranciscoStop(b, block.owned)
     if (near && key === "-5_-6") polkFranciscoCorner(b, block.owned)
     if (near && key === "-6_-6") franklinFranciscoCorner(b, block.owned)

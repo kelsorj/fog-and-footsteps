@@ -20,6 +20,22 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750102021004',
+    image: 'beachpolk',
+    title: 'Beach and Polk',
+    note: 'Restored the protected lane at the museum, cleared parking and aligned three zebras.',
+    walk: './#walk--1030_-1756_0002196',
+    shot: '1185712847223945',
+  },
+  {
+    code: '060750102021012',
+    image: 'beachlarkin',
+    title: 'Beach and Larkin',
+    note: 'Aligned three parallel-line crossings and added the northbound stop sign.',
+    walk: './#walk--882_-1758_0003363',
+    shot: '358873115953761',
+  },
+  {
+    code: '060750102021004',
     image: 'aquaticshore',
     title: 'Aquatic Park beach and bleachers',
     note: 'Restored the sand slope and three seating banks. Aisles and individual step heights remain approximate.',

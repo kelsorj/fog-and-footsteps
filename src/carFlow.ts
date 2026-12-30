@@ -389,6 +389,10 @@ export class CarFlow {
     for (const r of next) {
       const fraction = occupancy(minutes, r.rank)
       for (const station of r.spaces) {
+        // Beach at Polk: keep the museum cycle lane and crossings clear.
+        if ((r.id === 2847000 && station >= 1175) ||
+            (r.id === 2848000 && station > 0 && station <= 330) ||
+            (r.id === 10587000 && station === -925)) continue
         // Exclude curb overlaps and two Francisco stalls inside Van Ness.
         if ((r.id === 13171101 && station === 126) || (r.id === 13171201 && station === 822) ||
             (r.id === 13172101 && (station === 825 || station === 885)) ||
