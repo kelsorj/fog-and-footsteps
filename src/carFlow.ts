@@ -389,8 +389,8 @@ export class CarFlow {
     for (const r of next) {
       const fraction = occupancy(minutes, r.rank)
       for (const station of r.spaces) {
-        // Jefferson, Taylor to Jones: F track on the north side.
-        if (r.id === 7457000 && station > 0) continue
+        // Jefferson, Mason to Jones: F track on the north side.
+        if ((r.id === 7457000 || r.id === 7456000) && station > 0) continue
         // F outbound track occupies the south curb of Beach and west curb of Jones.
         if (station < 0 && (r.id === 7602000 || r.id === 2842000 || r.id === 2841000)) continue
         // South crossing at Beach and Leavenworth.

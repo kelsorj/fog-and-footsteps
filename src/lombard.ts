@@ -4455,3 +4455,74 @@ export function jonesTerminus(b: Batch) {
     }
   }
 }
+
+// Fisherman's Wharf, northeast corner of Jefferson and Taylor.
+// Approximate size and orientation from Mapillary 1201285847489806.
+export function wharfWheel(b: Batch, owned: Material[]) {
+  const x = -286.1, z = -1874.9, y = b.at(x,z)
+  const w = new Wall(b,x,z,x+1,z+1)
+  const metal = 0x31404a
+  w.ledge(0x928779,0,y+1.49,1.55,3.24,1.25)
+  w.ledge(0x80786c,0,y+0.14,2.13,0.53,1.86)
+  const face = artwork(b,'wharfWheel',512,512,g=>{
+    const disk = (r:number,c:string) => {
+      g.fillStyle=c
+      g.beginPath()
+      g.arc(0,0,r,0,Math.PI*2)
+      g.fill()
+    }
+    g.translate(256,256)
+    disk(255,'#34434b')
+    disk(235,'#a3aaa7')
+    disk(222,'#f3e7c4')
+    disk(148,'#62503c')
+    disk(142,'#eedbae')
+    g.fillStyle='#492e23'
+    g.font='bold 43px Georgia'
+    g.textAlign='center'
+    const arc = (text:string,r:number,step:number) => {
+      for (let i=0;i<text.length;i++) {
+        g.save()
+        g.rotate((i-(text.length-1)/2)*step)
+        g.fillText(text[i],0,r)
+        g.restore()
+      }
+    }
+    arc('FISHERMAN’S WHARF',-163,0.187)
+    arc('SAN FRANCISCO',196,-0.197)
+    g.fillStyle='#bb5030'
+    g.beginPath()
+    g.ellipse(0,0,67,39,0,0,Math.PI*2)
+    g.fill()
+    g.strokeStyle='#bb5030'
+    g.lineWidth=9
+    for (const side of [-1,1]) {
+      for(let i=0;i<4;i++){
+        g.beginPath()
+        g.moveTo(43*side,i*10-12)
+        g.lineTo((98-9*i)*side,i*14-21)
+        g.lineTo((116-10*i)*side,i*18-9)
+        g.stroke()
+      }
+      g.beginPath()
+      g.arc(82*side,-51,21,0.1,Math.PI-0.1)
+      g.stroke()
+    }
+  })
+  owned.push(b.materials[face])
+  for (let i=0;i<12;i++) {
+    const a=i*Math.PI/6
+    const end=(r:number)=>w.pt(r*Math.cos(a),y+5.15+r*Math.sin(a))
+    b.rod(metal,end(1.98),end(2.64),0.135)
+  }
+  w.ledge(metal,0,y+7.92,0.46,1.55,0.48)
+  w.face(face,0xffffff,-2.21,y+2.94,4.42,4.42,0.19)
+  new Wall(b,x,z,x-1,z-1).face(face,0xffffff,-2.21,y+2.94,4.42,4.42,0.19)
+  for (const [px,pz] of [[-302.3,-1871.4],[-286.7,-1871.85],[-302.5,-1856.4],[-287,-1856]]) {
+    const floor = b.at(px,pz)
+    b.post(metal,px,floor-0.1,pz,5.3,0.15)
+    b.box(0x1b2628,px,floor+3.81,pz,0.49,1.24,0.49)
+    for (const h of [3.43,3.81,4.19]) b.rod(0x101615,[px,floor+h,pz+0.24],[px,floor+h,pz+0.4],0.3)
+  }
+  for (const u of [5,12,19]) palm(new Wall(b,-284,-1876,-283,-1876),u,0,6.8,1.15)
+}

@@ -395,6 +395,11 @@ for (const fit of polkFranciscoFits) crossingFits.set(fit[0].join(), fit)
 
 // Beach Street: parallel lines at Larkin, zebra crossings at Polk.
 const beachFits: CrossingFit[] = [
+  // Jefferson and Taylor. The east crossing meets the F track reservation.
+  [[-287.2,-1859.5,-287.1,-1867.9,0],[-284.34,-1857.72,-284.24,-1869.93,0],[1,1]],
+  [[-298.7,-1857.4,-290.3,-1856.7,0],[-300.75,-1854.35,-288.89,-1853.36,0],[1,1]],
+  [[-304.4,-1868,-304.4,-1859.6,0],[-304.4,-1869.76,-304.4,-1857.83,0],[1,1]],
+  [[-298.1,-1874.5,-289.8,-1874.5,0],[-300.11,-1874.5,-288.28,-1874.5,0],[1,1]],
   // Jefferson at Jones. Two cross-Jefferson zebras and the south arm.
   [[-452.1,-1868.6,-452.1,-1860.3,0],[-452.1,-1869.81,-452.1,-1858,0],[1,1]],
   [[-435.1,-1860.3,-436.8,-1868.6,0],[-430.1,-1858.53,-432.46,-1870.06,0],[1,1]],

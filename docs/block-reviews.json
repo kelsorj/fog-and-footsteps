@@ -971,5 +971,11 @@
     "checked": "Compared four views and rebuilt the frontage of 0004566. Preserved three street arms and rail clearance.",
     "open": "Survey conflicts with continuous north curb. Confirm current signs, rear elevation, roof height, crossing endpoints and signal details.",
     "evidence": "https://www.mapillary.com/app/?pKey=1564709894033443"
+  },
+  "060750101011005": {
+    "name": "Jefferson east of Taylor",
+    "checked": "Four crossings and curb returns at Taylor. Added the wharf sign and removed north-side parking conflicts.",
+    "open": "Verify wheel dimensions, signal equipment, Boudin frontage and rail clearance at Mason.",
+    "evidence": "https://www.mapillary.com/app/?pKey=574037060297551"
   }
 }

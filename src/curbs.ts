@@ -1,3 +1,4 @@
+import jeffersonTaylor from "./jeffersonTaylor.json" with { type: "json" }
 import jeffersonJonesT from "./jeffersonJonesT.json" with { type: "json" }
 import beachJones from "./beachJones.json" with { type: "json" }
 import beachLeavenworth from "./beachLeavenworth.json" with { type: "json" }
@@ -318,6 +319,20 @@ export function curbMesh(
           distance[k] = Math.min(old, edge-(x+i))
           if (old > 0 && distance[k] <= 0) infill.push([x+i,z+j])
         }
+      }
+    }
+  }
+  if (x === -500 && z === -2000)
+    fitSurvey(distance, infill, x, z, jeffersonTaylor, -294.5, -1863.72, -32, 32, -32, 32)
+  // North curb follows the F track across the Taylor–Mason tile seam.
+  if ((x === -500 || x === -250) && z === -2000) {
+    for (let i = Math.max(0,-284-x); i <= Math.min(size,-157-x); i++) {
+      const edge = -1870.82 + Math.max(0,-275-x-i)*0.103
+      for (let j = 126; j <= 134; j++) {
+        const k = j*stride+i
+        const old = distance[k]
+        distance[k] = Math.min(old,edge-(z+j))
+        if (old>0 && distance[k]<=0) infill.push([x+i,z+j])
       }
     }
   }

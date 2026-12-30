@@ -19,6 +19,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750101011005',
+    image: 'jeffersontaylor',
+    title: 'Fisherman’s Wharf at Jefferson and Taylor',
+    note: 'Added the wharf wheel and palms, corrected crossings and removed parking along the F tracks.',
+    walk: './#walk--311_-1862_0001962',
+    shot: '574037060297551',
+  },
+  {
     code: '060750101011001',
     image: 'jeffersonjones',
     title: 'Castagnola’s at Jefferson and Jones',
