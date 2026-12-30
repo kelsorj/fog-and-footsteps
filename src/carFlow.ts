@@ -389,6 +389,8 @@ export class CarFlow {
     for (const r of next) {
       const fraction = occupancy(minutes, r.rank)
       for (const station of r.spaces) {
+        // F outbound track occupies the south curb of Beach and west curb of Jones.
+        if (station < 0 && (r.id === 7602000 || r.id === 2842000 || r.id === 2841000)) continue
         // South crossing at Beach and Leavenworth.
         if (r.id === 8274000 && (station === -583 || station === 575)) continue
         // Columbus mouth and the painted island on Beach.

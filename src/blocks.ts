@@ -19,6 +19,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750103001001',
+    image: 'beachjones',
+    title: 'Jones Street at Beach Street',
+    note: 'Cleared the streetcar tracks of parking, adjusted the crossings and added blue lamp posts.',
+    walk: './#walk--440_-1774_0070766',
+    shot: '1177056449855720',
+  },
+  {
     code: '060750102021007',
     image: 'beachleavenworth',
     title: 'Leavenworth Street at Beach Street',

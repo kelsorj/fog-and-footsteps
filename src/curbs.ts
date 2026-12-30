@@ -1,3 +1,4 @@
+import beachJones from "./beachJones.json" with { type: "json" }
 import beachLeavenworth from "./beachLeavenworth.json" with { type: "json" }
 import beachColumbus from "./beachColumbus.json" with { type: "json" }
 import beachHyde from "./beachHyde.json" with { type: "json" }
@@ -288,6 +289,22 @@ export function curbMesh(
     fitSurvey(distance, infill, x, z, beachColumbus, -647.68, -1758.85, -32, 32, -32, 32)
   if (x === -750 && (z === -2000 || z === -1750))
     fitSurvey(distance, infill, x, z, beachLeavenworth, -588.05, -1758.67, -28, 32, -32, 32)
+  if (x === -500 && (z === -2000 || z === -1750)) {
+    fitSurvey(distance, infill, x, z, beachJones, -441.18, -1758.82, -32, 32, -32, 32)
+    // The west survey line cuts through the F track. Reserve the track bed
+    // to the platform edge, tapering where the rails curve off Jones.
+    if (z === -2000) {
+      for (let j = 145; j <= 234; j++) {
+        const edge = -448.3 + Math.max(0, 156-j, j-225)*0.28
+        for (let i = 48; i <= 57; i++) {
+          const k = j*stride+i
+          const old = distance[k]
+          distance[k] = Math.min(old, edge-(x+i))
+          if (old > 0 && distance[k] <= 0) infill.push([x+i,z+j])
+        }
+      }
+    }
+  }
   // The Gorgas approach has estimated ends at the Presidio survey boundary.
   if (x === -3250 && z === -1500) {
     fitSurvey(distance, infill, x, z, lyonFrancisco, -3197.78, -1439.93, -20, 32, -32, 32)

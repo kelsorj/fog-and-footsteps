@@ -1005,6 +1005,8 @@ function groundTexture(
         }
         continue
       }
+      // Keep the yellow stripe off the F track approach to Jones.
+      if (ax === -441.18 && az === -1758.82 && bz === -1864.47) continue
       // Beach east of Leavenworth is unstriped, with double yellow on the south arm.
       if (bx === -588.05 && bz === -1758.67) {
         if (ax === -587.93) {
@@ -3206,6 +3208,16 @@ export class CityWorld {
     if (near && (key === "-4_-7" || key === "-5_-7" || key === "-5_-5" || key === "-6_-5" || key === "-8_-5" || key === "-5_-6" || key === "-13_-7" || key === "-13_-6" || key === "-12_-5")) baySignalPosts(b, key)
     if (near && key === "-5_-7") bayMasts(b, westBayArms)
     if (near && key === "-4_-7") northViewCourt(b, block.owned)
+    if (near && key === "-2_-8") {
+      // Blue waterfront posts and white globe luminaires at Beach and Jones.
+      for (const [px,pz] of [[-449.7,-1766.6],[-433.3,-1766.7],[-449.3,-1751.05],[-433.3,-1751]]) {
+        const y = b.at(px,pz)
+        b.post(0x265163,px,y-0.1,pz,5.6,0.16)
+        b.post(0x204658,px,y-0.1,pz,0.85,0.35)
+        b.solid('crown',0xf1eddc,px,y+5.65,pz,0.46,0.59,0.46)
+        b.box(0x1d3035,px,y+3.45,pz,0.42,1.07,0.42)
+      }
+    }
     if (near && key === "-2_-7") bayMasts(b, jonesArms)
     if (near && key === "-3_-7") for (let x = -526.45; x < -511.45; x += 2)
       block.colliders.push(this.player.box(x, b.at(x,-1561)+0.4, -1561, 2, 1.5, 0.24))

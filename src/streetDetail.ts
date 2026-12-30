@@ -395,6 +395,11 @@ for (const fit of polkFranciscoFits) crossingFits.set(fit[0].join(), fit)
 
 // Beach Street: parallel lines at Larkin, zebra crossings at Polk.
 const beachFits: CrossingFit[] = [
+  // Parallel lines, preserving the slight skew on the south arm.
+  [[-451.8,-1763,-451.8,-1754.6,1],[-451.8,-1764.66,-451.8,-1752.86,1],[0.4,0.4]],
+  [[-445.3,-1768.2,-437,-1768.3,1],[-447.6,-1768.17,-435.14,-1768.32,1],[0.4,0.4]],
+  [[-434.5,-1754.6,-434.5,-1763,1],[-431.38,-1752.98,-431.38,-1764.89,1],[0.4,0.4]],
+  [[-445.4,-1752.3,-437,-1751.7,1],[-447.17,-1749.6,-435.56,-1748.77,1],[0.4,0.4]],
   // Beach and Leavenworth. Set the crossings back onto the straight curbs.
   [[-580.7,-1762.9,-580.6,-1754.5,0],[-578.5,-1764.59,-578.4,-1752.69,0],[1.1,1.1]],
   [[-592.2,-1752.4,-583.9,-1752.4,0],[-594,-1749.17,-582.32,-1749.17,0],[1.1,1.1]],

@@ -953,5 +953,11 @@
     "checked": "Fitted the junction curbs and both crossings using four views and city survey lines.",
     "open": "Verify facades, ramps, stop sign position, parking and paint including chevrons.",
     "evidence": "https://www.mapillary.com/app/?pKey=1873299523016204"
+  },
+  "060750103001001": {
+    "name": "Beach and Jones",
+    "checked": "Compared four sightlines. Cleared parking along the F tracks and adjusted crossings.",
+    "open": "Confirm platform, lamps, signal details and corner facades. Resolve west curb mismatch at Jefferson.",
+    "evidence": "https://www.mapillary.com/app/?pKey=1177056449855720"
   }
 }

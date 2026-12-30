@@ -332,3 +332,14 @@ test('the Brannan turn pocket and bicycle crossing stay clear of parking', () =>
   assert.ok(parked.length > 0)
   assert.ok(parked.every(car => car.id - road[0]*100003 > 0))
 })
+
+test('Beach and Jones parking stays on the side opposite the F tracks', () => {
+  for (const id of [7602000,2842000,2841000]) {
+    const road = rows.find(([key]) => key === id)
+    const flow = new CarFlow([road])
+    const [x,z] = road[3][0]
+    const { parked } = flow.tick(0.1,x,z,480,false,false,[],true)
+    assert.ok(parked.length > 0)
+    assert.ok(parked.every(car => car.id - id*100003 > 0))
+  }
+})
