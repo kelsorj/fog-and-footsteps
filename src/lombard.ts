@@ -4744,3 +4744,87 @@ export function taylorArcade(w: Wall, edge: number, base: number, top: number, n
   }
   for (let i=0;i<7;i++) w.face(panels,0xffffff,i*span+0.24,sill+0.14,span-0.48,2.4,0.21,[i/7,0,(i+1)/7,1])
 }
+
+// ZK Gallery, Taylor and Jefferson. Edge 9 retains its photographed corner.
+export function zkGallery(w: Wall, edge: number, base: number, top: number, near: boolean, owned: Material[]) {
+  const y = w.b.at(w.x,w.z)
+  const sand = 0xd3af70, metal = 0x999b9d, frame = 0x34383b
+  w.face('flat',sand,0,base,w.len,top-base)
+  w.ledge(sand,w.len/2,top,w.len,0.16,0.29)
+  w.ledge(frame,w.len/2,y+0.37,w.len,0.86,0.06)
+  function glass(u: number,width: number,h: number,height: number,n: number) {
+    w.face('flat',h<1 ? 0x435254 : 0x435979,u,y+h,width,height,0.065)
+    w.face('flat',h<1 ? 0x304349 : 0x344557,u,y+h+height*0.66,width,height*0.34,0.075)
+    for (let i=0;i<=n;i++) w.face('flat',metal,u+i*width/n-0.034,y+h,0.068,height,0.085)
+    w.face('flat',metal,u,y+h+height*0.66,width,0.065,0.09)
+  }
+  function silver(u: number,width: number) {
+    w.face('flat',metal,u,y+0.86,width,top-y-0.86,0.04)
+    if (near) {
+      for (let j=1;j<width;j++) w.face('flat',0x646669,u+j,y+0.86,0.024,top-y-0.86,0.05)
+      for (let j=1;y+j<top;j++) w.face('flat',0x646669,u,y+j,width,0.024,0.05)
+    }
+    glass(u+0.29,width-0.58,4.8,2.58,Math.round(width/1.7))
+    glass(u+0.29,width-0.58,8.88,2.33,Math.round(width/1.7))
+    w.ledge(frame,u+width/2,y+8.5,width,0.24,0.55,0.25)
+  }
+  if (edge===8) {
+    silver(2.2,9.35)
+    glass(2.4,8.95,0.82,2.65,6)
+    w.face('flat',frame,0,y,2.03,3.67,0.08)
+    glass(0.12,1.89,4.21,6.78,2)
+  }
+  if (edge===8 || edge===10) {
+    const u = edge===8 ? 12.6 : 0
+    const width = w.len-u
+    glass(u,width,0,3.38,4)
+    glass(u,width,3.55,2.7,4)
+    for (const dx of [-0.15,0.15]) w.ledge(metal,u+width/2+dx,y+1.21,0.047,0.71,0.1,0.15)
+    glass(u,width,8.03,3.71,4)
+    w.ledge(metal,u+width/2,y+3.49,width,0.2,1.48,0.7)
+    return
+  }
+  if (edge!==12 && edge!==14 && edge!==15) return
+  const bays = edge===15 ? 2 : 1
+  const span = w.len/bays
+  for (let j=0;j<bays;j++) {
+    const u = j*span+0.53, width = span-1.06
+    silver(u,width)
+    glass(u,width,0.14,3.28,5)
+    const middle = u+width/2
+    w.face('flat',0x273337,middle-0.93,y,1.86,2.44,0.115)
+    for (const dx of [-0.94,0,0.94]) w.ledge(frame,middle+dx,y+1.22,0.066,2.44,0.095,0.16)
+    for (const dx of [-0.15,0.15]) w.ledge(0xc9c4b9,middle+dx,y+1.13,0.04,0.54,0.09,0.2)
+    w.ledge(frame,middle,y+2.44,1.94,0.08,0.1,0.16)
+    const fine = edge===14 || j===1
+    const pale = edge===15
+    w.ledge(pale ? 0xc5c5c0 : 0x201f23,u+width/2,y+3.68,width,0.57,0.64,0.32)
+    if (!near) continue
+    const label = artwork(w.b,'zkShop'+edge+'_'+j,512,64,g=>{
+      g.fillStyle=edge===14 ? '#e62c23' : pale ? '#21232b' : '#faf8ed'
+      g.font='bold 51px Georgia'
+      g.textAlign='center'
+      g.fillText(fine ? (pale ? 'FINE ART & DECOR' : 'FINE ART') : 'ZK GALLERY',256,51,505)
+    })
+    owned.push(w.b.materials[label])
+    const length = Math.min(width,fine ? 7 : 4.6)
+    w.face(label,0xffffff,u+(width-length)/2,y+3.4,length,0.56,0.66)
+    if (edge===12) {
+      for (const [i,color] of [0xb43b54,0xdf9955,0x43867f].entries()) {
+        w.ledge(0xd7cebb,u+0.64+i*0.77,y+1.43,0.75,1.65,0.08,0.12)
+        w.ledge(color,u+0.64+i*0.77,y+1.43,0.65,1.5,0.05,0.18)
+      }
+    }
+    if (pale && fine) {
+      for (let k=0;k<8;k++) {
+        const a = k*width/8, c = (k+1)*width/8
+        const depth = (x:number) => 0.3+Math.sin(Math.PI*x/width)*0.92
+        const section = new Wall(w.b,...point(w,u+a,depth(a)),...point(w,u+c,depth(c)))
+        w.b.quad('flat',metal,w.pt(u+a,y+8.51,0.05),w.pt(u+a,y+8.51,depth(a)),
+          w.pt(u+c,y+8.51,depth(c)),w.pt(u+c,y+8.51,0.05))
+        section.ledge(frame,section.len/2,y+8.52,section.len,0.25,0.16)
+        railing(section,section.len/2,y+8.62,section.len,0,metal)
+      }
+    }
+  }
+}

@@ -19,6 +19,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750101011006',
+    image: 'zkgallery',
+    title: 'ZK Gallery at Jefferson and Taylor',
+    note: 'Replaced generic windows with gallery storefronts, silver panels and yellow piers.',
+    walk: './#walk--317_-1866_0001538',
+    shot: '107807532090097',
+  },
+  {
     code: '060750101011011',
     image: 'taylorarcade',
     title: 'Applebee’s at Taylor and Jefferson',

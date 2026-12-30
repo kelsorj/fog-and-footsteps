@@ -989,5 +989,11 @@
     "checked": "Compared six street views of 0002275. Rebuilt the Taylor arcade and restaurant entrance.",
     "open": "Confirm roof height, canopy depth, current signage and mural details. Check the rear and south storefronts.",
     "evidence": "https://www.mapillary.com/app/?pKey=152625004166681"
+  },
+  "060750101011006": {
+    "name": "Jefferson west of Taylor",
+    "checked": "Compared six views of 0001538. Rebuilt the gallery windows, silver panels, signs and balcony around the existing photographed corner.",
+    "open": "Confirm rear elevation, roof height, southern shops and current display artwork.",
+    "evidence": "https://www.mapillary.com/app/?pKey=107807532090097"
   }
 }
