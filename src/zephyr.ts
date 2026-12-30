@@ -145,24 +145,32 @@ export function zephyr(b: Batch, lot: Building, near: boolean, owned: MeshLamber
   block(-42, -1834.7, -31.3, -1825, 7.46, stone, parking)
   block(-43.1, -1794, -31.3, -1788, 7.46, stone, parking)
   block(-43.1, -1788, -31.3, -1786.35)
-  // Chamfer at Jefferson and Powell. The projecting bays above the
-  // stores start on the second level, leaving the sidewalk clear.
-  shell(
-    b,
-    parts,
-    [
-      [-42, -1853.9],
-      [-42, -1834.7],
-      [-14, -1834.7],
-      [-14.8, -1848.87],
-      [-16.54, -1851.59],
-      [-19.35, -1853.9],
-    ],
-    1.45,
-    high,
-    stone,
-    cap,
-  )
+  // The pharmacy wraps the intersection below the Powell hotel wing.
+  const corner: Point[] = Array.from({ length: 7 }, (_, i) => {
+    const angle = i * Math.PI / 12
+    return [-19.35 + 5.35 * Math.cos(angle), -1848.55 - 5.35 * Math.sin(angle)]
+  })
+  const retail: Point[] = [[-42, -1853.9], [-42, -1834.7], [-14, -1834.7], ...corner]
+  shell(b, parts, retail, 1.45, 11.65, stone, cap)
+  for (let i = 2; i < retail.length; i++) {
+    const w = new Wall(b, ...retail[i], ...retail[(i + 1) % retail.length])
+    const curved = i > 2 && i < retail.length - 1
+    const count = curved ? 1 : Math.round(w.len / 7)
+    const width = w.len / count
+    for (let j = 0; j < count; j++) {
+      const u = (j + 0.5) * width
+      if (curved) {
+        w.face('flat', glass, 0, 3, width, 8.25, 0.04)
+        for (const h of [5.45, 6.4, 9.42]) w.ledge(white, u, h, width, 0.1, 0.12, 0.1)
+      } else {
+        trim(w, 3.89, 2.84, width - 0.38, u, glass, near ? 4 : 1)
+        trim(w, 8.15, 2.88, width - 0.38, u, 0x526573, near ? 4 : 1)
+        w.ledge(0xa7a9a7, u, 6.8, width, 0.2, 1.17, 0.55)
+      }
+      w.ledge(0xc2c0b8, j * width, 7.29, curved ? 0.095 : 0.28, 8.53, 0.21, 0.1)
+    }
+    w.ledge(0xafa99e, w.len / 2, 11.57, w.len + (curved ? 0.38 : 0), 0.22, 1.3, 0.56)
+  }
   block(-31.3, -1834.7, -14, -1786.35)
   for (const z of [-1788.3, -1803.35, -1818.52, -1833.68]) {
     const p: Point[] = [
@@ -261,9 +269,9 @@ export function zephyr(b: Batch, lot: Building, near: boolean, owned: MeshLamber
   shade(south(-28, -14), 7, 13.1, 0x126ac2, 1.12)
   diner.ledge(0x0ca4bb, 0.3, 10.52, 1.36, 4.53, 0.35, 0.31)
   sign(diner, 'I\nH\nO\nP', 0.3, 8.31, 1.3, 4.38, 0.5, '#ffffff', '#0fb0bd')
-  const powell = east(-14, -1785.45, -1837.71)
+  const powell = east(-14, -1785.45, -1834.7)
   shops(powell, 7, true)
-  for (const z of [-1788.3, -1803.35, -1818.52, -1833.68]) rooms(east(-14, z - 3.68, z - 11.26), 2)
+  for (const z of [-1788.3, -1803.35, -1818.52]) rooms(east(-14, z - 3.68, z - 11.26), 2)
   const mason = west(-136.45, -1786.35, -1771.35)
   mason.face('flat', 0x88827b, 0, 3.04, mason.len, 12.7, 0.06)
   trim(mason, 3.45, 2.46, 5.27, 12.37, glass, 3, 0.08)
@@ -275,7 +283,20 @@ export function zephyr(b: Batch, lot: Building, near: boolean, owned: MeshLamber
   mall.ledge(charcoal, mall.len - 3.08, 7.56, 6.2, 2.21, 0.31, 0.16)
   sign(mall, 'MUSEUM ATTRACTIONS', mall.len - 3.08, 6.62, 5.6, 0.67, 0.36, '#ffdb64', '#ac2223')
   shops(new Wall(b, -42, -1855, -139.5, -1855), 14, true)
-  rooms(new Wall(b, -19.35, -1853.9, -42, -1853.9), 6)
+  if (typeof document !== 'undefined') {
+    const cvs = artwork(b, 'zephyr-cvs', 384, 128, g => {
+      g.fillStyle = '#ad1523'
+      g.font = '900 116px Arial'
+      g.fillText('CVS', 4, 105, 376)
+    })
+    owned.push(b.materials[cvs] as MeshLambertMaterial)
+    for (const i of [2, 6, retail.length - 1]) {
+      const w = new Wall(b, ...retail[i], ...retail[(i + 1) % retail.length])
+      const u = i === 2 ? w.len * 0.75 : i === 6 ? w.len / 2 : w.len / 6
+      if (i === 6) w.ledge(white, u, 7.52, 2.28, 0.94, 0.14, 0.25)
+      w.face(cvs, 0xffffff, u - 1.02, 7.14, 2.7, 0.8, 0.34)
+    }
+  }
   for (const [l, r] of [
     [-116.55, -99.6],
     [-71.27, -54.67],

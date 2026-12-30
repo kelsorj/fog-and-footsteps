@@ -333,6 +333,19 @@ test('the Brannan turn pocket and bicycle crossing stay clear of parking', () =>
   assert.ok(parked.every(car => car.id - road[0]*100003 > 0))
 })
 
+test('Green at The Embarcadero keeps the crossing clear and retains the next two stalls', () => {
+  const road = rows.find(([id]) => id === 6438001)
+  const [x, z] = road[3][0]
+  // At midnight all six excluded stalls and the next pair would be occupied.
+  const { parked } = new CarFlow([road]).tick(0.1, x, z, 0, false, false, [], true)
+  const stations = parked.map(car => car.id - road[0] * 100003)
+  for (const station of [-110, 110, -170, 170, -276, 278]) {
+    assert.ok(road[4].includes(station))
+    assert.ok(!stations.includes(station))
+  }
+  assert.ok(stations.includes(-336) && stations.includes(338))
+})
+
 test('Beach and Jones parking stays on the side opposite the F tracks', () => {
   for (const id of [7602000,2842000,2841000,2840000]) {
     const road = rows.find(([key]) => key === id)

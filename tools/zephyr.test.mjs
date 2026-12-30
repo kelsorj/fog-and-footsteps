@@ -45,6 +45,8 @@ test('Zephyr keeps the garden, low roofs and drive separate at both levels of de
       [-110, -1820, 15.94],
       [-65, -1820, 15.94],
       [-21, -1820, 15.94],
+      [-21, -1847, 11.65],
+      [-15, -1853, hotel.base],
       [-91, -1818, hotel.base],
       [-91, -1797, hotel.base],
       [-118, -1841, 7.32],

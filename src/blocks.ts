@@ -19,6 +19,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750101011012',
+    image: 'zephyrcorner',
+    title: 'Jefferson and Powell pharmacy',
+    note: 'Replaced the hotel facade with a lower two-story shop and rounded glass entrance.',
+    walk: './#walk--4_-1854_0000090',
+    shot: '120615113635277',
+  },
+  {
     code: '060750101011011',
     image: 'wharfinn',
     title: 'Wharf Inn at Beach and Mason',

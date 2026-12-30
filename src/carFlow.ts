@@ -389,6 +389,8 @@ export class CarFlow {
     for (const r of next) {
       const fraction = occupancy(minutes, r.rank)
       for (const station of r.spaces) {
+        // Green at The Embarcadero: the first three pairs occupy the junction and crossing approach.
+        if (r.id === 6438001 && Math.abs(station) <= 278) continue
         // Jefferson, Powell to Jones: F track on the north side.
         if ((r.id === 7457000 || r.id === 7456000 || r.id === 7455000) && station > 0) continue
         // F outbound track occupies the south curb of Beach and west curb of Jones.
