@@ -395,6 +395,10 @@ for (const fit of polkFranciscoFits) crossingFits.set(fit[0].join(), fit)
 
 // Beach Street: parallel lines at Larkin, zebra crossings at Polk.
 const beachFits: CrossingFit[] = [
+  // Mason at Jefferson, clear of the north-side rail bed.
+  [[-141.8,-1867.9,-141.8,-1859.5,0],[-138.25,-1870.99,-138.25,-1857.42,0],[1,1]],
+  [[-157.4,-1859.6,-157.4,-1867.9,0],[-159.15,-1857.55,-159.15,-1870.99,0],[1,1]],
+  [[-144.3,-1856.7,-152.7,-1856.7,0],[-142.58,-1853.65,-154.69,-1853.65,0],[1,1]],
   // Jefferson and Taylor. The east crossing meets the F track reservation.
   [[-287.2,-1859.5,-287.1,-1867.9,0],[-284.34,-1857.72,-284.24,-1869.93,0],[1,1]],
   [[-298.7,-1857.4,-290.3,-1856.7,0],[-300.75,-1854.35,-288.89,-1853.36,0],[1,1]],
@@ -615,6 +619,11 @@ export class StreetDetail {
         !data.marks.some(([x,z,u,v]) => Math.hypot((x+u)/2-1395, (z+v)/2-2096.3) < 4)) {
       data = { ...data, marks: [...data.marks, [1395.49,2091.79,1394.75,2100.76,0]],
         trims: { ...data.trims, [data.marks.length]: [0.3,0.3] } }
+    }
+    if (data.marks.some(m => m.join() === '-141.8,-1867.9,-141.8,-1859.5,0') &&
+        !data.marks.some(([x,z,u,v]) => Math.hypot((x+u)/2+149.65, (z+v)/2+1874.65) < 4)) {
+      data = { ...data, marks: [...data.marks, [-157.5,-1874.6,-141.8,-1874.7,0]],
+        trims: { ...data.trims, [data.marks.length]: [1,1] } }
     }
     if (data.marks.some(m => m.join() === '-647.1,-1751.7,-636.2,-1751.8,0') &&
         !data.marks.some(([x,z,u,v]) => Math.hypot((x+u)/2+653, (z+v)/2+1758) < 4)) {

@@ -33,9 +33,10 @@ test('Waterfront carriageways stay separate through Chestnut and Lombard on both
 })
 
 test('Mapped crossings persist at tile seams and contain no zero-length spans', () => {
-  // Nevada, Beach and Toni Stone each add a crossing at runtime.
+  // Nevada, Beach, Jefferson and Toni Stone each add a crossing at runtime.
   // The stray longitudinal stripe on the ballpark sidewalk is removed.
-  assert.equal(map.marks.length, data.marks.length + 2)
+  assert.equal(map.marks.length, data.marks.length + 3)
+  assert.ok(map.marks.some(m => m.join() === "-157.5,-1874.6,-141.8,-1874.7,0"))
   assert.ok(map.marks.some(m => m.join() === '-653,-1764.83,-653,-1750.64,0'))
   assert.ok(map.marks.some(m => m.join() === '-652.81,-1750.5,-624.56,-1750.5,0'))
   assert.ok(!map.marks.some((m) => m.join() === '1514.5,1616,1525.2,1607.1,0'))

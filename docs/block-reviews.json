@@ -977,5 +977,11 @@
     "checked": "Four crossings and curb returns at Taylor. Added the wharf sign and removed north-side parking conflicts. Rebuilt the Jefferson frontage of Boudin Bakery (0001962) from four street views.",
     "open": "Verify wheel dimensions, signal equipment, Boudin rear facade, roof height, exact sign details and rail clearance at Mason.",
     "evidence": "https://www.mapillary.com/app/?pKey=574037060297551"
+  },
+  "060750101011012": {
+    "name": "Jefferson and Mason",
+    "checked": "Adjusted three crossings and added the marked driveway crossing. Removed eight north parking spaces. Added SkyStar.",
+    "open": "North driveway conflicts with curb survey. Check wheel orientation, signals and building facades.",
+    "evidence": "https://www.mapillary.com/app/?pKey=746719754810443"
   }
 }

@@ -344,10 +344,10 @@ test('Beach and Jones parking stays on the side opposite the F tracks', () => {
   }
 })
 
-for (const roadId of [7457000,7456000]) test(`Jefferson parking stays south of the F tracks on ${roadId}`, () => {
+for (const roadId of [7457000,7456000,7455000]) test(`Jefferson parking stays south of the F tracks on ${roadId}`, () => {
   const road = rows.find(([id]) => id === roadId)
   const flow = new CarFlow([road])
-  const { parked } = flow.tick(0.1,-373,-1864,480,false,false,[],true)
+  const { parked } = flow.tick(0.1,road[3][0][0],-1864,480,false,false,[],true)
   assert.ok(parked.length > 0)
   assert.ok(parked.every(car => car.id - road[0]*100003 < 0))
 })

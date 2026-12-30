@@ -4342,7 +4342,7 @@ cnn,streets,x,z,status,survey_m,game_m,survey_near_game_pct,game_near_survey_pct
 25481000,MASON ST / NORTH POINT ST,-148.2,-1654.0,discrepancy,97.5,103.9,61.6,58.5,unknown,4,0
 25484000,JEFFERSON ST / POWELL ST / THE EMBARCADERO,-2.31,-1863.36,discrepancy,79.8,111.5,11.5,9.2,yes,6,0
 25485000,BEACH ST / MASON ST,-148.39,-1758.28,within-tolerance,105.9,106.4,100.0,100.0,yes,4,0
-25486000,JEFFERSON ST / MASON ST,-148.49,-1863.74,discrepancy,91.7,94.5,75.6,73.4,yes,3,0
+25486000,JEFFERSON ST / MASON ST,-148.49,-1863.74,discrepancy,91.7,98.4,80.4,74.3,yes,3,0
 25490000,JONES ST / UNION ST,-440.92,-921.1,within-tolerance,102.3,105.5,92.1,91.2,unknown,0,0
 25492000,BLACK PL / UNION ST,-505.95,-921.21,discrepancy,82.6,72.7,48.2,55.4,unknown,0,0
 25493000,FILBERT ST / JONES ST,-440.49,-1025.6,within-tolerance,106.8,107.2,100.0,100.0,yes,4,0

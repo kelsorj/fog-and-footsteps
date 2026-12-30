@@ -4624,3 +4624,44 @@ export function boudinBakery(b: Batch, lot: Building, near: boolean, owned: Mate
   }
   return recordProfile(lot,parts)
 }
+
+// OSM 11423890645 gives the wheel center, diameter and overall height.
+// The oblique orientation is estimated from the west Jefferson panorama.
+export function masonWharf(b: Batch, near: boolean) {
+  const w = new Wall(b,-77.78,-1887.16,-76.82,-1886.88)
+  const y = b.at(w.x,w.z), hub = y+24.8
+  const white = 0xe6e6df, steel = 0x858c90
+  w.ledge(steel,0,y+0.35,19,0.76,9)
+  for (const side of [-1,1]) {
+    for (const u of [-8,8]) b.rod(white,w.pt(u,y+0.5,side*4),w.pt(0,hub,side*1.9),0.81)
+    b.rod(steel,w.pt(-6,y+6,side*3.5),w.pt(6,y+6,side*3.5),0.34)
+  }
+  b.rod(steel,w.pt(0,hub,-2.35),w.pt(0,hub,2.35),2.64)
+  const angle = Math.PI/18
+  for (let i=0;i<36;i++) {
+    const pt = (r:number, d:number, t=i) => w.pt(r*Math.cos(angle*t),hub+r*Math.sin(angle*t),d)
+    for (const side of [-1,1]) {
+      b.rod(white,pt(20,side),pt(20,side,i+1),0.24)
+      b.rod(steel,pt(1,side),pt(20,side),0.085)
+      if (near) {
+        b.rod(white,pt(18.8,side),pt(18.8,side,i+1),0.13)
+        b.rod(white,pt(20,side),pt(18.8,side,i+1),0.12)
+      }
+    }
+    b.rod(steel,pt(20,-1),pt(20,1),0.18)
+    const [x,h,z] = pt(20,0)
+    b.box(0x364455,x,h-0.21,z,1.96,1.65,2.32,w.yaw)
+    b.box(white,x,h-1.1,z,1.92,0.33,2.32,w.yaw)
+    b.box(white,x,h+0.71,z,2.06,0.22,2.42,w.yaw)
+  }
+  if (!near) return
+  for (const [x,z] of [[-157.8,-1872],[-140.5,-1872],[-156.7,-1855.8],[-140.4,-1855.8]]) {
+    const ground = b.at(x,z)
+    b.post(0x384346,x,ground-0.2,z,4.8,0.14)
+    b.box(0x1d2427,x,ground+3.66,z,0.42,1.26,0.42)
+    if (z === -1872) {
+      b.rod(0xbf2925,[x,ground+2.47,z],[x,ground+2.47,z+0.09],0.72)
+      b.box(white,x,ground+2.47,z+0.11,0.54,0.14,0.04)
+    }
+  }
+}

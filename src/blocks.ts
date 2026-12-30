@@ -19,6 +19,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750101011012',
+    image: 'jeffersonmason',
+    title: 'Jefferson and Mason toward SkyStar',
+    note: 'Added SkyStar, restored the driveway crossing and cleared the streetcar tracks.',
+    walk: './#walk--165_-1864_0000090',
+    shot: '746719754810443',
+  },
+  {
     code: '060750101011005',
     image: 'boudinwharf',
     title: 'Boudin Bakery on Jefferson Street',
