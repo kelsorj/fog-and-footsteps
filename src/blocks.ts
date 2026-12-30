@@ -20,6 +20,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750101011005',
+    image: 'boudinwharf',
+    title: 'Boudin Bakery on Jefferson Street',
+    note: 'Restored the glazed entrance, red awnings, ribbed panels and three exhaust stacks.',
+    walk: './#walk--216_-1865_0001962',
+    shot: '129936306007298',
+  },
+  {
+    code: '060750101011005',
     image: 'jeffersontaylor',
     title: 'Fisherman’s Wharf at Jefferson and Taylor',
     note: 'Added the wharf wheel and palms, corrected crossings and removed parking along the F tracks.',

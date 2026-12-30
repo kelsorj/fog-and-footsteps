@@ -4526,3 +4526,101 @@ export function wharfWheel(b: Batch, owned: Material[]) {
   }
   for (const u of [5,12,19]) palm(new Wall(b,-284,-1876,-283,-1876),u,0,6.8,1.15)
 }
+
+// Boudin's Jefferson elevation, from the 2021 and 2022 street panoramas.
+// Distances along the facade start at the west corner.
+export function boudinBakery(b: Batch, lot: Building, near: boolean, owned: Material[]) {
+  const parts: Part[] = []
+  const w = new Wall(b,...lot.p[6],...lot.p[7])
+  const y = b.at(-212,-1874), top = y+9.55
+  const iron = 0x192127, stucco = 0xd7cbb7, red = 0xbb2825
+  shell(b,parts,lot.p,Math.min(y-2,lot.base-1),top,stucco,0x827e75)
+  w.ledge(iron,w.len/2,top,w.len,0.25,1.12,0.4)
+  const ribs = (u: number, width: number, h: number, height: number) => {
+    w.face('flat',0xbfb9ac,u,y+h,width,height,0.035)
+    if (near) for (let i=0;i<width;i+=0.2)
+      w.face('flat',0x918c83,u+i,y+h,0.047,height,0.055)
+  }
+  const glazing = (wall: Wall,u: number,width: number,h: number,height: number) => {
+    wall.face('flat',h<1 ? 0x394147 : 0x485866,u,y+h,width,height,0.066)
+    wall.face('flat',h<1 ? 0x283038 : 0x303f50,u,y+h+height*0.6,width,height*0.4,0.078)
+    const n = Math.ceil(width/(h<1 ? 1.8 : 1.06))
+    for (let i=0;i<=n;i++)
+      wall.face('flat',iron,u+i*width/n-0.045,y+h,0.09,height,0.093)
+    for (const t of [0,0.6,1]) wall.face('flat',iron,u,y+h+t*height,width,0.09,0.1)
+  }
+  function awning(u: number,width: number) {
+    b.quad('flat',red,w.pt(u,y+2.95,1.44),w.pt(u+width,y+2.95,1.44),
+      w.pt(u+width,y+3.64,0.1),w.pt(u,y+3.64,0.1))
+    w.ledge(0x8e1d20,u+width/2,y+2.84,width,0.23,0.08,1.44)
+    if (near) for (const x of [u+0.2,u+width-0.2]) b.rod(iron,w.pt(x,y+2.72,0),w.pt(x,y+2.93,1.43),0.055)
+  }
+  for (const u of [1.1,9.8,18.5]) {
+    glazing(w,u,7.62,0.42,4.22)
+    ribs(u,7.62,4.72,1.94)
+    glazing(w,u,7.62,6.7,2.15)
+    awning(u-0.24,8.1)
+  }
+  glazing(w,27.2,11.8,-0.25,4.58)
+  glazing(w,27.2,11.8,4.33,3.85)
+  for (const u of [31.5,33.1]) {
+    w.face('flat',0x40505a,u,y,1.54,2.8,0.15)
+    w.ledge(0xbdbab2,u+0.77,y+1.2,1.54,0.06,0.08,0.22)
+  }
+  w.ledge(iron,33.1,y+4.52,13.5,0.18,1.94,0.92)
+  for (let i=0;i<10;i++) {
+    w.ledge(0x507880,27.16+i*1.32,y+4.41,1.23,0.065,1.85,0.94)
+  }
+  for (const x of [27.35,38.85]) b.rod(iron,w.pt(x,y+7.2),w.pt(x,y+4.62,1.84),0.09)
+  for (const h of [0.2,2.9,4.4]) w.ledge(iron,33.1,y+h,11.8,0.1,0.16,0.12)
+  glazing(w,40.8,5.1,2.8,5.68)
+  for (const x of [41.36,42.94,44.52]) {
+    b.post(0x353331,...w.pt(x,y+2.7,0.54),8.55,0.65)
+    for (const h of [3.2,7.4,11.19]) b.post(iron,...w.pt(x,y+h,0.54),0.14,0.77)
+  }
+  glazing(w,49,10.25,0.6,3.02)
+  glazing(w,49,10.25,3.65,4.12)
+  awning(48.75,10.75)
+  ribs(61.3,6.54,0.24,8.92)
+  b.post(0xedeae3,-169.1,y-0.55,-1885.15,10.5,3.35)
+  for (const i of [0,5,7]) {
+    const side = new Wall(b,...lot.p[i],...lot.p[i+1])
+    glazing(side,0.6,side.len-1.2,5.12,3.18)
+  }
+  if (near) {
+    const name = artwork(b,'boudinLetters',512,96,g=>{
+      g.font='900 94px Arial'
+      g.fillStyle='#e5342c'
+      g.textAlign='center'
+      g.fillText('BOUDIN',256,83,506)
+    })
+    const seal = artwork(b,'boudinSeal',256,256,g=>{
+      g.translate(128,128)
+      for (const [radius,color] of [[126,'#503424'],[120,'#edcd83'],[113,'#972a26'],[76,'#ebd092']] as const) {
+        g.fillStyle=color
+        g.beginPath()
+        g.arc(0,0,radius,0,Math.PI*2)
+        g.fill()
+      }
+      g.textAlign='center'
+      g.fillStyle='#fff1ce'
+      g.font='bold 27px Georgia'
+      for (const word of ['BOUDIN','BAKERY']) {
+        for (let i=0;i<6;i++) {
+          g.save()
+          g.rotate((i-2.5)*(word==='BOUDIN'?0.25:-0.25))
+          g.fillText(word[i],0,word==='BOUDIN'?-84:104)
+          g.restore()
+        }
+      }
+      g.fillStyle='#752b20'
+      g.font='bold 124px Georgia'
+      g.fillText('B',0,43)
+    })
+    owned.push(b.materials[name],b.materials[seal])
+    w.face(name,0xffffff,30.2,y+5.58,5.8,1.25,0.22)
+    w.face(seal,0xffffff,63.51,y+3.56,3.14,3.14,0.21)
+    for (const u of [2.1,4.5,6.9]) w.face(seal,0xffffff,u,y+2.03,0.97,0.97,0.18)
+  }
+  return recordProfile(lot,parts)
+}
