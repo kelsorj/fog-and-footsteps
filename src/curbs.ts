@@ -1,3 +1,4 @@
+import jeffersonJonesT from "./jeffersonJonesT.json" with { type: "json" }
 import beachJones from "./beachJones.json" with { type: "json" }
 import beachLeavenworth from "./beachLeavenworth.json" with { type: "json" }
 import beachColumbus from "./beachColumbus.json" with { type: "json" }
@@ -291,6 +292,21 @@ export function curbMesh(
     fitSurvey(distance, infill, x, z, beachLeavenworth, -588.05, -1758.67, -28, 32, -32, 32)
   if (x === -500 && (z === -2000 || z === -1750)) {
     fitSurvey(distance, infill, x, z, beachJones, -441.18, -1758.82, -32, 32, -32, 32)
+    if (z === -2000) {
+      // The survey's fourth arm points into Castagnola's. The north
+      // return is continuous in the Jones panorama (159394306413017).
+      fitSurvey(distance, infill, x, z, jeffersonJonesT, -440.88, -1864.47, -32, 32, -32, 32)
+      // Follow the F alignment east until it bends back inside Jefferson.
+      for (let i = 78; i <= 137; i++) {
+        const edge = -1871.72 + Math.max(0,i-110)*0.093
+        for (let j = 126; j <= 134; j++) {
+          const k = j*stride+i
+          const old = distance[k]
+          distance[k] = Math.min(old, edge-(z+j))
+          if (old > 0 && distance[k] <= 0) infill.push([x+i,z+j])
+        }
+      }
+    }
     // The west survey line cuts through the F track. Reserve the track bed
     // to the platform edge, tapering where the rails curve off Jones.
     if (z === -2000) {

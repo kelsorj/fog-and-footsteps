@@ -343,3 +343,11 @@ test('Beach and Jones parking stays on the side opposite the F tracks', () => {
     assert.ok(parked.every(car => car.id - id*100003 > 0))
   }
 })
+
+test('Jefferson parking stays south of the F tracks at Jones', () => {
+  const road = rows.find(([id]) => id === 7457000)
+  const flow = new CarFlow([road])
+  const { parked } = flow.tick(0.1,-373,-1864,480,false,false,[],true)
+  assert.ok(parked.length > 0)
+  assert.ok(parked.every(car => car.id - road[0]*100003 < 0))
+})

@@ -4369,3 +4369,89 @@ export function beachCourtyard(b: Batch, lot: Building, near: boolean, owned: Ma
   }
   return recordProfile(lot,parts)
 }
+
+// Jefferson at Jones, Mapillary 1564709894033443 and 159394306413017.
+export function castagnolas(b: Batch, lot: Building, near: boolean, owned: Material[]) {
+  const parts: Part[] = []
+  const p = lot.p, w = new Wall(b,...p[3],...p[0])
+  const y = b.at(-440,-1873), deck = y+3.65, eave = y+7.08
+  const green = 0x234541, brick = 0xa14f37, ivory = 0xe5d9bf
+  const inset = [point(w,0,-2.35),point(w,w.len,-2.35),p[1],p[2]]
+  shell(b,parts,inset,Math.min(y-2,lot.base-1),deck,0x6d4538)
+  const upper = [point(w,1,-2.2),point(w,w.len-1,-2.2),p[1],p[2]]
+  shell(b,parts,upper,deck,eave,ivory)
+  w.ledge(brick,w.len/2,deck-0.28,w.len,0.56,2.58,-1.2)
+  w.ledge(0xbd6137,w.len/2,deck-0.67,w.len,0.22,2.62,-1.2)
+  for (let i=0;i<=5;i++) {
+    const u = 0.33+i*(w.len-0.66)/5
+    w.ledge(brick,u,y+1.4,0.66,3.65,0.82,-0.34)
+    w.ledge(0x354079,u,y+1.34,0.39,3.55,0.18,0.1)
+    if (i<5) w.face('flat',0x2c2422,u+0.34,y-0.2,4.87,3.31,-2.31)
+  }
+  for (const wall of [w,new Wall(b,...upper[1],...p[1]),new Wall(b,...p[2],...upper[0]),new Wall(b,...p[1],...p[2])]) {
+    const front = wall===w
+    const count = front ? 15 : 12
+    const span = (wall.len-2)/count
+    for (let i=0;i<count;i++) {
+      if (front && i<6 && i!==3) continue
+      const u = 1+i*span
+      const out = front ? -2.14 : 0.03
+      wall.face('flat',green,u,deck+0.31,span,2.53,out)
+      wall.face('flat',i%3 ? 0x394d56 : 0x50646d,u+0.06,deck+0.39,span-0.12,2.36,out+0.02)
+    }
+  }
+  if (near) railing(w,w.len/2,deck,w.len,0,green)
+  else w.ledge(green,w.len/2,deck+0.56,w.len,0.52,0.08)
+  const tile = 0xaa5236
+  const roofWall = panel(w,0.45,w.len-0.45,-0.91)
+  hip(roofWall,roofWall.len,23.7,eave,1.32,tile)
+  const width = roofWall.len
+  b.quad('flat',tile,roofWall.pt(0,eave,0.22),roofWall.pt(width,eave,0.22),
+    roofWall.pt(width-1,eave+1,-2.18),roofWall.pt(1,eave+1,-2.18))
+  roofWall.ledge(ivory,width/2,eave+1.18,width-2.1,0.92,0.25,-2.32)
+  if (near) {
+    for (let i=1;i<120;i++) {
+      const u = roofWall.len*i/120
+      b.rod(0xc77b55,roofWall.pt(u,eave,0.22),roofWall.pt(1+u*(width-2)/width,eave+1,-2.18),0.063)
+    }
+    const sign = artwork(b,'castagnolas',512,64,g=>{
+      g.fillStyle='#234a35'
+      g.fillRect(0,0,512,64)
+      g.fillStyle='#f5deb1'
+      g.textAlign='center'
+      g.font='bold 53px Georgia'
+      g.fillText('CASTAGNOLA’S',256,52,498)
+    })
+    const letters = artwork(b,'castagnolasRoof',512,64,g=>{
+      g.fillStyle='#252528'
+      g.font='bold 55px Georgia'
+      g.textAlign='center'
+      g.fillText('CASTAGNOLA’S',256,52,504)
+    })
+    owned.push(b.materials[letters])
+    roofWall.face(letters,0xffffff,width/2-3.55,eave+0.85,7.1,0.78,-2.16)
+    owned.push(b.materials[sign])
+    w.face(sign,0xffffff,w.len/2-2.55,y+2.54,5.1,0.64,0.24)
+  }
+  return recordProfile(lot,parts)
+}
+
+// Far-side poles and the two-way arrow facing northbound Jones.
+export function jonesTerminus(b: Batch) {
+  for (const x of [-452.3,-442.3,-436.1]) {
+    const z = -1871.53, y = b.at(x,z)
+    b.post(0x565b58,x,y-0.15,z,4.72,0.12)
+    if (x === -442.3) {
+      b.box(0x25201c,x,y+2.84,z,1.51,0.65,0.1)
+      b.box(0xf2a721,x,y+2.84,z+0.06,1.45,0.59,0.05)
+      b.box(0x191a18,x,y+2.84,z+0.1,1.05,0.1,0.03)
+      for (const side of [-1,1]) {
+        const tip = x+side*0.67, back = x+side*0.36
+        b.triangle('flat',0x191a18,[tip,y+2.84,z+0.13],[back,y+2.84+side*0.2,z+0.13],[back,y+2.84-side*0.2,z+0.13])
+      }
+    } else {
+      b.box(0x252e2c,x,y+3.78,z+0.16,0.47,1.32,0.4)
+      for (const h of [3.39,3.78,4.17]) b.rod(0x101615,[x,y+h,z+0.35],[x,y+h,z+0.52],0.3)
+    }
+  }
+}

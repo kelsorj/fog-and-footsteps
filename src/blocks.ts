@@ -19,6 +19,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750101011001',
+    image: 'jeffersonjones',
+    title: 'Castagnola’s at Jefferson and Jones',
+    note: 'Rebuilt the arcade and balcony, adjusted three crossings and cleared parked cars from the tracks.',
+    walk: './#walk--440_-1847_0004566',
+    shot: '1564709894033443',
+  },
+  {
     code: '060750101011002',
     image: 'beachcourtyard',
     title: 'Courtyard hotel on Beach Street',
