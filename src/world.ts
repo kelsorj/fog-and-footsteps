@@ -1,3 +1,5 @@
+import { aquaticPark, speaker } from './aquaticPark'
+import { ghirardelli } from './ghirardelli'
 import { baySignalPosts, baySignals, bayMasts, jonesArms, westBayArms, jonesPaint } from "./bayHyde"
 import { varneyFronts } from './varneyFronts'
 import { paintBrannanApproach } from './brannanApproach'
@@ -1179,6 +1181,7 @@ function architecture(
     item = { ...item, p: item.p.map(([x,z], i): Point => [x, i >= 37 ? z + 2.55 : z]) }
   const { p, id } = item,
     r = random(+id)
+  if (id === '0168631' || id === '0168661') return speaker(batch, item, near)
   if (oceanBuilding(batch, item, world, entry.owned, near ? entry.colliders : undefined)) return
   const parts =
     id === '0002297' && p[0][0] === -9165.52
@@ -1314,6 +1317,8 @@ function architecture(
         (id === '0007257' ? hydeDormer(batch, item, near) : undefined) ??
         (id === '0075412' ? hydeGarage(batch, item, near) : undefined) ??
         (id === "0031302" ? bayBalcony(batch, item) : undefined) ??
+        ghirardelli(batch, item, near, entry.owned) ??
+        (id === '0002196' ? aquaticPark(batch, item, near) : undefined) ??
         (id === "0154947" ? bakerOliveHouse(batch, item, near) : undefined) ??
         (id === "0157356" ? bakerIvoryHouse(batch, item, near) : undefined) ??
         (id === "0150512" ? bakerBlueHouse(batch, item, near) : undefined) ??

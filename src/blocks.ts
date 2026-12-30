@@ -19,6 +19,30 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750102022000',
+    image: 'ghsquare',
+    title: 'Ghirardelli Square',
+    note: 'Four brick buildings, Beach Street arches, clock tower and rooftop lettering.',
+    walk: './#walk--945_-1758_0000879',
+    shot: '587535370038546',
+  },
+  {
+    code: '060750102021004',
+    image: 'aquaticmuseum',
+    title: 'Aquatic Park on Beach Street',
+    note: 'Stepped museum decks, glazing, masts and two speaker towers on mapped footprints.',
+    walk: './#walk--978_-1758_0002196',
+    reference: 'https://parkplanning.nps.gov/showFile.cfm?projectID=43036&sfid=145528#page=69', referenceLabel: 'NPS report ↗',
+  },
+  {
+    code: '060750105002001',
+    image: 'embthrough',
+    title: 'Embarcadero at the Ferry Building',
+    note: 'Continuous two-lane ribbons on the divided waterfront road.',
+    walk: './#walk-1286_-149',
+    shot: '1244279206293289',
+  },
+  {
     code: '060750103001003',
     image: 'jonesfrancisco',
     title: 'Jones and Francisco',

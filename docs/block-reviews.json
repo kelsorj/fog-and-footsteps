@@ -614,8 +614,8 @@
   },
   "060750102021004": {
     "name": "Hyde Street Harbor",
-    "checked": "Checked the in-game boats, piers and gangway at low and high water.",
-    "open": "Verify the shore buildings and public pedestrian approaches against current street photographs.",
+    "checked": "Checked the in-game boats, piers and gangway at low and high water. Stepped museum decks, glazing, masts and two speaker towers on mapped footprints.",
+    "open": "Verify the shore buildings and public pedestrian approaches against current street photographs. Check the terraces, bleachers, shoreline, paths and planting. The street view is partly obstructed by a bus.",
     "evidence": "https://tidesandcurrents.noaa.gov/stationhome.html?id=9414290"
   },
   "060750607011002": {
@@ -923,5 +923,17 @@
     "checked": "Fitted curb returns and restored the westbound stop and removed center stripes.",
     "open": "Verify current paint, parking and surrounding buildings.",
     "evidence": "https://www.mapillary.com/app/?pKey=1276558083146143"
+  },
+  "060750102022000": {
+    "name": "Ghirardelli Square",
+    "checked": "Four brick buildings, Beach Street arches, clock tower and rooftop lettering.",
+    "open": "Check courtyard access, sign supports, roof outlines and individual windows.",
+    "evidence": "https://www.mapillary.com/app/?pKey=587535370038546"
+  },
+  "060750105002001": {
+    "name": "Embarcadero at the Ferry Building",
+    "checked": "Continuous two-lane ribbons on the divided waterfront road.",
+    "open": "Verify 13 ambiguous segment counts, turn pockets, bike lanes and parking separately.",
+    "evidence": "https://www.mapillary.com/app/?pKey=1244279206293289"
   }
 }

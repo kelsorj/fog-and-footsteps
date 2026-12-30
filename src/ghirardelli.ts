@@ -1,0 +1,129 @@
+import type { Material } from 'three'
+import { Wall, type Batch, type Building, type Point } from './geometry'
+import { arch, shell, type Part } from './houseDetails'
+import { recordProfile } from './surveyLevels'
+import { artwork } from './waterfrontGeometry'
+
+const stone = 0xe4ceb0, iron = 0x353438, glass = 0x293640
+
+// SF Planning 2017-008875CUA, pp. 36–43 (152 × 19 feet). The bay-facing letters span
+// Cocoa and Mustard. Keep the sky visible through the supporting ironwork.
+function rooftop(b: Batch, owned: Material[]) {
+  const w = new Wall(b, -936.33, -1682, -982.66, -1682)
+  const key = artwork(b, 'ghirardelliLetters', 2048, 256, g => {
+    g.font = 'bold 268px Georgia, serif'
+    g.fillStyle = '#fff4dc'
+    g.strokeStyle = '#783d29'
+    g.lineWidth = 10
+    g.textAlign = 'center'
+    g.strokeText('GHIRARDELLI', 1024, 220, 2020)
+    g.fillText('GHIRARDELLI', 1024, 220, 2020)
+  })
+  owned.push(b.materials[key])
+  w.face(key, 0xffffff, 0, 40.3, w.len, 7.8, 0.17)
+  for (const y of [41.35, 44.05, 46.65])
+    w.ledge(iron, w.len / 2, y, w.len, 0.13, 0.18)
+  for (let i = 0; i <= 11; i++) {
+    const u = 0.65 + i * (w.len - 1.3) / 11
+    const base = u > 24 ? 36.07 : 27.78
+    b.rod(iron, w.pt(u, base), w.pt(u, 46.8), 0.16, 'matte', 'box')
+    b.rod(iron, w.pt(u, base, -5.7), w.pt(u, 46.5), 0.15, 'matte', 'box')
+    if (i < 11) b.rod(iron, w.pt(u, 41.25), w.pt(u + (w.len - 1.3) / 11, 46.65), 0.088)
+  }
+}
+
+// WavyPanels 294619542420739, Larkin at North Point. The survey
+// combines the tower and lower wings into one building.
+function clockTower(b: Batch, parts: Part[], owned: Material[], near: boolean) {
+  const ring: Point[] = [[-906,-1672.5],[-906,-1663.6],[-897.4,-1663.6],[-897.4,-1672.5]]
+  const eave = 40.4
+  shell(b, parts, ring, 27.78, eave, 0xaa6351)
+  const key = artwork(b, 'ghirardelliDial', 256, 256, g => {
+    g.translate(128,128)
+    g.fillStyle = '#f4e0bc'
+    g.textAlign = 'center'
+    g.font = 'bold 25px serif'
+    for (const n of ['XII','I','II','III','IV','V','VI','VII','VIII','IX','X','XI']) {
+      g.fillText(n, 0, -95)
+      g.rotate(Math.PI / 6)
+    }
+    g.fillStyle = '#392c29'
+    g.rotate(-0.83)
+    g.fillRect(-5, -72, 10, 85)
+    g.rotate(3.15)
+    g.fillRect(-3, -99, 6, 115)
+  })
+  owned.push(b.materials[key])
+  const peak: [number,number,number] = [-901.7, 47, -1668.05]
+  for (let i = 0; i < 4; i++) {
+    const w = new Wall(b, ...ring[i], ...ring[(i+1)%4])
+    const m = w.len / 2
+    for (const u of [0.42,w.len-0.42]) w.ledge(stone,u,34.1,0.86,12.6,0.44)
+    for (const h of [28,29.2,34.5,39.2,40.17])
+      w.ledge(stone,m,h,w.len+0.84,0.31,h>39?1.24:0.76)
+    w.face(key,0xffffff,m-2.1,34.73,4.2,4.2,0.08)
+    w.ledge(stone,m,31.9,2.03,2.63,0.27)
+    w.face('flat',glass,m-0.7,30.92,1.4,1.98,0.16)
+    w.ledge(stone,m,33.09,2.23,0.3,0.68)
+    if (near) for(let j=0;j<10;j++) w.ledge(stone,(j+0.5)*w.len/10,39.69,0.42,0.64,0.8)
+    b.triangle('flat',0x8b8274,w.pt(0,eave),w.pt(w.len,eave),peak)
+    b.rod(stone,w.pt(0,eave),peak,0.21)
+  }
+  b.post(iron,...peak,1.08,0.11)
+}
+
+// GoProMAX3M 587535370038546, 669376321227711 and 1521505408359929.
+// Retain the mapped courts and use the shared brick material for all wings.
+export function ghirardelli(b: Batch, lot: Building, near: boolean, owned: Material[]) {
+  const beach = lot.id === '0000879', mill = lot.id === '0002024'
+  const cocoa = lot.id === '0001585', mustard = lot.id === '0000969'
+  if (!beach && !mill && !cocoa && !mustard) return undefined
+  const parts: Part[] = [], p = lot.p, top = lot.top
+  shell(b,parts,p,lot.base-6,top,0x995544,0x776d62)
+  for (let i=0;i<p.length;i++) {
+    const w = new Wall(b,...p[i],...p[(i+1)%p.length])
+    if (w.len < 1.2) continue
+    const base = lot.base-6
+    w.face('brick',0xf3c4b3,0,base,w.len,top-base,0.015,[0,0,w.len/3,(top-base)/3])
+    w.ledge(stone,w.len/2,top-0.12,w.len+0.13,0.25,0.43)
+    if (w.len < 2.6) continue
+    const arcade = beach && (i===23 || i===25)
+    const count = Math.max(1,Math.round(w.len/(arcade?6.2:3.56)))
+    const pitch = w.len/count
+    if (arcade) w.ledge(iron,w.len/2,top-3.56,w.len,0.27,0.84,0.29)
+    for (let j=0;j<count;j++) {
+      const u = pitch*(j+0.5)
+      const [x,,z] = w.pt(u,0,0.33)
+      const y = b.at(x,z)
+      if (arcade) {
+        const span = pitch*0.84
+        arch(w,u,y-0.22,span/2,Math.max(1,top-y-5.39),1.76,0.07,iron,glass)
+        w.face('flat',glass,u-pitch/2,top-3.45,pitch,3.13,0.22)
+        for (const d of [-pitch/2,0]) w.ledge(iron,u+d,top-1.86,0.13,3.16,0.24,0.32)
+        if (near) {
+          w.ledge(iron,u,y+1.56,0.14,3.4,0.21,0.14)
+          w.ledge(iron,u,y+2.38,span,0.13,0.22,0.14)
+        }
+        continue
+      }
+      const levels = Math.max(1,Math.round((top-y)/4.15))
+      const step = (top-y)/levels
+      if (step < 2.4) continue
+      const span = pitch * (mill ? 0.49 : 0.56)
+      for (let k=0;k<levels;k++) {
+        const sill = top - (k+1)*step + 0.73
+        const height = step-1.39
+        w.face('flat',glass,u-span/2,sill,span,height,0.044)
+        w.ledge(stone,u,sill,span+0.24,0.14,0.26,0.1)
+        w.ledge(stone,u,sill+height,span+0.28,0.22,0.22,0.08)
+        if (near) {
+          w.face('flat',iron,u-0.05,sill,0.1,height,0.065)
+          w.face('flat',iron,u-span/2,sill+height*0.63,span,0.092,0.065)
+        }
+      }
+    }
+  }
+  if (mustard) clockTower(b,parts,owned,near)
+  if (cocoa) rooftop(b,owned)
+  return recordProfile(lot,parts)
+}

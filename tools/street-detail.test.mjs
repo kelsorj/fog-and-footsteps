@@ -1093,3 +1093,17 @@ test('Bay follows surveyed curbs on both sides of Leavenworth', () => {
     assert.ok(Math.abs(Math.abs(end - z) - 16.15) < 0.01)
   }
 })
+
+test('Embarcadero turn pockets do not widen the through lanes or change the western road', () => {
+  const roads = data.roads.filter(r => r[0] === 'The Embarcadero')
+  assert.ok(roads.some(r => r[3] === 4))
+  for (const r of roads) {
+    const [x,z] = r[2][0]
+    const rendered = tile(Math.floor(x / 250) + '_' + Math.floor(z / 250)).roads.find(s => s[2] === r[2])
+    assert.ok(rendered, JSON.stringify(r))
+    if (r[2].every(p => p[0] >= 402.8)) {
+      assert.equal(rendered[3], 2)
+      assert.equal(rendered[1], 8.9)
+    } else assert.deepEqual(rendered, r)
+  }
+})

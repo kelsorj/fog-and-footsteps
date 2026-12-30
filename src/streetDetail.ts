@@ -559,7 +559,15 @@ export class StreetDetail {
     }
     for (const bed of data.stairGardens) put(bed[0], (cell) => cell.stairGardens.push(bed))
     for (const path of data.paths) put(path[2], (cell) => cell.paths.push(path))
-    for (const r of data.roads) put(r[2], (cell) => cell.roads.push(r))
+    for (const r of data.roads) {
+      // East of the split, OSM lane totals include local turn pockets.
+      // The continuous road ribbon and its dashed lines represent through
+      // lanes only. Keep the original route and the shared western road.
+      const divided = r[0] === 'The Embarcadero' && (r[3] ?? 0) > 2 &&
+        r[2].every(([x]) => x >= 402.8)
+      const road: Street = divided ? [r[0], 8.9, r[2], 2] : r
+      put(road[2], (cell) => cell.roads.push(road))
+    }
     // Tile membership and tree clearance still use the full pedestrian route.
     // All tiles sharing a corner must paint the same inset along each axis.
     data = nevadaCrossing(data)
