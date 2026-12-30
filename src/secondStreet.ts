@@ -17,6 +17,13 @@ export const stanford = { id: 12068000, width: 6.8, shift: 0.6 }
 export const berry = { id: 2953000, width: 10.8, shift: 1.9 }
 
 export function parkingOffset(id: number, width: number, side: number, distance: number) {
+  // Surveyed curb lines at Beach and Columbus include parked cars.
+  if (id === 4308000) {
+    if (side < 0) return distance >= 60 ? -7.85 : -8.25
+    return distance >= 70 ? 10.4 : 8.6
+  }
+  if (id === 2844000) return side * 4.65
+  if (id === 2845000) return side * 4.38
   // East curb on Hyde just north of Beach.
   if (id === 7152000 && side > 0 && distance === 28.1) return 4.62
   // Leave room for turning cars at the first Bret Harte stall.

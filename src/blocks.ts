@@ -19,6 +19,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750102021006',
+    image: 'beachcolumbus',
+    title: 'Columbus Avenue at Beach Street',
+    note: 'Fitted the curbs to the survey, shifted parking and restored both crosswalks.',
+    walk: './#walk--630_-1737_0000329',
+    shot: '1873299523016204',
+  },
+  {
     code: '060750102021012',
     image: 'beachpharmacy',
     title: 'Beach and Larkin pharmacy',

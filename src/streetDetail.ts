@@ -395,6 +395,8 @@ for (const fit of polkFranciscoFits) crossingFits.set(fit[0].join(), fit)
 
 // Beach Street: parallel lines at Larkin, zebra crossings at Polk.
 const beachFits: CrossingFit[] = [
+  // Columbus mouth, from the rental office to the park.
+  [[-647.1,-1751.7,-636.2,-1751.8,0],[-652.81,-1750.5,-624.56,-1750.5,0],[2.3,1.3]],
   // Hyde: follow OSM diagonals to the surveyed returns. The south
   // centerline moves 0.8 m south to meet the southwest corner.
   [[-726.7,-1763.2,-726.7,-1754.9,0],[-726.76,-1764.52,-726.77,-1750.30,0],[1.15,1.3]],
@@ -595,6 +597,11 @@ export class StreetDetail {
       data = { ...data, marks: [...data.marks, [1395.49,2091.79,1394.75,2100.76,0]],
         trims: { ...data.trims, [data.marks.length]: [0.3,0.3] } }
     }
+    if (data.marks.some(m => m.join() === '-647.1,-1751.7,-636.2,-1751.8,0') &&
+        !data.marks.some(([x,z,u,v]) => Math.hypot((x+u)/2+653, (z+v)/2+1758) < 4)) {
+      data = { ...data, marks: [...data.marks, [-653,-1764.83,-653,-1750.64,0]],
+        trims: { ...data.trims, [data.marks.length]: [1.3,1.3] } }
+    }
     for (const [index, original] of data.marks.entries()) {
       // The extra stripe runs lengthwise along the Oracle Park sidewalk.
       if (original.join() === '1514.5,1616,1525.2,1607.1,0') continue
@@ -752,6 +759,14 @@ export class StreetDetail {
       roads.push([name, 5.4, turn.lower])
     }
     if (details) roads.push(...details.roads)
+    // Curb-to-curb widths, including parking, only on the three Beach/Columbus arms.
+    for (const [i, [name, , path]] of roads.entries()) {
+      if (path.length !== 2) continue
+      const [[ax,az],[bx,bz]] = path
+      if (bx === -647.68 && bz === -1758.85 && ax === -587.93) roads[i] = [name,20,path]
+      if (bx === -647.68 && bz === -1758.85 && ax === -588.05) roads[i] = [name,12,path]
+      if (ax === -647.68 && az === -1758.85 && bx === -735.24) roads[i] = [name,12.5,path]
+    }
     return roads
   }
   tile(key: string, original: Street[]) {

@@ -4107,7 +4107,7 @@ export function jonesFranciscoStop(b: Batch, owned: Material[]) {
 
 // Northbound stops beside the south crossings at Aquatic Park.
 export function beachStops(b: Batch, owned: Material[], key: string) {
-  const [x,z] = key === '-4_-7' ? [-874.42,-1747.9] : [-1020.87,-1746.8]
+  const [x,z] = key === '-3_-7' ? [-623.9,-1749.9] : key === '-4_-7' ? [-874.42,-1747.9] : [-1020.87,-1746.8]
   stopPost(b, owned, new Wall(b,x,z,x+1,z))
 }
 

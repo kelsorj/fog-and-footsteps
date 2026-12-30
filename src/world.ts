@@ -1005,6 +1005,24 @@ function groundTexture(
         }
         continue
       }
+      // Beach and Columbus. Keep the paired stripes out of the broad diagonal mouth.
+      if ((ax === -647.68 && az === -1758.85) || (bx === -647.68 && bz === -1758.85)) {
+        const length = Math.hypot(bx-ax,bz-az)
+        const columbus = ax === -587.93
+        const start = ax === -647.68 ? 8 : 13
+        const end = length - (ax === -588.05 ? 26 : columbus ? 15 : 13)
+        g.save()
+        g.translate(ax,az)
+        g.rotate(Math.atan2(bz-az,bx-ax))
+        g.fillStyle = '#d9a33e'
+        for (const offset of [-0.20,0.07]) g.fillRect(start,offset,end-start,0.13)
+        g.restore()
+        if (columbus) {
+          g.fillStyle = '#eeeae1'
+          g.fillRect(-638,-1748.6,13,0.32)
+        }
+        continue
+      }
       // Only simple spans get a center stripe. Routing endpoints are not crossings.
       if (w < 8 || p.length > 3 || (ax === 1462.34 && az === 2101.8 && bx === 1381.74 && bz === 2095.19) || unstripedClarence(ax, az, bx, bz)) continue
       const a = p[0],
@@ -3157,7 +3175,7 @@ export class CityWorld {
       ], 30, 43))
     }
     if (near && key === '-3_-6') chestnutStop(b, block.owned)
-    if (near && (key === '-4_-7' || key === '-5_-7')) beachStops(b, block.owned, key)
+    if (near && (key === '-3_-7' || key === '-4_-7' || key === '-5_-7')) beachStops(b, block.owned, key)
     if (near && key === '-5_-8') {
       for (const x of [-1052,-1047,-1043,-1037,-1032,-1027,-1022,-1014,-1009,-1004])
         b.post(0xf3f2e9, x, b.at(x,-1760.25), -1760.25, 0.84, 0.09)

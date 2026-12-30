@@ -947,5 +947,11 @@
     "checked": "Four approaches compared. Corrected curbs, striped crossings, lights and a parking offset.",
     "open": "Check signal positions, ramps, cable car track alignment, storefronts and current paint.",
     "evidence": "https://www.mapillary.com/app/?pKey=901527224544607"
+  },
+  "060750102021006": {
+    "name": "Beach and Columbus",
+    "checked": "Fitted the junction curbs and both crossings using four views and city survey lines.",
+    "open": "Verify facades, ramps, stop sign position, parking and paint including chevrons.",
+    "evidence": "https://www.mapillary.com/app/?pKey=1873299523016204"
   }
 }
