@@ -395,6 +395,12 @@ for (const fit of polkFranciscoFits) crossingFits.set(fit[0].join(), fit)
 
 // Beach Street: parallel lines at Larkin, zebra crossings at Polk.
 const beachFits: CrossingFit[] = [
+  // Hyde: follow OSM diagonals to the surveyed returns. The south
+  // centerline moves 0.8 m south to meet the southwest corner.
+  [[-726.7,-1763.2,-726.7,-1754.9,0],[-726.76,-1764.52,-726.77,-1750.30,0],[1.15,1.3]],
+  [[-739.4,-1774.5,-731,-1770.3,0],[-742.18,-1775.95,-729.33,-1769.41,0],[1.2,1.25]],
+  [[-746.7,-1754.7,-749.2,-1763.1,0],[-745.52,-1750.75,-750.12,-1766.43,0],[1.35,1.15]],
+  [[-739.4,-1751.2,-731,-1751.2,0],[-744.57,-1750.4,-726.69,-1750.4,0],[1.65,1.65]],
   [[-885.5,-1750.2,-877.2,-1750.3,1],[-887.7,-1747.3,-874.7,-1747.3,1],[0.25,0.25]],
   [[-891.1,-1753.2,-891.2,-1761.6,1],[-892,-1750.6,-892,-1765.9,1],[0.2,0.2]],
   [[-874.5,-1753.3,-874.5,-1761.7,1],[-871,-1750.5,-871,-1766,1],[0.2,0.2]],
@@ -1085,6 +1091,13 @@ export function paintCrossings(g: CanvasRenderingContext2D, cell?: Detail) {
       g.fillStyle = '#eabb56'
       const bars = Math.max(2, Math.round(length / 1.85))
       for (let i=0; i<bars; i++) g.fillRect(0.75+i*(length-2.14)/(bars-1), -1.5, 0.64, 3)
+      g.restore()
+      continue
+    }
+    if (Math.hypot(centerX + 735.24, centerZ + 1759.05) < 15) {
+      const bars = Math.round(length / 1.65)
+      for (let i = 0; i < bars; i++) g.fillRect((i + 0.5) * length / bars - 0.31, -1.5, 0.62, 3)
+      for (const y of [-1.5, 1.37]) g.fillRect(0, y, length, 0.13)
       g.restore()
       continue
     }

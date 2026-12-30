@@ -1107,3 +1107,10 @@ test('Embarcadero turn pockets do not widen the through lanes or change the west
     } else assert.deepEqual(rendered, r)
   }
 })
+
+test('Beach and Hyde crossings retain the two oblique approaches and reach both curbs', () => {
+  const marks = tile('-3_-8').details.marks.filter(([x,z]) => Math.hypot(x+735.24,z+1759.05) < 20)
+  assert.equal(marks.length, 4)
+  assert.equal(marks.filter(([x,z,u,v]) => Math.min(Math.abs(u-x), Math.abs(v-z)) > 4).length, 2)
+  assert.ok(marks.every(([x,z,u,v]) => Math.hypot(u-x,v-z) > 14))
+})

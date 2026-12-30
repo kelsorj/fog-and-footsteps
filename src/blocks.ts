@@ -19,6 +19,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750126022002',
+    image: 'beachhyde',
+    title: 'Beach and Hyde',
+    note: 'Fitted the corners and four ladder crossings, added traffic signals and moved one parking space clear of the curb.',
+    walk: './#walk--718_-1759_0013199',
+    shot: '901527224544607',
+  },
+  {
     code: '060750102021004',
     image: 'beachpolk',
     title: 'Beach and Polk',

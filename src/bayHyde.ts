@@ -95,6 +95,13 @@ export const bayJunctions = [
     { x: -889.9, z: -1537, dx: 1, dz: -1 },
     { x: -873.3, z: -1537.3, dx: -1, dz: -1 },
   ] },
+  // Beach and Hyde. Pole positions estimated from the four curb returns.
+  { tile: "-3_-8", x: -735.24, z: -1759.05, poles: [
+    { x: -744.7, z: -1768.7, dx: 1, dz: 1 },
+    { x: -727.3, z: -1766.6, dx: -1, dz: 1 },
+    { x: -744.8, z: -1749.4, dx: 1, dz: -1 },
+    { x: -725.5, z: -1749.9, dx: -1, dz: -1 },
+  ] },
   { tile: "-3_-7", x: -734.63, z: -1549.14, poles: hyde },
   { tile: "-5_-6", x: -1174.43, z: -1441.14, poles: vanNessFrancisco, arms: signalArms(vanNessFrancisco) },
   { tile: "-13_-7", x: -3196.01, z: -1496.74, poles: lyon, arms: [{ ...lyon[0], reach: 8 }] },

@@ -941,5 +941,11 @@
     "checked": "Aligned three parallel-line crossings and added the northbound stop sign.",
     "open": "Verify storefronts, current paint, parking and ramp slopes.",
     "evidence": "https://www.mapillary.com/app/?pKey=358873115953761"
+  },
+  "060750126022002": {
+    "name": "Beach and Hyde",
+    "checked": "Four approaches compared. Corrected curbs, striped crossings, lights and a parking offset.",
+    "open": "Check signal positions, ramps, cable car track alignment, storefronts and current paint.",
+    "evidence": "https://www.mapillary.com/app/?pKey=901527224544607"
   }
 }

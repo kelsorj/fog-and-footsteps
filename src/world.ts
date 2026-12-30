@@ -833,6 +833,11 @@ function groundTexture(
     g.fillRect(-895, -1766.1, 28, 15.9)
     g.fillRect(-889.2, -1751, 16, 4)
   }
+  if (curbs && (x === -1000 || x === -750) && (z === -2000 || z === -1750)) {
+    // The west Beach curb extends beyond the nominal road stroke.
+    g.fillStyle = '#46474b'
+    g.fillRect(-757, -1766.5, 16, 15.65)
+  }
   if (curbs) gutters(g, curbs)
   if (x === -1000 && z === -1750) northViewPaving(g)
   if (x === -750 && z === -1250) lombardBrick(g, near)
@@ -3165,6 +3170,7 @@ export class CityWorld {
       baySignals(b)
       northPointStop(b, block.owned)
     }
+    if (near && key === '-3_-8') baySignalPosts(b, key)
     if (near && (key === "-4_-7" || key === "-5_-7" || key === "-5_-5" || key === "-6_-5" || key === "-8_-5" || key === "-5_-6" || key === "-13_-7" || key === "-13_-6" || key === "-12_-5")) baySignalPosts(b, key)
     if (near && key === "-5_-7") bayMasts(b, westBayArms)
     if (near && key === "-4_-7") northViewCourt(b, block.owned)
