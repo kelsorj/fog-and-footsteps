@@ -19,6 +19,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750101011011',
+    image: 'taylorarcade',
+    title: 'Applebee’s at Taylor and Jefferson',
+    note: 'Restored the Taylor Street arches, corner lettering and entrance canopy.',
+    walk: './#walk--305_-1865_0002275',
+    shot: '152625004166681',
+  },
+  {
     code: '060750101011012',
     image: 'jeffersonmason',
     title: 'Jefferson and Mason toward SkyStar',

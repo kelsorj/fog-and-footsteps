@@ -4665,3 +4665,82 @@ export function masonWharf(b: Batch, near: boolean) {
     }
   }
 }
+
+// Jefferson's photographed elevation remains in the normal facade pass.
+// The arcade wraps around the chamfer onto Taylor (GoProMAX3M, June 2022).
+export function taylorArcade(w: Wall, edge: number, base: number, top: number, near: boolean, owned: Material[]) {
+  const brick = 0x983c30, dark = 0x282325, rail = 0x463332
+  const y = w.b.at(w.x-0.4,w.z)
+  const sill = y+4.05
+  w.face('flat',brick,0,base,w.len,top-base)
+  w.ledge(brick,w.len/2,top,w.len,0.38,0.45,0.12)
+  w.ledge(dark,w.len/2,sill-0.24,w.len,0.31,1.03,0.43)
+  if (edge!==6) {
+    w.face('flat',dark,0.1,y-0.2,w.len-0.2,3.84,0.025)
+    w.face('flat',0x253140,0.12,sill,w.len-0.24,top-sill-1.03,0.03)
+    return
+  }
+  const span = w.len/7
+  for (let i=0;i<7;i++) {
+    const u = span*(i+0.5)
+    const clear = span-0.46
+    w.ledge(brick,u-span/2,y+1.76,0.42,4.06,0.46,0.12)
+    w.face('flat',i>4 ? 0x324252 : dark,u-clear/2,y-0.28,clear,3.88,0.04)
+    if (near) {
+      for (const dx of [-1,0,1]) w.ledge(rail,u+dx,y+1.53,0.072,3.6,0.1,0.1)
+      w.ledge(0x63574c,u,y+2.79,clear,0.1,0.1,0.1)
+    }
+    arch(w,u,sill,clear/2,Math.max(1,top-sill-2.17),1.86,0.09,0x823226,0x23313b)
+    w.ledge(brick,u-span/2,(sill+top)/2,0.42,top-sill,0.41,0.14)
+    w.face('flat',0x354b5a,u-clear/2,sill+2.7,clear,1.44,0.12)
+    for (const dx of [-1,0,1]) w.face('flat',dark,u+dx-0.045,sill,0.09,top-sill-1.25,0.15)
+    w.ledge(rail,u,sill+2.72,clear,0.12,0.21,0.15)
+  }
+  if (!near) return
+  const name = artwork(w.b,'taylorApplebees',512,112,g=>{
+    g.fillStyle='#fff8ed'
+    g.font='bold 91px Georgia'
+    g.textAlign='center'
+    g.fillText('Applebee’s',256,92,508)
+  })
+  owned.push(w.b.materials[name])
+  const corner = new Wall(w.b,-282.7,-1854.9,-286.49,-1850.5)
+  corner.ledge(brick,2.89,top-0.34,6.45,1.68,2.95,0.05)
+  corner.face(name,0xffffff,-0.32,top-0.78,6.46,1.41,1.62)
+  corner.ledge(dark,2.89,sill-0.17,6.25,0.41,3.5,0.3)
+  for (const u of [0.18,2.9,5.61]) corner.ledge(rail,u,y+1.7,0.21,4.6,0.24,1.25)
+  for (const u of [0.5,2.8,5.1]) corner.ledge(dark,u,top+0.25,0.07,1.25,0.09,1.34)
+  w.ledge(0xaca08d,13.2,y+3.39,10.44,0.49,1.82,0.87)
+  w.ledge(0x722b29,13.2,y+3.84,5.94,0.92,0.18,1.53)
+  w.face(name,0xffffff,10.25,y+3.69,5.9,1.29,1.68)
+  // Painted street scenes on the panels above the storefronts.
+  const panels = artwork(w.b,'taylorPanels',1024,128,g=>{
+    g.fillStyle='#8abbd2'
+    g.fillRect(0,0,1024,128)
+    const paints=['#f6e3c7','#d18a67','#acc6bb','#eed7d0','#cdbca0']
+    for(let i=0;i<22;i++){
+      const x = i*48, h = 27+(i*17)%41
+      g.fillStyle=paints[i%5]
+      g.fillRect(x,h,47,128-h)
+      g.beginPath()
+      g.moveTo(x,h)
+      g.lineTo(x+23,h-18)
+      g.lineTo(x+47,h)
+      g.fill()
+      g.fillStyle='#3d596a'
+      for(let j=0;j<3;j++) for(let k=0;k<2;k++) g.fillRect(x+6+j*13,h+6+k*23,8,15)
+    }
+  })
+  owned.push(w.b.materials[panels])
+  corner.ledge(rail,2.9,sill+1.4,6.08,2.89,2.92,0.04)
+  corner.face(panels,0xffffff,-0.1,sill,6,2.82,1.54,[0,0,0.25,1])
+  corner.ledge(0xb52d36,1.07,sill+1.36,2.28,2.73,0.08,1.61)
+  corner.ledge(0x3e99a5,1.07,sill+1.58,2.28,0.81,0.05,1.68)
+  for (const h of [0.43,0.63,2.28]) corner.ledge(0xe7d5b7,1.07,sill+h,1.76,0.07,0.05,1.68)
+  for (const u of [10.2,11.8,13.4,15]) {
+    w.face('flat',0x65544a,u,y,1.52,2.94,0.41)
+    w.face('flat',0x413a36,u,y+1.4,1.52,1.54,0.43)
+    w.ledge(0x96816b,u+0.76,y+1.04,1.52,0.055,0.07,0.5)
+  }
+  for (let i=0;i<7;i++) w.face(panels,0xffffff,i*span+0.24,sill+0.14,span-0.48,2.4,0.21,[i/7,0,(i+1)/7,1])
+}

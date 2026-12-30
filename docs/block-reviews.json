@@ -983,5 +983,11 @@
     "checked": "Adjusted three crossings and added the marked driveway crossing. Removed eight north parking spaces. Added SkyStar.",
     "open": "North driveway conflicts with curb survey. Check wheel orientation, signals and building facades.",
     "evidence": "https://www.mapillary.com/app/?pKey=746719754810443"
+  },
+  "060750101011011": {
+    "name": "Taylor south of Jefferson",
+    "checked": "Compared six street views of 0002275. Rebuilt the Taylor arcade and restaurant entrance.",
+    "open": "Confirm roof height, canopy depth, current signage and mural details. Check the rear and south storefronts.",
+    "evidence": "https://www.mapillary.com/app/?pKey=152625004166681"
   }
 }
