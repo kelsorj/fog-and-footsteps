@@ -4273,3 +4273,99 @@ export function beachPharmacy(b: Batch, lot: Building, near: boolean, owned: Mat
   glass(side, 33.24, 4.58, floor + 0.52, 2.34, 2)
   return recordProfile(lot, parts)
 }
+
+// Beach at Leavenworth. The parcel includes separate retail frontage to the
+// north. Limit the restaurant and hotel treatment to the south wing.
+export function beachCourtyard(b: Batch, lot: Building, near: boolean, owned: Material[]) {
+  const parts: Part[] = []
+  const y = b.at(-552,-1769), top = y + 12.11, cream = 0xeee5cf, ink = 0x222026
+  const p = lot.p
+  const front = new Wall(b, ...p[15], ...p[34])
+  const side = new Wall(b, ...p[14], ...p[15])
+  const deck = y + 3.45
+  const upper = [...p.slice(0,16), ...p.slice(34)]
+  const ground = [...p.slice(0,15), point(front,0,-1.25), point(front,17,-1.25),
+    point(front,17,-4), point(front,front.len,-4), ...p.slice(35)]
+  shell(b, parts, ground, Math.min(y-3, lot.base-1), deck, 0x958c78)
+  shell(b, parts, upper, deck, top, cream, 0x928e86)
+
+  function pane(w: Wall, u: number, bottom: number, width: number, height: number, out: number) {
+    w.face('flat',ink,u,bottom,width,height,out)
+    const half = width/2
+    for (const dx of [0,half]) {
+      w.face('flat',bottom < deck ? 0x263036 : 0x37495b,u+dx+0.055,bottom+0.07,half-0.11,height-0.14,out+0.014)
+      if (near) w.face('flat',0x526171,u+dx+0.055,bottom+height*0.64,half-0.11,height*0.36-0.07,out+0.025)
+    }
+  }
+  for (let i=0; i<p.length; i++) {
+    if (i>=14 && i<34) continue
+    const w = new Wall(b,...p[i],...p[(i+1)%p.length])
+    const n = Math.floor(w.len/3.2)
+    for (let j=0;j<n;j++) {
+      const u = (j+0.5)*w.len/n - 1.12
+      for (const h of [4.3,7.08,9.86]) pane(w,u,y+h,2.24,1.62,0.04)
+      if (i!==34) pane(w,u,y,2.24,2.91,0.04)
+    }
+  }
+  for (const w of [front,side]) {
+    const count = w===front ? 14 : 4
+    const span = w.len/count
+    w.ledge(cream,w.len/2,top,w.len,0.22,0.38)
+    w.ledge(cream,w.len/2,deck,w.len,0.36,0.52)
+    for (let j=0;j<count;j++) {
+      const u = j*span
+      const bay = j%2===1
+      if (bay) w.ledge(cream,u+span/2,y+8.92,span,5.27,0.8,0.38)
+      for (const h of [4.15,6.98,9.81]) {
+        if (w === front && h < 5 && j >= 5 && j <= 8) continue
+        const out = bay && h>6 ? 0.81 : 0.05
+        pane(w,u+0.42,y+h,span-0.84,1.72,out)
+        if (near) w.ledge(0xcfc6af,u+span/2,y+h-0.04,span-0.74,0.1,0.16,out)
+      }
+    }
+  }
+  for (let i=0;i<14;i++) {
+    const u = i*front.len/14
+    if (i!==7) front.ledge(cream,u+0.22,y+1.55,0.44,3.78,0.56,-0.34)
+    if (i!==4 && i!==6 && i!==7) pane(front,u+0.48,y-0.12,3.24,3.23,i<4?-1.19:-3.93)
+  }
+  for (const w of [front, side]) {
+    const length = w===front ? 17 : w.len
+    const n = w===front ? 34 : 29
+    for (let i=0;i<n;i++) {
+      const cloth = w===front && i>=23 ? (i%2 ? ink : 0xfff9eb) : (i%10<2 ? 0xe6bb61 : 0xad2333)
+      const a = i*length/n, c = (i+1)*length/n
+      b.quad('flat',cloth,w.pt(a,y+2.64,1.35),w.pt(c,y+2.64,1.35),w.pt(c,y+3.46,0),w.pt(a,y+3.46,0))
+      w.face('flat',cloth,a,y+2.38,c-a,0.27,1.35)
+    }
+  }
+  for (let i=0;i<4;i++) pane(side,i*3.55+0.35,y,3.01,2.68,0.06)
+  // Recessed entry, with the paired sliding doors behind the colonnade.
+  pane(front,15.82,y-0.12,1.14,3.23,-1.19)
+  pane(front,17.04,y-0.12,2.45,3.23,-3.93)
+  front.ledge(0x373634,27,y+3.13,12.4,0.14,6.3,-0.69)
+  pane(front,23.52,y,1.58,3.03,-3.93)
+  pane(front,25.1,y,3.8,3.03,-3.93)
+  pane(front,28.9,y,1.64,3.03,-3.93)
+  for (const u of [26.86,27.14]) {
+    front.ledge(0xc0af8d,u,y+1.22,0.055,0.74,0.09,-3.81)
+  }
+  front.ledge(ink,27,y+3.9,12.4,1.55,2.6,1.18)
+  if (near) {
+    const sign = artwork(b,'courtyardBeach',512,128,g=>{
+      g.fillStyle='#faf6ea'
+      g.textAlign='center'
+      g.font='bold 61px Georgia'
+      g.fillText('COURTYARD',256,65,500)
+      g.font='bold 45px Georgia'
+      g.fillText('Marriott',256,115)
+    })
+    owned.push(b.materials[sign])
+    front.face(sign,0xffffff,24.1,y+3.18,5.8,1.45,2.5)
+    for (const u of [37,41,45]) {
+      front.ledge(0xa39984,u,y+0.18,3.45,0.59,0.88,-0.75)
+      for (const dx of [-1,0,1]) b.solid('crown',0x536039,...front.pt(u+dx,y+0.59,-0.76),1.13,0.66,0.9)
+    }
+  }
+  return recordProfile(lot,parts)
+}

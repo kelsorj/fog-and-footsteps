@@ -959,5 +959,11 @@
     "checked": "Compared four sightlines. Cleared parking along the F tracks and adjusted crossings.",
     "open": "Confirm platform, lamps, signal details and corner facades. Resolve west curb mismatch at Jefferson.",
     "evidence": "https://www.mapillary.com/app/?pKey=1177056449855720"
+  },
+  "060750101011002": {
+    "name": "Beach east of Leavenworth",
+    "checked": "Compared four views of 0000386 and rebuilt the Courtyard hotel frontage.",
+    "open": "Check the northern retail portion separately, roof elevation, terrace furniture, setbacks and current signage.",
+    "evidence": "https://www.mapillary.com/app/?pKey=129545596603030"
   }
 }

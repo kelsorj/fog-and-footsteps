@@ -19,6 +19,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750101011002',
+    image: 'beachcourtyard',
+    title: 'Courtyard hotel on Beach Street',
+    note: 'Rebuilt the hotel entrance, paired windows, restaurant awnings and colonnade.',
+    walk: './#walk--552_-1760_0000386',
+    shot: '129545596603030',
+  },
+  {
     code: '060750103001001',
     image: 'beachjones',
     title: 'Jones Street at Beach Street',
