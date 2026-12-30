@@ -4103,3 +4103,68 @@ export function beachStops(b: Batch, owned: Material[], key: string) {
   const [x,z] = key === '-4_-7' ? [-874.42,-1747.9] : [-1020.87,-1746.8]
   stopPost(b, owned, new Wall(b,x,z,x+1,z))
 }
+
+// Baker, south of Francisco. GoProMAX3M, 8 June 2022, frames
+// 464889892370255, 201591725604172 and 163121706413354.
+// The gable sits behind the window parapet. Its setback is approximate.
+export function bakerGableHouse(b: Batch, lot: Building, near: boolean) {
+  const p = lot.p, parts: Part[] = []
+  const w = new Wall(b, ...p[7], ...p[8])
+  const mid = w.len / 2, y = lot.base, top = lot.top
+  const white = 0xf9f5ef, wood = 0x563c34, clay = 0xad5940
+  const eave = top - 1.96, sill = y + 2.93
+  shell(b, parts, p, y - 5, eave, white, 0x918777)
+  // The service court behind the front volume cuts in from both sides.
+  const setBack = (u: number, depth: number): [number, number] => {
+    const [x, , z] = w.pt(u, 0, -depth)
+    return [x, z]
+  }
+  const raised = [setBack(0.16, 6.52), setBack(0.16, 1.70),
+    setBack(w.len - 0.16, 1.70), setBack(w.len - 0.16, 6.52)]
+  const spring = top - 0.98
+  shell(b, parts, raised, eave, spring, white, 0xb9775a)
+  const g = new Wall(b, ...raised[1], ...raised[2])
+  const ridge = g.pt(g.len / 2, top), back = g.pt(g.len / 2, top, -4.82)
+  const left = g.pt(0, spring), right = g.pt(g.len, spring)
+  const rearLeft = g.pt(0, spring, -4.82), rearRight = g.pt(g.len, spring, -4.82)
+  b.triangle('flat', white, left, right, ridge)
+  b.triangle('flat', white, rearRight, rearLeft, back)
+  b.quad('flat', clay, left, ridge, back, rearLeft)
+  b.quad('flat', clay, ridge, right, rearRight, back)
+  for (const end of [left, right]) b.rod(clay, end, ridge, 0.13)
+  g.face('flat', wood, g.len * 0.42, eave + 0.21, 1.65, 0.54, 0.05)
+  w.ledge(white, w.len - 1.08, (eave + top) / 2, 0.47, top - eave + 0.18, 0.57, -2.55)
+  w.ledge(wood, w.len - 1.08, top + 0.11, 0.29, 0.11, 0.31, -2.55)
+
+  // Separate arched openings flank the small grille on the central pier.
+  arch(w, 1.63, y - 0.13, 0.84, 2.02, 0.55, 0.055, white, 0x342323)
+  w.face('flat', 0x71392b, 1, y + 0.12, 1.19, 1.77, 0.08)
+  w.ledge(0xb87355, 1.63, y + 0.06, 1.74, 0.14, 0.39, 0.18)
+  arch(w, 5.25, y - 0.29, 1.34, 2.17, 0.52, 0.055, white, 0x442e2b)
+  w.face('flat', wood, 2.92, y + 1.06, 0.52, 0.79, 0.048)
+  if (near) {
+    for (const u of [3.03, 3.18, 3.33]) w.ledge(0xbca395, u, y + 1.45, 0.024, 0.76, 0.025, 0.078)
+    for (const h of [1.03, 1.43, 1.86]) w.ledge(wood, 3.18, y + h, 0.64, 0.048, 0.11, 0.08)
+    for (let j = 1; j < 10; j++) w.face('flat', 0x372422, 3.91 + j * 0.268, y - 0.09, 0.016, 1.98, 0.074)
+    shrub(w, 0.34, 0.63, 1.18)
+    shrub(w, 3.17, 0.54, 0.56)
+    shrub(w, 7.06, 0.61, 1.26)
+  }
+  const faces = bow(w, parts, mid, 4.71, y + 2.55, eave + 0.24, white, 5)
+  for (const f of faces) {
+    f.face('flat', wood, 0, sill, f.len, 1.97, 0.025)
+    f.face('flat', 0x35414a, 0.094, sill + 0.14, f.len - 0.188, 1.41, 0.05)
+    f.face('flat', 0xa6aeb2, 0.094, sill + 1.65, f.len - 0.188, 0.22, 0.05)
+    f.ledge(wood, f.len / 2, sill, f.len + 0.04, 0.11, 0.21)
+    f.ledge(clay, f.len / 2, eave + 0.24, f.len + 0.07, 0.13, 0.21)
+    if (near) {
+      f.ledge(wood, f.len / 2, y + 2.51, 0.115, 0.16, 0.4, 0.04)
+      f.ledge(wood, f.len / 2, sill + 1.76, 0.033, 0.23, 0.037, 0.078)
+    }
+  }
+  for (const u of [0.65, w.len - 0.65]) {
+    const wing = panel(w, u - 0.65, u + 0.65, 0.06)
+    hip(wing, wing.len, 1.26, eave - 0.12, 0.39, clay)
+  }
+  return recordProfile(lot, parts)
+}

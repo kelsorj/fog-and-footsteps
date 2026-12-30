@@ -19,6 +19,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750127003002',
+    image: 'bakergable',
+    title: 'White gabled house on Baker',
+    note: 'Added a five-part bow window, clay tile shoulders, gable and paired arches.',
+    walk: './#walk--3089_-1400_0064783',
+    shot: '464889892370255',
+  },
+  {
     code: '060750126022002',
     image: 'beachhyde',
     title: 'Beach and Hyde',
