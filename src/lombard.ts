@@ -4949,3 +4949,50 @@ export function wharfInn(b: Batch, lot: Building, near: boolean, owned: Material
   }
   return recordProfile(lot,parts)
 }
+
+// GoProMAX3M 1574741199616696 and 1177056449855720. Beach and Jones
+// have different elevations: the end wall below the blade is blank.
+export function altonCorner(w: Wall, edge: number, base: number, top: number, near: boolean, owned: Material[]) {
+  const dark = 0x333339, trim = 0x22242d
+  const [x,,z] = w.pt(0,0,0.3)
+  const grade = w.b.at(x,z)
+  const floor = (top-grade-3.05)/4
+  w.face('flat',edge===1 ? 0x686362 : dark,0,base,w.len,top-base)
+  w.ledge(trim,w.len/2,top-0.12,w.len+0.16,0.32,1.6,0.69)
+  if (edge===1) {
+    w.ledge(trim,0.28,(base+top)/2,0.54,top-base,0.29,0.15)
+    w.ledge(trim,w.len-0.67,(base+top)/2,1.32,top-base,0.32,0.15)
+    if (!near || typeof document==='undefined') return
+    const key = artwork(w.b,'altonBlade',128,768,g=>{
+      g.fillStyle='#272631'
+      g.fillRect(0,0,128,768)
+      g.fillStyle='#fff6e8'
+      g.textAlign='center'
+      g.font='92px Georgia'
+      for (const [i,ch] of Array.from('ALTON').entries()) g.fillText(ch,64,124+i*146)
+    })
+    owned.push(w.b.materials[key])
+    w.ledge(trim,0.81,top-5.38,1.16,7.83,0.33,0.26)
+    w.face(key,0xffffff,0.24,top-9.21,1.14,7.66,0.44)
+    return
+  }
+  if (edge===2) return
+  const count = edge===0 ? 14 : 4
+  const pitch = w.len/count
+  for (let j=0;j<count;j++) {
+    if (j%3===(edge===0 ? 0 : 1)) continue
+    const u = (j+0.5)*pitch
+    const width = pitch*0.73
+    w.face('flat',trim,u-width/2,top-4*floor,width,4*floor-0.23,0.045)
+    for (let k=1;k<=4;k++) {
+      const y = top-k*floor+0.22
+      w.face('flat',0x34516a,u-width/2+0.07,y,width-0.14,floor*0.61,0.07)
+      if (near) {
+        w.face('flat',0x5a7182,u-width/2+0.07,y+floor*0.46,width-0.14,floor*0.15,0.09)
+        w.face('flat',trim,u-0.04,y,0.08,floor*0.61,0.12)
+      }
+    }
+    w.face('flat',0x202732,u-width/2,base,width,grade+2.43-base,0.05)
+  }
+  if (edge===0) w.ledge(trim,w.len-5.5,grade+2.53,7,0.23,1.38,0.65)
+}

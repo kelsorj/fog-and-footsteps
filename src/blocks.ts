@@ -19,6 +19,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750101011019',
+    image: 'altoncorner',
+    title: 'Alton hotel at Beach and Jones',
+    note: 'Restored the dark facade, grouped glass windows and vertical sign.',
+    walk: './#walk--456_-1759_0000738',
+    shot: '1574741199616696',
+  },
+  {
     code: '060750101011002',
     image: 'courtwest',
     title: 'Courtyard hotel on Leavenworth',

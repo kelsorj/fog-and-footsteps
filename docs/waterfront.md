@@ -38,3 +38,7 @@ Compared the northeast corner in [WavyPanels, August 2021](https://www.mapillary
 ## Beach and Leavenworth
 
 [West elevation](https://www.mapillary.com/app/?pKey=905721700377291) by WavyPanels, August 2021, [corner](https://www.mapillary.com/app/?pKey=6020900141268163) and [restaurant](https://www.mapillary.com/app/?pKey=129800783220231) by GoProMAX3M, June 2022, Mapillary CC BY-SA 4.0. Adjusted 0000386 with long shadowed balcony panels, a blank sign bay with a projecting hotel logo, and a divided red canopy with menu lettering. The recesses are simulated. Confirm depth, upper floor configuration, current signs and restaurant entrance. Rechecked eight cameras, including neighboring street directions. No building sign-off.
+
+## Beach and Jones
+
+[Eastbound](https://www.mapillary.com/app/?pKey=1574741199616696) and [southbound](https://www.mapillary.com/app/?pKey=1177056449855720) by GoProMAX3M, June 8, 2022, Mapillary CC BY-SA 4.0. Rebuilt the southeast hotel corner of 0000738 with a dark roof projection, paired glazing, blank end wall and vertical ALTON lettering. The southbound camera centers on another building. Rechecked four directions. Verify sign currency, windows, entrance offsets and remaining elevations. The parking garage opposite, streetcar alignment and overhead wires remain unresolved.
