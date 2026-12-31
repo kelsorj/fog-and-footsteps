@@ -259,3 +259,39 @@ export function polkServiceWall(w: Wall, base: number, top: number, near: boolea
       w.face('flat',0x716660,u,grade+h+j*size/6,size,0.033,0.08)
   }
 }
+
+// Hyde and Beach, Mapillary 371629767816884 and 1353930575351259.
+// Preserve the surveyed roof and only replace the two street-facing walls.
+export function hydeBrickWall(w: Wall, base: number, top: number, near: boolean, beach: boolean) {
+  const brick = 0xb05e40
+  const trim = 0xd28b63
+  const sill = 0xc3a58a
+  const [cx,,cz] = w.pt(beach ? 0 : w.len,0,0.2)
+  const level = (top-w.b.at(cx,cz))/10
+  const count = beach ? 10 : 15
+  const bay = w.len/count
+  w.face('flat', brick, 0, base, w.len, top-base)
+  for (const [y,h,depth] of [[top-0.18,0.35,0.55],[top-1,0.23,0.42],[top-5.4*level,0.27,0.39]])
+    w.ledge(trim,w.len/2,y,w.len,h,depth,0.14)
+  for (let j=0;j<count;j++) {
+    const u = (j+0.5)*bay
+    const [x,,z] = w.pt(u,0,0.2)
+    const grade = w.b.at(x,z)
+    const low = Math.min(grade+0.89,top-8.1*level)
+    const wide = beach ? 1.42 : 1.06
+    if (near) {
+      arch(w,u,low,wide,top-7.1*level-low,0.42,0.12,trim,glass)
+      arch(w,u,top-4.85*level,0.74,2.34*level,0.26,0.12,trim,glass)
+      w.ledge(iron,u,top-7.86*level,wide*2,0.11,0.11,0.19)
+      w.ledge(iron,u,top-3.61*level,0.086,2.56*level,0.1,0.19)
+      w.ledge(trim,u,top-1.45*level,0.36,0.42,0.29,0.16)
+    } else {
+      w.face('flat',glass,u-wide,low,wide*2,top-6.89*level-low,0.06)
+      w.face('flat',glass,u-0.74,top-4.85*level,1.48,2.47*level,0.06)
+    }
+    w.ledge(sill,u,low,wide*2+0.34,0.16,0.4,0.12)
+    w.ledge(sill,u,top-4.85*level,1.74,0.12,0.3,0.11)
+    if (j%3===0 || j===count-1)
+      w.ledge(brick,j*bay+0.25,(base+top)/2,0.53,top-base,0.5,0.17)
+  }
+}

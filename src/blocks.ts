@@ -19,6 +19,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750102021006',
+    image: 'hydebrick',
+    title: 'Hyde and Beach streets',
+    note: 'Restored two stories of red brick and arched windows on the northeast corner.',
+    walk: './#walk--733_-1742_0000329',
+    shot: '371629767816884',
+  },
+  {
     code: '060750102022000',
     image: 'ghpolk',
     title: 'Ghirardelli Square Polk service entrance',
