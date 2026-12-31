@@ -2711,6 +2711,8 @@ export class CityWorld {
               : marketTrees(key, trees)
             data.t = planted.filter(
               ([x, z]) =>
+                // Larkin at North Point: clear corner in Mapillary 294619542420739.
+                !(key === '-4_-7' && x === -889.3 && z === -1666.2) &&
                 !(key === '4_6' && obscuresThirdEntry(x, z)) &&
                 // Three coincident trunks cover the corner stair at MoMo’s.
                 // The four arcade palms replace generic curb trees.

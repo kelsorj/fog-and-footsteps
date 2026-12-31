@@ -20,6 +20,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750102022000',
+    image: 'ghtower',
+    title: 'Ghirardelli Square Larkin entrance',
+    note: 'Added the arched entrance, pale stone surround and divided upper window.',
+    walk: './#walk--881_-1660_0000969',
+    shot: '294619542420739',
+  },
+  {
+    code: '060750102022000',
     image: 'ghnorth',
     title: 'Ghirardelli Square North Point frontage',
     note: 'Restored the light central panel, masonry bands and arched window heads.',

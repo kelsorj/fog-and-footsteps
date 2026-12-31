@@ -72,6 +72,38 @@ function clockTower(b: Batch, parts: Part[], owned: Material[], near: boolean) {
   b.post(iron,...peak,1.08,0.11)
 }
 
+// The Larkin entrance sits directly under the east face of the tower.
+// WavyPanels 294619542420739 shows a single arch and paired upper lights.
+function towerEntrance(w: Wall, base: number, top: number, near: boolean) {
+  const width = 8.9
+  const m = width/2
+  const [x,,z] = w.pt(m,0,0.4)
+  const grade = w.b.at(x,z)
+  const band = grade + (top-grade)*0.49
+  w.face('flat',0xae6554,0,base,width,top-base,0.04)
+  w.face('flat',stone,0,base,width,band-base,0.07)
+  for (const u of [0.48,width-0.48]) {
+    w.ledge(stone,u,(base+top)/2,0.86,top-base,0.51,0.16)
+    w.ledge(stone,u,grade+0.88,1.22,2.1,0.77,0.19)
+  }
+  w.ledge(stone,m,band,width-1,0.68,0.88,0.33)
+  w.ledge(stone,m,band-0.43,width-1.33,0.16,0.65,0.3)
+  const spring = band-2.2
+  arch(w,m,grade-0.21,1.25,spring-grade+0.21,1.25,0.21,0xb49c80,0x192329)
+  w.ledge(stone,m,top-2.55,3.38,2.92,0.31,0.14)
+  w.face('flat',glass,m-1.26,top-3.76,2.52,2.32,0.35)
+  w.ledge(stone,m,top-2.6,0.14,2.4,0.14,0.43)
+  w.ledge(stone,m,top-2.16,2.6,0.14,0.14,0.43)
+  if (!near) return
+  w.ledge(iron,m,spring,2.48,0.11,0.11,0.27)
+  w.ledge(iron,m,(grade+spring)/2,0.09,spring-grade,0.12,0.28)
+  for (const side of [-1,1]) {
+    w.ledge(stone,m+side*1.45,(grade+spring)/2,0.28,spring-grade,0.31,0.21)
+    w.ledge(stone,m+side*1.45,spring,0.62,0.24,0.52,0.22)
+    w.ledge(iron,m+side*2.15,spring+0.19,0.2,0.5,0.24,0.23)
+  }
+}
+
 // GoProMAX3M 587535370038546, 669376321227711 and 1521505408359929.
 // Retain the mapped courts and use the shared brick material for all wings.
 export function ghirardelli(b: Batch, lot: Building, near: boolean, owned: Material[]) {
@@ -87,12 +119,14 @@ export function ghirardelli(b: Batch, lot: Building, near: boolean, owned: Mater
     w.face('brick',0xf3c4b3,0,base,w.len,top-base,0.015,[0,0,w.len/3,(top-base)/3])
     w.ledge(stone,w.len/2,top-0.12,w.len+0.13,0.25,0.43)
     if (w.len < 2.6) continue
+    if (mustard && i===23) towerEntrance(w,base,top,near)
     const arcade = beach && (i===23 || i===25)
     const count = Math.max(1,Math.round(w.len/(arcade?6.2:3.56)))
     const pitch = w.len/count
     if (arcade) w.ledge(iron,w.len/2,top-3.56,w.len,0.27,0.84,0.29)
     for (let j=0;j<count;j++) {
       const u = pitch*(j+0.5)
+      if (mustard && i===23 && u-pitch*0.28<8.9) continue
       const [x,,z] = w.pt(u,0,0.33)
       const y = b.at(x,z)
       if (arcade) {
