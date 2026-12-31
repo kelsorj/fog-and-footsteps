@@ -19,6 +19,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750102021012',
+    image: 'hydebays',
+    title: 'Hyde and Beach southwest corner',
+    note: 'Restored the two tiers of bay windows and dark storefront.',
+    walk: './#walk--734_-1776_0008542',
+    shot: '773876468568385',
+  },
+  {
     code: '060750102021006',
     image: 'hydebrick',
     title: 'Hyde and Beach streets',

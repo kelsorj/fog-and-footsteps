@@ -2,7 +2,7 @@ import { pierGarage } from './pierGarage'
 import { aquaticSeats } from './aquaticSeats'
 import { aquaticSand, gradeAquaticBeach } from './aquaticBeach'
 import { aquaticPark, speaker } from './aquaticPark'
-import { ghirardelli, polkServiceWall, hydeBrickWall } from './ghirardelli'
+import { ghirardelli, polkServiceWall, hydeBrickWall, hydeCornerWall, hydeEastWall } from './ghirardelli'
 import { baySignalPosts, baySignals, bayMasts, jonesArms, westBayArms, jonesPaint } from "./bayHyde"
 import { varneyFronts } from './varneyFronts'
 import { paintBrannanApproach } from './brannanApproach'
@@ -2006,6 +2006,14 @@ function architecture(
     }
     if (id === '0000037' && ((a[0] === 11.18 && end[0] === 120.41) || (a[0] === 6.93 && end[0] === 6.92))) {
       pierGarage(w, a[0] === 11.18, base, top, near, entry.owned)
+      continue
+    }
+    if (id === '0001271' && p[3]?.[0] === -724.48 && i >= 2 && i <= 16) {
+      hydeEastWall(w, base, top, near)
+      continue
+    }
+    if (id === '0008542' && p[5]?.[0] === -745.44 && i >= 4 && i <= 19) {
+      hydeCornerWall(w, base, top, near)
       continue
     }
     if (id === '0000329' && p.length === 4 && p[2][0] === -725.49 && (i === 1 || i === 2)) {

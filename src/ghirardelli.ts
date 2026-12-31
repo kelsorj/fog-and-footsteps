@@ -295,3 +295,69 @@ export function hydeBrickWall(w: Wall, base: number, top: number, near: boolean,
       w.ledge(brick,j*bay+0.25,(base+top)/2,0.53,top-base,0.5,0.17)
   }
 }
+
+// Southwest corner of Beach and Hyde. marker_geo1 773876468568385 and
+// GoProMAX3M 901527224544607 show two tiers of bays over a dark storefront.
+export function hydeCornerWall(w: Wall, base: number, top: number, near: boolean) {
+  const cream = 0xeee3c9
+  const sage = 0xb9c1ab
+  const trim = 0x788175
+  const shop = top-6.93
+  const mid = w.len/2
+  w.face('flat',sage,0,base,w.len,top-base)
+  w.face('flat',0x41483f,0,base,w.len,shop-base,0.035)
+  w.ledge(iron,mid,top-0.37,w.len+0.08,0.34,0.62,0.19)
+  w.ledge(cream,mid,top-0.12,w.len+0.12,0.17,0.75,0.26)
+  w.ledge(trim,mid,shop,w.len+0.05,0.41,0.59,0.2)
+  w.ledge(iron,mid,shop-0.28,w.len+0.06,0.17,0.85,0.32)
+  if (w.len < 0.62) return
+  const spans = Math.max(1, Math.round(w.len/2.62))
+  const pitch = w.len/spans
+  for (let i=0;i<spans;i++) {
+    const u = (i+0.5)*pitch
+    const [x,,z] = w.pt(u,0,0.3)
+    const bottom = w.b.at(x,z)+0.48
+    if (shop-bottom>0.65) {
+      w.face('flat',0x213039,u-pitch*0.45,bottom,pitch*0.9,shop-bottom-0.53,0.07)
+      if (near) {
+        w.ledge(0x726a5d,u,shop-0.62,pitch,0.16,0.32,0.14)
+        w.face('flat',iron,u-0.035,bottom,0.07,shop-bottom-0.5,0.12)
+      }
+    }
+    for (const sill of [shop+0.83,shop+3.95]) {
+      const width = pitch*0.73
+      w.face('flat',0x394a54,u-width/2,sill,width,2.01,0.05)
+      w.ledge(cream,u,sill,width+0.17,0.17,0.29,0.14)
+      if (!near) continue
+      for (const t of [-0.5,0,0.5])
+        w.face('flat',cream,u+t*width-0.04,sill,0.08,2.05,0.11)
+      w.face('flat',cream,u-width/2,sill+1.39,width,0.07,0.12)
+      w.ledge(trim,u,sill-0.42,width,0.48,0.17,0.09)
+      w.ledge(cream,u,sill-0.41,width*0.68,0.21,0.16,0.14)
+    }
+  }
+}
+
+// Opposite the pale bays, the southeast corner has continuous vertical
+// masonry piers and dark recessed glazing, including the angled return.
+export function hydeEastWall(w: Wall, base: number, top: number, near: boolean) {
+  const wall = 0x8e5140
+  const frame = 0x343335
+  const mid = w.len/2
+  w.face('flat',wall,0,base,w.len,top-base)
+  w.ledge(wall,mid,top-0.15,w.len,0.29,0.47,0.12)
+  if (w.len < 1) return
+  const spans = Math.max(1,Math.round(w.len/3.9))
+  const pitch = w.len/spans
+  for (let i=0;i<spans;i++) {
+    const u = pitch*(i+0.5)
+    const width = pitch*0.77
+    w.face('flat',frame,u-width/2,top-9.45,width,9.06,0.04)
+    for (const sill of [top-9.28,top-6.32,top-3.36]) {
+      w.face('flat',0x384a5c,u-width/2+0.11,sill,width-0.22,2.42,0.09)
+      if (near) w.face('flat',frame,u-0.043,sill,0.086,2.42,0.12)
+    }
+    w.ledge(wall,u-pitch/2+0.13,top-4.89,0.29,9.54,0.41,0.14)
+    w.face('flat',0x272329,u-width/2,base,width,top-9.91-base,0.07)
+  }
+}
