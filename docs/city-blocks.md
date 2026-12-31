@@ -17,3 +17,7 @@ The queue in .cache/city-blocks groups footprint IDs by census block. Cached mea
 [Front](https://www.mapillary.com/app/?pKey=425457578485430) and [garage side](https://www.mapillary.com/app/?pKey=143364667755646) by bhousel, November 11, 2016, Mapillary CC BY-SA 4.0. Updated 0022183. Heights, details and colours are estimated. The two camera failures 0038086 and 0040378 still need alternate angles.
 
 The [blue balcony](https://www.mapillary.com/app/?pKey=752831168603034) at 0039573 and the [two garage doors](https://www.mapillary.com/app/?pKey=3983654321729131) at 0050410 are based on November 11, 2016 photos by bhousel, Mapillary CC BY-SA 4.0. Roof pitches, driveway geometry and current finishes still need review.
+
+[Blue gable and peach house](https://www.mapillary.com/app/?pKey=1145074729252501) and [porch](https://www.mapillary.com/app/?pKey=493146608392328) by bhousel, November 11, 2016, Mapillary CC BY-SA 4.0. Updated the street elevations of 0055282, 0057721 and 0057223. Exact roof geometry and current colours remain uncertain.
+
+For a focused rerender, append the seven-digit building IDs to the pilotAfter command, separated by spaces. Only the selected game frames are refreshed. The batch report includes all previously rendered pairs.

@@ -2,6 +2,11 @@
 set -euo pipefail
 cd "$(dirname "$0")/.."
 [[ $1 =~ ^[0-9]{15}-[0-9]+$ && $2 =~ ^pilot(Before|After)$ ]] || exit 2
+views=""
+for id in "${@:3}"; do
+  [[ $2 = pilotAfter && $id =~ ^[0-9]{7}$ ]] || exit 2
+  views+=" $id"
+done
 localdir=.cache/city-blocks/$1
 remote=.local/share/sf-walk-survey/waterfront/renderer/blocks/$1
 cache=.cache/secondTown
@@ -27,7 +32,7 @@ for (const id of Object.keys(shots)) {
 }
 fs.writeFileSync(path, JSON.stringify(shots))
 JS
-  if [ $2 = pilotAfter ]; then WATERFRONT_SPARK=1 node tools/waterfront.mjs $2; fi
+  if [ $2 = pilotAfter ]; then WATERFRONT_SPARK=1 node tools/waterfront.mjs $2 $views; fi
   find $cache -name 'pilotAfter*.json' -printf '%f\n' | sed 's/^pilotAfter//;s/\.json$//' > $cache/available.txt
   python3 tools/waterfront_compare.py --on-spark"
 rsync -ac --include='pilot*' --include='waterfront-review.json' --exclude='*' "sparky:$remote/$cache/" "$localdir/"

@@ -2002,8 +2002,13 @@ function architecture(
       end = p[(i + 1) % p.length],
       w = new Wall(batch, ...a, ...end),
       l = w.len
-    if ((id === '0039573' && a[0] === -8628.8) || (id === '0050410' && a[0] === -8674.34)) {
-      pairedGarageFront(w, base, top, near, id === '0039573')
+    const garageStyle = id === '0039573' && a[0] === -8628.8 ? 'balcony'
+      : id === '0050410' && a[0] === -8674.34 ? 'cream'
+      : id === '0055282' && a[0] === -8608.54 ? 'gable'
+      : id === '0057721' && a[0] === -8618.95 ? 'peach'
+      : id === '0057223' && a[0] === -8691.07 ? 'porch' : undefined
+    if (garageStyle) {
+      pairedGarageFront(w, base, top, near, garageStyle)
       continue
     }
     if (l < 0.04) continue

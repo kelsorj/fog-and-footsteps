@@ -62,30 +62,52 @@ export function countryClubFront(b: Batch, p: Point[], base: number, top: number
 
 // Two separate Country Club Drive frontages, Mapillary 752831168603034
 // and 3983654321729131. Keep the original side walls and roof heights.
-export function pairedGarageFront(w: Wall, base: number, top: number, near: boolean, balcony: boolean) {
+export function pairedGarageFront(w: Wall, base: number, top: number, near: boolean, style: 'balcony' | 'cream' | 'gable' | 'peach' | 'porch') {
+  const balcony = style === 'balcony'
+  const gable = style === 'gable'
+  const peach = style === 'peach'
+  const porchHouse = style === 'porch'
   const ivory = 0xe7e3dc
   const blue = 0x354463
-  const wall = balcony ? 0xbbbdbc : 0xe3dbcc
+  const wall = balcony ? 0xbbbdbc : peach ? 0xe1c1ad : porchHouse ? 0xc4bfb1 : 0xe3dbcc
   const mid = w.len / 2
   w.face('flat',wall,0,base,w.len,top-base)
   w.ledge(0x59493e,mid,top,w.len+0.34,0.21,0.98,0.38)
   w.ledge(balcony ? blue : ivory,mid,top-2.88,w.len,0.18,0.64,0.28)
+  if (gable) {
+    const center = mid / 2
+    w.face('flat',0x7c999f,0,top-2.86,w.len,2.86,0.02)
+    if (near) for (let j=1;j<19;j++)
+      w.face('flat',0x607c84,0,top-j*0.15,w.len,0.018,0.035)
+    const peak = w.pt(center,top+1.33,0.28)
+    const left = w.pt(0,top,0.28), right = w.pt(mid,top,0.28)
+    w.b.triangle('flat',ivory,left,right,peak)
+    for (const edge of [left,right]) w.b.rod(0x6f7371,edge,peak,0.13)
+    w.face('flat',0x5b7379,center-0.2,top+0.46,0.4,0.4,0.31)
+  }
   for (const side of [-1,1]) {
     const u = mid + side * w.len * 0.226
     const door = balcony ? 2.97 : 3.1
-    const finish = balcony ? 0x898687 : 0xcac3b8
+    const finish = gable ? 0xe3ebec : peach ? 0xdbc7af : balcony ? 0x898687 : 0xcac3b8
     w.face('flat',0x4f4c49,u-door/2-0.09,base,door+0.18,top-base-3.08,0.03)
     w.face('flat',finish,u-door/2,base,door,top-base-3.18,0.05)
     if (near) for (let i=0;i<4;i++) {
       w.face('flat',0x746e67,u-door/2,top-3.68-i*0.49,door,0.025,0.07)
-      if (!balcony) w.face('flat',0x3b3c42,u-door/2+0.11+i*door/4,top-3.59,0.55,0.29,0.08)
+      if (!balcony && !peach) w.face('flat',0x3b3c42,u-door/2+0.11+i*door/4,top-3.59,0.55,0.29,0.08)
     }
     const porch = balcony && side===1
     const height = porch ? 2.26 : 1.65
     w.face('flat',ivory,u-1.26,top-0.43-height,2.52,height,0.06)
     w.face('flat',0x63717d,u-1.17,top-0.34-height,2.34,height-0.18,0.08)
     for (const dx of [-0.64,0.64]) w.face('flat',ivory,u+dx,top-height-0.43,0.06,height,0.1)
-    if (porch) {
+    if (gable) {
+      w.ledge(ivory,u,top-2.12,2.86,0.09,0.3,0.14)
+      w.ledge(ivory,u,top-0.39,2.86,0.11,0.32,0.14)
+      w.face('flat',0x4e747b,u-0.04,base,0.08,top-base-3.18,0.1)
+    } else if (porchHouse && side===1) {
+      for (const x of [-1.64,1.64]) w.ledge(ivory,u+x,top-1.45,0.12,2.9,0.15,0.44)
+      w.ledge(ivory,u,top-2.31,3.38,0.48,0.22,0.44)
+    } else if (porch) {
       w.ledge(blue,u,top-2.78,3.8,0.18,1.18,0.55)
       for (const dx of [-1.76,1.76]) w.ledge(blue,u+dx,top-1.42,0.12,2.8,0.12,1.06)
       if (near) railing(w,u,top-2.69,3.54,1.06,blue)

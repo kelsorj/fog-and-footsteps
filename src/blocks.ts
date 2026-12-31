@@ -20,6 +20,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750331003004',
+    image: 'countrygable',
+    title: 'Country Club Drive blue gable',
+    note: 'Restored the gable, blue siding, window trim and two garage doors.',
+    walk: './#walk--8613_5604_0055282',
+    shot: '1145074729252501',
+  },
+  {
+    code: '060750331003004',
     image: 'countrybalcony',
     title: 'Country Club Drive balcony and garages',
     note: 'Added paired garage doors, shutters and a blue balcony.',
