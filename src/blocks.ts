@@ -19,6 +19,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750353006002',
+    image: 'apricotporch',
+    title: '42nd Avenue covered balcony',
+    note: 'Added paired posts, shutters and diagonal rail details to the apricot house.',
+    walk: './#walk--8749_3678_0104358',
+    shot: '301381011504278',
+  },
+  {
     code: '060750354003001',
     image: 'avenuearch',
     title: '47th Avenue arched window',

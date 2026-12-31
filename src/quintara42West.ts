@@ -149,7 +149,19 @@ function facade(w: Wall, l: Wall, r: Wall, id: string, h: PairHouse) {
   const frame = id === olive || id === white ? ivory : trim
   windowPane(l, x, y, a, id === cedar || id === sand || id === taupe || id === rivera ? 2.18 : 1.95, a > 2 || id === rivera ? 3 : 2, 0.071, frame)
   windowPane(r, r.len / 2, y, c, 1.82, 2, 0.061, frame)
-  if (id === apricot) gallery(w, eave, trim)
+  if (id === apricot) {
+    gallery(w, eave, trim)
+    // Paired porch posts, shutter panels and diagonal rail inserts.
+    for (const u of [0.58, w.len / 2 - 0.36, w.len / 2 + 0.36, w.len - 0.58])
+      w.ledge(trim, u, eave - 1.41, 0.12, 2.82, 0.12, 0.81)
+    for (const face of [l, r]) for (const sign of [-1, 1])
+      face.ledge(trim, face.len / 2 + sign * 1.12, y + 0.95, 0.34, 1.96, 0.084, 0.09)
+    for (const u of [w.len / 4, 3 * w.len / 4]) for (const sign of [-1, 1])
+      w.b.rod(trim, w.pt(u - sign * 0.53, eave - 2.71, 0.86),
+        w.pt(u + sign * 0.53, eave - 1.89, 0.86), 0.058)
+    for (const u of [h.door - 0.61, h.door, h.door + 0.61])
+      w.ledge(trim, u, eave - 4.58, 0.048, 2.02, 0.07, 0.15)
+  }
   if (id === porch || id === olive) {
     balcony(l, id === porch ? l.len : 2.89, y - 0.34, id === porch ? trim : ivory, id === olive)
     if (id === porch) {
