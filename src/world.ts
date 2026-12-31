@@ -1,4 +1,4 @@
-import { pierGarage } from './pierGarage'
+import { pierGarage, jonesGarage } from './pierGarage'
 import { aquaticSeats } from './aquaticSeats'
 import { aquaticSand, gradeAquaticBeach } from './aquaticBeach'
 import { aquaticPark, speaker } from './aquaticPark'
@@ -2006,6 +2006,10 @@ function architecture(
     }
     if (id === '0000037' && ((a[0] === 11.18 && end[0] === 120.41) || (a[0] === 6.93 && end[0] === 6.92))) {
       pierGarage(w, a[0] === 11.18, base, top, near, entry.owned)
+      continue
+    }
+    if (id === '0000267' && p[6]?.[0] === -514.42 && i >= 6 && i <= 11) {
+      jonesGarage(w, i, base, top, near, entry.owned)
       continue
     }
     if (id === '0000738' && p[1]?.[0] === -432.18 && i <= 3) {

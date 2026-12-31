@@ -19,6 +19,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750101011002',
+    image: 'jonespark',
+    title: 'Parking garage at Beach and Jones',
+    note: 'Replaced apartment windows with deck screens, a stair tower and parking sign.',
+    walk: './#walk--441_-1744_0000267',
+    shot: '508444431307021',
+  },
+  {
     code: '060750101011019',
     image: 'altoncorner',
     title: 'Alton hotel at Beach and Jones',
