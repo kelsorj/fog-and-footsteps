@@ -2,7 +2,7 @@ import { type Batch, type Building, Wall } from './geometry'
 import { iron, ivory, panel, point, shell, shrub, volume, windowPane, type Part } from './houseDetails'
 import { block, gate, projection } from './surveyDetails'
 import { garageArch, roomRoof } from './rowHouse'
-import { fanlights, pairedRooms, pairDrive, pairEntry, shutters, sideDoor, type PairHouse } from './avenuePair'
+import { fanlights, pairedRooms, pairDrive, pairEntry, sideDoor, type PairHouse } from './avenuePair'
 import { pickets } from './escondido'
 import { recordProfile } from './surveyLevels'
 import { driveway } from './forestView'
@@ -225,14 +225,23 @@ function front(b: Batch, lot: Building, parts: Part[], site: Home, near: boolean
     const span = right ? stone || style === 'mist' ? 2.31 : 1.88 : rose ? 1.24 : 1.43
     const sill = right ? y + 0.44 : y + 0.7
     if (wave) face.face('flat', h.enamel, mid - span / 2 - 0.16, sill - 0.11, span + 0.32, 2.19, 0.06)
-    windowPane(face, mid, sill, span, right ? 1.91 : 1.62, span > 2 ? 3 : 2, 0.105, trim)
+    windowPane(face, mid, sill, span, right ? 1.91 : 1.62, rose && right ? 1 : span > 2 ? 3 : 2, 0.105, trim)
     if (right && !cream && !attic)
       face.ledge(trim, mid, sill + 0.43, span, 0.064, 0.054, 0.18)
     if (hoods) face.ledge(stripe || style === 'navy' ? 0x504855 : trim, mid, y + 2.48, span + 0.48, 0.11, 0.46, 0.19)
     if (right && (aqua || amber || sky || style === 'pale' || style === 'buff'))
       for (const x of [0.51, r.len - 0.51]) face.ledge(paint, x, y - 0.13, 0.25, 0.29, 0.45, -0.21)
   }
-  if (rose) shutters(l, y + 0.59, 1.38, h.enamel, false)
+  if (rose) {
+    // Mapillary 767681707265749: segmented pink trim and a three-part sash.
+    for (const side of [-1, 1]) {
+      for (let row = 0; row < 5; row++)
+        l.ledge(h.enamel, mid + side * .87, y + .82 + row * .35, .39, .31, .09, .07)
+      r.ledge(trim, mid + side * .48, y + 1.4, .055, 1.9, .06, .17)
+    }
+    l.ledge(h.enamel, mid, y + .57, 1.54, .14, .25, .09)
+    r.ledge(h.enamel, mid, y + 2.42, 2.04, .09, .14, .1)
+  }
   if (sky || amber || rose || umber) {
     l.ledge(amber ? trim : paint, mid, y + 0.51, 1.81, 0.18, 0.38, 0.16)
     for (const s of [-1, 0, 1]) l.ledge(amber ? trim : paint, mid + 0.68 * s, y + 0.34, 0.11, 0.26, 0.28, 0.11)

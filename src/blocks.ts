@@ -19,6 +19,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750352011000',
+    image: 'bluewindow',
+    title: '44th Avenue pink window trim',
+    note: 'Replaced diamond shutters with segmented trim and divided the right window into three vertical sections.',
+    walk: './#walk--8871_3030_0095608',
+    shot: '767681707265749',
+  },
+  {
     code: '060750354004008',
     image: 'rosefront',
     title: '46th Avenue rose gable',
