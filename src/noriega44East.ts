@@ -1,5 +1,5 @@
 import { type Batch, type Building, Wall } from './geometry'
-import { iron, ivory, panel, point, shell, shrub, volume, windowPane, type Part } from './houseDetails'
+import { iron, ivory, panel, paneled, point, shell, shrub, volume, windowPane, type Part } from './houseDetails'
 import { block, gate, projection } from './surveyDetails'
 import { garageArch, roomRoof } from './rowHouse'
 import { fanlights, pairedRooms, pairDrive, pairEntry, sideDoor, type PairHouse } from './avenuePair'
@@ -264,7 +264,15 @@ function front(b: Batch, lot: Building, parts: Part[], site: Home, near: boolean
   const infill = amber || rose || sky || ochre || cream ? paint : style === 'brick' || stripe ? 0x8d8376 :
     style === 'sand' || lattice ? 0xd3cfca : h.enamel
   const lights = ['stripe', 'tan', 'pale', 'mist', 'stone', 'lattice'].includes(style)
-  const floor = pairDrive(w, h, infill, lights ? lattice ? 3 : 2 : 0, path)
+  const floor = cream ? base : pairDrive(w, h, infill, lights ? lattice ? 3 : 2 : 0, path)
+  if (cream) {
+    // The garage and inset entry share one paved yard (Mapillary 1429757884039997).
+    const center = (w.len - .24) / 2
+    driveway(w, center, center, h.reach, 0xa9a9a6, center * 2)
+    paneled(w, garage, h.span, floor, h.enamel, paint)
+    windowPane(w, garage, floor + 1.34, h.span - .16, .49, 2, .134, h.enamel)
+    for (const x of [.3, 3.6]) w.ledge(h.enamel, x, floor + 2.03, .13, .16, .08, .06)
+  }
   if (attic) {
     fanlights(w, h, floor, 2)
     garageArch(w, door, h.width, floor, paint, 0.31)
@@ -279,7 +287,7 @@ function front(b: Batch, lot: Building, parts: Part[], site: Home, near: boolean
   if (wave) seascape(w, h, floor)
   if (attic || cream) {
     const inset = panel(w, 0, w.len, -h.recess!)
-    sideDoor(inset, door, 1.29, attic ? 0x696b74 : 0x57493e, h.reach + h.recess!)
+    sideDoor(inset, door, 1.29, attic ? 0x696b74 : 0x57493e, cream ? h.recess! : h.reach + h.recess!)
   } else {
     pairEntry(w, h, stone || stripe || sky || wave || umber ? 'cross' :
       ['white', 'aqua', 'amber', 'buff', 'brick', 'lattice'].includes(style) ? 'round' : 'bars', path)

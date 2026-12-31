@@ -51,3 +51,5 @@ The same photo shows a vented front gable above the gate at 0056781. Retained th
 ### 44th Avenue east side
 
 The [blue house](https://www.mapillary.com/app/?pKey=767681707265749) photographed by bhousel on September 13, 2016, Mapillary CC BY-SA 4.0, has five pink blocks on each side of the left window and narrow outer sections on the right window. Matched 0095608 by its pink garage and cream neighbor despite a lateral camera offset. The roof shape, driveway, window proportions and current finish need review.
+
+The [cream house next door](https://www.mapillary.com/app/?pKey=1429757884039997) photographed by bhousel on September 13, 2016, Mapillary CC BY-SA 4.0, shows continuous paving and a glazed garage row. Updated 0097555 after the blue house correction. The property divider height and driveway grade remain estimates.

@@ -20,6 +20,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750352011000',
+    image: 'creamdrive',
+    title: '44th Avenue concrete forecourt',
+    note: 'Connected the entrance and garage with a continuous concrete apron and added garage glazing.',
+    walk: './#walk--8872_3042_0097555',
+    shot: '1429757884039997',
+  },
+  {
+    code: '060750352011000',
     image: 'bluewindow',
     title: '44th Avenue pink window trim',
     note: 'Replaced diamond shutters with segmented trim and divided the right window into three vertical sections.',
