@@ -20,6 +20,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750102022000',
+    image: 'ghpolk',
+    title: 'Ghirardelli Square Polk service entrance',
+    note: 'Replaced residential windows with roll-up shutters, vents and upper glazing.',
+    walk: './#walk--1030_-1700_0088391',
+    shot: '669376321227711',
+  },
+  {
+    code: '060750102022000',
     image: 'ghtower',
     title: 'Ghirardelli Square Larkin entrance',
     note: 'Added the arched entrance, pale stone surround and divided upper window.',

@@ -227,3 +227,35 @@ export function ghirardelli(b: Batch, lot: Building, near: boolean, owned: Mater
   if (cocoa) rooftop(b,owned)
   return recordProfile(lot,parts)
 }
+
+// Polk Street, Mapillary 669376321227711. Closed service frontage only.
+// Keep the adjoining Cocoa wall and the original collision ring independent.
+export function polkServiceWall(w: Wall, base: number, top: number, near: boolean) {
+  const [x,,z] = w.pt(7,0,0.3)
+  const grade = w.b.at(x,z)
+  const brick = 0xbb674a
+  w.face('flat',brick,0,base,w.len,top-base)
+  w.ledge(stone,w.len/2,top-0.12,w.len,0.24,0.36)
+  const shutter = (u: number, width: number, y: number, color: number) => {
+    const h = grade + 4.2 - y
+    w.face('flat',iron,u,y,width,h,0.03)
+    w.face('flat',color,u+0.1,y,width-0.2,h-0.53,0.055)
+    if (near) for (let v=y+0.15;v<grade+3.65;v+=0.14)
+      w.face('flat',iron,u+0.1,v,width-0.2,0.018,0.07)
+  }
+  shutter(0.28,6.38,grade-0.85,0x887f76)
+  w.face('flat',0xcac1ac,0.38,grade-0.82,6.18,1.42,0.09)
+  shutter(9.83,3.48,grade-0.24,0x423936)
+  w.ledge(stone,11.57,grade+4.42,3.82,0.56,0.32,0.17)
+  for (let i=0;i<6;i++) {
+    const u = 7.8+i*1.29
+    w.face('flat',glass,u-0.49,top-3.12,0.98,2.21,0.05)
+    w.ledge(stone,u,top-3.14,1.11,0.13,0.21,0.12)
+    if (near) w.face('flat',iron,u-0.49,top-2.07,0.98,0.07,0.08)
+  }
+  for (const [u,h,size] of [[14.23,3.8,0.81],[8.96,1.4,0.42]]) {
+    w.face('flat',iron,u,grade+h,size,size,0.06)
+    if (near) for (let j=1;j<6;j++)
+      w.face('flat',0x716660,u,grade+h+j*size/6,size,0.033,0.08)
+  }
+}
