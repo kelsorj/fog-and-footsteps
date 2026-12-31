@@ -19,6 +19,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750102022000',
+    image: 'gharcade',
+    title: 'Ghirardelli Square Beach Street arcade',
+    note: 'Added divided glazing, balcony guards and the parking sign.',
+    walk: './#walk--945_-1758_0000879',
+    shot: '587535370038546',
+  },
+  {
     code: '060750101011001',
     image: 'pierparking',
     title: 'Pier 39 garage on Beach Street',

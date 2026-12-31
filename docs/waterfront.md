@@ -18,3 +18,7 @@ Existing baselines are skipped. Review .cache/secondTown/waterfront-review.json 
 ## Initial run
 
 63 directions from 58 unique captures, including four near Ghirardelli Square. Rechecked six Beach and five Powell views of 0000037. The [Beach entrance](https://www.mapillary.com/app/?pKey=130705025922638) was photographed by WavyPanels on August 10, 2021 (Mapillary CC BY-SA 4.0). Replaced residential windows with dark recessed-looking panels, deck edges, piers, an approximate sign and hedges. The garage remains a facade with a solid collider. Two Powell references have buses in front. Verify ramp openings, signs, stair cores and vegetation before approval. No new building sign-offs.
+
+## Ghirardelli Square
+
+[Beach arcade](https://www.mapillary.com/app/?pKey=587535370038546), GoProMAX3M, June 8, 2022, Mapillary CC BY-SA 4.0. Added balcony rails, fanlight divisions and a parking sign. The portal is visual only. Camera alignment, exact bay spacing and whether the foreground dining shelters are permanent remain unresolved. Building 0000879 stays open.

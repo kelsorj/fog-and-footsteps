@@ -96,13 +96,47 @@ export function ghirardelli(b: Batch, lot: Building, near: boolean, owned: Mater
       const [x,,z] = w.pt(u,0,0.33)
       const y = b.at(x,z)
       if (arcade) {
-        const span = pitch*0.84
+        const span = pitch*0.79
         arch(w,u,y-0.22,span/2,Math.max(1,top-y-5.39),1.76,0.07,iron,glass)
         w.face('flat',glass,u-pitch/2,top-3.45,pitch,3.13,0.22)
         for (const d of [-pitch/2,0]) w.ledge(iron,u+d,top-1.86,0.13,3.16,0.24,0.32)
+        // Beach Street, Mapillary 587535370038546. Narrow balcony guards,
+        // divided fanlights and the west parking portal.
         if (near) {
-          w.ledge(iron,u,y+1.56,0.14,3.4,0.21,0.14)
-          w.ledge(iron,u,y+2.38,span,0.13,0.22,0.14)
+          for (const d of [-0.25,0.25]) {
+            const center = u + pitch*d
+            w.face('flat',0x546474,center-pitch*0.24,top-3.4,pitch*0.48,3,0.24)
+            w.ledge(iron,center,top-1.88,0.067,3.08,0.1,0.32)
+            w.ledge(iron,center,top-3.48,pitch*0.41,0.16,0.86,0.61)
+            w.ledge(iron,center,top-2.66,pitch*0.41,0.06,0.06,1.01)
+            for (let n=-4;n<=4;n++)
+              w.ledge(iron,center+n*pitch*0.05,top-3.07,0.033,0.82,0.04,1.01)
+          }
+          if (i===23 && j===count-1) {
+            w.face('flat',0x18191e,u-span/2,y-0.1,span,2.17,0.12)
+            w.ledge(0xd5af58,u,y+1.98,span*0.83,0.075,0.11,0.18)
+            if (typeof document !== 'undefined') {
+              const key = artwork(b,'ghParking',128,128,g=>{
+                g.fillStyle='#174177'
+                g.beginPath()
+                g.arc(64,64,63,0,2*Math.PI)
+                g.fill()
+                g.fillStyle='white'
+                g.font='bold 94px Arial'
+                g.fillText('P',33,97)
+              })
+              owned.push(b.materials[key])
+              w.face(key,0xffffff,u-span/2-0.35,y+2.03,0.91,0.91,0.34)
+            }
+          } else {
+            const spring = y-0.22+Math.max(1,top-y-5.39)
+            w.ledge(iron,u,spring,span,0.1,0.18,0.16)
+            for (const t of [-0.5,0,0.5]) {
+              const h = spring-y+1.76*Math.sqrt(1-t*t)
+              w.ledge(iron,u+t*span/2,y+h/2,0.075,h,0.11,0.15)
+            }
+            w.face('flat',0x526575,u-span/2,y+0.21,span,0.55,0.11)
+          }
         }
         continue
       }
