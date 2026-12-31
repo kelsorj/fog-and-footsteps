@@ -5,6 +5,9 @@
   "scripts": {
     "dev": "vite",
     "play": "vite --mode play --host 127.0.0.1 --port 5175 --strictPort",
+    "play:start": "node tools/play-agent.mjs start",
+    "play:status": "node tools/play-agent.mjs status",
+    "play:stop": "node tools/play-agent.mjs stop",
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview",
     "review:ocean": "node --experimental-strip-types tools/ocean-review.mjs",
