@@ -19,6 +19,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750354003001',
+    image: 'avenuearch',
+    title: '47th Avenue arched window',
+    note: 'Added an arched upper window, tiled gable, garage, side gate and driveway rails.',
+    walk: './#walk--9259_4016_0059343',
+    shot: '316005516820335',
+  },
+  {
     code: '060750331003007',
     image: 'countrybay',
     title: 'Country Club Drive west side',

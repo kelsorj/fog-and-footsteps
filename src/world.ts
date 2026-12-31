@@ -1,3 +1,4 @@
+import { fortySeventh } from './fortySeventh'
 import { countryClubFront, pairedGarageFront, lakeshoreCorner, countryClubBay } from './countryClub'
 import { pierGarage, jonesGarage } from './pierGarage'
 import { aquaticSeats } from './aquaticSeats'
@@ -2008,6 +2009,10 @@ function architecture(
     }
     if (id === "0053970" && a[0] === -8712.38) {
       countryClubBay(w, base, top, near)
+      continue
+    }
+    if ((id === '0059343' && a[0] === -9274.35) || (id === '0044683' && a[0] === -9280.22)) {
+      fortySeventh(w, base, top, near, id === '0059343')
       continue
     }
     const garageStyle = id === '0039573' && a[0] === -8628.8 ? 'balcony'

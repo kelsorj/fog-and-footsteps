@@ -31,3 +31,7 @@ For a batch with missed center targets, repeat staging with the original offset 
 [Country Club Drive west side](https://www.mapillary.com/app/?pKey=571497200489048) by bhousel, November 11, 2016, Mapillary CC BY-SA 4.0. Restored the garage pair, projecting upper window and narrow balcony of 0053970. The front roof slope is approximate. The rear, side entry, driveway and present-day finishes need review.
 
 For block 060750331003007 the first pass yielded 40 comparable views. Retargeting 28 missed footprints recovered 24 additional pairs. Four center misses and six projection failures remain. These counts measure render coverage only.
+
+## 47th Avenue
+
+[Arched window](https://www.mapillary.com/app/?pKey=316005516820335) and [siding and plantings](https://www.mapillary.com/app/?pKey=369702814421529) by bhousel, September 13, 2016, Mapillary CC BY-SA 4.0. Restored features of 0059343 and 0044683. The trees along the sidewalk differ from these older photos. Check current planting, setbacks, garage widths and roof depth. Of 64 initial targets, 25 yielded pairs directly and 24 more after retargeting.
