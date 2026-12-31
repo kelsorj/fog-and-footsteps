@@ -1,3 +1,4 @@
+import { pierGarage } from './pierGarage'
 import { aquaticSeats } from './aquaticSeats'
 import { aquaticSand, gradeAquaticBeach } from './aquaticBeach'
 import { aquaticPark, speaker } from './aquaticPark'
@@ -1998,6 +1999,15 @@ function architecture(
       w = new Wall(batch, ...a, ...end),
       l = w.len
     if (l < 0.04) continue
+    if (id === '0000037' && a[0] < 12 && end[0] < 12 && a[1] >= -1832 && a[1] <= -1770 &&
+        (a[0] !== 6.93 || end[0] !== 6.92)) {
+      w.face('flat', 0xc8c1ae, 0, base, l, top - base)
+      continue
+    }
+    if (id === '0000037' && ((a[0] === 11.18 && end[0] === 120.41) || (a[0] === 6.93 && end[0] === 6.92))) {
+      pierGarage(w, a[0] === 11.18, base, top, near, entry.owned)
+      continue
+    }
     // The short return between the two Townsend garages is a solid pier.
     if (id === '0002044' && i === 3 && a[0] === 1318.5 && a[1] === 1569 && l < 1.8) {
       w.face('flat', 0xa5a29b, 0, base, l, top - base)

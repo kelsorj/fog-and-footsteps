@@ -14,3 +14,7 @@ node tools/waterfront.mjs pilotAfter piergarageBeach1
 ```
 
 Existing baselines are skipped. Review .cache/secondTown/waterfront-review.json alongside pilotBefore and pilotAfter images for each key. Suffix 0 is the street view, 1 the game. Each phase records camera, source, date, center building and hashes. The Spark receives grayscale frames over SSH one pair at a time. It compares oriented edges within seven pixels both ways, ignoring the lower fifth. Higher mismatch is a reason to inspect. Camera errors, trees, shadows, people and vehicles can still affect it. Check adjacent angles and dates before editing. No automatic sign-off or geometry changes.
+
+## Initial run
+
+63 directions from 58 unique captures, including four near Ghirardelli Square. Rechecked six Beach and five Powell views of 0000037. The [Beach entrance](https://www.mapillary.com/app/?pKey=130705025922638) was photographed by WavyPanels on August 10, 2021 (Mapillary CC BY-SA 4.0). Replaced residential windows with dark recessed-looking panels, deck edges, piers, an approximate sign and hedges. The garage remains a facade with a solid collider. Two Powell references have buses in front. Verify ramp openings, signs, stair cores and vegetation before approval. No new building sign-offs.

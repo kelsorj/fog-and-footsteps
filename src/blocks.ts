@@ -19,6 +19,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750101011001',
+    image: 'pierparking',
+    title: 'Pier 39 garage on Beach Street',
+    note: 'Replaced apartment windows with parking decks, concrete columns and the entrance sign.',
+    walk: './#walk-29_-1761_0000037',
+    shot: '130705025922638',
+  },
+  {
     code: '060750101011012',
     image: 'zephyrcorner',
     title: 'Jefferson and Powell pharmacy',
