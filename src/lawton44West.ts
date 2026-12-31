@@ -249,7 +249,17 @@ function pair(b: Batch, lot: Building, parts: Part[], h: Home, near: boolean) {
   windowPane(r, right, y + (rspan > 2 ? 0.21 : 0.42), rspan, rspan > 2 ? 1.84 : 1.57, rspan > 2 ? 3 : 2, 0.067, trim)
   if (mint || style === 'tan') {
     if (style === 'tan') l.face('flat', ivory, 0.07, eave - 0.05, l.len - 0.14, 0.09, 0.075)
-    roundel(l, left, eave + 0.37, 0.17, 4, 0.089)
+    if (mint) {
+      l.ledge(trim, left, eave, l.len, .12, .18, .09)
+      for (let i = 0; i < 5; i++)
+        l.ledge(iron, left, eave + .26 + i * .075, .28, .04, .05, .13)
+      for (const f of [l, r]) {
+        const center = f.len / 2
+        for (let j = -2; j <= 2; j++)
+          f.ledge(trim, center + j * .27, y + 1.22, .036, 1.55, .05, .15)
+      }
+      railing(r, right, y + .42, 1.55, .17, trim)
+    } else roundel(l, left, eave + 0.37, 0.17, 4, 0.089)
     if (style === 'tan') lintel(l, y + 0.05, ivory, 2.41)
     else railing(l, left, y + 0.03, 2.03, 0.31, iron)
   }
@@ -276,7 +286,11 @@ function pair(b: Batch, lot: Building, parts: Part[], h: Home, near: boolean) {
     }
   }
   if (red) {
-    for (const x of [0.42, 4.23, 7.16]) shrub(w, x, 7.14, x === 0.42 ? 2.78 : 1.19)
+    // The tall planting flanks the garage and arch, behind two clipped hedges.
+    shrub(w, .49, 2.43, 3.68)
+    shrub(w, 4.37, 2.01, 1.62)
+    shrub(w, 7.05, 2.4, 3.91)
+    for (const x of [6.83, 7.42]) shrub(w, x, 8.23, .97)
     for (let j = 0; j < 4; j++) shrub(w, 3.09 + j * 0.5, 8.23, 0.93)
   }
   if (gold) {
@@ -345,7 +359,7 @@ export function lawton44West(b: Batch, lot: Building, near: boolean, access?: Ac
     const lights = ['pink', 'blue', 'moraga', 'mint', 'blush'].includes(style) || fan || grid ? 0 : 3
     const path = style === 'lawton' ? 0x597560 : ['salmon', 'silver', 'mint', 'gold', 'shell'].includes(style) ? 0xaa6856 : 0xb9af9e
     const infill = style === 'ocean' ? 0x46505b : grid ? 0xd7d0be : enamel
-    const y = pairDrive(w, h, infill, lights, path)
+    const y = pairDrive(w, h, infill, lights, path, style === 'red' ? 3 : 2)
     if (fan) fanlights(w, h, y, style === 'dormer' ? 3 : 2)
     if (style === 'shell' || style === 'blush') garageArch(w, h.garage, h.span, y, h.paint)
     if (style === 'gold') w.ledge(enamel, h.garage, y + 1.14, 0.14, 2.29, 0.079, 0.16)

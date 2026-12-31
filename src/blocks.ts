@@ -19,6 +19,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750352013001',
+    image: 'mintred',
+    title: '44th Avenue near Lawton',
+    note: 'Corrected the red garage and planting, and added the mint gable vent and window guards.',
+    walk: './#walk--8828_2650_0043708',
+    shot: '783467015897164',
+  },
+  {
     code: '060750352014001',
     image: 'cocoalights',
     title: '44th Avenue brown trim',
