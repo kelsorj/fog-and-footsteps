@@ -35,3 +35,5 @@ For block 060750331003007 the first pass yielded 40 comparable views. Retargetin
 ## 47th Avenue
 
 [Arched window](https://www.mapillary.com/app/?pKey=316005516820335) and [siding and plantings](https://www.mapillary.com/app/?pKey=369702814421529) by bhousel, September 13, 2016, Mapillary CC BY-SA 4.0. Restored features of 0059343 and 0044683. The trees along the sidewalk differ from these older photos. Check current planting, setbacks, garage widths and roof depth. Of 64 initial targets, 25 yielded pairs directly and 24 more after retargeting.
+
+After the primary and retry runs, stage with the same block, offset and count plus `--alternate`. Render the batch with `-alternate` appended to its name. This chooses a different cached capture and its associated target from angles.json for each remaining candidate where available. On 060750354003001, all 12 alternatives produced centered pairs, taking coverage to 61 of 64. Centering alone cannot establish that the photographed building matches the model.

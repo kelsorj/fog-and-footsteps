@@ -1,7 +1,7 @@
 #!/bin/bash
 set -euo pipefail
 cd "$(dirname "$0")/.."
-[[ $1 =~ ^[0-9]{15}-[0-9]+(-retry)?$ && $2 =~ ^pilot(Before|After)$ ]] || exit 2
+[[ $1 =~ ^[0-9]{15}-[0-9]+(-retry|-alternate)?$ && $2 =~ ^pilot(Before|After)$ ]] || exit 2
 views=""
 for id in "${@:3}"; do
   [[ $2 = pilotAfter && $id =~ ^[0-9]{7}$ ]] || exit 2

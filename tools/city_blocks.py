@@ -27,7 +27,7 @@ def index():
               sum(bool(v[status]) for v in queue.values()), 'blocks')
 
 
-def stage(block, start, count, retry=False):
+def stage(block, start, count, retry=False, alternate=False):
     from street_preview import preview
     from geo import utm
     queue = json.loads((ROOT / 'queue.json').read_text())
@@ -57,6 +57,31 @@ def stage(block, start, count, retry=False):
             if lot['id'] in pending:
                 target = Polygon(lot['p']).representative_point()
                 aim[lot['id']] = utm(target.x, target.y)
+    if alternate:
+        angles = json.loads((AUDIT / 'angles.json').read_text())
+        resolved = set()
+        for report in (folder, ROOT / f'{block}-{start}-retry'):
+            path = report / 'waterfront-review.json'
+            if path.exists():
+                resolved.update(r['view'] for r in json.loads(path.read_text()))
+        chosen = []
+        for building in targets:
+            if building in resolved:
+                continue
+            for candidate in angles.get(building, [])[1:]:
+                if not isinstance(candidate, list) or len(candidate) != 3:
+                    continue
+                key, east, north = candidate
+                photo = Path(f'.cache/facades/mly-{key}-preview.jpg')
+                if key != leads[building] and photo.exists() and photo.with_suffix('.json').exists():
+                    leads[building], aim[building] = key, (east, north)
+                    chosen.append(building)
+                    break
+        targets = chosen
+        folder = ROOT / f'{block}-{start}-alternate'
+        if not targets:
+            print('No cached alternate views')
+            return
     folder.mkdir(exist_ok=False)
     shots = {}
     for building in targets:
@@ -81,9 +106,11 @@ if __name__ == '__main__':
     parser.add_argument('block', nargs='?')
     parser.add_argument('--start', type=int, default=0)
     parser.add_argument('--count', type=int, default=12)
-    parser.add_argument('--retry', action='store_true')
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument('--retry', action='store_true')
+    mode.add_argument('--alternate', action='store_true')
     args = parser.parse_args()
     if args.block:
-        stage(args.block, args.start, args.count, args.retry)
+        stage(args.block, args.start, args.count, args.retry, args.alternate)
     else:
         index()
