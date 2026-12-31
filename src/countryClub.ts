@@ -156,3 +156,45 @@ export function lakeshoreCorner(w: Wall, base: number, top: number, near: boolea
   }
   if (near) for (const u of [0.7,2,6.94,10.6]) shrub(w,u,0.95,u>5?1.85:0.87)
 }
+
+// West side of Country Club, bhousel 571497200489048. Only the front
+// slope is visible, so taper it into the existing roof behind the ridge.
+export function countryClubBay(w: Wall, base: number, top: number, near: boolean) {
+  const peach = 0xd7b59f, ivory = 0xeeeae7, slate = 0x494850
+  const mid = w.len / 2
+  w.face('flat',peach,0,base,w.len,top-base)
+  const a=w.pt(-0.14,top,0.28), b=w.pt(w.len+0.14,top,0.28)
+  const c=w.pt(w.len-1.6,top+1.52,-2.15), d=w.pt(1.6,top+1.52,-2.15)
+  const e=w.pt(0,top,-4.6), f=w.pt(w.len,top,-4.6)
+  w.b.quad('flat',slate,a,b,c,d)
+  w.b.quad('flat',slate,d,c,f,e)
+  w.b.triangle('flat',slate,a,d,e)
+  w.b.triangle('flat',slate,b,f,c)
+  w.ledge(ivory,mid,top,w.len+0.26,0.13,0.55,0.09)
+  for (const side of [-1,1]) {
+    const u = mid+side*1.98
+    w.face('flat',0x665653,u-1.52,base,3.04,top-base-3.29,0.04)
+    w.face('flat',ivory,u-1.43,base,2.86,top-base-3.37,0.07)
+    if (near) for (let j=0;j<4;j++)
+      w.face('flat',0xbcb9b4,u-1.43,top-3.84-j*0.47,2.86,0.024,0.09)
+    const bay = side>0
+    const depth = bay ? 0.57 : 0.06
+    if (bay) {
+      w.ledge(peach,u,top-1.46,3.73,2.92,0.54,0.27)
+      w.b.triangle('flat',peach,w.pt(u-0.92,top,depth),w.pt(u+0.92,top,depth),w.pt(u,top+0.77,depth))
+      if (near) for (const dx of [-1.52,1.52]) {
+        w.ledge(0xb9947a,u+dx,top-3.08,0.32,0.32,0.39,0.23)
+        for (let j=0;j<7;j++) w.ledge(peach,u+dx,top-0.23-j*0.39,0.41,0.34,0.09,0.58)
+      }
+    } else {
+      for (const dx of [-1.3,0.74]) w.face('flat',ivory,u+dx,top-2.5,0.56,2.1,0.09)
+      w.ledge(ivory,u,top-2.56,2.75,0.14,0.58,0.27)
+      if (near) railing(w,u,top-2.49,2.67,0.53)
+    }
+    const span=bay?2.38:1.5, h=bay?1.72:2.1
+    w.face('flat',ivory,u-span/2,top-h-0.4,span,h,depth+0.02)
+    w.face('flat',0x687280,u-span/2+0.07,top-h-0.33,span-0.14,h-0.14,depth+0.04)
+    for (const dx of [-0.25,0.25]) w.face('flat',ivory,u+span*dx,top-h-0.4,0.046,h,depth+0.06)
+  }
+  if (near) shrub(w,0.39,1.03,1.84)
+}

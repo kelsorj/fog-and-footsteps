@@ -1,4 +1,4 @@
-import { countryClubFront, pairedGarageFront, lakeshoreCorner } from './countryClub'
+import { countryClubFront, pairedGarageFront, lakeshoreCorner, countryClubBay } from './countryClub'
 import { pierGarage, jonesGarage } from './pierGarage'
 import { aquaticSeats } from './aquaticSeats'
 import { aquaticSand, gradeAquaticBeach } from './aquaticBeach'
@@ -2004,6 +2004,10 @@ function architecture(
       l = w.len
     if (id === "0025519" && a[0] === -8488.72) {
       lakeshoreCorner(w, base, top, near)
+      continue
+    }
+    if (id === "0053970" && a[0] === -8712.38) {
+      countryClubBay(w, base, top, near)
       continue
     }
     const garageStyle = id === '0039573' && a[0] === -8628.8 ? 'balcony'

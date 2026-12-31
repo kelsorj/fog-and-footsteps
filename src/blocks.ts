@@ -20,6 +20,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750331003007',
+    image: 'countrybay',
+    title: 'Country Club Drive west side',
+    note: 'Added the paired garages, balcony railing, projecting window and sloped roof.',
+    walk: './#walk--8706_5446_0053970',
+    shot: '571497200489048',
+  },
+  {
+    code: '060750331003007',
     image: 'lakeshorecorner',
     title: 'Lakeshore Drive corner home',
     note: 'Added the brick entry steps, shuttered windows, gray siding and twin garages.',

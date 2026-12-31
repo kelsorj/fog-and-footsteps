@@ -27,3 +27,7 @@ For a focused rerender, append the seven-digit building IDs to the pilotAfter co
 [Corner home 0025519](https://www.mapillary.com/app/?pKey=887130248511973) by bhousel, November 11, 2016, Mapillary CC BY-SA 4.0. Added siding, shuttered windows, gable, entry steps and garages. Check roof depth, driveway, corner planting and current finishes.
 
 For a batch with missed center targets, repeat staging with the original offset and count plus `--retry`. Render the resulting batch with `-retry` appended to its name. It aims at points inside footprints, preserving the first attempt. Reject obstructed and off-axis views during review even when the center ray hits.
+
+[Country Club Drive west side](https://www.mapillary.com/app/?pKey=571497200489048) by bhousel, November 11, 2016, Mapillary CC BY-SA 4.0. Restored the garage pair, projecting upper window and narrow balcony of 0053970. The front roof slope is approximate. The rear, side entry, driveway and present-day finishes need review.
+
+For block 060750331003007 the first pass yielded 40 comparable views. Retargeting 28 missed footprints recovered 24 additional pairs. Four center misses and six projection failures remain. These counts measure render coverage only.
