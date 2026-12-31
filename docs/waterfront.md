@@ -74,3 +74,14 @@ All 63 sampled views were compared. This does not establish full corridor covera
 ## Run the comparison on the DGX Spark
 
 After rendering, run `bash tools/waterfront_spark.sh` from the project root. Set up the CUDA executable above first. Both hosts need rsync and the Spark needs Python 3 with Pillow. The script caches the paired 640 × 400 colour PNGs and camera records in the private Spark pilot directory under ~/.local/share/sf-walk-survey/waterfront. It reuses unchanged files. Ten CPU threads handle image checks and decoding, one CUDA process compares frames, and the report returns to the local cache. The browser renderer and visual review remain local. Use the original Python command for grayscale-only transfer.
+
+## Render and compare on the GB10
+
+For a full refresh with existing baselines, run `bash tools/waterfront_render_spark.sh` from the repository root while the local survey server runs on port 5175. Leave other renderers idle. This replaces both the local pilotAfter command and the separate comparison step for this run. The Mac serves the current app over a loopback SSH tunnel. The Spark runs a single Chromium instance, checks the GB10 renderer name, reuses the original camera and reference PNG for each view, renders the game, and compares both phases. Inspect the returned pairs and waterfront-review.json under `.cache/spark-review/`. These are separate from the original local after images. A different browser or GPU can introduce visual differences.
+
+Use the same SSH and CUDA setup as above. The renderer stores copies of the pilot baselines, game frames, camera records and survey scripts in its own directory. On a new Spark with Node 22.22 or later, install the browser once from the project root with the local Playwright version.
+
+```sh
+version=$(node -p "require('playwright/package.json').version")
+ssh sparky "umask 077 && mkdir -p ~/.local/share/sf-walk-survey/waterfront/renderer && cd ~/.local/share/sf-walk-survey/waterfront/renderer && npm install --prefix . playwright@$version && ./node_modules/.bin/playwright install chromium --only-shell"
+```
