@@ -63,20 +63,13 @@ try {
     if (d.photo.id !== shot.id) throw Error('Unexpected source ' + id)
     const pair = await p.evaluate(
       async ({ d, shot }) => {
-        const i = new Image()
-        if (!d.image) {
-          const r = await window.surveySnapshot(shot)
-          return [null, r.image, r.centerBuilding]
+        let img
+        if (d.image) {
+          const i = new Image()
+          i.src = d.image
+          await i.decode()
+          img = photoView(i, d.photo, shot.photoYaw, !!shot.lowRise, streetFocal(shot.zoom))
         }
-        i.src = d.image
-        await i.decode()
-        const img = photoView(
-          i,
-          d.photo,
-          shot.photoYaw,
-          !!shot.lowRise,
-          streetFocal(shot.zoom),
-        )
         let r
         for (let i = 0; i < 3; i++) {
           try {

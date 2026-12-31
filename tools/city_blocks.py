@@ -1,5 +1,6 @@
 """Index every block and stage cached Mapillary cameras for isolated Spark batches."""
 import argparse
+import csv
 import gzip
 import json
 from pathlib import Path
@@ -28,9 +29,17 @@ def index():
 
 def stage(block, start, count):
     from street_preview import preview
+    from geo import utm
     queue = json.loads((ROOT / 'queue.json').read_text())
     leads = json.loads((AUDIT / 'leads.json').read_text())
     aim = json.loads((AUDIT / 'aim.json').read_text())
+    # Some primary cameras only have a building target, with no edge-specific aim.
+    with (AUDIT / 'buildings.csv').open() as stream:
+        pending = set(queue[block]['cached']) - aim.keys()
+        for row in csv.DictReader(stream):
+            if row['building'] in pending:
+                x, z = row['game'].split('#walk-')[1].split('_')[:2]
+                aim[row['building']] = utm(float(x), float(z))
     folder = ROOT / f'{block}-{start}'
     folder.mkdir(exist_ok=False)
     shots = {}

@@ -1,5 +1,5 @@
 import { Wall, roof, type Batch, type Point } from './geometry'
-import { shrub } from './houseDetails'
+import { railing, shrub } from './houseDetails'
 
 // Country Club at Huntington, Mapillary 425457578485430. Relative heights
 // and colours estimated from the street. Preserve the measured footprint.
@@ -56,6 +56,41 @@ export function countryClubFront(b: Batch, p: Point[], base: number, top: number
         w.face('flat',trim,x,y+height/2,width,0.035,0.12)
         w.ledge(trim,center,y-0.06,width+0.12,0.11,0.24,0.12)
       }
+    }
+  }
+}
+
+// Two separate Country Club Drive frontages, Mapillary 752831168603034
+// and 3983654321729131. Keep the original side walls and roof heights.
+export function pairedGarageFront(w: Wall, base: number, top: number, near: boolean, balcony: boolean) {
+  const ivory = 0xe7e3dc
+  const blue = 0x354463
+  const wall = balcony ? 0xbbbdbc : 0xe3dbcc
+  const mid = w.len / 2
+  w.face('flat',wall,0,base,w.len,top-base)
+  w.ledge(0x59493e,mid,top,w.len+0.34,0.21,0.98,0.38)
+  w.ledge(balcony ? blue : ivory,mid,top-2.88,w.len,0.18,0.64,0.28)
+  for (const side of [-1,1]) {
+    const u = mid + side * w.len * 0.226
+    const door = balcony ? 2.97 : 3.1
+    const finish = balcony ? 0x898687 : 0xcac3b8
+    w.face('flat',0x4f4c49,u-door/2-0.09,base,door+0.18,top-base-3.08,0.03)
+    w.face('flat',finish,u-door/2,base,door,top-base-3.18,0.05)
+    if (near) for (let i=0;i<4;i++) {
+      w.face('flat',0x746e67,u-door/2,top-3.68-i*0.49,door,0.025,0.07)
+      if (!balcony) w.face('flat',0x3b3c42,u-door/2+0.11+i*door/4,top-3.59,0.55,0.29,0.08)
+    }
+    const porch = balcony && side===1
+    const height = porch ? 2.26 : 1.65
+    w.face('flat',ivory,u-1.26,top-0.43-height,2.52,height,0.06)
+    w.face('flat',0x63717d,u-1.17,top-0.34-height,2.34,height-0.18,0.08)
+    for (const dx of [-0.64,0.64]) w.face('flat',ivory,u+dx,top-height-0.43,0.06,height,0.1)
+    if (porch) {
+      w.ledge(blue,u,top-2.78,3.8,0.18,1.18,0.55)
+      for (const dx of [-1.76,1.76]) w.ledge(blue,u+dx,top-1.42,0.12,2.8,0.12,1.06)
+      if (near) railing(w,u,top-2.69,3.54,1.06,blue)
+    } else if (near) {
+      for (const dx of [-1.64,1.26]) w.face('flat',balcony ? blue : 0xb2aba4,u+dx,top-2.08,0.38,1.65,0.1)
     }
   }
 }

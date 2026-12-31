@@ -20,6 +20,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750331003004',
+    image: 'countrybalcony',
+    title: 'Country Club Drive balcony and garages',
+    note: 'Added paired garage doors, shutters and a blue balcony.',
+    walk: './#walk--8619_5607_0039573',
+    shot: '752831168603034',
+  },
+  {
+    code: '060750331003004',
     image: 'countrycorner',
     title: 'Country Club Drive at Huntington',
     note: 'Stepped the roofline and restored the brick base, window groups and garage doors.',

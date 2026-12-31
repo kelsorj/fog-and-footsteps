@@ -15,3 +15,5 @@ The queue in .cache/city-blocks groups footprint IDs by census block. Cached mea
 ## Country Club Drive and Huntington Drive
 
 [Front](https://www.mapillary.com/app/?pKey=425457578485430) and [garage side](https://www.mapillary.com/app/?pKey=143364667755646) by bhousel, November 11, 2016, Mapillary CC BY-SA 4.0. Updated 0022183. Heights, details and colours are estimated. The two camera failures 0038086 and 0040378 still need alternate angles.
+
+The [blue balcony](https://www.mapillary.com/app/?pKey=752831168603034) at 0039573 and the [two garage doors](https://www.mapillary.com/app/?pKey=3983654321729131) at 0050410 are based on November 11, 2016 photos by bhousel, Mapillary CC BY-SA 4.0. Roof pitches, driveway geometry and current finishes still need review.

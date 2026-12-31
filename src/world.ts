@@ -1,4 +1,4 @@
-import { countryClubFront } from './countryClub'
+import { countryClubFront, pairedGarageFront } from './countryClub'
 import { pierGarage, jonesGarage } from './pierGarage'
 import { aquaticSeats } from './aquaticSeats'
 import { aquaticSand, gradeAquaticBeach } from './aquaticBeach'
@@ -2002,6 +2002,10 @@ function architecture(
       end = p[(i + 1) % p.length],
       w = new Wall(batch, ...a, ...end),
       l = w.len
+    if ((id === '0039573' && a[0] === -8628.8) || (id === '0050410' && a[0] === -8674.34)) {
+      pairedGarageFront(w, base, top, near, id === '0039573')
+      continue
+    }
     if (l < 0.04) continue
     if (id === '0000037' && a[0] > 12 && a[0] <= 121 && a[1] >= -1832 && a[1] <= -1803) {
       pierGarage(w, false, base, top, near, entry.owned, a[0])
