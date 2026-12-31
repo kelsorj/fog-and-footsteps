@@ -41,3 +41,7 @@ After the primary and retry runs, stage with the same block, offset and count pl
 ### 42nd Avenue south of Quintara
 
 Matched the apricot balcony between the lilac and green houses using [one view](https://www.mapillary.com/app/?pKey=301381011504278) and [an adjacent view](https://www.mapillary.com/app/?pKey=208927814107684) by bhousel, Mapillary CC BY-SA 4.0, 2016-09-13. Added posts, shutters, diagonal rails and gate bars. Camera alignment appears off by roughly one parcel. Gate position and current finishes remain unconfirmed.
+
+### 46th Avenue east side
+
+Replaced the centered entrance and three upper windows of 0125489 using [a September 11, 2024 photograph](https://www.mapillary.com/app/?pKey=1087650152985542) by marker_geo1, Mapillary CC BY-SA 4.0. Checked two camera angles from the same panorama. The new siding, two window groups, gate and garage are estimates. Driveway slope, setback and pole placement remain open.

@@ -1,4 +1,5 @@
 import { fortySeventh } from './fortySeventh'
+import { yellowSiding } from './fortySixthSiding'
 import { countryClubFront, pairedGarageFront, lakeshoreCorner, countryClubBay } from './countryClub'
 import { pierGarage, jonesGarage } from './pierGarage'
 import { aquaticSeats } from './aquaticSeats'
@@ -2009,6 +2010,10 @@ function architecture(
     }
     if (id === "0053970" && a[0] === -8712.38) {
       countryClubBay(w, base, top, near)
+      continue
+    }
+    if (id === '0125489' && a[0] === -9200.72) {
+      yellowSiding(w, base, top, near)
       continue
     }
     if ((id === '0059343' && a[0] === -9274.35) || (id === '0044683' && a[0] === -9280.22)) {

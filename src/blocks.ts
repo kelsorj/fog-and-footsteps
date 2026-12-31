@@ -19,6 +19,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750354004008',
+    image: 'yellowsiding',
+    title: '46th Avenue yellow siding',
+    note: 'Restored two upper windows, yellow siding, dark entry gate and a glazed garage door.',
+    walk: './#walk--9214_4496_0125489',
+    shot: '1087650152985542',
+  },
+  {
     code: '060750353006002',
     image: 'apricotporch',
     title: '42nd Avenue covered balcony',
