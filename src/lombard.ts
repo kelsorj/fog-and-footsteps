@@ -4308,7 +4308,16 @@ export function beachCourtyard(b: Batch, lot: Building, near: boolean, owned: Ma
     }
   }
   for (const w of [front,side]) {
-    const count = w===front ? 14 : 4
+    if (w===side) {
+      // Long balcony openings on Leavenworth, with a blank sign bay.
+      for (const h of [4.15,6.98,9.81]) {
+        w.face('flat',0x70695d,0.82,y+h,5.47,1.72,0.055)
+        w.face('flat',ink,5.7,y+h,0.59,1.72,0.08)
+        w.face('flat',0x4a4844,0.82,y+h+1.58,5.47,0.14,0.08)
+      }
+      continue
+    }
+    const count = 14
     const span = w.len/count
     w.ledge(cream,w.len/2,top,w.len,0.22,0.38)
     w.ledge(cream,w.len/2,deck,w.len,0.36,0.52)
@@ -4317,7 +4326,12 @@ export function beachCourtyard(b: Batch, lot: Building, near: boolean, owned: Ma
       const bay = j%2===1
       if (bay) w.ledge(cream,u+span/2,y+8.92,span,5.27,0.8,0.38)
       for (const h of [4.15,6.98,9.81]) {
-        if (w === front && h < 5 && j >= 5 && j <= 8) continue
+        if (h < 5 && j >= 5 && j <= 8) continue
+        if (h < 5 && (j===1 || j===4)) {
+          w.face('flat',0x827865,u,y+h,span,1.72,0.05)
+          for (const dx of [0,span-0.44]) w.face('flat',ink,u+dx,y+h,0.44,1.72,0.08)
+          continue
+        }
         const out = bay && h>6 ? 0.81 : 0.05
         pane(w,u+0.42,y+h,span-0.84,1.72,out)
         if (near) w.ledge(0xcfc6af,u+span/2,y+h-0.04,span-0.74,0.1,0.16,out)
@@ -4333,13 +4347,37 @@ export function beachCourtyard(b: Batch, lot: Building, near: boolean, owned: Ma
     const length = w===front ? 17 : w.len
     const n = w===front ? 34 : 29
     for (let i=0;i<n;i++) {
-      const cloth = w===front && i>=23 ? (i%2 ? ink : 0xfff9eb) : (i%10<2 ? 0xe6bb61 : 0xad2333)
+      const cloth = w===front && i>=23 ? (i%2 ? ink : 0xfff9eb) : ((w===side ? i>=14 && i<=15 : i%10<2) ? 0xe6bb61 : 0xad2333)
       const a = i*length/n, c = (i+1)*length/n
       b.quad('flat',cloth,w.pt(a,y+2.64,1.35),w.pt(c,y+2.64,1.35),w.pt(c,y+3.46,0),w.pt(a,y+3.46,0))
       w.face('flat',cloth,a,y+2.38,c-a,0.27,1.35)
     }
   }
-  for (let i=0;i<4;i++) pane(side,i*3.55+0.35,y,3.01,2.68,0.06)
+  for (let i=2;i<4;i++) pane(side,i*3.55+0.35,y,3.01,2.68,0.06)
+  if (near) {
+    const badge = artwork(b,'courtyardWest',384,208,g=>{
+      g.fillStyle='#23563a'
+      g.fillRect(0,0,384,208)
+      g.fillStyle='#9d2836'
+      g.fillRect(0,142,384,66)
+      g.fillStyle='#fff9df'
+      g.textAlign='center'
+      g.font='bold 46px Georgia'
+      g.fillText('COURTYARD',192,90,354)
+      g.font='bold 34px Georgia'
+      g.fillText('Marriott',192,129)
+    })
+    const menu = artwork(b,'courtyardMenu',1024,64,g=>{
+      g.fillStyle='#fff2cf'
+      g.textAlign='center'
+      g.font='bold 42px Georgia'
+      g.fillText('PASTA   •   HAMBURGERS   •   SALADS   •   APPETIZERS',512,49,990)
+    })
+    owned.push(b.materials[badge],b.materials[menu])
+    side.ledge(ink,12.47,y+10.41,2.91,1.68,0.47,0.24)
+    side.face(badge,0xffffff,11.04,y+9.61,2.86,1.6,0.49)
+    side.face(menu,0xffffff,0.49,y+2.39,5.97,0.25,1.37)
+  }
   // Recessed entry, with the paired sliding doors behind the colonnade.
   pane(front,15.82,y-0.12,1.14,3.23,-1.19)
   pane(front,17.04,y-0.12,2.45,3.23,-3.93)

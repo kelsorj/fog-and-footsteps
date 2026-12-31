@@ -19,6 +19,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750101011002',
+    image: 'courtwest',
+    title: 'Courtyard hotel on Leavenworth',
+    note: 'Replaced repeated windows with long balcony openings and a red menu awning.',
+    walk: './#walk--586_-1780_0000386',
+    shot: '905721700377291',
+  },
+  {
     code: '060750102021012',
     image: 'hydebays',
     title: 'Hyde and Beach southwest corner',
