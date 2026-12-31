@@ -56,3 +56,7 @@ Compared the northeast corner in [WavyPanels, August 2021](https://www.mapillary
 ## Boudin Bakery on Jefferson
 
 Rechecked four views of 0001962. Added rails and framed panels from the [display window](https://www.mapillary.com/app/?pKey=135652199043174) by GoProMAX3M, June 8, 2022, and door frames from the [entrance](https://www.mapillary.com/app/?pKey=129936306007298) by WavyPanels, August 10, 2021. Both Mapillary CC BY-SA 4.0. Panel content, dimensions, tree alignment and the silo sightline remain open.
+
+## Wharf Inn driveway on Mason
+
+Rechecked five views of 0002712. The [driveway](https://www.mapillary.com/app/?pKey=117140424375305) shows a cable car on the blade above a clearance beam, distinct from the parking banners. Added a simplified emblem, beam, dark post and [end hedge](https://www.mapillary.com/app/?pKey=129852809899653). Both photos by GoProMAX3M, June 8, 2022, Mapillary CC BY-SA 4.0. Leave the clearance lettering, parking surface, stall layout and sign proportions open.

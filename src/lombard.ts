@@ -4954,7 +4954,7 @@ export function wharfInn(b: Batch, lot: Building, near: boolean, owned: Material
   const core = [point(side,9,-6),point(side,19,-6),point(side,19,-11),point(side,9,-11)]
   shell(b,parts,core,y-1,deck,0xa19d90)
   for (const d of [-0.55,-12.5]) {
-    for (const u of [0.42,7,14,20,28,34,39]) {
+    for (const u of [0.42,7,14,d === -0.55 ? 18.5 : 20,28,34,39]) {
       side.ledge(0x969187,u,y+1.26,0.44,3.13,0.51,d)
     }
   }
@@ -5011,10 +5011,28 @@ export function wharfInn(b: Batch, lot: Building, near: boolean, owned: Material
     side.ledge(navy,22.1,deck+3.03,1.45,5.92,2.49,1.18)
     for (const depth of [0.3,0.59,0.88])
       side.ledge(0xab3d35,22.1,deck+3,1.73,5.76,0.11,depth)
+    // Mason driveway clearance beam and cable car motif (117140424375305).
+    side.ledge(cream,21.5,deck-0.26,6,0.27,1.9,0.85)
+    side.ledge(0x252429,24.35,y+1.18,0.24,2.74,0.24,0.35)
+    for (let u=35;u<side.len-0.4;u+=0.88) shrub(side,u,-0.58,1.47)
+    const car = artwork(b,'wharfInnCableCar',256,128,g=>{
+      g.fillStyle='#243e69'
+      g.fillRect(0,0,256,128)
+      g.strokeStyle='#faf3dc'
+      g.lineWidth=4
+      g.strokeRect(46,31,164,62)
+      g.strokeRect(75,19,106,12)
+      for(let x=54;x<200;x+=26) g.strokeRect(x,39,18,31)
+      g.fillStyle='#faf3dc'
+      g.fillRect(34,99,188,5)
+    })
+    owned.push(b.materials[car])
     for (const sign of [-1,1]) {
       const u = 22.1+sign*0.76
       const blade = new Wall(b,...point(side,u,sign<0?0:2.4),...point(side,u,sign<0?2.4:0))
-      blade.face(parking,0xffffff,0.08,deck+0.55,2.22,0.51)
+      const start = sign<0 ? 1 : 0.04
+      blade.face(car,0xffffff,start,deck+0.37,1.36,0.92,0.05)
+      blade.face('flat',0xd25939,start+0.19,deck+0.13,0.98,0.11,0.055)
     }
   }
   return recordProfile(lot,parts)

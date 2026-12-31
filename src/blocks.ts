@@ -19,6 +19,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750101011011',
+    image: 'innblade',
+    title: 'Wharf Inn driveway on Mason',
+    note: 'Replaced the parking text on the projecting sign with a cable car and added the clearance beam and driveway post.',
+    walk: './#walk--155_-1791_0002712',
+    shot: '117140424375305',
+  },
+  {
     code: '060750101011005',
     image: 'boudinfront',
     title: 'Boudin Bakery display window railing',
