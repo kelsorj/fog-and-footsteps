@@ -1,5 +1,7 @@
 """Rank matched street views on sparky. Scores are review hints only."""
 import hashlib
+import sys
+from concurrent.futures import ThreadPoolExecutor
 import json
 import subprocess
 from pathlib import Path
@@ -35,20 +37,25 @@ def score(line):
     return round(1 - (hit_a / a + hit_b / b) / 2, 4)
 
 
-def main():
+def main(on_spark=False):
     shots = json.loads(Path("tools/waterfront.json").read_text())
     result = []
     ssh = ["ssh", "-oBatchMode=yes", "-oStrictHostKeyChecking=yes", "sparky"]
-    with subprocess.Popen(ssh + [REMOTE + "/compare"], stdin=subprocess.PIPE,
-                          stdout=subprocess.PIPE) as proc:
-        for key, shot in shots.items():
-            row = dict(view=key, status="review")
-            for phase in ("Before", "After"):
-                if phase == "After" and not (CACHE / f"pilotAfter{key}.json").exists():
-                    break
-                meta, raw = frames(key, shot, phase)
+    command = [str(Path.home() / REMOTE / "compare")] if on_spark else ssh + [REMOTE + "/compare"]
+    available = set((CACHE / "available.txt").read_text().splitlines()) if on_spark else set()
+    jobs = [(key, shot, phase) for key, shot in shots.items()
+            for phase in ("Before", "After")
+            if phase == "Before" or ((key in available) if on_spark else (CACHE / f"pilotAfter{key}.json").exists())]
+    with ThreadPoolExecutor(max_workers=10 if on_spark else 1) as pool, subprocess.Popen(
+            command, stdin=subprocess.PIPE, stdout=subprocess.PIPE) as proc:
+        # Bound decoded memory while overlapping PNG decoding with one CUDA worker.
+        for start in range(0, len(jobs), 20):
+            batch = jobs[start:start + 20]
+            for (key, _, phase), (meta, raw) in zip(batch, pool.map(lambda job: frames(*job), batch)):
                 identity = (meta["center"], meta["hashes"][0])
                 if phase == "Before":
+                    row = dict(view=key, status="review")
+                    result.append(row)
                     baseline = identity
                     row.update(building=meta["center"], source=meta["photo"]["source"],
                                date=meta["photo"]["date"], author=meta["photo"]["by"])
@@ -57,7 +64,6 @@ def main():
                 proc.stdin.write(raw)
                 proc.stdin.flush()
                 row[phase] = score(proc.stdout.readline())
-            result.append(row)
         proc.stdin.close()
         if proc.wait():
             raise RuntimeError("Spark comparison failed")
@@ -68,4 +74,4 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    main("--on-spark" in sys.argv)

@@ -70,3 +70,7 @@ Rechecked four views of 0000090. Added the projecting sign and paired glass door
 Reviewed the last six Jefferson views and one partially obstructed Powell approach. Replaced residential windows with deck bays, concrete supports, a striped [driveway canopy](https://www.mapillary.com/app/?pKey=121127824130864) and blue [end panel](https://www.mapillary.com/app/?pKey=190402026816270). Both photos by GoProMAX3M, June 13, 2022, Mapillary CC BY-SA 4.0. The garage remains solid. Bay spacing and colours are estimates. Stairs, bridge and landscaping need further work.
 
 All 63 sampled views were compared. This does not establish full corridor coverage or certify the models.
+
+## Run the comparison on the DGX Spark
+
+After rendering, run `bash tools/waterfront_spark.sh` from the project root. Set up the CUDA executable above first. Both hosts need rsync and the Spark needs Python 3 with Pillow. The script caches the paired 640 × 400 colour PNGs and camera records in the private Spark pilot directory under ~/.local/share/sf-walk-survey/waterfront. It reuses unchanged files. Ten CPU threads handle image checks and decoding, one CUDA process compares frames, and the report returns to the local cache. The browser renderer and visual review remain local. Use the original Python command for grayscale-only transfer.
