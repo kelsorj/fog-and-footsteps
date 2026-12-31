@@ -116,3 +116,43 @@ export function pairedGarageFront(w: Wall, base: number, top: number, near: bool
     }
   }
 }
+
+// Lakeshore corner, photograph 887130248511973. The long elevation
+// faces the cross street, with the garage pair at the west end.
+export function lakeshoreCorner(w: Wall, base: number, top: number, near: boolean) {
+  const trim = 0xeeeae1, gray = 0x87928c
+  const grade = w.b.at(w.x,w.z)
+  w.face('flat',gray,0,base,w.len,top-base)
+  if (near) for (let h=top-0.24; h>grade; h-=0.18)
+    w.face('flat',0x636d68,0,h,w.len,0.016,0.025)
+  w.ledge(0x484846,(w.len+9.6)/2,top,w.len-9.28,0.19,0.88,0.34)
+  w.ledge(0x504f4b,4.8,top-1.05,9.6,0.15,1.14,0.46)
+  w.face('flat',0xaaa8a0,9.6,base,w.len-9.6,top-base-3.13,0.04)
+  for (const u of [13.1,16.96]) {
+    w.face('flat',0x514f4d,u-1.88,base,3.76,top-base-3.4,0.08)
+    w.face('flat',trim,u-1.8,base,3.6,top-base-3.49,0.11)
+    if (near) for (let j=1;j<=4;j++)
+      w.face('flat',0xc3beb5,u-1.8,top-3.49-j*0.46,3.6,0.02,0.13)
+  }
+  const peak = w.pt(5.72,top+0.47,0.71)
+  const left = w.pt(3,top-1,0.71), right = w.pt(8.44,top-1,0.71)
+  w.b.triangle('flat',0xb6b9b4,left,right,peak)
+  for (const edge of [left,right]) w.b.rod(trim,edge,peak,0.13)
+  w.face('flat',0x302c2c,8.1,grade,1.8,top-grade-1.2,0.1)
+  w.face("flat",0x604d44,8.54,grade+0.86,1.14,2.15,0.13)
+  w.face("flat",0x343d43,8.65,grade+1.76,0.92,1.12,0.16)
+  w.face('flat',0x914f40,3,base,5.12,grade-base+0.94,0.06)
+  for (let j=0;j<5;j++) w.ledge(0x945645,9,grade+0.09+j*0.17,1.8,0.18,0.32,1.56-j*0.31)
+  for (const [u,y,width] of [[1.6,top-3.54,2.24],[5.72,top-3.19,3.82],[11.96,top-2.2,2.28],[16.75,top-2.2,2.28]]) {
+    const x=u-width/2
+    w.face('flat',trim,x-0.1,y,width+0.2,1.69,0.1)
+    w.face('flat',0x51575b,x,y+0.09,width,1.51,0.14)
+    if (near) {
+      for (let j=1;j<6;j++) w.face('flat',trim,x+width*j/6,y,0.045,1.69,0.16)
+      for (const h of [0.59,1.12]) w.face('flat',trim,x,y+h,width,0.045,0.17)
+      for (const s of [x-0.54,x+width+0.1]) w.face('flat',trim,s,y,0.44,1.69,0.12)
+      w.ledge(trim,u,y-0.08,width+0.38,0.16,0.39,0.19)
+    }
+  }
+  if (near) for (const u of [0.7,2,6.94,10.6]) shrub(w,u,0.95,u>5?1.85:0.87)
+}

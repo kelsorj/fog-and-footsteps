@@ -19,6 +19,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750331003007',
+    image: 'lakeshorecorner',
+    title: 'Lakeshore Drive corner home',
+    note: 'Added the brick entry steps, shuttered windows, gray siding and twin garages.',
+    walk: './#walk--8499_5593_0025519',
+    shot: '887130248511973',
+  },
+  {
     code: '060750331003004',
     image: 'countrygable',
     title: 'Country Club Drive blue gable',

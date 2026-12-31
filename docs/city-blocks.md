@@ -21,3 +21,9 @@ The [blue balcony](https://www.mapillary.com/app/?pKey=752831168603034) at 00395
 [Blue gable and peach house](https://www.mapillary.com/app/?pKey=1145074729252501) and [porch](https://www.mapillary.com/app/?pKey=493146608392328) by bhousel, November 11, 2016, Mapillary CC BY-SA 4.0. Updated the street elevations of 0055282, 0057721 and 0057223. Exact roof geometry and current colours remain uncertain.
 
 For a focused rerender, append the seven-digit building IDs to the pilotAfter command, separated by spaces. Only the selected game frames are refreshed. The batch report includes all previously rendered pairs.
+
+## Lakeshore Drive
+
+[Corner home 0025519](https://www.mapillary.com/app/?pKey=887130248511973) by bhousel, November 11, 2016, Mapillary CC BY-SA 4.0. Added siding, shuttered windows, gable, entry steps and garages. Check roof depth, driveway, corner planting and current finishes.
+
+For a batch with missed center targets, repeat staging with the original offset and count plus `--retry`. Render the resulting batch with `-retry` appended to its name. It aims at points inside footprints, preserving the first attempt. Reject obstructed and off-axis views during review even when the center ray hits.

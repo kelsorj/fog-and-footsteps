@@ -27,23 +27,39 @@ def index():
               sum(bool(v[status]) for v in queue.values()), 'blocks')
 
 
-def stage(block, start, count):
+def stage(block, start, count, retry=False):
     from street_preview import preview
     from geo import utm
     queue = json.loads((ROOT / 'queue.json').read_text())
     leads = json.loads((AUDIT / 'leads.json').read_text())
     aim = json.loads((AUDIT / 'aim.json').read_text())
-    # Some primary cameras only have a building target, with no edge-specific aim.
+    from shapely.geometry import Polygon
+    targets = sorted(queue[block]['cached'])[start:start+count]
+    folder = ROOT / f'{block}-{start}'
+    if retry:
+        targets = [k for k in targets if (folder / f'pilotBefore{k}.json').exists()
+                   and json.loads((folder / f'pilotBefore{k}.json').read_text())['center'] != k]
+        folder = ROOT / f'{block}-{start}-retry'
+    # Walk URLs identify the sidewalk. Aim inside the footprint instead.
+    tiles = set()
+    pending = set(targets) if retry else set(targets) - aim.keys()
     with (AUDIT / 'buildings.csv').open() as stream:
-        pending = set(queue[block]['cached']) - aim.keys()
         for row in csv.DictReader(stream):
             if row['building'] in pending:
                 x, z = row['game'].split('#walk-')[1].split('_')[:2]
-                aim[row['building']] = utm(float(x), float(z))
-    folder = ROOT / f'{block}-{start}'
+                tiles.update((int(float(x)//250)+i, int(float(z)//250)+j)
+                             for i in [-1,0,1] for j in [-1,0,1])
+    for tx, tz in sorted(tiles):
+        path = Path(f'public/world/{tx}_{tz}.json')
+        if not path.exists():
+            continue
+        for lot in json.loads(path.read_text())['b']:
+            if lot['id'] in pending:
+                target = Polygon(lot['p']).representative_point()
+                aim[lot['id']] = utm(target.x, target.y)
     folder.mkdir(exist_ok=False)
     shots = {}
-    for building in sorted(queue[block]['cached'])[start:start+count]:
+    for building in targets:
         key = leads[building]
         try:
             d = preview(key, *aim[building])
@@ -65,8 +81,9 @@ if __name__ == '__main__':
     parser.add_argument('block', nargs='?')
     parser.add_argument('--start', type=int, default=0)
     parser.add_argument('--count', type=int, default=12)
+    parser.add_argument('--retry', action='store_true')
     args = parser.parse_args()
     if args.block:
-        stage(args.block, args.start, args.count)
+        stage(args.block, args.start, args.count, args.retry)
     else:
         index()
