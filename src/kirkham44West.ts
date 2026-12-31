@@ -256,6 +256,12 @@ function gables(w: Wall, h: Home, parts: Part[], near: boolean) {
     } else if (cocoa) {
       for (const a of [0.26, span - 0.26]) for (let j = 0; j < 8; j++)
         face.ledge(trim, a, y - 0.22 + j * 0.37, 0.49, 0.352, 0.09, 0.061)
+      face.ledge(ivory, span / 2, y + .63, 1.52, .065, .06, .16)
+      w.ledge(ivory, garage, y + .9, 1.54, .065, .06, .16)
+      for (const side of [-1, 1]) {
+        face.ledge(trim, span / 2 + side * 1.64, y - .51, .32, .29, .19, .1)
+        shrub(w, door + side * 1.45, 1.03, .89)
+      }
       w.ledge(trim, garage, y + 0.23, 2.09, 0.17, 0.34, 0.16)
     } else for (let j = 0; j < 4; j++) face.ledge(slate, span / 2, eave + 0.21 + j * 0.09, 0.39, 0.041, 0.043, 0.052)
   }
@@ -371,9 +377,14 @@ export function kirkham44West(b: Batch, lot: Building, near: boolean, access?: A
       block(w, parts, 1.25, 2.01, 4.09, 0.17, y - 0.41, y + 1.21, h.paint)
     }
     if (near) {
-      const lights = ['blue', 'peach', 'sage', 'olive', 'brick', 'shutter', 'ochre', 'powder', 'cocoa'].includes(style)
+      const lights = ['blue', 'peach', 'sage', 'olive', 'brick', 'shutter', 'ochre', 'powder'].includes(style)
       const y = pairDrive(w, h, style === 'tan' ? 0xa09283 : enamel, style === 'powder' ? 2 : lights ? 3 : 0,
         ['olive', 'ochre', 'tan'].includes(style) ? 0xa5554c : 0xb9afa5)
+      if (style === 'cocoa') {
+        // Four separate divided lights, visible above the parked car in 812459536317879.
+        for (let i = 0; i < 4; i++)
+          windowPane(w, garage + (i - 1.5) * .59, y + 1.73, .53, .46, 2, .16, enamel)
+      }
       if (style === 'lawton') w.face('flat', 0x201d20, garage - 1.28, y, 2.56, 2.24, 0.17)
       if (style === 'walnut') w.ledge(0xa59d92, garage, y + 1.09, 0.061, 2.17, 0.097, 0.147)
       if (style === 'blue' || style === 'cornice') w.ledge(ivory, garage, eave - 3.04, h.span + 0.67, 0.119, 0.73, 0.26)

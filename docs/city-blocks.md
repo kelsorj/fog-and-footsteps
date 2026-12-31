@@ -57,3 +57,5 @@ The [cream house next door](https://www.mapillary.com/app/?pKey=1429757884039997
 ### 44th Avenue west side near Kirkham
 
 Compared [the blue gable](https://www.mapillary.com/app/?pKey=2873174822950075) with [the adjoining house](https://www.mapillary.com/app/?pKey=812459536317879), both by bhousel, September 13, 2016, Mapillary CC BY-SA 4.0. The camera centers appear shifted. The brown neighbor and arched gate identify 0140633. Adjusted roof over the garage, siding, vent, window trim and glazing. Roof depth, forecourt and current finishes remain estimates.
+
+At 0141366 the [brown-trimmed facade](https://www.mapillary.com/app/?pKey=812459536317879) and [side view](https://www.mapillary.com/app/?pKey=2873174822950075) show four garage windows, upper sash rails, brackets and planting beside the gate. Both photos by bhousel, September 13, 2016, Mapillary CC BY-SA 4.0. Planting size and current condition remain uncertain. The comparison also includes the neighboring blue gable correction.

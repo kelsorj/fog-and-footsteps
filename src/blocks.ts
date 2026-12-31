@@ -20,6 +20,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750352014001',
+    image: 'cocoalights',
+    title: '44th Avenue brown trim',
+    note: 'Added four garage windows, upper sash rails, brackets and shrubs.',
+    walk: './#walk--8817_2503_0141366',
+    shot: '812459536317879',
+  },
+  {
+    code: '060750352014001',
     image: 'powdergable',
     title: '44th Avenue blue gable',
     note: 'Added gable siding, vent, window rails and two garage windows.',
