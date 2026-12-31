@@ -224,7 +224,7 @@ function gables(w: Wall, h: Home, parts: Part[], near: boolean) {
   const span = adobe ? 5.08 : 3.87
   const face = projection(w, parts, x, span, y - 0.41, eave, paint)
   roomRoof(face, parts, h, h.roof, adobe ? tile : cocoa ? 0x785046 : slate)
-  roomRoof(panel(w, adobe ? 5.73 : 4.09, w.len, 0.04), parts, h, adobe ? 'slope' : 'hip',
+  roomRoof(panel(w, adobe ? 5.73 : 4.09, w.len, 0.04), parts, h, adobe || style === 'powder' ? 'slope' : 'hip',
     adobe ? tile : cocoa ? 0x785046 : slate, eave + (adobe ? 0.61 : 0.89))
   if (style === 'shutter') block(w, parts, 4.46, 0.76, 0.14, 0.91, eave - 0.11, eave + 1.42, paint)
   if (!near) return
@@ -240,7 +240,17 @@ function gables(w: Wall, h: Home, parts: Part[], near: boolean) {
   } else {
     windowPane(face, span / 2, y, 1.64, 2.09, 2, 0.067, trim)
     windowPane(w, garage, y + 0.38, 1.67, 1.59, 2, 0.067, trim)
-    if (style === 'shutter') {
+    if (style === 'powder') {
+      const center = span / 2
+      face.ledge(trim, center, y + .56, 1.64, .085, .07, .15)
+      face.ledge(trim, center, eave, span, .11, .18, .14)
+      for (let i = 0; i < 6; i++)
+        face.ledge(trim, center, eave + .1 + i * .16, span - .38 - i * .44, .03, .06, .13)
+      for (let i = 0; i < 5; i++)
+        face.ledge(slate, center, eave + .35 + i * .09, .31, .045, .05, .23)
+      w.ledge(trim, garage, y + .25, 2.04, .13, .23, .12)
+      for (const side of [-1, 1]) roundel(w, garage + side * 1.5, y - 1.2, .11, 4, .15)
+    } else if (style === 'shutter') {
       shutters(face, y, 1.64, trim, true)
       for (const a of [0.62, 3.42]) windowPane(w, a, y - 2.69, 0.54, 1.42, 1, 0.071, iron)
     } else if (cocoa) {
@@ -362,7 +372,7 @@ export function kirkham44West(b: Batch, lot: Building, near: boolean, access?: A
     }
     if (near) {
       const lights = ['blue', 'peach', 'sage', 'olive', 'brick', 'shutter', 'ochre', 'powder', 'cocoa'].includes(style)
-      const y = pairDrive(w, h, style === 'tan' ? 0xa09283 : enamel, lights ? 3 : 0,
+      const y = pairDrive(w, h, style === 'tan' ? 0xa09283 : enamel, style === 'powder' ? 2 : lights ? 3 : 0,
         ['olive', 'ochre', 'tan'].includes(style) ? 0xa5554c : 0xb9afa5)
       if (style === 'lawton') w.face('flat', 0x201d20, garage - 1.28, y, 2.56, 2.24, 0.17)
       if (style === 'walnut') w.ledge(0xa59d92, garage, y + 1.09, 0.061, 2.17, 0.097, 0.147)

@@ -53,3 +53,7 @@ The same photo shows a vented front gable above the gate at 0056781. Retained th
 The [blue house](https://www.mapillary.com/app/?pKey=767681707265749) photographed by bhousel on September 13, 2016, Mapillary CC BY-SA 4.0, has five pink blocks on each side of the left window and narrow outer sections on the right window. Matched 0095608 by its pink garage and cream neighbor despite a lateral camera offset. The roof shape, driveway, window proportions and current finish need review.
 
 The [cream house next door](https://www.mapillary.com/app/?pKey=1429757884039997) photographed by bhousel on September 13, 2016, Mapillary CC BY-SA 4.0, shows continuous paving and a glazed garage row. Updated 0097555 after the blue house correction. The property divider height and driveway grade remain estimates.
+
+### 44th Avenue west side near Kirkham
+
+Compared [the blue gable](https://www.mapillary.com/app/?pKey=2873174822950075) with [the adjoining house](https://www.mapillary.com/app/?pKey=812459536317879), both by bhousel, September 13, 2016, Mapillary CC BY-SA 4.0. The camera centers appear shifted. The brown neighbor and arched gate identify 0140633. Adjusted roof over the garage, siding, vent, window trim and glazing. Roof depth, forecourt and current finishes remain estimates.
