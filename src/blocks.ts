@@ -19,6 +19,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750331003004',
+    image: 'countrycorner',
+    title: 'Country Club Drive at Huntington',
+    note: 'Stepped the roofline and restored the brick base, window groups and garage doors.',
+    walk: './#walk--8544_5572_0022183',
+    shot: '425457578485430',
+  },
+  {
     code: '060750101011001',
     image: 'jeffgarage',
     title: 'Pier 39 garage facing Jefferson',

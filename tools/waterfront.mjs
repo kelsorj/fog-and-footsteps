@@ -59,7 +59,7 @@ try {
     if (process.argv.length > 3 && !process.argv.slice(3).includes(id)) continue
     if (batch === 'pilotBefore' && fs.existsSync(folder + batch + id + '.json'))
       continue
-    const d = JSON.parse(fs.readFileSync(folder + (spark ? 'pilotBefore' + id : shot.src) + '.json'))
+    const d = JSON.parse(fs.readFileSync(folder + (spark && batch === 'pilotAfter' ? 'pilotBefore' + id : shot.src) + '.json'))
     if (d.photo.id !== shot.id) throw Error('Unexpected source ' + id)
     const pair = await p.evaluate(
       async ({ d, shot }) => {
@@ -92,7 +92,7 @@ try {
       { d, shot },
     )
     const center = pair.pop() ?? ''
-    if (spark) {
+    if (spark && batch === 'pilotAfter') {
       const photo = fs.readFileSync(folder + 'pilotBefore' + id + '0.png')
       if (center !== d.center || crypto.createHash('sha256').update(photo).digest('hex') !== d.hashes[0])
         throw Error('Changed reference or target ' + id)

@@ -1,0 +1,61 @@
+import { Wall, roof, type Batch, type Point } from './geometry'
+import { shrub } from './houseDetails'
+
+// Country Club at Huntington, Mapillary 425457578485430. Relative heights
+// and colours estimated from the street. Preserve the measured footprint.
+export function countryClubFront(b: Batch, p: Point[], base: number, top: number, near: boolean) {
+  const trim = 0xeeeae2
+  const rear: Point = [-8570.38,5575]
+  const upper = [p[0],p[1],p[2],rear]
+  roof(b,upper,top+1.42,0x635e5b,'roof')
+  for (let i=0; i<4; i++) {
+    const w = new Wall(b,...upper[i],...upper[(i+1)%4])
+    w.face('flat',0xb5b2af,0,top,w.len,1.42)
+    w.ledge(0x514e4b,w.len/2,top+1.42,w.len+0.38,0.16,0.55,0.16)
+  }
+  for (const i of [0,4,5,6,7,8]) {
+    const w = new Wall(b,...p[i],...p[(i+1)%p.length])
+    const h = i === 0 ? top+1.42 : top
+    w.face('flat',i === 0 ? 0xb5b2af : 0xa29b94,0,base,w.len,top-base)
+    if (i !== 0) w.ledge(0x534c45,w.len/2,h,w.len,0.18,0.85,0.25)
+    if (i === 0 && near) {
+      for (let y=h-3.2; y<h; y+=0.18)
+        w.face('flat',0x807f80,0,y,w.len,0.016,0.03)
+      shrub(w,0.65,1.2,3.9)
+    }
+    if (i === 6) {
+      w.face('flat',0x995e48,0,base,w.len,top-base-3.6,0.02)
+      if (near) {
+        for (let y=top-3.68;y>base;y-=0.09) w.face('flat',0xc5a894,0,y,w.len,0.012,0.04)
+        for (const u of [0.1,5]) shrub(w,u,1.1,3.5)
+      }
+    }
+    if (i !== 0 && i !== 4 && i !== 6) continue
+    const width = i===6 ? 3.25 : 1.88
+    const height = i===4 ? 2.27 : 1.35
+    for (const center of i===0 ? [2.65,6.7] : [i===4 ? 1.14 : 2.68]) {
+      if (i===0) {
+        const [gx,,gz] = w.pt(center,0)
+        const grade = b.at(gx,gz)
+        w.face('flat',0x655f5c,center-1.64,grade-0.38,3.28,3.04,0.04)
+        w.face('flat',0xe6e2da,center-1.55,grade-0.38,3.1,2.95,0.06)
+        if (near) {
+          for (let j=0;j<4;j++) {
+            w.face('flat',0x575350,center-1.42+j*0.76,grade+2.12,0.55,0.22,0.08)
+            w.face('flat',0xb0aaa0,center-1.55,grade+0.52+j*0.49,3.1,0.024,0.08)
+          }
+          for(const offset of [-1.33,0.94])
+            w.face('flat',0x32373a,center+offset,h-2.1,0.39,1.6,0.06)
+        }
+      }
+      const x=center-width/2, y=h-height-0.57
+      w.face('flat',trim,x,y,width,height,0.07)
+      w.face('flat',0x38424d,x+0.09,y+0.09,width-0.18,height-0.18,0.09)
+      if (near) {
+        for(let j=1;j<4;j++) w.face('flat',trim,x+j*width/4,y,0.045,height,0.11)
+        w.face('flat',trim,x,y+height/2,width,0.035,0.12)
+        w.ledge(trim,center,y-0.06,width+0.12,0.11,0.24,0.12)
+      }
+    }
+  }
+}

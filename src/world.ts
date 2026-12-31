@@ -1,3 +1,4 @@
+import { countryClubFront } from './countryClub'
 import { pierGarage, jonesGarage } from './pierGarage'
 import { aquaticSeats } from './aquaticSeats'
 import { aquaticSand, gradeAquaticBeach } from './aquaticBeach'
@@ -1970,6 +1971,8 @@ function architecture(
       bayFacade(id, p, projected, base, top, plaster, trim)
     } else entry.colliders.push(world.wall(p, base, peak))
   }
+  const countryCorner = id === '0022183' && p.length === 9 && p[0][0] === -8558.88
+  if (countryCorner) countryClubFront(batch, p, base, top, near)
   if (id === '0000139') return marketFront(batch, { ...item, base, top })
   if (!persistent) {
     const tone = roofTone(tones, id, choose([0xaba69d, 0xd5d0c7, 0x918c84], r))
@@ -1993,6 +1996,7 @@ function architecture(
     if (cap) raisedRoof(batch, cap, tone)
   }
   for (let i = 0; i < p.length; i++) {
+    if (countryCorner && (i === 0 || i >= 4)) continue
     if (projected?.edges.has(i)) continue
     const a = p[i],
       end = p[(i + 1) % p.length],

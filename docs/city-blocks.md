@@ -1,0 +1,17 @@
+# Citywide street review
+
+Use the [Spark renderer setup](waterfront.md) with the local survey server. Run from the project root with the private building audit and Mapillary preview cache available.
+
+```sh
+.venv/bin/python tools/city_blocks.py
+.venv/bin/python tools/city_blocks.py 060750331003004 --start 0 --count 12
+bash tools/city_block_spark.sh 060750331003004-0 pilotBefore
+# Compare street photos and game frames, then edit supported details.
+bash tools/city_block_spark.sh 060750331003004-0 pilotAfter
+```
+
+The queue in .cache/city-blocks groups footprint IDs by census block. Cached means a preview and metadata exist. Uncached means an indexed lead still needs an image. Missing means no primary lead. Advance the start offset through each sorted cached list. Keep one renderer active. Each batch has a private directory on both machines. The Spark skips existing baseline records and excludes missing projections and center mismatches from comparison. Inspect each remaining pair for visibility and alignment. Frame 0 is the street photo and frame 1 is the game. Scores only prioritize inspection. Retain unresolved items even after a render succeeds.
+
+## Country Club Drive and Huntington Drive
+
+[Front](https://www.mapillary.com/app/?pKey=425457578485430) and [garage side](https://www.mapillary.com/app/?pKey=143364667755646) by bhousel, November 11, 2016, Mapillary CC BY-SA 4.0. Updated 0022183. Heights, details and colours are estimated. The two camera failures 0038086 and 0040378 still need alternate angles.
