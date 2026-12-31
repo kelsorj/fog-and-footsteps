@@ -20,6 +20,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750102022000',
+    image: 'ghnorth',
+    title: 'Ghirardelli Square North Point frontage',
+    note: 'Restored the light central panel, masonry bands and arched window heads.',
+    walk: './#walk--978_-1657_0001585',
+    shot: '1521505408359929',
+  },
+  {
+    code: '060750102022000',
     image: 'gharcade',
     title: 'Ghirardelli Square Beach Street arcade',
     note: 'Added divided glazing, balcony guards and the parking sign.',

@@ -22,3 +22,5 @@ Existing baselines are skipped. Review .cache/secondTown/waterfront-review.json 
 ## Ghirardelli Square
 
 [Beach arcade](https://www.mapillary.com/app/?pKey=587535370038546), GoProMAX3M, June 8, 2022, Mapillary CC BY-SA 4.0. Added balcony rails, fanlight divisions and a parking sign. The portal is visual only. Camera alignment, exact bay spacing and whether the foreground dining shelters are permanent remain unresolved. Building 0000879 stays open.
+
+[North Point frontage](https://www.mapillary.com/app/?pKey=1521505408359929), GoProMAX3M, June 13, 2022, Mapillary CC BY-SA 4.0. The lower facade of 0001585 now has a pale three-window panel, red flanking bays, horizontal bands and divided windows with shallow arches. Dimensions are estimates from one direction. Tree positions, bike docks, upper floors and adjacent bays remain open.

@@ -140,11 +140,43 @@ export function ghirardelli(b: Batch, lot: Building, near: boolean, owned: Mater
         }
         continue
       }
+      // North Point, GoProMAX3M 1521505408359929. The light three-window
+      // panel and its courses belong to the lower two floors.
+      if (cocoa && i===2 && j>=7 && j<=13) {
+        const center = pitch*10.5+1.1
+        const grade = b.at(p[2][0]+center,p[2][1])
+        const floor = 3.84
+        const bay = center + (j-10)*2.52
+        w.face('flat',0xad5941,u-pitch/2,grade+0.8,pitch,2*floor-0.8,0.03)
+        if (j===10) w.face('flat',0xd4bfa4,center-3.78,grade+0.8,7.56,2*floor-0.8,0.056)
+        for (const h of [0.8,floor,2*floor])
+          w.ledge(stone,u,grade+h,pitch,0.34,0.25,0.13)
+        if (near && (j===9 || j===11)) {
+          const edge = center + (j-10)*3.78
+          for (let n=0;n<18;n++)
+            w.ledge(stone,edge,grade+1.15+n*0.4,n%2 ? 0.44 : 0.62,0.38,0.19,0.16)
+        }
+        for (let k=0;k<2;k++) {
+          const sill = grade+floor*k+(j===10 ? 1.18 : 1.74)
+          const h = grade+floor*k+3.35-sill
+          const half = j===10 ? 0.56 : 0.67
+          if (near) {
+            arch(w,bay,sill,half,h,0.16,0.13,iron,glass)
+            for (let n=1;n<4;n++)
+              w.face('flat',iron,bay-half,sill+h*n/4,half*2,0.049,0.19)
+            w.face('flat',iron,bay-0.03,sill,0.06,h,0.19)
+            for (const side of [-1,1])
+              b.rod(stone,w.pt(bay,sill+h+0.29,0.2),w.pt(bay+side*(half+0.15),sill+h+0.14,0.2),0.24,'matte','box')
+          } else w.face('flat',glass,bay-half,sill,half*2,h,0.09)
+          w.ledge(stone,bay,sill,half*2+0.19,0.1,0.24,0.14)
+        }
+      }
       const levels = Math.max(1,Math.round((top-y)/4.15))
       const step = (top-y)/levels
       if (step < 2.4) continue
       const span = pitch * (mill ? 0.49 : 0.56)
       for (let k=0;k<levels;k++) {
+        if (cocoa && i===2 && j>=7 && j<=13 && k>=levels-2) continue
         const sill = top - (k+1)*step + 0.73
         const height = step-1.39
         w.face('flat',glass,u-span/2,sill,span,height,0.044)
