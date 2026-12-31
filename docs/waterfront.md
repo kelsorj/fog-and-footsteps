@@ -64,3 +64,9 @@ Rechecked five views of 0002712. The [driveway](https://www.mapillary.com/app/?p
 ## Jefferson and Powell pharmacy entrance
 
 Rechecked four views of 0000090. Added the projecting sign and paired glass door frames from the [Powell approach](https://www.mapillary.com/app/?pKey=120615113635277) by WavyPanels, August 10, 2021 and [Jefferson approach](https://www.mapillary.com/app/?pKey=129004083323892) by GoProMAX3M, June 13, 2022. Both Mapillary CC BY-SA 4.0. Sign shape, precise door placement, mural and current tenancy remain open.
+
+## Pier 39 garage facing Jefferson
+
+Reviewed the last six Jefferson views and one partially obstructed Powell approach. Replaced residential windows with deck bays, concrete supports, a striped [driveway canopy](https://www.mapillary.com/app/?pKey=121127824130864) and blue [end panel](https://www.mapillary.com/app/?pKey=190402026816270). Both photos by GoProMAX3M, June 13, 2022, Mapillary CC BY-SA 4.0. The garage remains solid. Bay spacing and colours are estimates. Stairs, bridge and landscaping need further work.
+
+All 63 sampled views were compared. This does not establish full corridor coverage or certify the models.

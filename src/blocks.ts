@@ -19,6 +19,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750101011001',
+    image: 'jeffgarage',
+    title: 'Pier 39 garage facing Jefferson',
+    note: 'Replaced apartment windows with parking bays, columns and a striped blue canopy.',
+    walk: './#walk-44_-1846_0000037',
+    shot: '121127824130864',
+  },
+  {
     code: '060750101011012',
     image: 'cvsblade',
     title: 'Jefferson and Powell pharmacy entrance',

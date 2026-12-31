@@ -3,9 +3,10 @@ import type { Wall } from './geometry'
 import { shrub } from './houseDetails'
 import { artwork } from './waterfrontGeometry'
 
-// Only the surveyed Beach and Powell faces. The source ring also includes
+// Only the surveyed Beach, Jefferson and Powell faces. The source ring also includes
 // the bridge and pier, which do not share the parking structure's elevations.
-export function pierGarage(w: Wall, beach: boolean, base: number, top: number, near: boolean, owned: Material[]) {
+export function pierGarage(w: Wall, beach: boolean, base: number, top: number, near: boolean, owned: Material[], northX?: number) {
+  const north = northX !== undefined
   const grade = w.b.at(w.x, w.z)
   const step = (top - grade) / 4
   const cream = 0xd7c9ae
@@ -14,14 +15,26 @@ export function pierGarage(w: Wall, beach: boolean, base: number, top: number, n
     const h = grade + step * floor
     w.face('flat', 0x403e39, 0, h - 0.86, w.len, 0.78, 0.03)
     w.ledge(cream, w.len / 2, h - 0.12, w.len, 0.24, 0.68, 0.24)
-    w.ledge(0x705044, w.len / 2, h + 0.31, w.len, 0.63, 0.16, 0.43)
+    w.ledge(north ? 0x87847c : 0x705044, w.len / 2, h + 0.31, w.len, 0.63, 0.16, 0.43)
   }
-  const spans = beach ? 14 : 5
+  const spans = northX === 50.74 ? 8 : north ? Math.max(1, Math.round(w.len / 7.9)) : beach ? 14 : 5
   for (let j = 0; j <= spans; j++) {
     const u = j * w.len / spans
     w.ledge(cream, u, (base + top) / 2, 0.62, top - base, 0.65, 0.24)
     if (near) for (let floor = 1; floor <= 4; floor++)
       w.ledge(cream, u, grade + step * floor - 0.38, 1.39, 0.48, 0.82, 0.3)
+  }
+  if (north) {
+    // Jefferson garage driveway, west of the stair return (121127824130864).
+    if (northX === 50.74) {
+      const width = 3 * w.len / spans
+      w.ledge(0x234274, width / 2, grade + step + 0.28, width, 1.06, 1.35, 0.86)
+      if (near) for (let u = 0.15; u < width; u += 0.47)
+        w.face('flat', 0x426899, u, grade + step - 0.24, 0.21, 1.04, 1.55)
+    }
+    if (northX === 120.86)
+      w.ledge(0x315479, 1.8, (base + top) / 2, 3.6, top - base, 0.8, 0.54)
+    return
   }
   if (!beach) {
     for (const u of [5, w.len - 5])

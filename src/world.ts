@@ -1999,6 +1999,10 @@ function architecture(
       w = new Wall(batch, ...a, ...end),
       l = w.len
     if (l < 0.04) continue
+    if (id === '0000037' && a[0] > 12 && a[0] <= 121 && a[1] >= -1832 && a[1] <= -1803) {
+      pierGarage(w, false, base, top, near, entry.owned, a[0])
+      continue
+    }
     if (id === '0000037' && a[0] < 12 && end[0] < 12 && a[1] >= -1832 && a[1] <= -1770 &&
         (a[0] !== 6.93 || end[0] !== 6.92)) {
       w.face('flat', 0xc8c1ae, 0, base, l, top - base)
