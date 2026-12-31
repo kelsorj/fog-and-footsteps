@@ -4619,6 +4619,17 @@ export function boudinBakery(b: Batch, lot: Building, near: boolean, owned: Mate
   glazing(w,49,10.25,0.6,3.02)
   glazing(w,49,10.25,3.65,4.12)
   awning(48.75,10.75)
+  if (near) {
+    // Jefferson display window railing and framed panel under the flues.
+    for (const u of [49.1,51.6,54.1,56.6,59.1])
+      w.ledge(0x88867b,u,y+0.56,0.1,1.12,0.1,0.83)
+    for (const h of [0.38,1.1]) w.ledge(0xbcb9ab,54.1,y+h,10.1,0.07,0.08,0.83)
+    w.face('flat',iron,40.82,y+0.92,5.04,1.5,0.1)
+    for (let i=0;i<4;i++)
+      w.face('flat',0xd5d0c0,40.96+i*1.2,y+1.05,1.16,1.24,0.13)
+    for (const u of [31.5,33.1,34.7])
+      w.ledge(0x899392,u,y+1.43,0.075,2.86,0.09,0.23)
+  }
   ribs(61.3,6.54,0.24,8.92)
   b.post(0xedeae3,-169.1,y-0.55,-1885.15,10.5,3.35)
   for (const i of [0,5,7]) {

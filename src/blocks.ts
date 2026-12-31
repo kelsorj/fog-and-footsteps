@@ -19,6 +19,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750101011005',
+    image: 'boudinfront',
+    title: 'Boudin Bakery display window railing',
+    note: 'Added the display window railing, framed panels under the flues and entrance door frames.',
+    walk: './#walk--195_-1865_0001962',
+    shot: '135652199043174',
+  },
+  {
     code: '060750101011011',
     image: 'taylordisplay',
     title: 'Taylor Street south of Jefferson',
