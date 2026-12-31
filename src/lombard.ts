@@ -4802,13 +4802,22 @@ export function zkGallery(w: Wall, edge: number, base: number, top: number, near
       for (let j=1;j<width;j++) w.face('flat',0x646669,u+j,y+0.86,0.024,top-y-0.86,0.05)
       for (let j=1;y+j<top;j++) w.face('flat',0x646669,u,y+j,width,0.024,0.05)
     }
-    glass(u+0.29,width-0.58,4.8,2.58,Math.round(width/1.7))
+    if (edge===8) glass(u+0.29,width-0.58,4.8,2.58,Math.round(width/1.7))
+    else glass(u+width*0.11,width*0.78,4.8,2.58,Math.max(2,Math.round(width/2.5)))
     glass(u+0.29,width-0.58,8.88,2.33,Math.round(width/1.7))
     w.ledge(frame,u+width/2,y+8.5,width,0.24,0.55,0.25)
   }
   if (edge===8) {
     silver(2.2,9.35)
     glass(2.4,8.95,0.82,2.65,6)
+    if (near) {
+      w.face('flat',0xa0b4b8,3.33,y+0.83,2.38,2.06,0.11)
+      w.face('flat',0x8eb0b9,7.34,y+0.83,2.38,2.06,0.11)
+      for (const x of [3.33,7.34]) {
+        w.face('flat',frame,x,y+2.89,2.38,0.09,0.12)
+        w.face('flat',metal,x+1.16,y+0.83,0.06,2.06,0.13)
+      }
+    }
     w.face('flat',frame,0,y,2.03,3.67,0.08)
     glass(0.12,1.89,4.21,6.78,2)
   }
@@ -4836,17 +4845,41 @@ export function zkGallery(w: Wall, edge: number, base: number, top: number, near
     w.ledge(frame,middle,y+2.44,1.94,0.08,0.1,0.16)
     const fine = edge===14 || j===1
     const pale = edge===15
-    w.ledge(pale ? 0xc5c5c0 : 0x201f23,u+width/2,y+3.68,width,0.57,0.64,0.32)
+    w.ledge(pale && fine ? 0xc5c5c0 : 0x201f23,u+width/2,y+3.68,width,0.57,0.64,0.32)
     if (!near) continue
     const label = artwork(w.b,'zkShop'+edge+'_'+j,512,64,g=>{
-      g.fillStyle=edge===14 ? '#e62c23' : pale ? '#21232b' : '#faf8ed'
+      g.fillStyle=edge===14 ? '#e62c23' : pale && fine ? '#21232b' : '#faf8ed'
       g.font='bold 51px Georgia'
       g.textAlign='center'
-      g.fillText(fine ? (pale ? 'FINE ART & DECOR' : 'FINE ART') : 'ZK GALLERY',256,51,505)
+      g.fillText(fine ? (pale ? 'FINE ART & DECOR' : 'FINE ART') : pale ? 'ZEA GALLERY' : 'ZK GALLERY',256,51,505)
     })
     owned.push(w.b.materials[label])
     const length = Math.min(width,fine ? 7 : 4.6)
     w.face(label,0xffffff,u+(width-length)/2,y+3.4,length,0.56,0.66)
+    // June 2022 Jefferson views 138100509026158 and 122450463818894.
+    // The west storefront is Zea. The Taylor corner retains its ZK sign.
+    if (pale) {
+      const pier = u-0.53
+      w.ledge(frame,pier,y+0.66,1.05,1.44,0.14,0.13)
+      w.ledge(frame,pier,y+4.32,0.48,0.23,0.39,0.23)
+      w.ledge(metal,pier,y+4.3,0.41,0.15,0.08,0.46)
+      if (fine) {
+        w.ledge(0xbdb296,pier,y+2.26,0.87,1.12,0.08,0.14)
+        w.face('flat',0x425e80,pier-0.37,y+1.78,0.74,0.96,0.2)
+      }
+      // Suggest the glazed displays without reproducing individual artworks.
+      for (const dx of [0.12,width-2.69]) {
+        const x = u+dx
+        w.face('flat',fine ? 0x384046 : 0x27333a,x,y+0.27,2.57,2.81,0.12)
+        for (const h of [0.46,1.48,2.58])
+          w.face('flat',0x726d60,x,y+h,2.57,0.045,0.14)
+        if (!fine && dx===0.12) {
+          w.face('flat',0xa3b2ad,x,y+0.31,2.54,2.69,0.15)
+          w.face('flat',0x415054,x+0.38,y+0.85,1.78,1.48,0.17)
+        }
+        w.face('flat',metal,x+1.26,y+0.27,0.038,2.81,0.19)
+      }
+    }
     if (edge===12) {
       for (const [i,color] of [0xb43b54,0xdf9955,0x43867f].entries()) {
         w.ledge(0xd7cebb,u+0.64+i*0.77,y+1.43,0.75,1.65,0.08,0.12)

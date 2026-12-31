@@ -19,6 +19,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750101011006',
+    image: 'zeafront',
+    title: 'Zea Gallery on Jefferson',
+    note: 'Corrected the gallery lettering, silver window surrounds and display cases.',
+    walk: './#walk--341_-1866_0001538',
+    shot: '138100509026158',
+  },
+  {
     code: '060750101011002',
     image: 'jonespark',
     title: 'Parking garage at Beach and Jones',
