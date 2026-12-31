@@ -20,6 +20,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750354004008',
+    image: 'rosefront',
+    title: '46th Avenue rose gable',
+    note: 'Added a peaked roofline, vent and trim above the gated entrance.',
+    walk: './#walk--9214_4496_0056781',
+    shot: '1087650152985542',
+  },
+  {
+    code: '060750354004008',
     image: 'yellowsiding',
     title: '46th Avenue yellow siding',
     note: 'Restored two upper windows, yellow siding, dark entry gate and a glazed garage door.',

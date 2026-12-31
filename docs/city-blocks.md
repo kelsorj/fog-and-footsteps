@@ -45,3 +45,5 @@ Matched the apricot balcony between the lilac and green houses using [one view](
 ### 46th Avenue east side
 
 Replaced the centered entrance and three upper windows of 0125489 using [a September 11, 2024 photograph](https://www.mapillary.com/app/?pKey=1087650152985542) by marker_geo1, Mapillary CC BY-SA 4.0. Checked two camera angles from the same panorama. The new siding, two window groups, gate and garage are estimates. Driveway slope, setback and pole placement remain open.
+
+The same photo shows a vented front gable above the gate at 0056781. Retained the photographic wall and added the gable face and trim. The roof depth and exact pitch remain uncertain. This comparison starts after the neighboring yellow house correction.

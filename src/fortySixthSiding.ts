@@ -23,3 +23,20 @@ export function yellowSiding(w: Wall, base: number, top: number, near: boolean) 
   if (near) for (let i = 0; i <= 12; i++)
     w.face('flat', 0x60595a, 1.03 + i * .135, floor, .035, 2.31, .06)
 }
+
+// Adjacent rose house in the same panorama. Retain the photographic wall.
+export function roseGable(w: Wall, top: number, near: boolean) {
+  const trim = 0xe5d6c5
+  const mid = w.len * .77
+  const peak = w.pt(mid, top + .86, .15)
+  const left = w.pt(mid - 1.8, top - .09, .15)
+  const right = w.pt(mid + 1.8, top - .09, .15)
+  w.b.triangle('flat', 0xa35e55, left, right, peak)
+  for (const corner of [left, right]) w.b.rod(trim, corner, peak, .1)
+  w.ledge(trim, mid, top - .08, 3.62, .13, .23, .09)
+  if (near) {
+    w.face('flat', trim, mid - .14, top + .08, .28, .43, .17)
+    for (let i = 0; i < 4; i++)
+      w.face('flat', 0x67483e, mid - .1, top + .13 + i * .09, .2, .05, .19)
+  }
+}
