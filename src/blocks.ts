@@ -19,6 +19,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750101011012',
+    image: 'cvsblade',
+    title: 'Jefferson and Powell pharmacy entrance',
+    note: 'Added the projecting pharmacy sign and framed the glass entrance doors.',
+    walk: './#walk--4_-1854_0000090',
+    shot: '120615113635277',
+  },
+  {
     code: '060750101011011',
     image: 'innblade',
     title: 'Wharf Inn driveway on Mason',

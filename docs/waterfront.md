@@ -60,3 +60,7 @@ Rechecked four views of 0001962. Added rails and framed panels from the [display
 ## Wharf Inn driveway on Mason
 
 Rechecked five views of 0002712. The [driveway](https://www.mapillary.com/app/?pKey=117140424375305) shows a cable car on the blade above a clearance beam, distinct from the parking banners. Added a simplified emblem, beam, dark post and [end hedge](https://www.mapillary.com/app/?pKey=129852809899653). Both photos by GoProMAX3M, June 8, 2022, Mapillary CC BY-SA 4.0. Leave the clearance lettering, parking surface, stall layout and sign proportions open.
+
+## Jefferson and Powell pharmacy entrance
+
+Rechecked four views of 0000090. Added the projecting sign and paired glass door frames from the [Powell approach](https://www.mapillary.com/app/?pKey=120615113635277) by WavyPanels, August 10, 2021 and [Jefferson approach](https://www.mapillary.com/app/?pKey=129004083323892) by GoProMAX3M, June 13, 2022. Both Mapillary CC BY-SA 4.0. Sign shape, precise door placement, mural and current tenancy remain open.

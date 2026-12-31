@@ -161,6 +161,11 @@ export function zephyr(b: Batch, lot: Building, near: boolean, owned: MeshLamber
       const u = (j + 0.5) * width
       if (curved) {
         w.face('flat', glass, 0, 3, width, 8.25, 0.04)
+        if (near && (i === 5 || i === 6)) {
+          trim(w, 2.95, 2.47, width, u, 0x203139, 1, 0.08)
+          w.ledge(white, u, 4.08, width, 0.06, 0.08, 0.19)
+          w.ledge(0xb8b4ab, i === 5 ? width - 0.1 : 0.1, 4.12, 0.05, 0.62, 0.08, 0.23)
+        }
         for (const h of [5.45, 6.4, 9.42]) w.ledge(white, u, h, width, 0.1, 0.12, 0.1)
       } else {
         trim(w, 3.89, 2.84, width - 0.38, u, glass, near ? 4 : 1)
@@ -293,6 +298,18 @@ export function zephyr(b: Batch, lot: Building, near: boolean, owned: MeshLamber
     for (const i of [2, 6, retail.length - 1]) {
       const w = new Wall(b, ...retail[i], ...retail[(i + 1) % retail.length])
       const u = i === 2 ? w.len * 0.75 : i === 6 ? w.len / 2 : w.len / 6
+      // Projecting Jefferson sign visible from Powell (120615113635277).
+      if (near && i === 6) {
+        const mount = new Wall(b, ...retail[8], ...retail[9])
+        mount.ledge(charcoal, 0.25, 7.55, 0.09, 0.17, 0.76, 0.38)
+        mount.ledge(white, 0.25, 7.55, 0.19, 1.03, 2.05, 1.65)
+        for (const dir of [-1, 1]) {
+          const x = 0.25 + dir * 0.11
+          const [ax,,az] = mount.pt(x, 0, dir < 0 ? 0.64 : 2.66)
+          const [bx,,bz] = mount.pt(x, 0, dir < 0 ? 2.66 : 0.64)
+          new Wall(b, ax, az, bx, bz).face(cvs, 0xffffff, 0.14, 7.24, 2.2, 0.64, 0.01)
+        }
+      }
       if (i === 6) w.ledge(white, u, 7.52, 2.28, 0.94, 0.14, 0.25)
       w.face(cvs, 0xffffff, u - 1.02, 7.14, 2.7, 0.8, 0.34)
     }
