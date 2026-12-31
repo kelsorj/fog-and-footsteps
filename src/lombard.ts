@@ -4735,6 +4735,28 @@ export function taylorArcade(w: Wall, edge: number, base: number, top: number, n
     w.ledge(rail,u,sill+2.72,clear,0.12,0.21,0.15)
   }
   if (!near) return
+  // Taylor, 204392578623714. The southernmost opening has a bank
+  // of pale display panels flanked by blue side panels.
+  const end = 6.5*span
+  w.face('flat',0x7794a9,end-span/2+0.25,y,span-0.5,3.36,0.22)
+  w.face('flat',0x263f52,end-1.09,y,2.18,3.12,0.25)
+  for (let col=0;col<4;col++) {
+    for (let row=0;row<6;row++) {
+      const x = end-1.06+col*0.54
+      const h = y+0.04+row*0.43
+      w.face('flat',0x97b7bf,x,h,0.51,0.4,0.27)
+      w.face('flat',0x658394,x,h,0.12,0.4,0.28)
+    }
+  }
+  w.face('flat',0xb0b8b9,end-1.04,y+2.68,2.08,0.4,0.29)
+  w.ledge(rail,end-span/2,y+1.67,0.26,3.54,0.4,0.21)
+  w.ledge(dark,6*span,y+3.41,2*span,0.22,1.41,0.65)
+  // Silver frames on the glazed doors just down the block from the canopy.
+  const doors = 4.5*span
+  for (const dx of [-1.14,0,1.14])
+    w.ledge(0xaaa59c,doors+dx,y+1.28,0.055,2.56,0.1,0.22)
+  for (const h of [0.15,1.06,2.56])
+    w.ledge(0xaaa59c,doors,y+h,2.34,0.06,0.1,0.22)
   const name = artwork(w.b,'taylorApplebees',512,112,g=>{
     g.fillStyle='#fff8ed'
     g.font='bold 91px Georgia'
@@ -4751,6 +4773,10 @@ export function taylorArcade(w: Wall, edge: number, base: number, top: number, n
   w.ledge(0xaca08d,13.2,y+3.39,10.44,0.49,1.82,0.87)
   w.ledge(0x722b29,13.2,y+3.84,5.94,0.92,0.18,1.53)
   w.face(name,0xffffff,10.25,y+3.69,5.9,1.29,1.68)
+  w.ledge(0xddd1b9,13.2,y+3.4,10.44,0.39,0.14,1.82)
+  w.ledge(dark,13.2,y+3.39,3.34,0.36,0.09,1.93)
+  for (const u of [8.05,18.35])
+    w.ledge(brick,u,y+1.55,0.28,3.25,0.34,0.58)
   // Painted street scenes on the panels above the storefronts.
   const panels = artwork(w.b,'taylorPanels',1024,128,g=>{
     g.fillStyle='#8abbd2'

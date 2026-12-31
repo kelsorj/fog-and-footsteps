@@ -19,6 +19,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750101011011',
+    image: 'taylordisplay',
+    title: 'Taylor Street south of Jefferson',
+    note: 'Added the blue display panels, canopy trim and adjacent door frames.',
+    walk: './#walk--296_-1822_0002275',
+    shot: '204392578623714',
+  },
+  {
     code: '060750101011006',
     image: 'zeafront',
     title: 'Zea Gallery on Jefferson',

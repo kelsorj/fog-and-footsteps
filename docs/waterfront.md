@@ -48,3 +48,7 @@ Compared the northeast corner in [WavyPanels, August 2021](https://www.mapillary
 ## Jefferson west of Taylor
 
 [West storefront](https://www.mapillary.com/app/?pKey=138100509026158) and [adjoining shops](https://www.mapillary.com/app/?pKey=122450463818894) by GoProMAX3M, June 8, 2022, Mapillary CC BY-SA 4.0. The western sign reads ZEA GALLERY in these views. Retained the distinct ZK corner. Refined silver window surrounds, display framing and wall lights on 0001538. Reviewed six gallery views. Display panels are illustrative. Confirm current tenants, rear elevation and exact entrance positions.
+
+## Taylor south of Jefferson
+
+[Southern storefront](https://www.mapillary.com/app/?pKey=204392578623714) and [entrance](https://www.mapillary.com/app/?pKey=146647958115143) by GoProMAX3M, June 8, 2022, Mapillary CC BY-SA 4.0. Rechecked six views of 0002275. Added canopy trim, door frames and a simplified blue display grid. The [August 2021 view](https://www.mapillary.com/app/?pKey=163882822483789) by WavyPanels shows boards across the storefront. Left temporary coverings out. Verify current occupancy, panel dimensions, mural details and tree alignment.
