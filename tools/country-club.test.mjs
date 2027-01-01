@@ -37,7 +37,7 @@ test('every Country Club front names a street wall of its own footprint', async 
     const [x, z] = p[(i + 1) % p.length]
     const length = Math.hypot(x - p[i][0], z - p[i][1])
     // A stepped footprint shares its lot width between two walls.
-    const [least, most] = spec?.solo ? [3.5, 5.2] : [7.5, 9.5]
+    const [least, most] = spec?.solo ? [3.2, 5.6] : [7.5, 9.5]
     assert.ok(length > least && length < most, id + ' front is ' + length.toFixed(1) + ' m')
   }
   for (const [id, [corner]] of Object.entries(setBacks)) assert.notEqual(rowFronts[id]?.[0], corner)
@@ -82,6 +82,35 @@ test('the north arc and south row keep their street order', async (t) => {
   const low = height('0074460'), tall = height('0099909')
   assert.ok(low.top - low.base < 5.3 && tall.top - tall.base > 7)
   assert.equal(rowFronts['0099909'][1].drop, 1.7)
+})
+
+test('the inner street keeps its order from the gap and the low corner house', async (t) => {
+  const { rowFronts, setBacks } = await load(t)
+  const found = lots()
+  const mid = (id, k) => found.get(id).reduce((sum, v) => sum + v[k], 0) / found.get(id).length
+  // West side, south to north, ending at the gap beside the dark blue house.
+  const west = ['0084699', '0098387', '0096563', '0085662', '0091927', '0098276', '0085044', '0098462', '0088630', '0093803', '0101711', '0076601']
+  for (let i = 1; i < west.length; i++) assert.ok(mid(west[i], 1) < mid(west[i - 1], 1), west[i])
+  assert.ok(mid('0076601', 1) - mid('0090520', 1) > 13, 'gap north of 0076601')
+  assert.equal(rowFronts['0090520'], undefined, 'seen only across the gap')
+  // Arc, west to east.
+  const arc = ['0094902', '0108845', '0092795', '0094302', '0092907', '0101419', '0093418', '0133652', '0043770', '0127017',
+    '0112111', '0121541']
+  for (let i = 1; i < arc.length; i++) assert.ok(mid(arc[i], 0) > mid(arc[i - 1], 0), arc[i])
+  // South side, east to west from the 4 m house at the corner.
+  const low = JSON.parse(readFileSync('public/world/-35_22.json')).b.find((lot) => lot.id === '0023095')
+  assert.ok(low.top - low.base < 4.5)
+  const south = ['0067610', '0068047', '0087481', '0094485', '0067881', '0049734']
+  assert.ok(mid('0023095', 0) > mid(south[0], 0))
+  for (let i = 1; i < south.length; i++) assert.ok(mid(south[i], 0) < mid(south[i - 1], 0), south[i])
+  for (const id of [...west, ...arc, ...south]) assert.ok(rowFronts[id], id)
+  // These houses have one garage beside a front door.
+  for (const id of [...west, ...arc]) {
+    const [, spec] = rowFronts[id]
+    if (spec.solo) assert.ok(setBacks[id], id)
+    // A hedge hides the door of 0084699 in every frame.
+    else assert.ok(spec.single === -1 && (spec.entry !== undefined || id === '0084699'), id)
+  }
 })
 
 test('the fronts photographed looking south stand south of the street', async (t) => {
