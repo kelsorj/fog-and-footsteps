@@ -4,7 +4,7 @@ import { canvasMaterial } from './waterfrontGeometry'
 
 // Ocean Park Motel at Wawona and 46th. The five source footprints keep
 // their survey IDs. The office and low rooms share one L-shaped outline.
-const blue = 0x559eb0
+const blue = 0x548bac
 const edge = 0x285063
 const ivory = 0xf0e2c3
 const glass = 0x3a5058
@@ -25,11 +25,16 @@ export function motorCourt(g: CanvasRenderingContext2D) {
   g.restore()
 }
 
-function windowGrid(w: Wall, x: number, y: number, width: number, cols = 3, h = 1.55) {
+function windowGrid(w: Wall, x: number, y: number, width: number, cols = 3, h = 1.55, blinds = false) {
   const u = x - width / 2
   w.face('flat', ivory, u - 0.05, y - 0.05, width + 0.1, h + 0.1, 0.045)
   w.face('flat', glass, u, y, width, h, 0.065)
   w.face('flat', 0x637376, u, y + h / 2, width, h / 2, 0.07)
+  if (blinds) {
+    w.face('flat', 0xb4aaa0, u, y, width, h, 0.074)
+    for (let j = 1; j < 12; j++)
+      w.face('flat', 0x92877e, u, y + h * j / 12, width, 0.025, 0.078)
+  }
   for (let i = 1; i < cols; i++)
     w.face('flat', ivory, u + (width * i) / cols - 0.022, y, 0.044, h, 0.083)
   for (let j = 1; j < 4; j++) w.face('flat', ivory, u, y + (h * j) / 4, width, 0.034, 0.085)
@@ -53,8 +58,13 @@ function office(w: Wall, y: number, owned: MeshLambertMaterial[]) {
     }
   }
   windowGrid(w, 6.94, y + 4.71, 2.07, 3, 1.24)
-  windowGrid(w, 2.86, y + 1.3, 1.81)
-  windowGrid(w, 7.2, y + 1.3, 1.47, 2)
+  // Continue the upper sash across the semicircular pane, leaving the porthole clear.
+  for (const dy of [-0.31, 0, 0.31]) {
+    const chord = Math.sqrt(0.61 ** 2 - dy ** 2)
+    w.face('flat', ivory, 5.9 - chord, y + 5.33 + dy, chord, 0.034, 0.085)
+  }
+  windowGrid(w, 2.86, y + 1.3, 1.81, 3, 1.55, true)
+  windowGrid(w, 7.2, y + 1.3, 1.47, 2, 1.55, true)
   const { g, material } = canvasMaterial(512, 640)
   w.b.materials.oceanPark = material
   owned.push(material)
@@ -171,6 +181,8 @@ export function oceanPark(b: Batch, lot: Building, owned: MeshLambertMaterial[],
     const walls = shell(p, 4.48)
     if (near) {
       for (const u of [0.88, walls[0].len - 0.88]) windowGrid(walls[0], u, y + 1.53, 1.64)
+      // The small notice below the left window is too distant to read.
+      walls[0].face('flat', 0xa14150, 0.08, y + 0.99, 0.62, 0.39, 0.055)
       hedge(walls[0], y)
       rooms(walls[1], 6)
       rooms(walls[3], 7)

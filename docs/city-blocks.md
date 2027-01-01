@@ -489,3 +489,7 @@ Compared [41st Avenue](https://www.mapillary.com/app/?pKey=286425832954403) and 
 ### 21st Avenue south of Vicente
 
 [East frontage](https://www.mapillary.com/app/?pKey=564132727905629) and [next angle](https://www.mapillary.com/app/?pKey=294401762256359) by bhousel, September 14, 2016, Mapillary CC BY-SA 4.0. Replaced generic windows and doors on 0046471 and 0048217 with estimated angled bay geometry, contrasting trim and garage panels. Side stairs and roof forms remain incomplete. Camera offsets and individual setbacks remain open.
+
+### Ocean Park Motel at 46th and Wawona
+
+[Office](https://www.mapillary.com/app/?pKey=543801418184152) and [center wing](https://www.mapillary.com/app/?pKey=1061211799001288) by marker_geo1, September 11, 2024, Mapillary CC BY-SA 4.0. Extended glazing bars across the rounded end, added office blinds and the small red notice on the center wing. Paint is estimated in backlight. Notice lettering is unreadable and omitted. Sign outline and landscaping remain open.

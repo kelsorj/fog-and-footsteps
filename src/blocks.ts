@@ -23,6 +23,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750354005002',
+    image: 'oceanParkGrille',
+    title: 'Ocean Park Motel at 46th and Wawona',
+    note: 'Added office blinds and continued the glazing bars around the curved window.',
+    walk: './#walk--9244_4783_0013326',
+    shot: '543801418184152',
+  },
+  {
     code: '060750330023001',
     image: 'vicente21bays',
     title: '21st Avenue south of Vicente',
