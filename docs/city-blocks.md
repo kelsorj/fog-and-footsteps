@@ -481,3 +481,7 @@ Compared [41st Avenue](https://www.mapillary.com/app/?pKey=286425832954403) and 
 ### 44th Avenue south of Ortega
 
 [West frontage](https://www.mapillary.com/app/?pKey=2909846295943250) and [next angle](https://www.mapillary.com/app/?pKey=826121711329427) by bhousel, September 13, 2016, Mapillary CC BY-SA 4.0. Changed the blue entry from a rectangular lattice to a round arch, cleared the shrub between doors, restored diamond trim and cooled the adjacent pink facade to gray. Colors are estimates. Camera offsets and individual setbacks remain open.
+
+### 42nd Avenue south of Lincoln Way
+
+[West frontage](https://www.mapillary.com/app/?pKey=746558572698877) and [next angle](https://www.mapillary.com/app/?pKey=302294574702643) by bhousel, September 13, 2016, Mapillary CC BY-SA 4.0. Shortened private paving by an estimated 3.8 m, keeping its direction. The Lincoln Way corner apartment garages and fire escapes still need work. Camera offsets and individual setbacks remain open.

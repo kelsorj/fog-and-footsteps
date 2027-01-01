@@ -23,6 +23,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750351011006',
+    image: 'lincoln42aprons',
+    title: '42nd Avenue south of Lincoln Way',
+    note: 'Removed private paving that extended into 42nd Avenue.',
+    walk: './#walk--8552_1792_0051953',
+    shot: '746558572698877',
+  },
+  {
     code: '060750352012005',
     image: 'ortega44gate',
     title: '44th Avenue south of Ortega',

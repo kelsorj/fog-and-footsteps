@@ -18,6 +18,8 @@ type House = {
   door: number; width: number; landing: number; run: number; terrace: number
 }
 
+// Leave the public sidewalk and curb clear of private paving on 42nd.
+const sidewalk = 3.8
 const homes = new Map<string, House>([
   ['0051953', { anchor: -8569.65, count: 13, edge: 12, roof: 'crest', eave: 33.21, peak: 34.49,
     paint: 0xd99882, trim: 0xf2e6d7, enamel: 0xe4d9c6, garage: 1.92, span: 2.38, cut: 2.36, reach: 12.06,
@@ -166,7 +168,7 @@ function stairs(w: Wall, h: House, id: string, near: boolean, access?: Access) {
       start.ledge(tread, u, foot + rise / 2 - 0.08, 0.13, rise + 0.37, run / 14 + 0.02, 1.1 + (j + 0.5) * run / 14)
     }
   }
-  driveway(w, door, door, reach, red ? 0xa87564 : 0xb2a696, width)
+  driveway(w, door, door, reach - sidewalk, red ? 0xa87564 : 0xb2a696, width)
 }
 
 function drive(w: Wall, h: House, near: boolean, x = h.garage, lights = true) {
@@ -174,7 +176,9 @@ function drive(w: Wall, h: House, near: boolean, x = h.garage, lights = true) {
   const floor = w.b.at(...point(w, x, 0))
   paneled(w, x, h.span, floor, h.enamel, h.enamel)
   if (lights) windowPane(w, x, floor + 1.64, h.span - 0.18, 0.5, 4, 0.13, h.enamel)
-  driveway(w, x, h.cut + x - h.garage, h.reach, 0xb3a99c, h.span + 0.06)
+  const depth = h.reach - sidewalk
+  const cut = x + (h.cut - h.garage) * depth / h.reach
+  driveway(w, x, cut, depth, 0xb3a99c, h.span + 0.06)
 }
 
 function garden(w: Wall, h: House, id: string) {
