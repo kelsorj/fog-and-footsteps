@@ -477,3 +477,7 @@ Compared [41st Avenue](https://www.mapillary.com/app/?pKey=286425832954403) and 
 ### 43rd Avenue south of Judah
 
 [West frontage](https://www.mapillary.com/app/?pKey=1114726632741081) and [next angle](https://www.mapillary.com/app/?pKey=153296810129631) by bhousel, September 13, 2016, Mapillary CC BY-SA 4.0. Trimmed private paving by an estimated 3.8 m while preserving driveway angles and stair runs. Camera offsets and individual setbacks remain open.
+
+### 44th Avenue south of Ortega
+
+[West frontage](https://www.mapillary.com/app/?pKey=2909846295943250) and [next angle](https://www.mapillary.com/app/?pKey=826121711329427) by bhousel, September 13, 2016, Mapillary CC BY-SA 4.0. Changed the blue entry from a rectangular lattice to a round arch, cleared the shrub between doors, restored diamond trim and cooled the adjacent pink facade to gray. Colors are estimates. Camera offsets and individual setbacks remain open.

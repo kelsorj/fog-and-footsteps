@@ -58,8 +58,8 @@ const homes = new Map<string, Home>([
     paint: 0x91aaca, roof: 'hip', eave: 22.79, peak: 24.24, door: 5.83, garage: 2.1, cut: 2.21, reach: 10.33,
     enamel: 0xe9e6e0, span: 2.55, width: 1.34, recess: 0.43 }],
   ['0113480', { anchor: -8929.35, count: 4, edge: 2, outline: 'plain', style: 'heather', trim: 0x745a56,
-    paint: 0xc1b2b5, roof: 'flat', eave: 22.71, peak: 23.49, door: 5.78, garage: 2.1, cut: 1.98, reach: 10.3,
-    enamel: 0x947874, span: 2.52, width: 1.34, recess: 0.53 }],
+    paint: 0xaba9ae, roof: 'flat', eave: 22.71, peak: 23.49, door: 5.78, garage: 2.1, cut: 1.98, reach: 10.3,
+    enamel: 0x867577, span: 2.52, width: 1.34, recess: 0.53 }],
   ['0038688', { anchor: -8916.47, count: 12, edge: 0, outline: 'plain', style: 'olive', trim: 0xeeebe4,
     paint: 0xb2b59e, roof: 'hip', eave: 22.59, peak: 23.86, door: 5.57, garage: 2.01, cut: 2.02, reach: 10.36,
     enamel: 0xf0eee5, span: 2.46, width: 1.34, recess: 0.39 }],
@@ -224,7 +224,7 @@ export function ortega44West(b: Batch, lot: Building, near: boolean) {
       for (const f of [l, r]) for (let i = -1; i <= 1; i++) f.ledge(ivory, mid + i * 0.69, y + 0.26, 0.61, 0.38, 0.06, 0.072)
       sideDoor(w, door, 1.11, 0xb26f56, h.reach)
     } else {
-      pairEntry(w, h, rose || flax || moss || sky || pink || fern || powder || lemon || wheat ? 'cross' :
+      pairEntry(w, h, rose || flax || moss || sky || pink || fern || lemon || wheat ? 'cross' :
         coal || cobalt || heather ? 'point' : melon ? 'bars' : 'round', sky || slate || teal ? 0xae665b : 0xbcb1a4)
     }
     const infill = wheat || caramel || melon || olive || sky || moss || cobalt ? paint :
@@ -256,15 +256,15 @@ export function ortega44West(b: Batch, lot: Building, near: boolean) {
         b.rod(ivory, w.pt(x - 0.09 * dir, floor + 1.73, 0.185), w.pt(x + 0.09 * dir, floor + 1.96, 0.185), 0.018)
       }
     }
-    if (coal || sky || moss || teal) for (const s of [-1, 1]) {
+    if (coal || sky || moss || teal || powder || flax || olive) for (const s of [-1, 1]) {
       const u = garage + 1.64 * s
       for (const a of [-1, 1]) for (const k of [-1, 1])
-        b.rod(coal ? ivory : iron, w.pt(u + 0.11 * a, floor + 1.5, 0.12), w.pt(u, floor + 1.5 + 0.11 * k, 0.12), 0.038)
+        b.rod(coal || olive ? ivory : iron, w.pt(u + 0.11 * a, floor + 1.5, 0.12), w.pt(u, floor + 1.5 + 0.11 * k, 0.12), 0.038)
     }
     if (pink || fern || sage || teal || rose || coal || powder || heather || wheat) {
       for (const sign of [-1, 1]) {
         if (pink || fern) flowers(w, door + sign * 1.39, 2.94, 0)
-        else shrub(w, door + sign * 1.34, 1.17, sage ? 1.67 : 0.74)
+        else if (!powder || sign > 0) shrub(w, door + sign * 1.34, 1.17, sage ? 1.67 : 0.74)
       }
     }
     if (frost || rose || sage) flowers(w, sage ? 0.61 : door - 1.11, sage ? 4.46 : 2.69, 0x9a2643)

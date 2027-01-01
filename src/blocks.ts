@@ -23,6 +23,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750352012005',
+    image: 'ortega44gate',
+    title: '44th Avenue south of Ortega',
+    note: 'Restored the blue house’s arched entry and garage diamonds.',
+    walk: './#walk--8899_3292_0034753',
+    shot: '2909846295943250',
+  },
+  {
     code: '060750352023000',
     image: 'judah43drives',
     title: '43rd Avenue south of Judah',
