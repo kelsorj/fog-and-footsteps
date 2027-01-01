@@ -222,7 +222,10 @@ function row(b: Batch, lot: Building, parts: Part[], h: Home, near: boolean) {
   }
   const grille = s === 'sand' || s === 'brass' || s === 'peach' || s === 'tile' || s === 'terracotta' || turquoise
   const arch = red || s === 'cream' || gambrel || s === 'coral' || green || s === 'stone'
-  const ground = pairEntry(w, h, grille ? 'cross' : arch ? 'round' : 'bars',
+  // End private paving at the sidewalk, keeping each driveway on its original axis.
+  const reach = h.reach - 3
+  const paving = { ...h, reach, cut: garage + (h.cut - garage) * reach / h.reach }
+  const ground = pairEntry(w, paving, grille ? 'cross' : arch ? 'round' : 'bars',
     s === 'slate' || s === 'peach' ? 0xa55245 : 0xb8af9f)
   if (s === 'timber' || s === 'slate') {
     const face = panel(w, 0, w.len, -h.recess)
@@ -235,7 +238,7 @@ function row(b: Batch, lot: Building, parts: Part[], h: Home, near: boolean) {
     } else w.ledge(iron, door + 1.19, ground + 1.46, 0.39, 0.28, 0.21, 0.104)
   }
   const lights = s === 'timber' || s === 'sage' ? 4 : s === 'terracotta' ? 3 : green || s === 'sand' || s === 'stone' ? 2 : 0
-  pairDrive(w, h, turquoise ? paint : red ? 0xe0d1c4 : green ? 0xdbd9cf : h.enamel, lights,
+  pairDrive(w, paving, turquoise ? paint : red ? 0xe0d1c4 : green ? 0xdbd9cf : h.enamel, lights,
     s === 'peach' || s === 'cream' || s === 'slate' || turquoise ? 0xa75548 : 0xb7ac9e, lights === 3 ? 3 : 2)
   if (s === 'sand') {
     for (const lift of [0.01, 0.29, 0.61]) w.ledge(0xa99069, w.len / 2, eave - lift, w.len, 0.04, 0.069, 0.031)

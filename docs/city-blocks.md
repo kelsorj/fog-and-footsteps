@@ -493,3 +493,7 @@ Compared [41st Avenue](https://www.mapillary.com/app/?pKey=286425832954403) and 
 ### Ocean Park Motel at 46th and Wawona
 
 [Office](https://www.mapillary.com/app/?pKey=543801418184152) and [center wing](https://www.mapillary.com/app/?pKey=1061211799001288) by marker_geo1, September 11, 2024, Mapillary CC BY-SA 4.0. Extended glazing bars across the rounded end, added office blinds and the small red notice on the center wing. Paint is estimated in backlight. Notice lettering is unreadable and omitted. Sign outline and landscaping remain open.
+
+### 44th Avenue south of Ulloa
+
+[East frontage](https://www.mapillary.com/app/?pKey=761830724514843) and [next angle](https://www.mapillary.com/app/?pKey=514741512858793) by bhousel, September 13, 2016, Mapillary CC BY-SA 4.0. Shortened private paving by an estimated 3 m, keeping its direction. Double garages and fences were left unchanged. Camera offsets and individual setbacks remain open.

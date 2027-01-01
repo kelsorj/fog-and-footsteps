@@ -23,6 +23,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750354004006',
+    image: 'ulloa44paving',
+    title: '44th Avenue south of Ulloa',
+    note: 'Removed private paving that extended into 44th Avenue.',
+    walk: './#walk--9024_4515_0070282',
+    shot: '761830724514843',
+  },
+  {
     code: '060750354005002',
     image: 'oceanParkGrille',
     title: 'Ocean Park Motel at 46th and Wawona',
