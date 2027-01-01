@@ -19,6 +19,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750354002006',
+    image: 'riveralawn',
+    title: '43rd Avenue below Rivera',
+    note: 'Restored two lawn strips and low hedges framing the garage.',
+    walk: './#walk--8862_3831_0068221',
+    shot: '3907668212658186',
+  },
+  {
     code: '060750351013005',
     image: 'judahroad',
     title: 'Judah to Kirkham driveways',

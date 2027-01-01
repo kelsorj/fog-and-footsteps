@@ -165,6 +165,14 @@ function porch(b: Batch, lot: Building, parts: Part[], h: Porch, near: boolean, 
   const lights = ['tiles', 'rose', 'cyan', 'red', 'teal', 'timber'].includes(style) ? 0
     : ['curved', 'yellow', 'corner', 'inset'].includes(style) ? 4 : 2
   pairDrive(w, h, fill, lights, style === 'tiles' && eave < 31 ? 0xa95443 : 0xb7b0a4)
+  if (inset) {
+    // Mapillary 3907668212658186 shows two lawn strips and clipped hedges.
+    for (const side of [-1, 1]) {
+      const u = garage + side * 2.13
+      driveway(w, u, h.cut + side * 2.13, h.reach - 1.55, 0x526933, 1.52)
+      w.ledge(0x344522, u, b.at(...point(w, u, 0.62)) + 0.39, 1.52, 0.76, 0.83, 0.62)
+    }
+  }
   const trim = style === 'timber' || style === 'gold' ? iron : ivory
   const tall = style !== 'screened' && style !== 'inset' && style !== 'visor'
   const along = tall ? 2.41 : 2.18
@@ -211,8 +219,8 @@ function porch(b: Batch, lot: Building, parts: Part[], h: Porch, near: boolean, 
     for (const u of [2.22, 6.51, side.len - 1.38]) windowPane(side, u, floor + 0.64, 1.54, 1.51, 2, 0.071, ivory)
     windowPane(side, 3.05, floor - 2.01, 1.11, 1.42, 2, 0.061, ivory)
   }
-  if (['inset', 'teal', 'blue', 'tiles', 'band', 'rose', 'corner'].includes(style))
-    shrub(w, corner ? 6.1 : inset ? 2.43 : 1.65, 2.84, style === 'blue' ? 1.61 : 0.85)
+  if (['teal', 'blue', 'tiles', 'band', 'rose', 'corner'].includes(style))
+    shrub(w, corner ? 6.1 : 1.65, 2.84, style === 'blue' ? 1.61 : 0.85)
 }
 
 export function rivera43West(b: Batch, lot: Building, near: boolean, access?: Access) {

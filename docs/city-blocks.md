@@ -95,3 +95,7 @@ On the west side of 41st between Noriega and Ortega, driveway and walkway surfac
 ### Judah to Kirkham
 
 Compared [41st Avenue](https://www.mapillary.com/app/?pKey=286425832954403) and [42nd Avenue](https://www.mapillary.com/app/?pKey=2521067338017141) by bhousel on September 13, 2016, Mapillary CC BY-SA 4.0. Shortened private paving by an estimated 2.6 m to clear the roadway. The stair path at 0077190 ends at the foot of the steps. Exact sidewalk widths, curb cuts and remaining facades are open.
+
+### West side of 43rd Avenue south of Rivera
+
+[Street photograph](https://www.mapillary.com/app/?pKey=3907668212658186) by bhousel on September 13, 2016, Mapillary CC BY-SA 4.0. Restored the two lawn strips and low hedges at 0068221. Dimensions are approximate. Present landscaping, projecting windows, adjacent stairs and remaining frontages need review.
