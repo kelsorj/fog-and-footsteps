@@ -23,6 +23,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750353005003',
+    image: 'vicente41paving',
+    title: '41st Avenue north of Vicente',
+    note: 'Removed private paving that extended into 41st Avenue.',
+    walk: './#walk--8736_4501_0043775',
+    shot: '893714824527248',
+  },
+  {
     code: '060750354002001',
     image: 'pacheco44beds',
     title: '44th Avenue south of Pacheco',

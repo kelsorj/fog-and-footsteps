@@ -288,8 +288,13 @@ function lower(w: Wall, h: House, id: string) {
 }
 
 export function vicenteWest(b: Batch, lot: Building, near: boolean) {
-  const { id, p } = lot, parts: Part[] = [], h = homes.get(id)
-  if (!h || h.count !== p.length || h.anchor !== p[0][0]) return
+  const { id, p } = lot, parts: Part[] = [], site = homes.get(id)
+  if (!site || site.count !== p.length || site.anchor !== p[0][0]) return
+  // End the private paving at the sidewalk. Paired drives share a centerline
+  // halfway between their two doors, which are 2.92 m apart.
+  const reach = site.reach - 3.8
+  const center = site.garage + (site.roof === 'double' ? 1.46 : 0)
+  const h = { ...site, reach, cut: center + (site.cut - center) * reach / site.reach }
   const { wall, left, right } = rowHouse(b, lot, parts, h)
   roofline(wall, left, right, parts, h, id)
   // The third level on the pink house is behind the gabled street wall.
