@@ -409,3 +409,7 @@ Compared [41st Avenue](https://www.mapillary.com/app/?pKey=286425832954403) and 
 ### Both sides of 41st Avenue south of Quintara
 
 [Photo](https://www.mapillary.com/app/?pKey=480101103189546) by bhousel on September 13, 2016, Mapillary CC BY-SA 4.0. Compared the roadway here and at [another angle](https://www.mapillary.com/app/?pKey=126907119396684) by the same contributor. Shortened private paving by an estimated 3.6 m east and 3.8 m west to clear both traffic lanes. Individual setbacks and facade alignment remain open.
+
+### 41st Avenue, west frontage at 0115821
+
+[Alternate view](https://www.mapillary.com/app/?pKey=728445287850610) by bhousel, September 13, 2016, Mapillary CC BY-SA 4.0. Divided the left window into three panes and estimated more neutral stucco and garage colours. A car obscures part of the garage. Keep 0112515, 0116985 and 0120984 open for camera alignment.

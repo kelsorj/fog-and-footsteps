@@ -42,8 +42,8 @@ const homes = new Map<string, Site>([
     paint: 0xe6d9bd, roof: 'gable', eave: 34.68, peak: 36.01, door: 5.69, garage: 2.02, cut: 1.46, reach: 10.66,
     enamel: 0xd1c3a8, span: 2.62, width: 1.51, recess: 0 }],
   ['0115821', { anchor: -8671.75, count: 4, edge: 0, outline: 'plain', project: 'left', trim: 0x893a34,
-    paint: 0xa48881, roof: 'flat', eave: 34.79, peak: 35.17, door: 5.56, garage: 1.94, cut: 1.95, reach: 10.78,
-    enamel: 0x906654, span: 2.62, width: 1.5, recess: 0 }],
+    paint: 0x918783, roof: 'flat', eave: 34.79, peak: 35.17, door: 5.56, garage: 1.94, cut: 1.95, reach: 10.78,
+    enamel: 0x716561, span: 2.62, width: 1.5, recess: 0 }],
   ['0123801', { anchor: -8672.79, count: 4, edge: 0, outline: 'plain', project: 'left',
     paint: 0xeee4d7, roof: 'hip', eave: 34.91, peak: 36.19, door: 5.77, garage: 1.88, cut: 1.6, reach: 11.11,
     enamel: 0xb6a78c, span: 2.62, width: 1.76, recess: 0 }],
@@ -167,7 +167,7 @@ function rooms(w: Wall, l: Wall, r: Wall, h: Site, id: string) {
   }
   const grid = id === '0111507'
   const wide = id === '0124002' || id === '0110402' || id === '0112918'
-  if (id !== '0087747') windowPane(l, lx, y, h.side === 5 ? 1.41 : 1.99, rail ? 2.05 : 1.76, grid ? 7 : 2, 0, h.side || id === '0116309' ? h.trim : ivory)
+  if (id !== '0087747') windowPane(l, lx, y, h.side === 5 ? 1.41 : 1.99, rail ? 2.05 : 1.76, id === '0115821' ? 3 : grid ? 7 : 2, 0, h.side || id === '0116309' ? h.trim : ivory)
   if (id === '0087747') {
     shutters(l, lx, y, 1.91, 0x4d6954)
     shutters(r, rx, y, 1.91, 0x4d6954)

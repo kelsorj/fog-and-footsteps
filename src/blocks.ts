@@ -24,6 +24,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750353006003',
+    image: 'quintarabay',
+    title: '41st Avenue south of Quintara',
+    note: 'Restored the three-part upper window and muted the pink stucco and orange garage finish.',
+    walk: './#walk--8654_3714_0115821',
+    shot: '728445287850610',
+  },
+  {
+    code: '060750353006003',
     image: 'quintaradrives',
     title: '41st Avenue south of Quintara',
     note: 'Stopped private driveway and walkway surfaces from covering both traffic lanes.',
