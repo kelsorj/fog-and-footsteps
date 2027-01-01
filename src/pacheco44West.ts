@@ -260,7 +260,7 @@ export function pacheco44West(b: Batch, lot: Building, near: boolean) {
       windowPane(inner, door, base + 0.68, 0.64, 1.28, 1, 0.26, 0x673325)
       for (const s of [-1, 1]) inner.ledge(0x723b2c, door + s * 0.59, base + 1.13, 0.11, 2.27, 0.11, 0.152)
     } else {
-      pairEntry(w, h, salmon || field || white || plinth || ribbon || butter || ocean || oat || lawn ? 'cross' :
+      pairEntry(w, h, salmon || field || white || plinth || ribbon || ocean || oat || lawn ? 'cross' :
         taupe || brick ? 'bars' : 'round', salmon ? 0x94a9a8 : butter ? 0xaa5647 : 0xb6ad9f)
     }
     const infill = salmon || butter || mint || round || field ? paint : brick ? 0x9b9894 :
@@ -302,7 +302,23 @@ export function pacheco44West(b: Batch, lot: Building, near: boolean) {
         driveway(w, a + width / 2, a + width / 2 + shift, reach, color, width - shift * 2)
       }
     }
-    if (butter || plinth || sage || celadon || oat || lawn || field || flax || canopy || blue || pearl) {
+    if (butter) {
+      for (const offset of [-0.73, 0, 0.73])
+        l.ledge(trim, mid + offset, sill - 0.29, 0.085, 0.25, 0.31, 0.14)
+      // Keep the low beds between the garage and gate openings.
+      for (const [start, end] of [[3.41, 4.84], [6.49, w.len - 0.08]]) {
+        const count = Math.ceil((end - start) / 0.29)
+        const step = (end - start) / count
+        for (let j = 0; j < count; j++) {
+          const x = start + (j + 0.5) * step
+          const ground = b.at(...point(w, x, 0.48))
+          w.ledge(j % 2 ? 0x9f5442 : 0xaf6253, x, ground + 0.13, step - 0.009, 0.24, 0.5, 0.48)
+          b.solid('crown', j % 2 ? 0x536137 : 0x3c4b2e, ...w.pt(x, ground + 0.31, 0.45),
+            step + 0.08, j % 2 ? 0.32 : 0.21, 0.39)
+        }
+      }
+    }
+    if (plinth || sage || celadon || oat || lawn || field || flax || canopy || blue || pearl) {
       const centers = pearl ? [0.54] : lawn ? [6.38] : blue ? [4.11] : [3.83, w.len - 0.43]
       for (const x of centers) shrub(w, x, 1.19, sage || lawn || celadon ? 1.68 : 0.88)
     }

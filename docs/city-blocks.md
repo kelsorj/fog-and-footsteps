@@ -501,3 +501,7 @@ Compared [41st Avenue](https://www.mapillary.com/app/?pKey=286425832954403) and 
 ### 43rd Avenue south of Quintara
 
 [West frontage](https://www.mapillary.com/app/?pKey=334344658032487) and [next angle](https://www.mapillary.com/app/?pKey=278384650671220) by bhousel, September 13, 2016, Mapillary CC BY-SA 4.0. Added shallow window guards to the striped and white homes. Limited green siding to the entry under the white bay and removed the second side window. Dimensions and colors are estimates. Entry recesses, garage details and camera offsets remain open.
+
+### 44th Avenue south of Pacheco
+
+[West frontage](https://www.mapillary.com/app/?pKey=812971212911346) and [next angle](https://www.mapillary.com/app/?pKey=2894779347474796) by bhousel, September 13, 2016, Mapillary CC BY-SA 4.0. Replaced oversized shrubs with low brick-edged beds, restored the arched entry and added sill brackets. Dimensions are estimates. The second street photo shows the beds, but the corresponding game view misses the yellow house. Gate ironwork, windows and camera offsets remain open.
