@@ -786,4 +786,177 @@ export const lakeshoreRows: Record<string, [number, RowFront, number?][]> = {
     wall: 0xa8a48e, lower: 0x8c5a4e, trim: 0xf0efe8, door: 0xb5b09a, single: -1, bay: -1, gables: true,
     end: 0xa8a48e, tile: 0x5a5a5e, windows: [[1.4, 1.7], [1.8, 1.5]], plants: [6.2, 8.4],
   }]],
+  // Block 060750331004008, between Morningside and Clearfield Drives.
+  // Morningside Drive, east side, north to south, from the side camera of
+  // the 2016 drive: 192893649341376, 1621028051439822, 242340077642538,
+  // 2967537880126917, 2633351646957683, 826590951266641, 236660924910494
+  // and 785237062368431, with 782706859279794 looking south. The four
+  // split-level houses are the four lowest footprints, which fixes the count.
+  '0061236': [[-8252.03, {
+    wall: 0xe0a78f, upper: 0xcd8c6a, trim: white, door: 0xe9b5a0, frame: white, bay: -1, shutters: white,
+    plain: -1, windows: [[2.7, 1.5], [1.5, 1.5]], plants: [0.3, 4.1, 7.8],
+  }]],
+  '0048706': [
+    [-8253.7, box({
+      wall: 0xd6d3cc, trim: 0xf1f1ee, door: 0xe6e4de, lights: 0x2f3450, fascia: 0x5a5c60, shelf: 1,
+    }, 2, 1.5)],
+    [-8253.44, box({ wall: 0xd6d3cc, trim: 0xf1f1ee, door: 0xe6e4de, lights: 0x2f3450, fascia: 0x5a5c60 }, 1.8, 1.5)],
+  ],
+  '0091649': [[-8254.15, {
+    wall: 0xcdc4a0, trim: white, door: 0xc9be98, bay: 0, hip: true, tile: 0x6e5e50, brick: 0x9c4a3c,
+    windows: [[2.6, 1.4], [2.6, 1.4]],
+  }]],
+  '0093831': [[-8255.27, {
+    wall: 0xd6d0c4, trim: white, door: 0xeeece6, hip: true, tile: 0x7a4c42, rail: 1,
+    windows: [[2, 1.5], [1.2, 1.8]],
+  }]],
+  '0094195': [[-8256.4, {
+    wall: 0xa88a76, trim: white, door: 0xc9ad98, frame: white, bay: 0, brick: 0xb48464,
+    windows: [[2.4, 1.5], [2.6, 1.5]], plants: [0.5],
+  }]],
+  // Split-level: a low wing with a shuttered picture window on the north,
+  // grey boards over one garage on the south.
+  '0046732': [[-8256.96, {
+    wall: 0xe9e7e2, upper: 0xb6b6b4, trim: 0xf3f2ee, door: 0xaaa9a6, single: 1, bay: 1, wing: -1, tile: 0x6e6f72,
+    shutters: 0x8c9aa6, plain: 1, windows: [[2.6, 1.5], [2, 1.6]], plants: [1.2, 3.4],
+  }]],
+  '0048653': [[-8258.03, {
+    wall: 0xa4ae5c, trim: 0x6f7a34, door: 0xe6e2c0, frame: 0x8a9440, glass: 0x2a2c30, single: 1, wing: -1,
+    tile: 0x98a256, rail: 1, iron, shutters: 0x8e9a4a, plain: -1, windows: [[2.2, 1.4], [1.4, 1.8]], plants: [5, 8.4],
+  }]],
+  '0048065': [[-8259.77, {
+    wall: 0xe6cda6, trim: 0x34353a, door: 0x66283c, frame: white, fascia: white, brick: 0xb08062,
+    windows: [[2.6, 1.5], [2.4, 1.5]],
+  }]],
+  '0066575': [[-8260.4, {
+    wall: 0xe4e2dc, trim: 0x2c3048, door: 0xf1f1ee, lights: 0x262a3a, bay: 0, brick: 0x9c4a3c,
+    windows: [[2.4, 1.4], [2.4, 1.4]],
+  }]],
+  // Two walls under one steep dark roof: a bay on the north, an iron
+  // balcony on the south.
+  '0067079': [
+    [-8261.36, box({
+      wall: 0xb5b3b6, trim: white, door: 0xe6e2d4, frame: 0x4a5068, lights: 0x3a3e4c, bay: 1, hip: true, steep: true,
+      tile: 0x3e4046,
+    }, 2.4, 1.6)],
+    [-8261.74, box({
+      wall: 0xb5b3b6, trim: white, door: 0xe6e2d4, frame: 0x4a5068, lights: 0x3a3e4c, rail: 1, iron, hip: true,
+      steep: true, tile: 0x3e4046,
+    }, 1.1, 1.9)],
+  ],
+  '0043739': [[-8262.34, {
+    wall: 0x9dce92, upper: 0x93c98a, trim: white, door: 0xf1f1ee, lights: 0x30343c, single: 1, bay: 1, wing: -1,
+    tile: 0x8fb588, windows: [[2.6, 1.5], [2, 1.3]], plants: [0.6, 2.2, 3.8],
+  }]],
+  '0051200': [[-8263.13, {
+    wall: 0xc9c4b6, upper: 0xa89c8e, trim: white, door: 0xa5a29c, lights: 0x4a4c50, single: 1, bay: 1, wing: -1,
+    tile: 0x77787a, shutters: 0xe9e6de, plain: -1, windows: [[2.4, 1.6], [1.6, 1.4]], plants: [5.2, 8.2],
+  }]],
+  // White in 2016. Dark with an iron balcony in 811247396177948, 2019.
+  '0093769': [[-8264.68, {
+    wall: 0x5e6862, upper: 0x56605a, trim: 0xe9e9e4, door: 0x5a5e60, bay: -1, rail: 1, iron, brick: 0x9c4a3c,
+    windows: [[2.2, 1.5], [1.3, 1.8]],
+  }]],
+  // Beige in 2016. Yellow over cream in the 2024 panoramas from Ocean
+  // Avenue, 1061507235482489 and 839089018342295, which alone show 0074004.
+  '0086389': [[-8265.94, {
+    wall: 0xd6a63c, lower: 0xd8cfae, trim: white, door: 0xddd3b4, bay: -1, hip: true, tile: 0x8a4a3c,
+    brick: 0x9c4a3c, windows: [[2.4, 1.5], [2.2, 1.5]],
+  }]],
+  '0074004': [[-8266.58, {
+    wall: 0xd9d7d0, lower: 0xd9d0aa, trim: white, door: 0xd6cca6, bay: 0, gable: 0, end: 0xd9d7d0, tile: 0x8a8880,
+    shutters: 0x33363c, windows: [[1.7, 1.4], [1.9, 1.4]],
+  }]],
+  // Clearfield Drive, west side, north to south, from the panoramas of
+  // October 8, 2026: 1604762288052489, 1678299387628463, 1687617066365467,
+  // 1640723684203654, 1803400260862961, 1453695016900371, 1594147336083224,
+  // 1099019889549190, 1844646680293663 and 29523116360710615. The first half
+  // of each front is its south half. 0064338 keeps its own wall photograph.
+  '0083973': [[-8200.32, {
+    wall: 0x705f50, trim: 0xeae7e0, door: 0x6c625a, lights: 0xd27c3c, bay: 0, brick: 0xa04c38,
+    windows: [[2.6, 1.5], [2.6, 1.5]],
+  }]],
+  // The south wall is too narrow for the garage door under its balcony.
+  '0097405': [
+    [-8201.74, box({
+      wall: 0x9b9b9d, trim: 0xf1f1ee, door: 0x9b9b9d, garage: false, rail: 1, iron: white, hip: true, steep: true,
+      tile: 0x4a4c50,
+    }, 1, 1.7)],
+    [-8201.39, box({ wall: 0x9b9b9d, trim: 0xf1f1ee, door: 0xa9adb3, hip: true, steep: true, tile: 0x4a4c50 }, 2.2, 1.7)],
+  ],
+  '0089794': [[-8202.54, {
+    wall: 0x8c93a2, trim: 0xf0f0ee, door: 0x8e949c, lights: 0x4a4e58, gable: 0, end: 0x8c93a2, tile: 0x6a6c70,
+    windows: [[1.6, 1.4], [2.4, 1.5]],
+  }]],
+  // Four houses stand in two parts: the garage under the taller south part,
+  // and a low wing standing 2.5 to 3 m forward on the north.
+  '0087946': [
+    [-8207.33, box({
+      wall: 0xb5ac9e, trim: white, door: 0xcfd2d2, frame: white, gable: 1, end: 0xe4e2dc, tile: 0x6b4c38,
+      shutters: 0xe4e0d4,
+    }, 1.5, 1.5)],
+    [-8203.79, box({
+      wall: 0xd6cdb8, trim: white, door: 0xd6cdb8, garage: false, wing: 1, tile: 0x6b4c38, brick: 0x9a4a3c,
+      plants: [3.4],
+    }, 2.3, 1.5)],
+  ],
+  '0080432': [
+    [-8208.4, box({
+      wall: 0x50697c, trim: 0xf1f1ee, door: 0xc4c8cc, gable: 1, end: 0x50697c, tile: 0x3c3e44, rail: 1,
+    }, 1.2, 1.9)],
+    [-8204.97, box({
+      wall: 0x4c6676, trim: 0xf1f1ee, door: 0x4c6676, garage: false, wing: 1, tile: 0x3c3e44,
+      plants: [0.8, 2.3, 3.8],
+    }, 2.6, 1.7)],
+  ],
+  '0064052': [[-8206.47, {
+    wall: 0x4a4c50, upper: 0x43454a, trim: 0x2a2b2e, door: 0x6b3420, glass: 0x3a4048, bay: 1,
+    windows: [[2.2, 1.4], [2.8, 1.5]],
+  }]],
+  '0048320': [
+    [-8205.83, box({ wall: 0xe6deb8, trim: 0xf3f2ee, door: 0xe2dcc6 }, 2.4, 1.5)],
+    [-8207.14, box({ wall: 0xe6deb8, trim: 0xf3f2ee, door: 0xe9e6dc, lights: 0x3a3d44 }, 1.6, 1.5)],
+  ],
+  '0063853': [[-8208.48, {
+    wall: 0xd2b3b4, trim: 0xf3efec, door: 0xd9c6c2, bay: 0, gable: 1, end: 0xcfaeb0, tile: 0x8a7f7c, brick: 0xa8503c,
+    windows: [[1.8, 1.4], [2.6, 1.5]], plants: [0.4],
+  }]],
+  '0066141': [[-8209.62, {
+    wall: 0x9a9a9f, trim: 0xf1f1ee, door: 0x9fb2b0, bay: 1, glass: 0x30343a,
+    windows: [[2.4, 1.6], [2.8, 1.8]],
+  }]],
+  '0103353': [
+    [-8213.41, box({ wall: 0xe0b356, trim: 0xf0e6c8, door: 0xe2d6b0, hip: true, steep: true, tile: 0x5a5248 }, 1.4, 1.6)],
+    [-8210.09, box({
+      wall: 0xdfae50, trim: white, door: 0xdfae50, garage: false, hip: true, steep: true, drop: 1.6, tile: 0x5a5248,
+      plants: [0.6],
+    }, 2.2, 1.5)],
+  ],
+  '0087881': [
+    [-8211.4, box({
+      wall: 0x8c9886, trim: 0xdcdcd0, door: 0x8c9886, garage: false, wing: 1, tile: 0x6a6c66,
+      plants: [0.9, 2.4, 3.9],
+    }, 2.6, 1.5)],
+    [-8214.66, box({
+      wall: 0x6f7d6c, trim: 0xdcdcd0, door: 0x4a3a2e, gable: 1, end: 0x6f7d6c, tile: 0x6a6c66,
+      shutters: 0xb5ad98,
+    }, 1.3, 1.5)],
+  ],
+  // Stepped: blue boards over a white garage storey on both walls.
+  '0087168': [
+    [-8211.56, box({
+      wall: 0x8cc2ea, lower: 0xe2e2e0, trim: 0xf3f3f0, door: 0xf4f4f2, frame: 0xbfc0c0, glass: 0x3a3e48, bay: 1,
+    }, 2.8, 1.5)],
+    [-8212.49, box({
+      wall: 0x8cc2ea, lower: 0xe2e2e0, trim: 0xf3f3f0, door: 0xf4f4f2, frame: 0xbfc0c0, glass: 0x3a3e48, bay: 1,
+    }, 1.9, 1.4)],
+  ],
+  '0093084': [[-8213.87, {
+    wall: 0xa39c8c, trim: white, door: 0x3c3e42, gables: true, end: 0x9a9486, tile: 0x77746c, bay: 0,
+    windows: [[2.2, 1.4], [2.8, 1.5]],
+  }]],
+  '0041838': [[-8213.94, {
+    wall: 0x5f6672, trim: 0xe4e4e0, door: 0xa9b0ba, fascia: 0xb9b9b5, rail: -1, iron: 0xb4b6b8,
+    windows: [[2.4, 1.6], [2.8, 1.5]], plants: [4.4],
+  }]],
 }
