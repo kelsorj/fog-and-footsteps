@@ -20,6 +20,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750353005000',
+    image: 'ulloadrives',
+    title: '41st Avenue south of Taraval',
+    note: 'Removed paving from the road and restored two trees and brick planters.',
+    walk: './#walk--8715_4308_0110384',
+    shot: '2542447179392391',
+  },
+  {
+    code: '060750353005000',
     image: 'taravalbed',
     title: '42nd Avenue south of Taraval',
     note: 'Added the brick-edged gravel bed and trim over both windows.',

@@ -205,3 +205,7 @@ Compared [41st Avenue](https://www.mapillary.com/app/?pKey=286425832954403) and 
 ### East side of 42nd Avenue south of Taraval
 
 [Photo](https://www.mapillary.com/app/?pKey=374972297091931) by bhousel on September 13, 2016, Mapillary CC BY-SA 4.0. Added the brick border, inset ring and upper window trim at 0053042. Parked vehicles obscure the garage. The gravel bed dimensions are estimates.
+
+### West side of 41st between Taraval and Ulloa
+
+[Photo](https://www.mapillary.com/app/?pKey=2542447179392391) and [neighboring view](https://www.mapillary.com/app/?pKey=180693317259406) by bhousel on September 13, 2016, Mapillary CC BY-SA 4.0. Shortened the visible paving on long approaches by an estimated 3.8 m to clear the roadway. Access lengths are unchanged. Restored the two trees and fenced brick planters at 0110384. Exact setbacks, tree sizes and camera alignment remain open.

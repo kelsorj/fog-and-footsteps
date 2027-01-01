@@ -8,6 +8,10 @@ import { shutters } from './yorbaRow'
 import { stone } from './vicenteWest'
 import type { Access } from './portalSteps'
 
+// Long approaches include the sidewalk and part of the roadway in their
+// surveyed reach. End the paving at the sidewalk and retain access lengths.
+const pavingDepth = (reach: number) => reach >= 10 ? reach - 3.8 : reach
+
 // West side of 41st from Taraval south to Ulloa. A zero door station
 // means the pedestrian entrance is on another edge of the footprint.
 const homes = new Map<string, House>([
@@ -99,7 +103,7 @@ function overhead(w: Wall, h: House, id: string, x = h.garage, cut = h.cut) {
   const y = w.b.at(...point(w, x, 0))
   const lit = ['0105340', '0137686', '0149405', '0108334', '0123155', '0144443', '0139801', '0141387', '0143901'].includes(id)
   garage(w, x, y, span, enamel, lit)
-  driveway(w, x, cut, reach, span > 4 ? 0xafa397 : 0xb8ac9e, span + 0.08)
+  driveway(w, x, cut, pavingDepth(reach), span > 4 ? 0xafa397 : 0xb8ac9e, span + 0.08)
   if (id === '0143903' || id === '0140695') {
     for (const side of [-1, 1]) {
       const u = x + side * 0.83
@@ -165,7 +169,7 @@ function highFront(w: Wall, parts: Part[], h: House, id: string, near: boolean) 
   if (!near) return
   if (door) {
     archedGate(w, door, 1.57, paint)
-    driveway(w, door, door, h.reach, 0xb3a89c, 1.58)
+    driveway(w, door, door, pavingDepth(h.reach), 0xb3a89c, 1.58)
     overhead(w, h, id)
   } else {
     overhead(w, h, id, 1.67, h.cut - 1.53)
@@ -201,7 +205,7 @@ function notched(b: Batch, lot: Building, parts: Part[], h: House, near: boolean
   }
   if (!near) return
   overhead(w, h, id)
-  driveway(side, 0.535, 0.535, h.reach + 3.12, 0xaa9383, 1.01)
+  driveway(side, 0.535, 0.535, pavingDepth(h.reach) + 3.12, 0xaa9383, 1.01)
   if (red) {
     for (const h of [34.56, 34.75, 34.94]) w.ledge(ivory, -0.68, h, 1.44, 0.043, 0.049, -0.06)
     side.ledge(0x592d2b, 0.535, 35.65, 0.96, 2.21, 0.09, 0.05)
@@ -233,7 +237,7 @@ function lower(w: Wall, h: House, id: string) {
   }
   const back = panel(w, 0, w.len, -recess)
   const y = w.b.at(...point(back, door, 0))
-  driveway(back, door, door, reach + recess, 0xa69b8b, 1.26)
+  driveway(back, door, door, pavingDepth(reach) + recess, 0xa69b8b, 1.26)
   if (recess) {
     back.ledge(id === '0108334' ? 0xaeb6bc : 0x322f32, door, y + 1.06, width - 0.08, 2.42, 0.09, 0.05)
     back.ledge(iron, door, y + 1.52, 0.46, 0.67, 0.04, 0.12)
@@ -244,9 +248,17 @@ function lower(w: Wall, h: House, id: string) {
     const tall = id === '0105340' || id === '0110384'
     for (const s of [-1, 1]) {
       if (s === 1 && (id === '0108334' || id === '0139681')) continue
-      shrub(w, door + s * 1.29, 1.39, tall ? 2.93 : 1.54)
+      if (id === '0110384') {
+        const u = door + s * 1.44, ground = w.b.at(...point(w, u, 1.36))
+        w.ledge(0x8e4738, u, ground + 0.21, 1.18, 0.45, 1.02, 0.66)
+        for (let i = -2; i <= 2; i++)
+          w.ledge(ivory, u + i * 0.21, ground + 0.57, 0.049, 0.29, 0.05, 1.12)
+        w.ledge(ivory, u, ground + 0.57, 1.03, 0.045, 0.055, 1.12)
+        w.b.post(0x554431, ...w.pt(u, ground, 1.43), 2.68, 0.11)
+        w.b.solid('crown', 0x364632, ...w.pt(u, ground + 3.02, 1.43), 2.43, 2.54, 2.15)
+      } else shrub(w, door + s * 1.29, 1.39, tall ? 2.93 : 1.54)
       const grass = id === '0105340' ? 0x657246 : 0x7e5441
-      if (id === '0105340' || id === '0141387') driveway(w, door + s * 1.18, door + s * 1.18, reach, grass, 1.02)
+      if (id === '0105340' || id === '0141387') driveway(w, door + s * 1.18, door + s * 1.18, pavingDepth(reach), grass, 1.02)
     }
   }
   if (id === '0141387') {
