@@ -19,6 +19,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750354004001',
+    image: 'santiago44',
+    title: '44th Avenue below Santiago',
+    note: 'Added the stepped parapet and garage canopy and shortened driveway paving.',
+    walk: './#walk--8978_4049_0064477',
+    shot: '276708507512005',
+  },
+  {
     code: '060750354004007',
     image: 'ulloa45',
     title: '45th Avenue below Ulloa',

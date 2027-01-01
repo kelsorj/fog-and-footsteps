@@ -277,7 +277,17 @@ function paired(b: Batch, lot: Building, parts: Part[], h: Home, near: boolean) 
     }
   }
   if (tile && h.roof === 'gable') tileEdge(left ? r : l, eave)
-  if (s === 'mint') railing(w, w.len / 2, y, w.len, 0.49, ivory)
+  // Mapillary 276708507512005 shows a stepped cap and a canopy above the garage.
+  if (s === 'pink') {
+    w.ledge(paint, w.len * 0.27, h.peak + 0.1, w.len * 0.54, 0.22, 0.28, 0.04)
+    w.ledge(trim, w.len * 0.27, h.peak + 0.21, w.len * 0.54, 0.08, 0.3, 0.05)
+    w.ledge(trim, w.len * 0.77, h.peak - 0.09, w.len * 0.46, 0.115, 0.26, 0.06)
+    w.ledge(0x73544a, w.len * 0.27, y + 0.42, w.len * 0.54, 0.13, 0.87, 0.43)
+  }
+  if (s === 'mint') {
+    w.ledge(paint, w.len / 2, y - 0.09, w.len, 0.18, 0.65, 0.3)
+    railing(w, w.len / 2, y, w.len, 0.59, ivory)
+  }
   if (s === 'french') {
     const behind = panel(w, 0, w.len, -h.recess)
     behind.ledge(0x49352b, door, gate + 1.13, h.width + 0.1, 2.28, 0.058, 0.11)
@@ -323,7 +333,9 @@ function paired(b: Batch, lot: Building, parts: Part[], h: Home, near: boolean) 
 }
 
 export function santiago44West(b: Batch, lot: Building, near: boolean, access?: Access) {
-  const h = homes.get(lot.id), parts: Part[] = []
+  const site = homes.get(lot.id), parts: Part[] = []
+  // Leave the sidewalk between the curb and the private paving.
+  const h = site && { ...site, reach: site.reach - 2.75 }
   if (lot.id === '0060018') {
     if (lot.p.length !== 11 || lot.p[0][0] !== -8992.63) return
     bands(b, lot, parts, near)

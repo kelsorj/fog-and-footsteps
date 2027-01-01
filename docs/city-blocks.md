@@ -139,3 +139,7 @@ Compared [41st Avenue](https://www.mapillary.com/app/?pKey=286425832954403) and 
 ### 45th Avenue south of Ulloa
 
 [North view location](https://www.mapillary.com/app/?pKey=1802476643280295) by andrewsnow on July 10, 2016 and [midblock](https://www.mapillary.com/app/?pKey=474389586976167) by mmarinho on December 15, 2019, Mapillary CC BY-SA 4.0. Shortened private paving by an estimated 2.85 m on both sides. Precise curb cuts, sidewalk widths and centerline markings remain open.
+
+### West side of 44th Avenue south of Santiago
+
+[Adjacent view](https://www.mapillary.com/app/?pKey=1375363779490131) and [pink house](https://www.mapillary.com/app/?pKey=276708507512005) by bhousel on September 13, 2016, Mapillary CC BY-SA 4.0. Shortened private paving by an estimated 2.75 m and added the stepped parapet, garage canopy and adjacent balcony slab. Exact curb cuts, sidewalk widths and facade alignment remain open.
