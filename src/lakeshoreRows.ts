@@ -1717,8 +1717,8 @@ export const lakeshoreRows: Record<string, [number, RowFront, number?][]> = {
     tile: 0x4a4d54, fascia: 0x3a3238, glass: 0xb4b6b8, windows: [[2, 1.4], [2.8, 1.5]],
   }]],
   // Block 060750331004015 between Ocean Avenue and Eucalyptus Drive, from
-  // the right camera on Everglade Drive and the left camera on Springfield
-  // Drive of the 2016 drive, which went north on both. The address points
+  // the right camera of the 2016 drive, which went north on Everglade Drive
+  // and south on Springfield Drive. The address points
   // number the rows 110 to 160 Everglade and 111 to 151 Springfield; each
   // row was counted from its corner house on Ocean Avenue, and the stepped
   // footprints are the houses photographed with a part standing forward.
