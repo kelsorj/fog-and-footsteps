@@ -1635,4 +1635,85 @@ export const lakeshoreRows: Record<string, [number, RowFront, number?][]> = {
     }, 3.4, 1.8)],
     [-8076.89, box({ wall: 0x98a2c0, trim: white, door: 0xeff0f2, double: true, fascia: white }, 2.6, 1.3)],
   ],
+  // Block 060750331004014, between Havenside and Everglade Drives from
+  // Ocean Avenue to Eucalyptus Drive, from the 2016 drive, which went north
+  // on both streets. Each house is fixed by its number: the address points
+  // of OpenStreetMap put 110 to 150 Havenside and 111 to 151 Everglade on
+  // these footprints, and 151 is on the front of the plum house.
+  // Havenside Drive, east side. Only two right-camera frames are cached,
+  // 316446886497988 and 796326574328962, which show 130 to 150 and the
+  // corner house; 110 is read from the front camera frame 210895113880276
+  // at 25 m. The row faces west, so each wall starts at its north end.
+  // 110: a low north wing with one tall window, and a garage under a
+  // balcony on the south, below a steep dark roof. Its quoins are not drawn.
+  '0067278': [[-8049.13, {
+    wall: 0xcfd0d4, trim: white, door: 0xc9cacd, frame: white, lights: 0x3a3c42, single: 1, wing: -1, eave: 1.9,
+    hip: true, steep: true, tile: 0x4e4f54, rail: 1, windows: [[2, 1.6], [1.2, 1.7]],
+  }]],
+  // 130: a white boarded balcony across the front, over two white doors
+  // between brick planters.
+  '0086762': [[-8051.44, {
+    wall: 0xb6bcb2, trim: white, door: 0xeceef0, frame: 0xd9dcdf, band: white, hip: true, tile: 0x55585c,
+    brick: 0xa04a48, windows: [[2.6, 1.4], [2.8, 1.4]],
+  }]],
+  // 140: greige over a grey-purple garage storey, with burgundy roof edges.
+  // The boarded room on its roof stands back from the front in the
+  // photograph and is drawn flush.
+  '0085521': [[-8052.53, {
+    wall: 0xcbc8bc, lower: 0x7c7a8a, trim: white, door: 0x777484, frame: 0xcfccc4, bay: 0, fascia: 0x8a2c44,
+    drop: 1.3, third: [], brick: 0xb09078, windows: [[3, 1.4], [2.3, 1.4]],
+  }]],
+  // 150: the north half stands out over its garage and the south half
+  // stops half a metre lower. Both roofs are flat.
+  '0052061': [[-8053.56, {
+    wall: 0xb8a288, trim: 0xeee8da, door: 0xc9ad84, frame: 0xeee8da, bay: -1, wing: 1, eave: 0.5, tile: 0xcfc6b4,
+    fascia: 0xd8ccb4, windows: [[3.1, 1.7], [1.7, 1.6]], plants: [0.7],
+  }]],
+  // 1720 Eucalyptus Drive, the pink corner house: its garage is on
+  // Havenside under a gable, and a lower gabled wing stands 2.3 m forward
+  // on the south. The red pilasters and window bars of the wing, and the
+  // entry on Eucalyptus Drive, are not drawn.
+  '0024442': [
+    [-8052.49, box({
+      wall: 0xf3c3cf, trim: 0xdd4a6a, door: 0xf6c9d2, frame: 0xdd4a6a, gable: 1, end: 0xf3c3cf, tile: 0x4a4a50,
+      glass: 0x30323a,
+    }, 1.9, 1.4)],
+    [-8055.2, box({
+      wall: 0xf3c3cf, trim: 0xdd4a6a, door: 0xf3c3cf, garage: false, gable: 1, end: 0xf3c3cf, tile: 0x4a4a50,
+      fascia: 0xf3c3cf, glass: 0x30323a, brick: 0x8a4a48, drop: 1.2, third: [],
+    }, 1.5, 1.6)],
+  ],
+  // Everglade Drive, west side, from the left camera, north to south:
+  // 277353787456195, 272312854399777, 507941523575878, 1684978015043143 and
+  // 144121291018550. The row faces east, so each wall starts at its south
+  // end.
+  // 111: sage under a steep grey roof, with one two-car door, an iron
+  // balcony on the south and a bay on the north. The small pediment over
+  // the bay and its quoins are not drawn.
+  '0062310': [[-7998.6, {
+    wall: 0xbfc4ac, trim: 0xe6e2d4, door: 0xe0d9c8, frame: 0xe6e2d4, single: -1, double: true, bay: 1, hip: true,
+    steep: true, tile: 0x56585c, rail: -1, iron, windows: [[1.4, 1.7], [2.7, 1.7]],
+  }]],
+  // 121: taupe, with a sage boarded bay on the north.
+  '0089488': [[-7999.24, {
+    wall: 0xb0a397, trim: 0xf0eee6, door: 0xa4968c, frame: 0xe6e2d6, bay: 1, upper: 0xb6b8a2, hip: true,
+    tile: 0x4a4a50, glass: 0xa8acb0, windows: [[2.3, 1.6], [3.3, 1.7]],
+  }]],
+  // 131: cream over two roller doors, with taupe frames.
+  '0094252': [[-8000.26, {
+    wall: 0xdddccb, trim: 0x968c82, door: 0xcfcdbd, frame: 0xa89e90, bay: 0, hip: true, tile: 0x6c707a,
+    fascia: 0xe8e6da, glass: 0xb9bcbc, windows: [[2.6, 1.4], [2.6, 1.5]], plants: [4],
+  }]],
+  // 141: cream over sage boards, with a sage boarded balcony front across
+  // the house and brick piers beside the doors.
+  '0085991': [[-8001.63, {
+    wall: 0xdedfd8, lower: 0xa0a89a, trim: white, door: 0xdcddd6, frame: 0xeeeeea, lights: 0x1e2028, bay: 1,
+    band: 0xa9b0a6, hip: true, tile: 0x4c4e54, fascia: 0xe4e4dc, glass: 0xb4b8bc, brick: 0xa85a52,
+    windows: [[2.9, 1.35], [2.7, 1.45]],
+  }]],
+  // 151: plum, with a redwood boarded bay on the north and glazed doors.
+  '0081963': [[-8002.02, {
+    wall: 0x554c55, trim: 0x3a3238, door: 0x8e949a, frame: 0xf0f0ee, bay: 1, upper: 0x5e3430, hip: true,
+    tile: 0x4a4d54, fascia: 0x3a3238, glass: 0xb4b6b8, windows: [[2, 1.4], [2.8, 1.5]],
+  }]],
 }

@@ -201,6 +201,9 @@ export type RowFront = {
   gate?: number
   // No window over this half.
   blank?: Side
+  // A boarded balcony front in this colour across the house under the
+  // upper windows, with slim posts up to the eave.
+  band?: number
 }
 
 // Fronts seen beside or behind the centre of the lead photographs.
@@ -1037,18 +1040,21 @@ export function rowFront(w: Wall, base: number, roofline: number, near: boolean,
   }
   if (s.gable === 0) gable(0, w.len, s.bay === undefined ? 0 : 0.48, 1.7)
   if (s.hip) {
-    const o = (s.rail === 0 ? 0.95 : s.bay === undefined ? 0 : 0.48) + 0.4
+    const o = (s.rail === 0 ? 0.95 : s.bay === undefined && s.band === undefined ? 0 : 0.48) + 0.4
     // With a drop the hip climbs from the eave to the measured roofline.
     const rise = s.drop ?? 1.1, inset = s.drop ? 2.3 : 1.7, back = s.drop ? -3.4 : -2.6
-    const a = w.pt(-0.3, top, o), b = w.pt(w.len + 0.3, top, o)
+    // Beside a wing a steep roof covers the taller half alone.
+    const l = s.steep && !s.solo && s.wing === -1 ? half : -0.3
+    const r = s.steep && !s.solo && s.wing === 1 ? half : w.len + 0.3
+    const a = w.pt(l, top, o), b = w.pt(r, top, o)
     if (s.steep) {
       // The slope faces the street only and ends square against its neighbours.
       // Over a third storey it climbs the whole drop.
       const up = top + (s.drop ?? 1.35)
-      const c = w.pt(w.len + 0.3, up, o - 0.95), d = w.pt(-0.3, up, o - 0.95)
+      const c = w.pt(r, up, o - 0.95), d = w.pt(l, up, o - 0.95)
       w.b.quad('flat', tile, a, b, c, d)
-      w.b.triangle('flat', tile, w.pt(-0.3, top, o - 0.95), a, d)
-      w.b.triangle('flat', tile, b, w.pt(w.len + 0.3, top, o - 0.95), c)
+      w.b.triangle('flat', tile, w.pt(l, top, o - 0.95), a, d)
+      w.b.triangle('flat', tile, b, w.pt(r, top, o - 0.95), c)
       if (s.drop) upperWindows(o - 0.3, true)
     } else {
       const c = w.pt(w.len - inset, top + rise, back), d = w.pt(inset, top + rise, back)
@@ -1056,9 +1062,15 @@ export function rowFront(w: Wall, base: number, roofline: number, near: boolean,
       w.b.triangle('flat', tile, w.pt(-0.3, top, back - 2), a, d)
       w.b.triangle('flat', tile, b, w.pt(w.len + 0.3, top, back - 2), c)
     }
-    w.ledge(fascia, w.len / 2, top, w.len + 0.6, 0.12, 0.16, o)
+    w.ledge(fascia, (l + r) / 2, top, r - l, 0.12, 0.16, o)
   }
   if (s.rail === 0) gallery(floor, top, true)
+  if (s.band !== undefined) {
+    w.ledge(s.band, w.len / 2, floor + 0.5, w.len + 0.08, 1, 0.54, 0.27)
+    w.ledge(s.trim, w.len / 2, floor + 1.02, w.len + 0.14, 0.06, 0.6, 0.3)
+    if (near) for (const u of [0.05, w.len / 2, w.len - 0.05])
+      w.ledge(s.trim, u, (floor + 1 + top) / 2, 0.08, top - floor - 1, 0.08, 0.5)
+  }
   for (let i = 0; i < count; i++) {
     const side: Side = s.solo || i ? 1 : -1
     const start = i * half
@@ -1149,15 +1161,17 @@ export function rowFront(w: Wall, base: number, roofline: number, near: boolean,
       continue
     }
     const door = s.double ? 4.9 : 2.9, panes = s.double ? 8 : 4
-    w.face('flat', frame, u - door / 2 - 0.09, base, door + 0.18, floor - base - 0.12, 0.03)
-    w.face('flat', s.door, u - door / 2, base, door, floor - base - 0.22, 0.05)
+    // A two-car door wider than its half runs on under the other half.
+    const g = !s.double || s.solo || half >= door + 0.2 ? u : side < 0 ? door / 2 + 0.35 : w.len - door / 2 - 0.35
+    w.face('flat', frame, g - door / 2 - 0.09, base, door + 0.18, floor - base - 0.12, 0.03)
+    w.face('flat', s.door, g - door / 2, base, door, floor - base - 0.22, 0.05)
     if (near) for (let j = 0; j < panes; j++) {
-      if (j < 4) w.face('flat', frame, u - door / 2, floor - 0.72 - j * 0.49, door, 0.025, 0.07)
+      if (j < 4) w.face('flat', frame, g - door / 2, floor - 0.72 - j * 0.49, door, 0.025, 0.07)
       if (s.lights !== undefined)
-        w.face('flat', s.lights, u - door / 2 + 0.11 + j * door / panes, floor - 0.63, door / panes - 0.22, 0.29, 0.08)
+        w.face('flat', s.lights, g - door / 2 + 0.11 + j * door / panes, floor - 0.63, door / panes - 0.22, 0.29, 0.08)
     }
     if (s.brick !== undefined && !s.solo)
-      for (const dx of [-1, 1]) w.ledge(s.brick, u + dx * (door / 2 + 0.3), grade + 0.38, 0.34, 0.76, 0.3, 0.15)
+      for (const dx of [-1, 1]) w.ledge(s.brick, g + dx * (door / 2 + 0.3), grade + 0.38, 0.34, 0.76, 0.3, 0.15)
   }
   if (near) for (const u of s.plants ?? []) shrub(w, u, 0.9, 1.45)
 }
