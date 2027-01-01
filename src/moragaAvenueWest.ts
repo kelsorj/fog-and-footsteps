@@ -1,5 +1,5 @@
 import { type Batch, type Building, Wall } from './geometry'
-import { arch, garage, iron, ivory, panel, paneled, point, roundel, shrub, volume, windowPane, type Part } from './houseDetails'
+import { arch, garage, iron, ivory, panel, paneled, point, railing, roundel, shrub, volume, windowPane, type Part } from './houseDetails'
 import { block, gate } from './surveyDetails'
 import { driveway } from './forestView'
 import { balcony, rowHouse, roomRoof, shortHip, type AvenueHouse as House } from './rowHouse'
@@ -163,6 +163,10 @@ function finish(w: Wall, left: Wall, right: Wall, h: House, id: string) {
     else windowPane(r, x, eave - (tall ? 2.65 : 2.3), span, tall ? 2.11 : 1.71, span > 2 ? 3 : 2, 0.037,
       ['0134531', '0153874', '0132638'].includes(id) ? trim : ivory)
     if (rail?.[0] === i) balcony(r, span + 0.46, eave - 2.81, rail[1], id === '0107186')
+    if (id === '0035204') {
+      if (i === 0) railing(r, x, eave - 2.39, span + 0.04, 0.24, iron)
+      else r.ledge(ivory, x, eave - 2.4, span + 0.28, 0.11, 0.34, 0.15)
+    }
     if (id === '0035204' || (i === 1 && id === '0154094'))
       r.ledge(ivory, x, eave - (id === '0035204' ? 0.46 : 2.51), span + 0.47, 0.099, 0.39, 0.16)
     if (['0134993', '0136509', '0134161', '0062901', '0052746', '0116394', '0137301'].includes(id))
@@ -204,7 +208,9 @@ function lower(w: Wall, h: House, id: string) {
   const { door: u, garage: g, span, enamel, cut, reach, paint, trim = ivory, recess = 0, width = 1.46 } = h
   const y = w.b.at(...point(w, g, 0))
   const drive = ['0132638', '0136509', '0081305'].includes(id) ? 0xa2635c : 0xb9b4a9
-  driveway(w, g, cut, reach, drive, span + 0.39)
+  // Stop at the sidewalk without changing the angle of the garage approach.
+  const depth = reach - 3.8
+  driveway(w, g, g + (cut - g) * depth / reach, depth, drive, span + 0.39)
   if (['0134125', '0136509', 'gray', '0062901', '0081305', '0052746', '0116394', '0049994', '0134531', '0137301', '0154094', '0132638'].includes(id))
     paneled(w, g, span, y, trim, enamel)
   else garage(w, g, y, span, enamel, id === '0035204' || id === '0099114')
@@ -213,7 +219,7 @@ function lower(w: Wall, h: House, id: string) {
   if (id === '0132638') return
   const at = panel(w, 0, w.len, -recess)
   const floor = w.b.at(...point(at, u, 0))
-  driveway(at, u, u, reach + recess, drive, width)
+  driveway(at, u, u, depth + recess, drive, width)
   if (id === '0153874') {
     at.face('flat', 0x49352d, u - 0.54, floor - 0.26, 1.08, 2.48, 0.043)
     arch(w, u, floor, width / 2, 2.11, 0.26, 0.07, paint, trim)

@@ -509,3 +509,7 @@ Compared [41st Avenue](https://www.mapillary.com/app/?pKey=286425832954403) and 
 ### 41st Avenue north of Vicente
 
 [West frontage](https://www.mapillary.com/app/?pKey=893714824527248) and [next angle](https://www.mapillary.com/app/?pKey=460661971882191) by bhousel, September 13, 2016, Mapillary CC BY-SA 4.0. Shortened private paving by an estimated 3.8 m, keeping its direction. The two garage pairs use their shared midpoint to keep both strips parallel. Camera offsets and individual setbacks remain open.
+
+### 41st Avenue south of Moraga
+
+[West frontage](https://www.mapillary.com/app/?pKey=517312495939098) and [next angle](https://www.mapillary.com/app/?pKey=222753586290438) by bhousel, September 13, 2016, Mapillary CC BY-SA 4.0. Shortened private paving by an estimated 3.8 m, keeping its direction. Restored the yellow house’s dark window guard and projecting right sill. Porch roofs and gate styles need review. Camera offsets and individual setbacks remain open.

@@ -23,6 +23,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750351023005',
+    image: 'moraga41paving',
+    title: '41st Avenue south of Moraga',
+    note: 'Cleared paving off the roadway and added the yellow house’s window guard.',
+    walk: './#walk--8568_2887_0035204',
+    shot: '517312495939098',
+  },
+  {
     code: '060750353005003',
     image: 'vicente41paving',
     title: '41st Avenue north of Vicente',
