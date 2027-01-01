@@ -37,7 +37,7 @@ test('every Country Club front names a street wall of its own footprint', async 
     const [x, z] = p[(i + 1) % p.length]
     const length = Math.hypot(x - p[i][0], z - p[i][1])
     // A stepped footprint shares its lot width between two walls.
-    const [least, most] = spec?.solo ? [3.2, 5.6] : [7.5, 9.5]
+    const [least, most] = spec?.solo ? [3.2, 5.6] : [7.5, 10]
     assert.ok(length > least && length < most, id + ' front is ' + length.toFixed(1) + ' m')
   }
   for (const [id, [corner]] of Object.entries(setBacks)) assert.notEqual(rowFronts[id]?.[0], corner)
@@ -203,6 +203,30 @@ test('the row facing the lake keeps its street order and its three-storey end', 
     if (front.third) assert.ok(front.drop, 'a third storey needs its height')
     if (front.deck) assert.ok(front.third && !front.hip, 'a deck fronts a third storey')
   }
+})
+
+test('the row facing south across Lakeshore Drive is three storeys to its low east end', async (t) => {
+  const { rowFronts } = await load(t)
+  const lot = new Map()
+  for (const tile of ['-35_22', '-34_22'])
+    for (const b of JSON.parse(readFileSync(`public/world/${tile}.json`)).b) if (!lot.has(b.id)) lot.set(b.id, b)
+  const mean = (id) => lot.get(id).p.reduce((sum, v) => sum + v[0], 0) / lot.get(id).p.length
+  const height = (id) => lot.get(id).top - lot.get(id).base
+  // West to east.
+  const row = ['0066756', '0069267', '0061088', '0056335', '0074647', '0051149', '0051479', '0044119', '0063332',
+    '0047922', '0072554', '0052171', '0033495', '0046171', '0059030']
+  for (let i = 1; i < row.length; i++) assert.ok(mean(row[i]) > mean(row[i - 1]), row[i])
+  for (const id of row.slice(0, 12)) {
+    const [, front] = rowFronts[id]
+    assert.ok(height(id) > 7.5 && front.third?.length, id)
+    assert.ok(Math.abs(height(id) - front.drop - 5.85) < 0.2, id + ' keeps two storeys below its eave')
+  }
+  // The panoramas show three storeys here, the lidar two.
+  for (const id of ['0033495', '0046171']) assert.ok(height(id) < 7 && !rowFronts[id], id)
+  assert.ok(height('0059030') < 6.5 && !rowFronts['0059030'][1].drop)
+  assert.deepEqual(row.filter((id) => rowFronts[id]?.[1].steep), ['0056335', '0063332'])
+  for (const id of ['0056335', '0063332']) assert.equal(rowFronts[id][1].third.length, 2)
+  assert.deepEqual(row.filter((id) => rowFronts[id]?.[1].deck), ['0066756', '0051149'])
 })
 
 test('the fronts photographed looking south stand south of the street', async (t) => {

@@ -835,6 +835,67 @@ export const rowFronts: Record<string, [number, RowFront]> = {
     drop: 2.8, third: [[2.2, 1.4], [2.2, 1.4]], deck: true, windows: [[2.6, 1.6], [2.6, 1.6]],
     plants: [0.5, 8.1],
   }],
+  // The row facing south across Lakeshore Drive, west to east, all three
+  // storeys, from 2917350451956883, 1732185217868647, 898449545530419,
+  // 1731150347672020, 1963651880773604 and 1213356599870821. 0069267 and
+  // 0061088 are seen only at an angle.
+  '0066756': [-8695.31, {
+    wall: 0x8794a0, trim: 0xf1efe8, door: 0x8e959c, lights: 0x4a4f55, fascia: 0xa39a88, iron: 0x8794a0,
+    rail: 1, drop: 3.1, third: [[1.6, 1.2], [1.6, 1.2]], deck: true, windows: [[2.4, 1.6], [2.2, 1.7]],
+  }],
+  '0069267': [-8683.63, {
+    wall: 0xe9e3d0, trim: 0xf3f1ea, door: 0xeeeae0, lights: 0x4a4540, tile: 0x8f8878, fascia: 0x8f8878,
+    gable: -1, drop: 2.3, third: [[2.6, 1.3]], windows: [[2.6, 1.5], [2.4, 1.5]],
+  }],
+  '0061088': [-8671.05, {
+    wall: 0xc9bba6, upper: 0xeeeae0, trim: 0xf1efe8, door: 0xeeeae2, lights: 0x4a4540, fascia: 0x8a7e70,
+    bay: -1, rail: 1, drop: 2.1, third: [[1.6, 1.2], [1.8, 1.2]], windows: [[2.2, 1.6], [2, 1.8]],
+  }],
+  '0056335': [-8658.3, {
+    wall: 0xe9e6dc, trim: 0xf3f1ea, door: 0xeeece6, lights: 0x4a4d55, tile: 0x66594e,
+    hip: true, steep: true, drop: 2.8, third: [[1.9, 1.3], [1.9, 1.3]], windows: [[2.6, 1.6], [2.6, 1.6]],
+    plants: [0.5, 8.5],
+  }],
+  '0074647': [-8644.86, {
+    wall: 0xcdbb9c, upper: 0xeeeae0, end: 0xeeeae0, trim: 0xf1efe8, door: 0xeeece6, tile: 0x7a7068,
+    fascia: 0x7a7068, bay: -1, gable: -1, drop: 2, third: [[1.7, 1.3], [1.7, 1.3]],
+    windows: [[2, 1.5], [1.9, 1.5]],
+  }],
+  '0051149': [-8632.48, {
+    wall: 0x566e6d, trim: 0xeeeeea, door: 0xeeece6, lights: 0x3a3d44, shutters: 0xeeeeea, fascia: 0x42595a,
+    iron: 0x42595a, drop: 2.4, third: [[2.4, 1.4], [2.4, 1.4]], deck: true, windows: [[1.7, 1.5], [1.7, 1.5]],
+  }],
+  '0051479': [-8620.31, {
+    wall: 0x7890ab, trim: 0xf1f1ee, door: 0xeeeeea, fascia: 0x5a6f8c,
+    drop: 2.2, third: [[1.8, 1.3], [1.8, 1.3]], windows: [[3.4, 1.5], [3.4, 1.5]],
+  }],
+  '0044119': [-8608.22, {
+    wall: 0x707b87, trim: 0xe6e8ea, door: 0x3a3f47, frame: 0x4a505a,
+    drop: 2.7, third: [[2.8, 1.2]], windows: [[2.6, 1.5], [2.4, 1.5]],
+  }],
+  '0063332': [-8595.87, {
+    wall: 0x6f7177, trim: 0xf1efe8, door: 0x77695e, shutters: 0xf1efe8, tile: 0x3f4249,
+    hip: true, steep: true, drop: 2.2, third: [[1.8, 1.2], [1.8, 1.2]], windows: [[1.6, 1.5], [1.6, 1.5]],
+  }],
+  '0047922': [-8584.15, {
+    wall: 0x7189a8, trim: 0xf1f1ee, door: 0x6f8096, frame: 0x5f7390, fascia: 0x566c8a,
+    rail: 0, drop: 2.2, third: [[3.6, 1.4]], windows: [[3.4, 1.5], [3.4, 1.5]],
+  }],
+  '0072554': [-8571.68, {
+    wall: 0xa9abab, trim: 0xf1efe8, door: 0xeeeeea, lights: 0xcfd6da, shutters: 0x2b3242, tile: 0x7c7f83,
+    fascia: 0x7c7f83, gable: -1, drop: 3.1, third: [[1.5, 1.3], [1.5, 1.3]],
+    windows: [[1.7, 1.5], [1.7, 1.5]],
+  }],
+  '0052171': [-8559.66, {
+    wall: 0xe9e6d8, trim: 0xf3f1ea, door: 0xeeece6, lights: 0x4a4f55, glass: 0x6f8a8c, shutters: 0x4a545c,
+    drop: 2.6, third: [[3.2, 1.3]], windows: [[1.8, 1.8], [1.8, 1.8]],
+  }],
+  // 0033495 and 0046171 show three storeys too, but measure 6.6 and 6.4 m
+  // and keep their walls until the heights are surveyed.
+  '0059030': [-8523.26, {
+    wall: 0x8a9aa8, trim: 0xf1efe8, door: 0xcfd6da, lights: 0xe4e8ea, tile: 0x6f767c, brick: 0x8c4a3d,
+    hip: true, windows: [[2.2, 1.5], [2.2, 1.6]],
+  }],
 }
 
 // Second street wall of a stepped footprint.
