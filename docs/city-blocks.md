@@ -71,3 +71,7 @@ At 0038944 the [44th Avenue entry](https://www.mapillary.com/app/?pKey=295766908
 Used [the blue house](https://www.mapillary.com/app/?pKey=500167869575513) photographed by marker_geo1 on September 11, 2024, Mapillary CC BY-SA 4.0, to update 0108110. Added siding, a gabled bay, window rails, garage and arched gate. A tree in the model obscures the upper floor and is absent from this view in the photograph. Its location, the driveway and bay depth remain open.
 
 Follow-up for 0108110 using two angles of the same September 2024 panorama. Removed the tree obscuring the blue front and reduced the canopy beside the adjacent gate. Tree size is approximate and later planting is unknown.
+
+### 47th Avenue east side
+
+Compared [the red balcony and blue house](https://www.mapillary.com/app/?pKey=578349093324087) and [the view from the north](https://www.mapillary.com/app/?pKey=316605766522225) by bhousel on September 13, 2016, Mapillary CC BY-SA 4.0. Updated 0140935 and 0053539 with garage doors, gates, projected upper windows, balcony and shutters. Setbacks, roof slopes, utility pole and current finishes remain open.

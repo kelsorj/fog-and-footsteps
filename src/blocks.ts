@@ -19,6 +19,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750354003004',
+    image: 'eastpair',
+    title: '47th Avenue balcony and shutters',
+    note: 'Restored the red balcony and garage and added white shutters to the blue neighbor.',
+    walk: './#walk--9312_4505_0140935',
+    shot: '578349093324087',
+  },
+  {
     code: '060750354005003',
     image: 'bluecurb',
     title: '46th Avenue curb trees',

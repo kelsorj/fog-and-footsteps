@@ -1,5 +1,6 @@
 import type { Wall } from './geometry'
-import { arch, garage } from './houseDetails'
+import { arch, garage, panel, windowPane } from './houseDetails'
+import { balcony } from "./rowHouse"
 
 // West side of 47th Avenue. bhousel 316005516820335 and 369702814421529.
 export function fortySeventh(w: Wall, base: number, top: number, near: boolean, gable: boolean) {
@@ -47,4 +48,33 @@ export function fortySeventh(w: Wall, base: number, top: number, near: boolean, 
         w.b.solid('crown',0x344628,...w.pt(1.02+(u>4?2.76:0),ground+1.63+j*0.44,1.04),2.05-j*0.35,0.65,1.19)
     }
   }
+}
+
+// East side, bhousel 578349093324087 and 316605766522225.
+export function eastPair(w: Wall, base: number, top: number, near: boolean, red: boolean) {
+  const [x,,z] = w.pt(w.len/2,0)
+  const floor = w.b.at(x,z)
+  const paint = red ? 0xe7d9d2 : 0x668598
+  const trim = red ? 0x922538 : 0xf3eee5
+  const left = w.len * .24, right = w.len * .75
+  w.face('flat',paint,0,base-1,w.len,top-base+1,.01)
+  w.ledge(paint,right,top-1.52,w.len/2,3.04,.46,.22)
+  garage(w,left,floor,red ? 2.69 : 2.95,trim,red)
+  const width = red ? 1.49 : 2.23
+  w.face('flat',0x28262a,right-width/2,floor-.19,width,2.54,.045)
+  for (const u of [left,right]) {
+    const depth = u === right ? .46 : .03
+    windowPane(w,u,top-2.39,1.89,1.79,red ? 3 : 2,depth,trim)
+    if (red) w.ledge(trim,u,top-.47,2.21,.12,.29,depth+.09)
+    else for (const sign of [-1,1]) {
+      const center = u + sign*1.21
+      w.ledge(trim,center,top-1.49,.47,1.82,.08,depth+.06)
+      if (near) for (let j=0;j<9;j++)
+        w.ledge(0xc7c5c4,center,top-2.27+j*.19,.39,.085,.04,depth+.12)
+    }
+  }
+  if (red) balcony(panel(w,w.len/2,w.len,.46),2.6,top-2.39,trim,true)
+  if (!near) return
+  for (let i=0;i<=9;i++)
+    w.ledge(0x514952,right-width/2+i*width/9,floor+1.15,.04,2.3,.05,.095)
 }
