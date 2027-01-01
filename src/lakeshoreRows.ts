@@ -1532,4 +1532,107 @@ export const lakeshoreRows: Record<string, [number, RowFront, number?][]> = {
       wall: 0xa9abb9, trim: 0x4e5676, door: 0x9a9caa, hip: true, tile: 0x5a5a58, shutters: 0x4e5676, rail: 1, iron,
     }, 1.3, 1.6)],
   ],
+  // Block 060750331004013, between Westmoorland and Havenside Drives from
+  // Ocean Avenue to Eucalyptus Drive, from the left camera of the 2016
+  // drive, which went south on Westmoorland and north on Havenside. Each
+  // house is fixed by its number: the address points of OpenStreetMap put
+  // 110 to 170 Westmoorland and 111 to 161 Havenside on these footprints,
+  // and 150, 170, 141, 151 and 161 are painted on the kerb or the front.
+  // Westmoorland Drive, east side, north to south: 497844211416091,
+  // 372186780886171, 150097540398764, 317543716381030, 123833213046671,
+  // 229976385554335 and 511841400225294. The row faces west, so each wall
+  // starts at its north end.
+  // 110: grey-beige over a burgundy brick garage storey.
+  '0065441': [[-8123.66, {
+    wall: 0xbfb6b2, lower: 0x6a2030, trim: white, door: 0xe6e3dc, frame: white, lights: 0x23262c, bay: -1,
+    fascia: white, windows: [[2.6, 1.6], [1.7, 1.5]],
+  }]],
+  // 120. The dark boarded band under its north window is not drawn.
+  '0060145': [[-8124.81, {
+    wall: 0xacb1b5, trim: white, door: 0xe4e4e2, frame: white, lights: 0x23262c, bay: -1, fascia: white,
+    windows: [[2.3, 1.5], [2.5, 1.5]],
+  }]],
+  // 130: a gable over each half, the north one on a bay.
+  '0093479': [[-8125.62, {
+    wall: 0xd0d1cd, trim: white, door: 0xe6e6e2, frame: white, lights: 0x23262c, bay: -1, gables: true,
+    end: 0xd6d7d3, tile: 0x6a6c6e, glass: 0x2e3034, windows: [[2.7, 1.4], [2.1, 1.4]], plants: [0.5, 4.1, 7.7],
+  }]],
+  // 140: white boards, with a balcony before the south window.
+  '0089172': [[-8126.78, {
+    wall: 0xe9ebec, trim: white, door: 0xf1f1ee, frame: 0xd4d6d6, lights: 0x23262c, bay: -1, hip: true,
+    tile: 0x64686c, glass: 0xa8acb0, rail: 1, windows: [[2.6, 1.5], [2.2, 1.5]],
+  }]],
+  // 150: red window frames, roof edge and garage door frames.
+  '0088889': [[-8128.02, {
+    wall: 0xd3d0c8, trim: 0xa8484a, door: 0xd8d4cc, frame: 0xa03c40, lights: 0x3a3436, hip: true, tile: 0x6a625c,
+    fascia: 0xa8484a, rail: 1, windows: [[2.5, 1.5], [2.4, 1.5]], plants: [0.5, 4],
+  }]],
+  // 170, the corner house at Eucalyptus Drive: two garage doors on the north
+  // wall, and a lower wing on a flagstone base 1.5 m forward on the south
+  // wall. The entry and its red steps between them are not drawn.
+  '0021198': [
+    [-8130.4, {
+      wall: 0x8e9ebe, trim: white, door: 0xeff0f2, hip: true, tile: 0x3e4048, windows: [[1.9, 1.5], [0.9, 1.1]],
+    }],
+    [-8132.35, {
+      wall: 0x8e9ebe, trim: white, door: 0x8e9ebe, garage: false, hip: true, drop: 0.6, tile: 0x3e4048,
+      brick: 0xb09078, windows: [[1.1, 1.5], [2.6, 1.6]],
+    }],
+  ],
+  // Havenside Drive, west side, north to south: 217632039749681,
+  // 503059524464169, 457186238873830, 1199867380472694, 151087136957603 and
+  // 3860926480689581. The row faces east, so each wall starts at its south
+  // end.
+  // 111: pink under a steep dark red roof, with a white iron balcony.
+  '0062916': [[-8072.86, {
+    wall: 0xf2bcbc, trim: white, door: 0xf2bcbc, frame: white, bay: 1, hip: true, steep: true, tile: 0x6e3034,
+    rail: -1, iron: 0xf6f4f0, windows: [[1.3, 1.7], [2.4, 1.6]],
+  }]],
+  // 121: sage boards over the whole garage storey, with a balcony recessed
+  // on the south, drawn standing out.
+  '0060930': [[-8073.29, {
+    wall: 0xc6d0ca, trim: 0x9aa8a0, door: 0xdfe2dd, frame: 0x9aa8a0, lights: 0x23262c, bay: 0, hip: true,
+    tile: 0x5c4640, fascia: 0xb4c0b8, glass: 0x30343a, rail: -1, iron: 0x9aa8a0, windows: [[2.1, 1.4], [2.8, 1.5]],
+  }]],
+  // 131, seen at the edge of two frames: a green garage door under a grey
+  // gabled part, and a low cream wing 3.1 m forward on the north.
+  '0086824': [
+    [-8077.81, box({
+      wall: 0x9c9c98, trim: white, door: 0x6cb030, gable: 1, end: 0x9c9c98, tile: 0x6a6c6e, glass: 0x30343a,
+    }, 1, 1.5)],
+    [-8074.39, box({
+      wall: 0xe2e0d2, trim: white, door: 0xe2e0d2, garage: false, wing: 1, eave: 1, tile: 0x6a6c6e, glass: 0x30343a,
+    }, 1.7, 1.7)],
+  ],
+  // 141: one garage under a hipped part, and a gabled wing with a flower
+  // shelf 2.5 m forward on the north. Its quoins are not drawn.
+  '0085139': [
+    [-8078.58, box({
+      wall: 0x8e8676, trim: white, door: 0xf0f0ec, lights: 0x23262c, hip: true, tile: 0x6a6c6e, glass: 0x3a3e46,
+    }, 1.4, 1.6)],
+    [-8075.66, box({
+      wall: 0x8e8676, trim: white, door: 0x8e8676, garage: false, gable: 1, end: 0x8e8676, tile: 0x6a6c6e,
+      glass: 0x3a3e46, shelf: 1,
+    }, 2.6, 1.8)],
+  ],
+  // 151: a mint part over one garage, and a lower white boarded wing on a
+  // mint base 3 m forward on the north. Both roofs are flat.
+  '0077413': [
+    [-8079.67, box({ wall: 0xc6ead2, trim: white, door: 0xf2f2ee, fascia: white }, 1.6, 1.2)],
+    [-8076.31, box({
+      wall: 0xeeeeea, lower: 0xc6ead2, trim: white, door: 0xeeeeea, garage: false, wing: 1, eave: 0.6,
+      tile: 0xc8cac8,
+    }, 2, 1.5)],
+  ],
+  // 161, the corner house at Eucalyptus Drive: blue-grey boards over a
+  // two-car garage door on the north wall, and a low white wing with a row
+  // of tall windows 1.2 m forward on the south wall. The entry and its
+  // brick steps between them are not drawn. Both roofs are flat.
+  '0024579': [
+    [-8076.16, box({
+      wall: 0xececea, trim: white, door: 0xececea, garage: false, wing: -1, eave: 1.3, tile: 0xc8cac8,
+      glass: 0xb4aea4,
+    }, 3.4, 1.8)],
+    [-8076.89, box({ wall: 0x98a2c0, trim: white, door: 0xeff0f2, double: true, fascia: white }, 2.6, 1.3)],
+  ],
 }
