@@ -4,6 +4,7 @@ import { blueSiding, roseGable, yellowSiding } from './fortySixthSiding'
 import {
   countryClubFront, pairedGarageFront, pairedFronts, rowFront, rowFronts, setBacks, lakeshoreCorner, countryClubBay,
 } from './countryClub'
+import { lakeshoreRows } from './lakeshoreRows'
 import { pierGarage, jonesGarage } from './pierGarage'
 import { aquaticSeats } from './aquaticSeats'
 import { aquaticSand, gradeAquaticBeach } from './aquaticBeach'
@@ -2055,9 +2056,15 @@ function architecture(
       pairedGarageFront(w, base, top, near, paired[1])
       continue
     }
-    const row = [rowFronts[id], setBacks[id]].find((front) => front?.[0] === a[0])
+    const row = [rowFronts[id], setBacks[id]].find((front) => front?.[0] === a[0]) ??
+      lakeshoreRows[id]?.find((front) => front[0] === a[0] && (front[2] ?? a[1]) === a[1])
     if (row) {
       rowFront(w, base, top, near, row[1])
+      continue
+    }
+    // Canted bay sides, steps and stair recesses beside a modelled front take its paint.
+    if (lakeshoreRows[id] && l < 4.5) {
+      w.face('flat', lakeshoreRows[id][0][1].wall, 0, base, l, top - base)
       continue
     }
     if (l < 0.04) continue

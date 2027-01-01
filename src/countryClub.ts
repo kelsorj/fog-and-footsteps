@@ -192,6 +192,10 @@ export type RowFront = {
   deck?: true
   // Each half has its own gable.
   gables?: true
+  // An iron gate closes the entry tunnel on the half without a garage.
+  gate?: number
+  // No window over this half.
+  blank?: Side
 }
 
 // Fronts seen beside or behind the centre of the lead photographs.
@@ -1087,12 +1091,15 @@ export function rowFront(w: Wall, base: number, roofline: number, near: boolean,
     const [span, height] = s.windows[i]
     const sill = head - 0.5 - height
     const o = out + 0.03
-    w.face('flat', s.trim, u - span / 2, sill, span, height, o)
-    w.face('flat', glass, u - span / 2 + 0.09, sill + 0.09, span - 0.18, height - 0.18, o + 0.02)
-    if (s.shutters !== undefined && s.plain !== side) for (const dx of [-1, 1])
+    const lit = s.blank !== side
+    if (lit) {
+      w.face('flat', s.trim, u - span / 2, sill, span, height, o)
+      w.face('flat', glass, u - span / 2 + 0.09, sill + 0.09, span - 0.18, height - 0.18, o + 0.02)
+    }
+    if (lit && s.shutters !== undefined && s.plain !== side) for (const dx of [-1, 1])
       w.face('flat', s.shutters, u + dx * (span / 2 + 0.22) - 0.18, sill, 0.36, height, o)
-    if (s.shelf === side) w.ledge(s.trim, u, sill - 0.42, span + 0.2, 0.1, 0.3, out + 0.15)
-    if (s.rail === side || (s.twin && s.rail)) {
+    if (lit && s.shelf === side) w.ledge(s.trim, u, sill - 0.42, span + 0.2, 0.1, 0.3, out + 0.15)
+    if (lit && (s.rail === side || (s.twin && s.rail))) {
       const paint = s.iron ?? 0xf1efe8, deck = sill - 0.45, width = span + 0.4, reach = out + 0.66
       w.ledge(s.trim, u, deck - 0.05, width + 0.1, 0.1, 0.7, out + 0.35)
       if (near && s.iron !== undefined) railing(w, u, deck, width, reach, paint)
@@ -1107,14 +1114,22 @@ export function rowFront(w: Wall, base: number, roofline: number, near: boolean,
         }
       }
     }
-    if (near) {
+    if (near && lit) {
       for (const t of [0.25, 0.75]) w.face('flat', s.trim, u + span * (t - 0.5) - 0.025, sill, 0.05, height, o + 0.04)
       w.ledge(s.trim, u, sill - 0.05, span + 0.14, 0.1, 0.2, o + 0.08)
     }
     const [gx, , gz] = w.pt(u, 0)
     const grade = w.b.at(gx, gz)
     if (s.garage === false || (s.single !== undefined && s.single !== side)) {
-      if (s.entry !== undefined) {
+      if (s.gate !== undefined) {
+        // The tunnel to the stair stays dark behind the bars.
+        w.face('flat', s.trim, u - 0.78, grade, 1.56, 2.33, 0.02)
+        w.face('flat', 0x4f4a46, u - 0.7, grade, 1.4, 2.25, 0.04)
+        if (near) {
+          for (let j = 0; j <= 7; j++) w.face('flat', s.gate, u - 0.7 + j * 1.37 / 7, grade, 0.03, 2.25, 0.06)
+          for (const h of [0.1, 1.05, 2.12]) w.face('flat', s.gate, u - 0.7, grade + h, 1.4, 0.04, 0.06)
+        }
+      } else if (s.entry !== undefined) {
         w.face('flat', 0x2f2c2a, u - 0.9, grade, 1.8, 2.3, 0.02)
         w.face('flat', s.trim, u - 0.56, grade, 1.12, 2.15, 0.04)
         w.face('flat', s.entry, u - 0.47, grade, 0.94, 2.06, 0.06)

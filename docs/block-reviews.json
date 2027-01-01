@@ -161,6 +161,12 @@
     "open": "Check sidewalk trees, roof depth, setbacks and remaining homes.",
     "evidence": "https://www.mapillary.com/app/?pKey=316005516820335"
   },
+  "060750331004000": {
+    "name": "Middlefield Drive and Sylvan Drive",
+    "checked": "Counted both rows from Sloat Boulevard in the 2016 side camera and checked the count against the three canted bays on Middlefield and the change from stepped to flat footprints on Sylvan. Modelled 21 fronts on Middlefield Drive from 0078786 south to 0089714 and 22 on Sylvan Drive from 0046262 south to 0121858, thirteen of them as a garage half and a gated tunnel half. Replaced wall photographs of neighbouring houses on 0074573 and 0075384.",
+    "open": "The corner houses 0044943, 0044309 and 0030994 are unchanged, 0087756 is seen only at a frame edge and 0122287 in no front photograph. Nine modelled fronts have no staged pair and were compared in neighbouring pairs and local views, and the staged leads for 0046262 and 0076376 do not show their Sylvan fronts. Parapets, pediments, bowed bays, arched entries, side stairs and planting are not modelled. Colours come from one overcast pass.",
+    "evidence": "https://www.mapillary.com/app/?pKey=474677140255792"
+  },
   "060750331003007": {
     "name": "Lakeshore Drive and Berkshire Way",
     "checked": "Compared the long street elevation of 0025519 and restored shuttered windows, steps and garages. Counted both Country Club Drive rows from the corner house 0035574 and the three-storey house 0027162. Moved the bay front from 0053970 to 0062702 and modelled 27 more fronts from the 2016 left camera: fourteen on the west side from 0063884 to 0053970 and thirteen on the south side and bend from 0089268 to 0048091. The blue gable 0069979 and peach front 0087392 agree with the count. Matched the 22 houses facing Lakeshore Drive and the lake to 2024 and 2026 panoramas taken from Lake Merced Boulevard and modelled 21 fronts from 0057927 south to 0065541, six of them three storeys. Matched the fifteen houses facing south across Lakeshore Drive to the same panoramas and modelled 13 fronts from 0066756 east to 0059030, twelve of them three storeys.",
