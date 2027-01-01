@@ -19,6 +19,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750351021005',
+    image: 'kirkhamdrive',
+    title: '42nd Avenue below Kirkham',
+    note: 'Shortened driveway paving and picket fences at the sidewalk.',
+    walk: './#walk--8623_2459_0058470',
+    shot: '280268280422811',
+  },
+  {
     code: '060750352021000',
     image: 'lincolnteal',
     title: '43rd Avenue below Lincoln Way',

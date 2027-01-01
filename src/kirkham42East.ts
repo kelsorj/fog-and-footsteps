@@ -113,12 +113,13 @@ function lower(w: Wall, h: House, id: string) {
   const { garage: x, door, paint, enamel, trim, span, reach } = h
   const y = w.b.at(...point(w, x, 0))
   const apron = id === brick ? 0xa56857 : id === stoneFront ? 0x60a8a5 : 0xbeb5a7
-  const length = id === brick || id === stoneFront ? reach - 1.85 : reach
+  // Reach is measured to the curb. Keep private surfaces behind the sidewalk.
+  const length = reach - 2.65
   driveway(w, x, x + (h.cut - x) * length / reach, length, apron, span + 0.32)
-  if (id === brick || id === stoneFront) driveway(panel(w, 0, w.len, 4.92 - h.recess!),
+  if ((id === brick || id === stoneFront) && length > 4.92 - h.recess!) driveway(panel(w, 0, w.len, 4.92 - h.recess!),
     door, door, length - (4.92 - h.recess!), apron, h.width)
   if (id === sideFlight) for (const s of [-1, 1])
-    driveway(w, x + s * 1.96, x + s * 1.96 - 0.45, reach - 2.15, 0xad7e6d, 0.96)
+    driveway(w, x + s * 1.96, x + s * 1.96 - 0.45, length, 0xad7e6d, 0.96)
   const grid = id === stoneFront || id === redTrim || id === green ? trim :
     id === corner ? 0xb2a57f : id === brick ? 0x623f29 : ivory
   paneled(w, x, span, y, grid, enamel)
@@ -136,10 +137,10 @@ function lower(w: Wall, h: House, id: string) {
   if (id === corner || id === '0136114') {
     const inner = panel(w, 0, w.len, -h.recess!)
     inner.face('flat', 0x393336, door - 0.5, y - 0.16, 1, 2.43, 0.056)
-    driveway(inner, door, door, reach + h.recess!, paving, h.width)
+    driveway(inner, door, door, length + h.recess!, paving, h.width)
   } else if (!h.recess) {
     crossGate(w, h, ![redTrim, '0111122', '0106774'].includes(id))
-    driveway(w, door, door, id === coral ? reach - 2.1 : reach, id === coral ? 0x9a635a : 0xb5aca2, h.width)
+    driveway(w, door, door, length, id === coral ? 0x9a635a : 0xb5aca2, h.width)
     if (id === '0108100') {
       for (let i = -2; i <= 2; i++) for (let j = 0; j < 4; j++) {
         const u = door + i * 0.34, v = y + j * 0.5 + 0.35
@@ -162,7 +163,6 @@ function lower(w: Wall, h: House, id: string) {
     for (const u of [0.63, id === sideFlight ? 5.08 : 3.19]) shrub(w, u, 1.43, id === '0084458' ? 2.78 : 1.06)
   if (id === picket || id === slate) {
     for (const side of id === picket ? [0.12, w.len - 0.13] : [w.len - 0.12]) {
-      const length = reach - 1.2
       for (const off of [0.31, 0.83]) w.ledge(ivory, side, y + off, 0.06, 0.064, length, length / 2)
       for (let k = 0; k < length; k += 0.21) w.ledge(id === picket && k > 1.7 ? 0xe8bdb9 : ivory, side,
         w.b.at(...point(w, side, k)) + 0.48, 0.08, 1, 0.121, k)
@@ -177,7 +177,7 @@ const paving = 0xc4bdb1
 function stairHouse(w: Wall, h: House, id: string, parts: Part[], near: boolean, access?: Access) {
   const { door, width, trim, garage, eave, paint, recess = 0 } = h, y = eave - 3.13
   const side = id === sideFlight
-  avenueSteps(panel(w, 0, w.len, -recess), h, y, 3.82, recess, near, access, side ? 1 : -1, paving)
+  avenueSteps(panel(w, 0, w.len, -recess), { ...h, reach: h.reach - 2.65 }, y, 3.82, recess, near, access, side ? 1 : -1, paving)
   const span = side ? 5.91 : id === blue ? 3.68 : 4.03
   const main = projection(w, parts, garage, span, y - 0.23, eave, paint)
   roomRoof(main, parts, h, h.roof, id === white ? 0x724b41 : 0x584e49)

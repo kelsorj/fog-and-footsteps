@@ -111,3 +111,7 @@ Compared [41st Avenue](https://www.mapillary.com/app/?pKey=286425832954403) and 
 ### 43rd Avenue south of Lincoln Way
 
 [Street view](https://www.mapillary.com/app/?pKey=289111029485935) by bhousel on September 13, 2016, Mapillary CC BY-SA 4.0. Adjusted upper window divisions, roof color and trim on the stepped teal parapet at 0053828 and 0103758. Present finishes and driveway and entrance depths remain open.
+
+### East side of 42nd Avenue south of Kirkham
+
+[Stair approach](https://www.mapillary.com/app/?pKey=323436265871975) and [picket fence](https://www.mapillary.com/app/?pKey=280268280422811) by bhousel on September 13, 2016, Mapillary CC BY-SA 4.0. Shortened private paving by an estimated 2.65 m and pulled back fence ends. Exact curb cuts, sidewalk widths and facade alignment remain open.
