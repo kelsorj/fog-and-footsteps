@@ -122,8 +122,9 @@ function corner(b: Batch, lot: Building, parts: Part[], h: Home, near: boolean) 
     }
   }
   if (!near) return
-  pairDrive(w, h, h.enamel, 0)
-  pairEntry(w, h, 'bars')
+  const paving = { ...h, reach: h.reach - 2.75 }
+  pairDrive(w, paving, h.enamel, 0)
+  pairEntry(w, paving, 'bars')
   for (const u of [1.88, 5.77]) windowPane(w, u, y + 0.59, 1.95, 1.71, 2, 0.063, trim)
   if (south) {
     roundel(w, 3.86, y + 1.75, 0.22, 12, 0.12)
@@ -169,10 +170,12 @@ function row(b: Batch, lot: Building, parts: Part[], h: Home, near: boolean) {
   }
   if (!near) return
   const arched = s === 'gambrel' || s === 'lilac' || s === 'blush' || s === 'pink' || s === 'mocha' || s === 'ivory' || s === 'green'
-  const gate = pairEntry(w, h, arched ? 'round' : s === 'sky' || s === 'salmon' ? 'bars' : 'cross')
+  // Stop the private surface at the sidewalk without moving lot fences.
+  const paving = { ...h, reach: h.reach - 2.75 }
+  const gate = pairEntry(w, paving, arched ? 'round' : s === 'sky' || s === 'salmon' ? 'bars' : 'cross')
   const glazed = s === 'pink' || s === 'blush' || s === 'grove' || s === 'gambrel' || s === 'end'
   const fan = s === 'mint' || s === 'sky' ? 3 : s === 'mocha' ? 2 : 0
-  const grade = pairDrive(w, h, glazed ? 0xdbcfc5 : s === 'sky' ? 0x9fd2df : h.enamel,
+  const grade = pairDrive(w, paving, glazed ? 0xdbcfc5 : s === 'sky' ? 0x9fd2df : h.enamel,
     glazed ? 2 : 0, 0xb6aa9a, fan === 3 || s === 'grove' ? 3 : 2)
   if (fan) fanlights(w, h, grade, fan)
   if (s === 'pink') {
@@ -263,7 +266,7 @@ export function ulloa44West(b: Batch, lot: Building, near: boolean) {
     roomRoof(w, parts, h, 'flat')
     if (near) {
       const y = b.at(...point(w, h.garage, 0))
-      driveway(w, h.garage, h.cut, h.reach, 0xb7aa9c, h.span + 0.21)
+      driveway(w, h.garage, h.cut, h.reach - 2.75, 0xb7aa9c, h.span + 0.21)
       w.ledge(0x645d58, h.garage, y + 0.98, h.span + 0.11, 2.47, 0.068, 0.041)
       w.ledge(h.enamel, h.garage, y + 0.97, h.span, 2.34, 0.049, 0.093)
     }

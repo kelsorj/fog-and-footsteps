@@ -19,6 +19,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750354004007',
+    image: 'ulloadrive',
+    title: '44th Avenue below Ulloa',
+    note: 'Kept the driveways and entry paths clear of the roadway.',
+    walk: './#walk--9024_4497_0137211',
+    shot: '758548441525978',
+  },
+  {
     code: '060750354005001',
     image: 'vicente45',
     title: '45th Avenue below Vicente',
