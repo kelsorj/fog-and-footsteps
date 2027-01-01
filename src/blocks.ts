@@ -24,6 +24,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750353006001',
+    image: 'pachecoclay',
+    title: '42nd Avenue south of Pacheco',
+    note: 'Separated the brown upper story from the cream base and restored the three-column garage panels.',
+    walk: './#walk--8723_3428_0141285',
+    shot: '501618141018806',
+  },
+  {
+    code: '060750353006001',
     image: 'pachecogray',
     title: '42nd Avenue south of Pacheco',
     note: 'Added the pale window rail and divided the right window and garage into thirds on the gray house.',

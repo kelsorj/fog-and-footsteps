@@ -417,3 +417,7 @@ Compared [41st Avenue](https://www.mapillary.com/app/?pKey=286425832954403) and 
 ### West side of 42nd Avenue south of Pacheco
 
 [Gray house](https://www.mapillary.com/app/?pKey=280980333727522) and [adjacent angle](https://www.mapillary.com/app/?pKey=582110449588849) by bhousel, September 13, 2016, Mapillary CC BY-SA 4.0. Matched the gray home between the yellow and red-trimmed homes across both views because camera positions are offset. Added the front rail and corrected the window and garage divisions. Rail dimensions are estimated. The 43rd Avenue views also need alignment.
+
+### Brown stucco house on 42nd Avenue, 0141285
+
+[Front](https://www.mapillary.com/app/?pKey=501618141018806) and [garage view](https://www.mapillary.com/app/?pKey=910444276199332) by bhousel, September 13, 2016, Mapillary CC BY-SA 4.0. Matched the tile strip and paired parapet posts between the gray gable and yellow home. Changed the ground floor and garage panels to cream and added a third garage column. Colors are approximate. Planting and camera alignment remain open.

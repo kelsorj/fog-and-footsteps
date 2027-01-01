@@ -11,7 +11,7 @@ const homes = new Map<string, PairHouse>([
     paint: 0xe8c376, roof: 'gable', eave: 30.04, peak: 31.41, door: 1.85, garage: 5.81, cut: 5.54, reach: 7.12,
     enamel: 0x6c3030, span: 2.41, width: 1.46, recess: 0 }],
   ['0141285', { anchor: -8748.88, count: 4, edge: 2, outline: 'plain', project: 'left', trim: 0xeee8e2,
-    paint: 0xac8371, roof: 'flat', eave: 30.17, peak: 30.79, door: 2.03, garage: 5.78, cut: 5.49, reach: 7.23,
+    paint: 0xd2bfb0, roof: 'flat', eave: 30.17, peak: 30.79, door: 2.03, garage: 5.78, cut: 5.49, reach: 7.23,
     enamel: 0x6b4539, span: 2.39, width: 1.52, recess: .27 }],
   ['0141348', { anchor: -8749.59, count: 4, edge: 2, outline: 'plain', project: 'left', trim: 0xf5f3ef,
     paint: 0xbcb8b0, roof: 'gable', eave: 30.37, peak: 31.94, door: 1.83, garage: 5.67, cut: 5.96, reach: 7.02,
@@ -140,8 +140,10 @@ function windows(w: Wall, l: Wall, r: Wall, h: PairHouse, id: string) {
     if (id === wine) l.ledge(trim, x, eave - 2.86, l.len, 0.175, 0.19, 0.06)
   }
   if (id === clay) {
+    r.face('flat', 0x967060, 0, eave - 2.91, r.len, 3.25, 0.018)
+    l.ledge(0xeee8e2, x, eave - 2.92, l.len, 0.15, 0.19, 0.06)
     for (let j = 0; j < 10; j++) l.ledge(0xa55c49, 0.78 + 0.24 * j, eave + 0.18, 0.208, 0.23, 0.33, 0.16)
-    for (const u of [0.38, l.len - 0.38]) l.ledge(h.paint, u, eave + 0.33, 0.74, 0.87, 0.37, 0.08)
+    for (const u of [0.38, l.len - 0.38]) l.ledge(0x967060, u, eave + 0.33, 0.74, 0.87, 0.37, 0.08)
   }
   if (id === arch) for (const s of [-1, 1])
     for (const offset of [0, 0.14]) w.b.rod(h.paint, l.pt(x, h.peak + 0.47 - offset, 0.055),
@@ -151,9 +153,9 @@ function windows(w: Wall, l: Wall, r: Wall, h: PairHouse, id: string) {
 function openings(w: Wall, h: PairHouse, id: string) {
   const { garage, enamel, door, trim } = h
   const grid = [yellow, clay, wine, brown, coffee, ivoryGate, stone, peach].includes(id)
-  const fill = grid ? h.paint : enamel
+  const fill = id === clay ? 0xdacdbc : grid ? h.paint : enamel
   const y = pairDrive(w, h, fill, [pacheco, cream, almond, buff, arch, wood, quintara].includes(id) ? 0 : 3,
-    id === pacheco || id === gray ? 0x79897e : id === wine || id === white ? 0xb77368 : 0xb6aa99, id === gray ? 3 : 2)
+    id === pacheco || id === gray ? 0x79897e : id === wine || id === white ? 0xb77368 : 0xb6aa99, id === gray || id === clay ? 3 : 2)
   if (id === quintara) {
     roundel(w, 2.39, y + 1.46, 0.51, 18, 0.09)
     for (const s of [-1, 1]) w.ledge(ivory, 2.39, y + 1.46 + s * 0.15, 1.03, 0.044, 0.036, 0.15)
@@ -248,7 +250,7 @@ export function pacheco42West(b: Batch, lot: Building, near: boolean, access?: A
   } else {
     const tile = [yellow, stone, ivoryGate, buff, brown, almond].includes(id) ? 0x8a5c49 :
       [lilac, quintara, white, wood, gray].includes(id) ? 0x46444a : 0x776e63
-    const { w, l, r } = pairedRooms(b, lot, parts, h, tile, h.paint, h.roof === 'hip' ? 'hip' : 'slope')
+    const { w, l, r } = pairedRooms(b, lot, parts, h, tile, id === clay ? 0x967060 : h.paint, h.roof === 'hip' ? 'hip' : 'slope')
     wall = w
     if (near) windows(w, l, r, h, id)
     if (id === quintara || id === pacheco) corner(b, lot, w, parts, h, near)
