@@ -233,3 +233,7 @@ Compared [41st Avenue](https://www.mapillary.com/app/?pKey=286425832954403) and 
 ### Gray bay on 42nd south of Ortega
 
 [Photo](https://www.mapillary.com/app/?pKey=520396362300189) and [second angle](https://www.mapillary.com/app/?pKey=377650413494652) by bhousel on September 13, 2016, Mapillary CC BY-SA 4.0. Corrected the two-pane garage glazing on the blue, gray and tan homes. Narrowed the upper window and added a planter, warm base panels and entry lights at 0128172. Current colors and the lower section behind parked cars remain uncertain.
+
+### West side of 42nd Avenue south of Rivera
+
+[Photo](https://www.mapillary.com/app/?pKey=943096296492588) by bhousel on September 13, 2016, Mapillary CC BY-SA 4.0. Camera 0072925 shows four glazed fanlights, four rows of panels and two exterior lights at 0055152. The closer camera is obstructed by a container. Alignment and current finishes remain open.

@@ -19,6 +19,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750353006005',
+    image: 'riverafans',
+    title: '42nd Avenue south of Rivera',
+    note: 'Rebuilt the green garage with four fanlights and sixteen solid panels.',
+    walk: './#walk--8775_3930_0055152',
+    shot: '943096296492588',
+  },
+  {
     code: '060750351024008',
     image: 'ortegagray',
     title: 'Gray house on 42nd Avenue',

@@ -3,7 +3,7 @@ import { iron, ivory, panel, point, shrub, windowPane, type Part } from './house
 import { block } from './surveyDetails'
 import { balcony } from './rowHouse'
 import { driveway } from './forestView'
-import { pairedRooms, shutters, pairDrive, pairEntry, type PairHouse } from './avenuePair'
+import { fanlights, pairedRooms, shutters, pairDrive, pairEntry, type PairHouse } from './avenuePair'
 import { recordProfile } from './surveyLevels'
 
 const homes = new Map<string, PairHouse>([
@@ -219,11 +219,28 @@ function ground(w: Wall, id: string, h: PairHouse) {
       w.b.rod(ivory, pt(i, 0.37), pt(i + 1, 0.37), 0.044)
       w.b.rod(0xa09789, pt(i, 0.38), pt(i + 1, 1.03), 0.028)
     }
+    // The unobstructed angle 943096296492588 shows four fanlights over
+    // four rows of solid panels. The closer camera is behind a container.
+    const base = w.b.at(...point(w, garage, 0))
+    driveway(w, garage, h.cut, reach, path, h.span + 0.27)
+    w.face('flat', enamel, garage - h.span / 2, base - 0.22, h.span, 2.51, 0.06)
+    const step = h.span / 4
+    for (let col = 0; col < 4; col++) {
+      const x = garage + (col - 1.5) * step
+      for (let row = 0; row < 5; row++)
+        w.face('flat', 0xe7e3d8, x - step / 2 + 0.04, base + row * 0.44 + 0.03, step - 0.08, 0.37, 0.082)
+      if (col === 0 || col === 3)
+        w.ledge(enamel, x, base + 0.22, 0.078, 0.078, 0.05, 0.12)
+    }
+    fanlights(w, h, base, 4)
+    for (const sign of [-1, 1])
+      w.ledge(iron, garage + sign * 1.48, base + 1.67, 0.17, 0.24, 0.11, 0.09)
+    return
   }
-  const panelColor = id === stripe || id === green || id === russet ? 0xe7e3d8 : id === mint ? 0x8da793 :
+  const panelColor = id === stripe || id === russet ? 0xe7e3d8 : id === mint ? 0x8da793 :
     [cream, spruce, moss, aqua].includes(id) ? 0xcebea8 : enamel
-  const lights = [rivera, mint, chalk, cream, ivoryHouse, sand, green, olive, red, blush, spruce, clay, aqua, santiago].includes(id)
-  const y = pairDrive(w, h, panelColor, lights ? id === blush ? 6 : id === green ? 4 : 3 : 0, path)
+  const lights = [rivera, mint, chalk, cream, ivoryHouse, sand, olive, red, blush, spruce, clay, aqua, santiago].includes(id)
+  const y = pairDrive(w, h, panelColor, lights ? id === blush ? 6 : 3 : 0, path)
   if (id === white) windowPane(w, 2.44, y + 1.04, 1.25, 1.08, 3, 0.074, ivory)
   if (id === stripe || id === chalk || id === ivoryHouse) for (const x of [garage + 1.69, garage + 2.19]) {
     for (const sign of [-1, 1]) for (const k of [-1, 1])
