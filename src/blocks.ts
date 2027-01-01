@@ -23,6 +23,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750352023000',
+    image: 'judah43drives',
+    title: '43rd Avenue south of Judah',
+    note: 'Cleared the asphalt while retaining the angle of each driveway.',
+    walk: './#walk--8698_2306_0069418',
+    shot: '3283811898571958',
+  },
+  {
     code: '060750353005001',
     image: 'taraval43sage',
     title: '43rd Avenue south of Taraval',

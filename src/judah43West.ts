@@ -384,8 +384,12 @@ function grayBays(w: Wall, parts: Part[], h: Home, near: boolean, access?: Acces
 export const judah43WestSite = (id: string) => homes.has(id)
 
 export function judah43West(b: Batch, lot: Building, near: boolean, access?: Access) {
-  const h = homes.get(lot.id)
-  if (!h || h.anchor !== lot.p[0][0] || h.count !== lot.p.length) return
+  const site = homes.get(lot.id)
+  if (!site || site.anchor !== lot.p[0][0] || site.count !== lot.p.length) return
+  // Stop private paving at the sidewalk along 43rd, preserving the driveway angle.
+  const reach = site.reach - 3.8
+  const cut = site.garage + (site.cut - site.garage) * reach / site.reach
+  const h = { ...site, reach, cut }
   const parts: Part[] = []
   const { style, eave, trim, paint, garage } = h
   if (style === 'vent' || style === 'burgundy' || style === 'peach') {

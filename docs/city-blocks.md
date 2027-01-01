@@ -473,3 +473,7 @@ Compared [41st Avenue](https://www.mapillary.com/app/?pKey=286425832954403) and 
 ### 43rd Avenue south of Taraval
 
 [Sage house](https://www.mapillary.com/app/?pKey=931613894049248) by bhousel, September 13, 2016, Mapillary CC BY-SA 4.0. Added the narrow planted strip between the driveway and walk, three wall lights and cooler stucco. The camera is offset. Spacing and colors are approximate.
+
+### 43rd Avenue south of Judah
+
+[West frontage](https://www.mapillary.com/app/?pKey=1114726632741081) and [next angle](https://www.mapillary.com/app/?pKey=153296810129631) by bhousel, September 13, 2016, Mapillary CC BY-SA 4.0. Trimmed private paving by an estimated 3.8 m while preserving driveway angles and stair runs. Camera offsets and individual setbacks remain open.
