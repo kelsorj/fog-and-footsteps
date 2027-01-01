@@ -63,3 +63,5 @@ At 0141366 the [brown-trimmed facade](https://www.mapillary.com/app/?pKey=812459
 ### 44th Avenue west side near Lawton
 
 Compared the [mint gable and red house](https://www.mapillary.com/app/?pKey=783467015897164) photographed by bhousel on September 13, 2016, Mapillary CC BY-SA 4.0. Added the vent and window guards at 0043708, corrected the three-column garage and adjusted hedges at 0114153. The driveway widths, entrance arches and current planting remain open.
+
+At 0038944 the [44th Avenue entry](https://www.mapillary.com/app/?pKey=295766908804202) photographed by bhousel on September 13, 2016, Mapillary CC BY-SA 4.0, shows a broad recessed gate, red masonry base and two garage windows. Updated these details. The exact arch, driveway width and tree placement remain uncertain.

@@ -68,7 +68,7 @@ const homes = new Map<string, Home>([
     enamel: 0x343437, span: 2.61, width: 1.34, recess: 0.78 }],
   ['0038944', { anchor: -8852.33, count: 8, edge: 0, outline: 'plain', style: 'chestnut', trim: 0x593934,
     paint: 0xe7e4df, roof: 'slope', eave: 27.38, peak: 28.37, door: 5.69, garage: 2.02, cut: 2.72, reach: 9.68,
-    enamel: 0xd2d1cc, span: 2.59, width: 1.34, recess: 0.75 }],
+    enamel: 0xd2d1cc, span: 2.59, width: 2.38, recess: 0.75 }],
   ['0096712', { anchor: -8852.69, count: 8, edge: 0, outline: 'plain', style: 'gold', trim: 0x665948,
     paint: 0xddceac, roof: 'gable', eave: 27.18, peak: 29.08, door: 5.71, garage: 2.09, cut: 2.53, reach: 9.22,
     enamel: 0x987c62, span: 2.58, width: 1.34, recess: 0.66 }],
@@ -242,6 +242,15 @@ function pair(b: Batch, lot: Building, parts: Part[], h: Home, near: boolean) {
     for (let j = 0; j < 12; j++)
       b.quad('flat', paint, pt(j, false), pt(j, true), pt(j + 1, true), pt(j + 1, false))
   }
+  if (style === 'chestnut') {
+    const base = b.at(...point(w, h.door, 0))
+    for (const [start, end] of [[h.garage + h.span / 2 + .09, h.door - h.width / 2], [h.door + h.width / 2, w.len]]) {
+      w.face('flat', 0x934d40, start, base - .18, end - start, .79, .06)
+      for (let j = 1; j <= 5; j++)
+        w.face('flat', 0xb88070, start, base + .1 * j, end - start, .012, .07)
+    }
+    roundel(w, 3.74, base + 1.86, .15, 4, .1)
+  }
   const lspan = stone || pine || style === 'sand' ? 2.61 : style === 'silver' || gold ? 2.26 : 1.82
   const rspan = pine || blue ? 2.83 : style === 'ocean' || style === 'board' ? 2.18 : 1.61
   const left = l.len / 2, right = r.len / 2
@@ -359,7 +368,7 @@ export function lawton44West(b: Batch, lot: Building, near: boolean, access?: Ac
     const lights = ['pink', 'blue', 'moraga', 'mint', 'blush'].includes(style) || fan || grid ? 0 : 3
     const path = style === 'lawton' ? 0x597560 : ['salmon', 'silver', 'mint', 'gold', 'shell'].includes(style) ? 0xaa6856 : 0xb9af9e
     const infill = style === 'ocean' ? 0x46505b : grid ? 0xd7d0be : enamel
-    const y = pairDrive(w, h, infill, lights, path, style === 'red' ? 3 : 2)
+    const y = pairDrive(w, h, infill, style === 'chestnut' ? 2 : lights, path, style === 'red' ? 3 : 2)
     if (fan) fanlights(w, h, y, style === 'dormer' ? 3 : 2)
     if (style === 'shell' || style === 'blush') garageArch(w, h.garage, h.span, y, h.paint)
     if (style === 'gold') w.ledge(enamel, h.garage, y + 1.14, 0.14, 2.29, 0.079, 0.16)

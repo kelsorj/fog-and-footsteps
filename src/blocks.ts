@@ -20,6 +20,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750352013001',
+    image: 'chestnutgate',
+    title: '44th Avenue gated entry',
+    note: 'Widened the recessed gate and added red masonry and two garage windows.',
+    walk: './#walk--8838_2702_0038944',
+    shot: '295766908804202',
+  },
+  {
+    code: '060750352013001',
     image: 'mintred',
     title: '44th Avenue near Lawton',
     note: 'Corrected the red garage and planting, and added the mint gable vent and window guards.',
