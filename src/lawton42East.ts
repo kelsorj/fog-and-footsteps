@@ -104,11 +104,16 @@ function siding(w: Wall, y: number, top: number, color: number) {
   for (let v = y; v < top; v += 0.19) w.face('flat', color, 0, v, w.len, 0.02, 0.028)
 }
 
+// End private paving at the sidewalk, including walks under the stairs.
+function privateReach(reach: number) {
+  return Math.max(1.5, reach - 3.6)
+}
+
 function drive(w: Wall, h: House, id: string) {
   const { garage: x, reach, cut, enamel, span, trim, paint } = h
   const y = w.b.at(...point(w, x, 0))
   const color = id === navy || id === lawton ? 0x9e4b42 : id === blueSteps ? 0xc47e6d : 0xbab2a5
-  const depth = color === 0xbab2a5 ? reach : reach - 1.94
+  const depth = privateReach(reach)
   driveway(w, x, x + (cut - x) * depth / reach, depth, color, span + 0.31)
   const grid = [brick, lawton, red, peak].includes(id) ? trim :
     [flat, pink, sky, brown, blush].includes(id) ? ivory : enamel
@@ -176,7 +181,7 @@ function street(w: Wall, h: House, lot: Building, near: boolean, access?: Access
   if (id === blueSteps || id === garden) {
     // The blue stair is on the short return behind the projecting front.
     const wall = id === blueSteps ? side(0) : panel(w, 0, w.len, -h.recess!)
-    avenueSteps(wall, h, eave - 3.13, 3.82, id === blueSteps ? 2.37 : h.recess!, near, access, -1,
+    avenueSteps(wall, { ...h, reach: privateReach(h.reach) }, eave - 3.13, 3.82, id === blueSteps ? 2.37 : h.recess!, near, access, -1,
       id === blueSteps ? 0xa74c40 : 0x875d51)
   }
   if (!near) return
@@ -189,12 +194,12 @@ function street(w: Wall, h: House, lot: Building, near: boolean, access?: Access
   } else if (id === tile) {
     const wall = side(0)
     gate(wall, door, 1.02, iron, true)
-    driveway(wall, door, door, 9.23, 0xb2ada3, 1.08)
+    driveway(wall, door, door, privateReach(9.23), 0xb2ada3, 1.08)
     w.ledge(0x9e5642, -0.56, y + 2.7, 1.24, 0.17, 1.19, 0.6)
   } else if (id !== garden && id !== blueSteps) {
     const entry = h.recess ? panel(w, 0, w.len, -h.recess) : w
     crossGate(entry, h, ![tall, brick, flat, shutters, brown, navy].includes(id))
-    driveway(entry, door, door, h.reach - 2 + (h.recess ?? 0), [brick, navy, tall].includes(id) ? 0xa75448 : 0xbdb5ab, width)
+    driveway(entry, door, door, privateReach(h.reach) + (h.recess ?? 0), [brick, navy, tall].includes(id) ? 0xa75448 : 0xbdb5ab, width)
     if (id === brick || id === tan) {
       const a = door - width / 2, b = door + width / 2, l = garage - span / 2, r = garage + span / 2
       for (const [start, end] of [[0, Math.min(l, a)], [Math.min(r, b), Math.max(l, a)], [Math.max(r, b), w.len]]) {

@@ -24,6 +24,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750351022005',
+    image: 'lawton42drives',
+    title: '42nd Avenue south of Lawton',
+    note: 'Cleared the asphalt while retaining the angle of each driveway.',
+    walk: './#walk--8652_2741_0066464',
+    shot: '1874534679367631',
+  },
+  {
+    code: '060750351022005',
     image: 'lawton41drives',
     title: '41st Avenue south of Lawton',
     note: 'Cleared the asphalt while retaining the angle of each driveway.',

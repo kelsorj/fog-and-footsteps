@@ -461,3 +461,7 @@ Compared [41st Avenue](https://www.mapillary.com/app/?pKey=286425832954403) and 
 ### 41st Avenue south of Lawton
 
 [West frontage](https://www.mapillary.com/app/?pKey=1114726632341081) and [next angle](https://www.mapillary.com/app/?pKey=319815243060914) by bhousel, September 13, 2016, Mapillary CC BY-SA 4.0. Shortened private paving by an estimated 3.8 m, maintaining driveway angles. The first pass still showed a slab from the staircase approach, which was shortened separately. Individual setbacks remain open.
+
+### East side of 42nd Avenue south of Lawton
+
+[Driveway](https://www.mapillary.com/app/?pKey=1874534679367631) and [neighboring view](https://www.mapillary.com/app/?pKey=4272562226111148) by bhousel, September 13, 2016, Mapillary CC BY-SA 4.0. Shortened private paving by an estimated sidewalk width of 3.6 m with a 1.5 m minimum approach. Checked roadway clearance in three game views. Camera offsets and individual setbacks remain unresolved.
