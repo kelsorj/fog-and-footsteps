@@ -24,6 +24,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750353006000',
+    image: 'pachecodrives',
+    title: '41st Avenue south of Pacheco',
+    note: 'Cleared private paving from the roadway along the west frontage.',
+    walk: './#walk--8634_3494_0062387',
+    shot: '875931559804786',
+  },
+  {
+    code: '060750353006000',
     image: 'pachecogable',
     title: '41st Avenue south of Pacheco',
     note: 'Restored the white gable and upper window grilles on the orange house and the three-pane window next door.',

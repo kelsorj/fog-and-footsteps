@@ -429,3 +429,7 @@ Compared [41st Avenue](https://www.mapillary.com/app/?pKey=286425832954403) and 
 ### West side of 41st Avenue south of Pacheco
 
 [Orange house](https://www.mapillary.com/app/?pKey=943350929818829) and [neighbor with tiled canopy](https://www.mapillary.com/app/?pKey=2986088544994875) by bhousel, September 13, 2016, Mapillary CC BY-SA 4.0. Matched the pale gable, chimney and ledge, added upper grilles with approximate spacing and corrected the adjacent three-part window. Parked vehicles obscure the ground floor.
+
+### Driveways on 41st between Pacheco and Quintara
+
+[Street view at 0062387](https://www.mapillary.com/app/?pKey=875931559804786) by bhousel, September 13, 2016, Mapillary CC BY-SA 4.0. The pale slabs across the asphalt came from the west frontage. Shortened garage aprons, walks and brick edging by an estimated 3.8 m. The comparison includes the prior gable correction. Individual setback measurements remain open.

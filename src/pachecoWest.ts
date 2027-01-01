@@ -256,11 +256,13 @@ function lower(w: Wall, lot: Building, h: House) {
         back.pt(x - flip * (j % 2 ? 0.09 : -0.09), landing + 0.55 * (j + 1), 0.17), 0.034)
     }
   }
-  driveway(w, g, cut, reach, 0xb6ada0, 2.83)
+  // Keep the private apron and brick borders behind the public sidewalk.
+  const apron = reach - 3.8
+  driveway(w, g, cut, apron, 0xb6ada0, 2.83)
   const red = id === '0148718' || id === '0149705'
-  driveway(w, u, u, reach - 1.1, red ? 0xab594a : 0xc3b8a8, red ? 1.16 : width + 0.25)
+  driveway(w, u, u, apron, red ? 0xab594a : 0xc3b8a8, red ? 1.16 : width + 0.25)
   if (['0148030', '0032415', '0143194'].includes(id))
-    for (const d of [-1.34, 1.34]) driveway(w, u + d, u + d, reach - 2.59, 0x924c3d, 0.21)
+    for (const d of [-1.34, 1.34]) driveway(w, u + d, u + d, apron, 0x924c3d, 0.21)
   if (id === '0148718' || id === '0143262' || id === '0112513') {
     for (const x of [u - 1.18, u + 1.18]) {
       w.ledge(0x884331, x, landing + 0.21, 0.69, 0.42, 0.62, 0.89)
