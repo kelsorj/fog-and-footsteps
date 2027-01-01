@@ -209,3 +209,7 @@ Compared [41st Avenue](https://www.mapillary.com/app/?pKey=286425832954403) and 
 ### West side of 41st between Taraval and Ulloa
 
 [Photo](https://www.mapillary.com/app/?pKey=2542447179392391) and [neighboring view](https://www.mapillary.com/app/?pKey=180693317259406) by bhousel on September 13, 2016, Mapillary CC BY-SA 4.0. Shortened the visible paving on long approaches by an estimated 3.8 m to clear the roadway. Access lengths are unchanged. Restored the two trees and fenced brick planters at 0110384. Exact setbacks, tree sizes and camera alignment remain open.
+
+### West side of 43rd Avenue south of Kirkham
+
+[Photo](https://www.mapillary.com/app/?pKey=180926097226018) by bhousel on September 13, 2016, Mapillary CC BY-SA 4.0. The 0037781 view shows the lilac house 0030282 on the right. Added its garage lights and brick edging. Shortened paving on the west row by an estimated 3.75 m to clear the road. Individual setbacks and current landscaping remain open.

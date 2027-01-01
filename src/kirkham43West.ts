@@ -219,8 +219,10 @@ function lawton(w: Wall, parts: Part[], h: Home, floor: number, near: boolean) {
 export const kirkham43WestSite = (id: string) => homes.has(id)
 
 export function kirkham43West(b: Batch, lot: Building, near: boolean, access?: Access) {
-  const h = homes.get(lot.id)
-  if (!h || h.anchor !== lot.p[0][0] || h.count !== lot.p.length) return
+  const home = homes.get(lot.id)
+  if (!home || home.anchor !== lot.p[0][0] || home.count !== lot.p.length) return
+  // Stop the finish at the back of the public sidewalk on this row.
+  const h = { ...home, reach: home.reach - 3.75 }
   const parts: Part[] = []
   const { style, eave, paint, garage, door, span, trim } = h, floor = eave - 2.86
   const w = streetShell(b, lot, parts, h)
@@ -283,7 +285,20 @@ export function kirkham43West(b: Batch, lot: Building, near: boolean, access?: A
       }
     }
     if (style === 'lilac') {
-      for (const s of [-1, 1]) roundel(w, garage + 2.32 * s, y + 1.24, 0.29, 6, 0.058)
+      // 180926097226018 shows lights inside the medallions and brick edging.
+      for (const s of [-1, 1]) {
+        roundel(w, garage + 2.32 * s, y + 1.24, 0.29, 6, 0.058)
+        const x = garage + 1.75 * s
+        w.ledge(iron, x, y + 2.29, 0.19, 0.32, 0.18, 0.12)
+        w.ledge(0xaaa089, x, y + 2.29, 0.13, 0.2, 0.07, 0.22)
+        const u = garage + 1.8 * s
+        const edge = (v: number) => {
+          const p = w.pt(u + (h.cut - garage) * v / h.reach, 0, v)
+          p[1] = b.at(p[0], p[2]) + 0.11
+          return p
+        }
+        b.rod(0x974f3b, edge(0.22), edge(h.reach - 0.22), 0.14, 'matte', 'box')
+      }
     }
     if (style === 'wood') {
       for (const x of [0.8, 5.22]) w.ledge(0x854637, x, y + 1.24, 1.37, 2.61, 0.19, 0.11)

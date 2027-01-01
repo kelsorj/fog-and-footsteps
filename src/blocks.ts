@@ -19,6 +19,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750352014000',
+    image: 'kirkhamdrives',
+    title: '43rd Avenue south of Kirkham',
+    note: 'Cleared the road of driveway paving and added brick edging and lights.',
+    walk: './#walk--8715_2484_0037781',
+    shot: '180926097226018',
+  },
+  {
     code: '060750353005000',
     image: 'ulloadrives',
     title: '41st Avenue south of Taraval',
