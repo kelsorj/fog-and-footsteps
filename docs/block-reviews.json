@@ -161,6 +161,12 @@
     "open": "Check sidewalk trees, roof depth, setbacks and remaining homes.",
     "evidence": "https://www.mapillary.com/app/?pKey=316005516820335"
   },
+  "060750331004001": {
+    "name": "Riverton Drive and Middlefield Drive",
+    "checked": "Matched every house by its number: OpenStreetMap address points put 8 to 92 Riverton Drive and 7 to 95 Middlefield Drive on these footprints, and the numbers 40, 79, 83 and 87 read on the fronts agree, as do the third storey of 0092188 and the seven stepped footprints on Middlefield. Modelled 20 fronts on Riverton Drive from 0109504 south to 0112282 and 21 on Middlefield Drive from 0074838 south to 0096731, seven of them as a garage half standing forward of a gated tunnel half. Replaced wall photographs of other houses on eleven footprints.",
+    "open": "The corner houses 0050044, 0031938, 0043680 and 0042346 are unchanged, 0117694 is hidden by palms, and 0108855 and 0129626 are seen only at an edge; the wall photographs on those last three are of other houses. The eight fronts from 0074838 south to 0121818 have no usable stored pair and were compared in local views. The third storey of 0092188 is drawn flush and the roof of 0109095 as one tall hip. Quoins, cornices, arched openings, awnings and planting are not modelled. Colours come from one overcast pass.",
+    "evidence": "https://www.mapillary.com/app/?pKey=1112801569221648"
+  },
   "060750331004000": {
     "name": "Middlefield Drive and Sylvan Drive",
     "checked": "Counted both rows from Sloat Boulevard in the 2016 side camera and checked the count against the three canted bays on Middlefield and the change from stepped to flat footprints on Sylvan. Modelled 21 fronts on Middlefield Drive from 0078786 south to 0089714 and 22 on Sylvan Drive from 0046262 south to 0121858, thirteen of them as a garage half and a gated tunnel half. Replaced wall photographs of neighbouring houses on 0074573 and 0075384.",

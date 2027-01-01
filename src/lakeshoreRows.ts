@@ -199,4 +199,205 @@ export const lakeshoreRows: Record<string, [number, RowFront, number?][]> = {
     wall: 0x93b1cd, trim: 0xf3f1ea, door: 0x93b1cd, garage: false, hip: true, tile: 0x9c5540,
     windows: [[2, 1.5], [1.3, 1.4]],
   }]],
+  // Block 060750331004001 between Riverton and Middlefield Drives. Each
+  // house was matched by its number: the address points of OpenStreetMap
+  // put 8 to 92 Riverton and 7 to 95 Middlefield on these footprints, and
+  // the numbers 40, 79 and 83 painted on the fronts agree.
+  // Riverton Drive, east side, north to south. 1374528512905821,
+  // 527648461561883, 462697311479303, 199843898619171, 827236471228806,
+  // 1181058885674546, 924383348293792, 825840284689136, 734782447197259 and
+  // 213335426919351. 0103406 and 0112599 are seen only along the row, in
+  // the forward frames 1592618610931802 and 2764766623853711.
+  '0109504': [[-7799.19, {
+    wall: 0xc4d3bb, trim: 0xd3dfca, door: 0xa8bb90, bay: 1, hip: true, tile: 0x5e5f63, single: 1, gate: 0x9a9ca4,
+    windows: [[1.4, 1.4], [1.9, 1.7]], shutters: 0xa8bb90, plain: -1, rail: 1, iron: 0xe6e8e2,
+  }]],
+  '0106107': [[-7800.07, {
+    wall: 0xb0ab98, trim: 0xe9e6dc, door: 0xc9c2a8, frame: 0xb0ab98, bay: 1, hip: true, tile: 0x4a4b50, single: 1,
+    gate: iron, windows: [[1.6, 1.5], [2.3, 1.7]], shutters: 0x6e6c5e, plain: 1,
+  }]],
+  '0106236': [[-7801.57, {
+    wall: 0xc08e90, trim: 0xe6d9cc, door: 0xdcc0b4, lights: 0x5a5352, bay: 1, hip: true, tile: 0x8a5a50, single: 1,
+    gate: 0x6a5a5a, windows: [[1.5, 1.4], [2, 1.6]], rail: 1, shelf: -1,
+  }]],
+  '0108349': [[-7802.39, {
+    wall: 0xe9e6da, trim: 0xf3f1ea, door: 0xf1efe8, lights: 0x2c2d33, bay: 1, hip: true, tile: 0xa9acae, single: 1,
+    gate: iron, windows: [[1.5, 1.5], [2.2, 1.7]],
+  }]],
+  '0111599': [[-7803.23, {
+    wall: 0xd6c6cd, trim: 0xf3f1ea, door: 0xeeeadf, lights: 0x4a4a50, bay: 1, hip: true, tile: 0x3c3d44, single: 1,
+    gate: iron, windows: [[1.3, 1.5], [2.2, 1.7]], shelf: -1,
+  }]],
+  '0099717': [[-7803.97, {
+    wall: 0xd8d0a3, trim: 0xe9e3c3, door: 0xe9e4d0, bay: 1, hip: true, tile: 0x8a7f74, single: 1, gate: 0xb9bcc2,
+    windows: [[1.4, 1.5], [1.8, 1.6]], glass: 0x3f4248, shutters: 0xe6e2d3, plain: 1,
+  }]],
+  // The grey house alone has its garage at the north end, under a gable.
+  '0123104': [[-7805.4, {
+    wall: 0x95979a, trim: white, door: 0xb9bcbf, lights: 0x4a4c52, bay: -1, gable: -1, end: 0xa9b2bb, tile: 0x4a4b50,
+    single: -1, gate: 0xc9ccd0, windows: [[1.5, 1.5], [1.3, 1.5]], shutters: white, plain: -1, rail: -1,
+  }]],
+  // A roof deck behind the hip gives 40 Riverton its measured height.
+  '0109095': [[-7805.44, {
+    wall: 0x968a87, trim: white, door: 0x85756c, bay: 1, hip: true, drop: 1.8, tile: 0x77787c, single: 1, gate: iron,
+    windows: [[1.5, 1.6], [2.2, 1.9]], glass: 0xc9cdd0,
+  }]],
+  '0105850': [[-7806.32, {
+    wall: 0xa9adb5, lower: 0x977368, trim: white, door: 0x9da1a8, bay: 1, hip: true, tile: 0x6a6b70, single: 1,
+    gate: iron, windows: [[1.2, 1.7], [1.9, 1.8]], rail: 1, twin: true, iron,
+  }]],
+  '0115278': [[-7806.99, {
+    wall: 0x758a72, trim: 0xcfc6a8, door: 0x8a8470, fascia: 0x7e937b, bay: 1, single: 1, entry: 0x6e4a40,
+    windows: [[1.3, 1.5], [1.9, 1.8]], shutters: 0x74786a, plain: 1,
+  }]],
+  '0101314': [[-7808.48, {
+    wall: 0xc0ab92, lower: 0xb0a89c, trim: 0x7c4a52, door: 0xbfae98, bay: 1, hip: true, tile: 0x77797d, single: 1,
+    gate: 0x6a6c74, windows: [[1.2, 1.5], [1.9, 1.6]], glass: 0xc9cdd0, rail: -1, iron: 0x7c4a52,
+  }]],
+  '0107113': [[-7808.62, {
+    wall: 0xd6c8b2, trim: 0x54463f, door: 0xe3d9b8, lights: 0x3a3432, bay: 1, hip: true, tile: 0x45464c, single: 1,
+    gate: iron, windows: [[1.4, 1.4], [2.3, 1.8]], shutters: 0x4f4340, plants: [0.5, 3.3],
+  }]],
+  '0110470': [[-7809.42, {
+    wall: 0x979089, trim: 0xe6e3dc, door: 0xeeebe0, lights: 0x2f3036, bay: 1, hip: true, tile: 0x4b4c52, single: 1,
+    gate: 0x8a8d95, windows: [[1.5, 1.5], [2.3, 1.5]],
+  }]],
+  '0113820': [[-7810.23, {
+    wall: 0xd9d6c8, trim: 0xe6e3d6, door: 0xe3dcc8, bay: 1, hip: true, tile: 0x7d6450, single: 1, gate: iron,
+    windows: [[1.5, 1.5], [1.8, 1.8]], plants: [0.5, 3.4],
+  }]],
+  '0104638': [[-7811.06, {
+    wall: 0xc9c9c4, trim: white, door: 0xb9bfc4, bay: 1, hip: true, tile: 0x6a6c70, single: 1, gate: 0xc9ccd2,
+    windows: [[1, 1.5], [1.1, 1.6]], rail: 1, iron: 0xe9e9e6,
+  }]],
+  '0103406': [[-7811.84, {
+    wall: 0xc6bcaa, trim: white, door: 0xe0d8c6, bay: 1, hip: true, tile: 0x6a6560, single: 1, gate: iron,
+    windows: [[1.1, 1.4], [1.6, 1.6]],
+  }]],
+  '0112599': [[-7812.53, {
+    wall: 0x8c6e5c, trim: white, door: 0x85594e, lights: 0x5a4038, bay: 1, gable: 1, tile: 0x4f5055, single: 1,
+    gate: iron, windows: [[1.1, 1.5], [1.6, 1.8]], shutters: 0x8c4a44, plain: 1,
+  }]],
+  // A third storey stands back from the eave of 80 Riverton.
+  '0092188': [[-7813.37, {
+    wall: 0xaaad9f, trim: white, door: 0xe9e8e3, frame: 0x9a9c98, fascia: 0x3f4046, bay: 1, drop: 3.1,
+    third: [[2.8, 0.5]], single: 1, gate: iron, windows: [[1.3, 1.5], [1.9, 1.8]], shutters: white, plain: 1, rail: 1,
+    plants: [1.9],
+  }]],
+  '0104551': [[-7814.15, {
+    wall: 0xb8a791, trim: 0xe6e1d4, door: 0xc4b094, frame: 0xe9e4d6, bay: 1, hip: true, tile: 0x4d4e54, single: 1,
+    gate: iron, windows: [[1.5, 1.4], [1.8, 1.7]], glass: 0x4a4e58, plants: [3.6],
+  }]],
+  '0112282': [[-7814.89, {
+    wall: 0xcdc4b3, trim: white, door: 0xd9d0bd, bay: 1, hip: true, tile: 0x6e615a, single: 1, gate: 0x8a8d96,
+    windows: [[1.2, 1.4], [1.4, 1.6]], rail: 1, iron: 0xe6e6e2,
+  }]],
+  // Middlefield Drive, west side, north to south. The garage halves of the
+  // seven houses nearest Sloat stand 0.6 m forward of their gated tunnels.
+  // The first five are seen only along the row, in the rear camera frames
+  // 502759294411147, 288530339661855 and 877657503092094. The rest face
+  // the side camera: 499127271282484, 5705336782810541, 161138725927697,
+  // 176891487634860, 1062924797570621, 508123783705660, 134954405320246,
+  // 2622515304714094 and 1112801569221648.
+  '0074838': [
+    [-7746.29, box({
+      wall: 0xa8836a, trim: white, door: 0xeeeae0, lights: 0x55555a, bay: 1, hip: true, steep: true, tile: 0x8c6456,
+    }, 1.5, 1.6)],
+    [-7746.42, tunnel(0xa8836a, white, iron, 0.9, 1.4, { fascia: 0x8c6456 })],
+  ],
+  '0082171': [
+    [-7747.11, box({
+      wall: 0xd9c7cc, trim: white, door: 0xe9e4d6, lights: 0x5a5a60, bay: 1, hip: true, tile: 0x707276, rail: 1,
+    }, 1.4, 1.7)],
+    [-7747.21, tunnel(0xd9c7cc, white, 0x7a7c84, 0.8, 1.5, { fascia: 0x707276 })],
+  ],
+  '0075970': [
+    [-7747.81, box({
+      wall: 0xe0d8c0, trim: 0xeae6d6, door: 0xc4ad8c, bay: 1, hip: true, tile: 0x6a6c70, rail: 1, iron,
+    }, 1.3, 1.6)],
+    [-7747.91, tunnel(0xe0d8c0, 0xeae6d6, iron, 0.9, 1.4, { fascia: 0x6a6c70 })],
+  ],
+  '0079426': [
+    [-7748.66, box({
+      wall: 0xe3e0d6, trim: 0xf1efe8, door: 0x8a9aaa, lights: 0xc9d0d6, bay: 1, hip: true, tile: 0x6a6c70,
+    }, 1.7, 1.7)],
+    [-7748.74, tunnel(0xe3e0d6, 0xf1efe8, 0x5a6068, 0.9, 1.4, { fascia: 0x6a6c70 })],
+  ],
+  '0080263': [
+    [-7749.46, box({
+      wall: 0xe9e7e0, trim: white, door: 0xf1efe8, bay: 1, hip: true, tile: 0x6a6c70, shutters: 0x2c2d31, rail: 1,
+      iron,
+    }, 1.6, 1.7)],
+    [-7749.6, tunnel(0xe9e7e0, white, iron, 0.9, 1.4, { shutters: 0x2c2d31, rail: 1, iron, fascia: 0x6a6c70 })],
+  ],
+  '0072414': [
+    [-7750.18, box({
+      wall: 0xb5afa8, trim: white, door: 0xe9e6e0, frame: 0xc9c2ba, bay: 1, hip: true, tile: 0x8a4a3c, rail: 1,
+      iron: 0xd9dade,
+    }, 1.6, 1.8)],
+    [-7750.42, tunnel(0xb5afa8, white, 0x6a6c72, 1, 1.4, { fascia: 0x8a4a3c })],
+  ],
+  '0122023': [
+    [-7751.22, box({ wall: 0xd2c88e, trim: 0xbd7474, door: 0xa9b9b0, bay: 1, hip: true, tile: 0x8a4a40 }, 2.2, 1.6)],
+    [-7751.32, tunnel(0xd2c88e, 0xbd7474, 0x8a8d96, 1.1, 1.4, { fascia: 0x8a4a40 })],
+  ],
+  '0121818': [[-7752, {
+    wall: 0xdedbd6, trim: 0xd3949f, door: 0xeadbd0, lights: 0x3f4046, bay: -1, hip: true, tile: 0x55575c, single: -1,
+    gate: 0x8a8fa0, windows: [[2, 1.5], [1.2, 1.4]], shutters: 0xd3949f, plain: -1, rail: -1, iron: 0xd9dade,
+  }]],
+  '0123928': [[-7752.88, {
+    wall: 0xadb6c2, trim: 0xe6e6e2, door: 0xc9ccd0, bay: -1, hip: true, tile: 0x45474d, single: -1, gate: iron,
+    windows: [[2.4, 1.8], [1.2, 1.4]], plants: [5.8],
+  }]],
+  // A tree hides the entry of the peach house.
+  '0121510': [[-7753.76, {
+    wall: 0xdcc6ac, trim: white, door: 0x6a5a50, bay: -1, hip: true, tile: 0x8a5446, single: -1, gate: iron,
+    windows: [[2, 1.7], [1.1, 1.5]], plants: [4.6, 5.8],
+  }]],
+  '0121851': [[-7754.37, {
+    wall: 0xb09a78, trim: white, door: 0x9c8a6c, lights: 0x3a3a3e, bay: -1, hip: true, tile: 0x77787c, single: -1,
+    gate: iron, windows: [[1.2, 1.9], [0.9, 1.5]], rail: -1, iron,
+  }]],
+  '0122385': [[-7755.15, {
+    wall: 0xe3e0d8, trim: 0xf1efe8, door: 0xe9e6dc, bay: -1, hip: true, tile: 0x9a9da0, single: -1, gate: 0xb9bcc2,
+    windows: [[2.5, 1.7], [1.1, 1.5]], plants: [3.6, 5],
+  }]],
+  '0123159': [[-7756.04, {
+    wall: 0x869e9c, lower: 0xd9d4c0, trim: 0xe6e2d0, door: 0x6a8a86, bay: -1, gable: -1, end: 0x7d9694,
+    tile: 0x6e625c, single: -1, gate: 0xb9bcc2, windows: [[2.3, 1.8], [1.2, 1.5]], rail: -1, iron: 0xc9ccd0,
+  }]],
+  '0124283': [[-7756.97, {
+    wall: 0xe9c9cb, trim: 0xf3e9e6, door: 0xf1dcdc, bay: -1, single: -1, gate: iron,
+    windows: [[2.2, 1.4], [1, 1.3]], rail: -1, iron: 0xf1efe8, plants: [0.3, 3.4, 4.6, 6.6],
+  }]],
+  '0094552': [[-7757.66, {
+    wall: 0xe6e6e2, trim: 0x86a4c8, door: 0xe3e0d6, bay: -1, hip: true, tile: 0x7a8572, single: -1, gate: iron,
+    windows: [[2.2, 1.8], [1, 1.5]], plants: [0.3, 4.4, 6.9],
+  }]],
+  '0121472': [[-7758.23, {
+    wall: 0xccb6b3, lower: 0x977368, trim: white, door: 0xe6dcd6, bay: -1, hip: true, tile: 0x7d6a60, single: -1,
+    gate: 0x6a6c72, windows: [[2.2, 1.8], [1, 1.4]], glass: 0xb4b8bc,
+  }]],
+  '0123506': [[-7759.18, {
+    wall: 0xd9d7b8, trim: 0xf1efe8, door: 0xe0dcb4, bay: -1, hip: true, tile: 0x5c5d60, single: -1, gate: 0x9da0a8,
+    windows: [[2.5, 1.5], [1.3, 1.3]], glass: 0xc4c8c8, shelf: -1,
+  }]],
+  '0119178': [[-7759.88, {
+    wall: 0xe9e7e0, lower: 0x977368, trim: 0xf1efe8, door: 0xe3e1da, bay: -1, hip: true, tile: 0x7d4438, single: -1,
+    gate: 0xd9dade, windows: [[1.6, 1.7], [1.2, 1.4]], glass: 0xc9cbc8, rail: -1, iron: 0xe9e9e6,
+  }]],
+  '0122406': [[-7760.66, {
+    wall: 0xdcdad2, trim: 0xeceae3, door: 0xf1efe8, bay: -1, hip: true, tile: 0xa4a8aa, single: -1, gate: 0xb4b6bc,
+    windows: [[2.6, 1.8], [1.2, 1.5]], plants: [0.3, 6.9],
+  }]],
+  '0121560': [[-7761.36, {
+    wall: 0xe6e2d3, trim: 0xf1efe8, door: 0xf1efe8, lights: 0x3a3c42, bay: -1, hip: true, tile: 0x7d4a3c, single: -1,
+    gate: iron, windows: [[2, 1.5], [1.3, 1.5]], rail: -1, iron: 0xd9dadc, plants: [2.9, 6.6],
+  }]],
+  // 87 Middlefield, from the wall photograph cut from 1112560022583111,
+  // which shows the number beside its gate.
+  '0096731': [[-7762.16, {
+    wall: 0xc4b08c, upper: 0xdcd0a8, trim: 0xe9e6dc, door: 0xdcd3a6, lights: 0x3a3c42, bay: -1, hip: true,
+    tile: 0x5c5d60, single: -1, gate: iron, windows: [[2.1, 1.9], [1, 1.4]],
+  }]],
 }

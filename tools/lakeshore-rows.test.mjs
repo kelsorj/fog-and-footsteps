@@ -34,6 +34,13 @@ const middlefield = ['0044943', '0078786', '0077552', '0073370', '0078912', '007
 const sylvan = ['0046262', '0076376', '0072192', '0068988', '0074070', '0075080', '0062765', '0064034', '0063593',
   '0065496', '0066461', '0067584', '0077407', '0098710', '0102857', '0104548', '0107035', '0104279', '0099729',
   '0124049', '0126284', '0121858', '0122287', '0030994']
+// The next block west, fixed by house number: 8 to 92 Riverton Drive and 7 to 95 Middlefield Drive.
+const riverton = ['0050044', '0109504', '0106107', '0117694', '0106236', '0108349', '0111599', '0099717', '0123104',
+  '0109095', '0105850', '0115278', '0101314', '0107113', '0110470', '0113820', '0104638', '0103406', '0112599',
+  '0092188', '0104551', '0112282', '0108855', '0031938']
+const middlefieldWest = ['0043680', '0074838', '0082171', '0075970', '0079426', '0080263', '0072414', '0122023',
+  '0121818', '0123928', '0121510', '0121851', '0122385', '0123159', '0124283', '0094552', '0121472', '0123506',
+  '0119178', '0122406', '0121560', '0096731', '0129626', '0042346']
 
 test('every Lakeshore row front names one street wall of its own footprint', async (t) => {
   const { lakeshoreRows } = await load(t)
@@ -54,9 +61,9 @@ test('every Lakeshore row front names one street wall of its own footprint', asy
       return { a, b, spec }
     })
     assert.notEqual(walls[0].a, walls[1]?.a)
-    // Each row faces its own street: west on Middlefield, east on Sylvan.
-    const west = middlefield.includes(id)
-    assert.ok(west || sylvan.includes(id), id)
+    // Each row faces its own street: the west row of a block runs north to south, the east row south to north.
+    const west = middlefield.includes(id) || riverton.includes(id)
+    assert.ok(west || sylvan.includes(id) || middlefieldWest.includes(id), id)
     for (const { a, b } of walls) assert.ok(west ? b[1] > a[1] : b[1] < a[1], id + ' faces its street')
   }
 })
@@ -65,7 +72,7 @@ test('both rows keep the street order counted from Sloat Boulevard', async (t) =
   const { lakeshoreRows } = await load(t)
   const found = lots()
   const mid = (id) => found.get(id).reduce((sum, v) => sum + v[1], 0) / found.get(id).length
-  for (const row of [middlefield, sylvan]) {
+  for (const row of [middlefield, sylvan, riverton, middlefieldWest]) {
     assert.equal(row.length, 24)
     for (let i = 1; i < row.length; i++) assert.ok(mid(row[i]) > mid(row[i - 1]), row[i] + ' is south of ' + row[i - 1])
   }
@@ -84,15 +91,58 @@ test('both rows keep the street order counted from Sloat Boulevard', async (t) =
     assert.equal(lakeshoreRows[id][0][1].single, -1)
   }
   assert.equal(lakeshoreRows['0046262'][0][1].garage, false)
+  // West of Middlefield the corners, the house behind its palms and two seen only at a frame edge stay.
+  const open = [...riverton, ...middlefieldWest].filter((id) => !lakeshoreRows[id])
+  assert.deepEqual(open, ['0050044', '0117694', '0108855', '0031938', '0043680', '0129626', '0042346'])
+})
+
+test('Riverton and Middlefield fronts put the garage at the downhill end', async (t) => {
+  const { lakeshoreRows } = await load(t)
+  const found = lots()
+  // On Riverton the garage is the south half of every front but the grey house at number 36.
+  for (const id of riverton) {
+    const fronts = lakeshoreRows[id]
+    if (!fronts) continue
+    assert.equal(fronts.length, 1, id)
+    assert.equal(fronts[0][1].single, id === '0123104' ? -1 : 1, id)
+    assert.equal(fronts[0][1].bay, fronts[0][1].single, id)
+    assert.ok(fronts[0][1].gate !== undefined || fronts[0][1].entry !== undefined, id)
+  }
+  // The taller footprints keep their eaves level with the row.
+  for (const [id, least] of [['0109095', 1.5], ['0092188', 2.8]]) assert.ok(lakeshoreRows[id][0][1].drop > least, id)
+  // On Middlefield the seven houses nearest Sloat step forward over the garage; the rest are flat.
+  const stepped = middlefieldWest.filter((id) => lakeshoreRows[id]?.length === 2)
+  assert.deepEqual(stepped, ['0074838', '0082171', '0075970', '0079426', '0080263', '0072414', '0122023'])
+  for (const id of stepped) {
+    const p = found.get(id)
+    assert.equal(p.length, 6, id)
+    const at = (x) => p.findIndex((v) => v[0] === x)
+    const [garage, tunnel] = lakeshoreRows[id]
+    assert.ok(garage[1].solo && garage[1].garage !== false && garage[1].gate === undefined, id)
+    assert.ok(tunnel[1].solo && tunnel[1].garage === false && tunnel[1].gate !== undefined, id)
+    assert.equal(garage[1].wall, tunnel[1].wall, id)
+    // The garage wall ends where the step back to the tunnel wall begins.
+    assert.equal((at(garage[0]) + 2) % p.length, at(tunnel[0]), id)
+    const end = p[(at(garage[0]) + 1) % p.length], start = p[at(tunnel[0])]
+    const step = Math.hypot(end[0] - start[0], end[1] - start[1])
+    assert.ok(step > 0.4 && step < 0.9 && end[0] > start[0], id + ' garage stands forward')
+    assert.ok(p[at(garage[0])][1] > start[1], id + ' garage is south of its tunnel')
+  }
+  for (const id of middlefieldWest) {
+    const fronts = lakeshoreRows[id]
+    if (!fronts || fronts.length === 2) continue
+    assert.equal(fronts[0][1].single, -1, id)
+    assert.equal(fronts[0][1].bay, -1, id)
+    assert.ok(fronts[0][1].gate !== undefined, id)
+  }
 })
 
 test('a stepped Sylvan front has its garage south of a gated tunnel', async (t) => {
   const { lakeshoreRows } = await load(t)
   const found = lots()
-  const stepped = Object.entries(lakeshoreRows).filter(([, fronts]) => fronts.length === 2)
+  const stepped = Object.entries(lakeshoreRows).filter(([id, fronts]) => fronts.length === 2 && sylvan.includes(id))
   assert.equal(stepped.length, 13)
   for (const [id, fronts] of stepped) {
-    assert.ok(sylvan.includes(id), id)
     const p = found.get(id)
     const z = (x) => p.find((v) => v[0] === x)[1]
     const garage = fronts.find(([, spec]) => spec.garage !== false)
