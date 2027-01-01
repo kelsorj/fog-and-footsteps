@@ -2,6 +2,7 @@ import { type Batch, type Building, Wall } from './geometry'
 import { bay, iron, ivory, panel, point, railing, roundel, shell, shrub, volume, windowPane, type Part } from './houseDetails'
 import { block, gate, projection, stoop } from './surveyDetails'
 import { avenueSteps, balcony, crossGate, garageArch, paneledDrive as drive, roomRoof, shortHip, transverseFlight, type AvenueHouse } from './rowHouse'
+import { driveway } from './forestView'
 import { recordProfile } from './surveyLevels'
 import { saddle } from './escondido'
 import { entry } from './judahShops'
@@ -20,13 +21,13 @@ const homes = new Map<string, House>([
     paint: 0xbc9b77, roof: 'gable', eave: 33.03, peak: 34.36, door: 2.94, garage: 5.39, cut: 5.32, reach: 5.63,
     enamel: 0xaba092, span: 2.12, width: 1.48, recess: 0 }],
   ['0095600', { anchor: -8547.65, count: 6, edge: 1, end: 4, outline: 'plain', trim: 0x805044,
-    paint: 0xd4b18c, roof: 'steps', eave: 33.88, peak: 34.29, door: 1.01, garage: 5.49, cut: 5.46, reach: 5.58,
+    paint: 0xd4b18c, roof: 'steps', eave: 33.88, peak: 34.29, door: 1.01, garage: 5.49, cut: 5.46, reach: 2.93,
     enamel: 0xa28f78, span: 2.89, width: 1.5, recess: 0 }],
   ['0048357', { anchor: -8545.9, count: 8, edge: 6, outline: 'plain', trim: 0x904646,
-    paint: 0xeee1dd, roof: 'flat', eave: 36.47, peak: 36.9, door: 6.38, garage: 2.86, cut: 2.61, reach: 5.96,
+    paint: 0xeee1dd, roof: 'flat', eave: 36.47, peak: 36.9, door: 6.38, garage: 2.86, cut: 2.61, reach: 3.31,
     enamel: 0xd8cfc7, span: 4.51, width: 1.65, recess: 0 }],
   ['0114476', { anchor: -8558.26, count: 10, edge: 8, outline: 'plain', trim: 0xeeeadd,
-    paint: 0xd9bca7, roof: 'gable', eave: 33.97, peak: 38.1, door: 3.15, garage: 5.44, cut: 5.85, reach: 5.65,
+    paint: 0xd9bca7, roof: 'gable', eave: 33.97, peak: 38.1, door: 3.15, garage: 5.44, cut: 5.85, reach: 3.00,
     enamel: 0xe5e0ce, span: 2.52, width: 1.44, recess: 0 }],
   ['0114577', { anchor: -8547.81, count: 4, edge: 2, outline: 'plain', trim: 0xf6edda,
     paint: 0x6a6f6e, roof: 'hip', eave: 31.55, peak: 33.2, door: 6.41, garage: 0, cut: 0, reach: 10.67,
@@ -206,7 +207,14 @@ function threeStorey(w: Wall, h: House, id: string, parts: Part[], near: boolean
       for (const j of [-1, 1]) w.ledge(trim, u + j * 1.31, level + 2.96, 0.083, 5.92, 0.14, 0.08)
     }
     for (let i = 0; i < 5; i++) w.ledge(trim, mid, eave - i * 0.097, w.len, 0.089, 0.12, 0.29 + i * 0.065)
-    drive(w, h, h.garage, 4)
+    // Four columns of light panels with dark rails, Mapillary 3797441523665159.
+    const floor = w.b.at(...point(w, h.garage, 0))
+    driveway(w, h.garage, h.cut, h.reach, 0xbab3a7, h.span + 0.23)
+    const left = h.garage - h.span / 2
+    w.face('flat', 0x452f29, left, floor, h.span, 2.24, 0.06)
+    for (let col = 0; col < 4; col++) for (let row = 0; row < 5; row++)
+      w.face('flat', row === 4 ? 0x60717a : 0xe4dfda, left + col * h.span / 4 + 0.04,
+        floor + row * 0.44 + 0.045, h.span / 4 - 0.08, 0.36, 0.09)
     crossGate(w, h)
     return
   }

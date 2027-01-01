@@ -19,6 +19,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750351012005',
+    image: 'irvingdrive',
+    title: '42nd Avenue below Irving',
+    note: 'Pulled driveway paving back from the traffic lane.',
+    walk: './#walk--8576_2020_0048357',
+    shot: '130047469156691',
+  },
+  {
     code: '060750351021005',
     image: 'kirkhamblue',
     title: 'Corner house at 42nd and Kirkham',
