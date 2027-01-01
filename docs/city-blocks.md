@@ -189,3 +189,7 @@ Compared [41st Avenue](https://www.mapillary.com/app/?pKey=286425832954403) and 
 ### East side of 44th Avenue south of Pacheco
 
 [Front gate](https://www.mapillary.com/app/?pKey=825936311654724) by bhousel on September 13, 2016, Mapillary CC BY-SA 4.0. Restored two brick planters and trim under the upstairs window at 0074131. Planting and dimensions are approximate. Garage panels and adjacent homes remain open.
+
+### Gray house on east 44th below Pacheco
+
+[Oblique view](https://www.mapillary.com/app/?pKey=504617280896611) and [shifted comparison](https://www.mapillary.com/app/?pKey=203625661388417) by bhousel on September 13, 2016, Mapillary CC BY-SA 4.0. The gray garage with four fanlights is at left in the second photo. Added pale bed borders and planting beside the gate at 0089853. Depth, current planting and camera alignment remain uncertain.

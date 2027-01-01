@@ -20,6 +20,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750354002000',
+    image: 'pachecosteel',
+    title: 'Gray house on 44th Avenue',
+    note: 'Bordered the front beds and planted the entry shrub.',
+    walk: './#walk--8916_3483_0089853',
+    shot: '203625661388417',
+  },
+  {
+    code: '060750354002000',
     image: 'pachecoplanter',
     title: '44th Avenue below Pacheco',
     note: 'Added two planted beds and decorative brackets above the garage.',

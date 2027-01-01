@@ -286,6 +286,18 @@ export function pacheco44East(b: Batch, lot: Building, near: boolean) {
     }
     if (brick) for (const u of [0.79, 3.45])
       b.solid('box', 0x394829, ...w.pt(u, base + 0.29, 0.88), 1.24, 0.58, 0.88, w.yaw)
+    if (steel) {
+      // 504617280896611 shows pale borders and brick alongside the entry walk.
+      for (const u of [0.52, 3.28]) {
+        w.ledge(0x695548, u, base + 0.06, 0.86, 0.13, 3.9, 2.02)
+        for (const sign of [-1, 1])
+          w.ledge(0xf1e7da, u + sign * 0.43, base + 0.1, 0.09, 0.21, 4, 2.02)
+        w.ledge(0xf1e7da, u, base + 0.1, 0.94, 0.21, 0.12, 4)
+        w.ledge(0x994f38, u, base + 0.16, 0.84, 0.19, 0.13, 1.18)
+      }
+      shrub(w, 0.51, 1.56, 2.23)
+      shrub(w, 3.31, 0.69, 0.57)
+    }
     if (hedge || coral) for (const s of [-1, 1]) shrub(w, door + 1.32 * s, 1.29, 2.12)
     if (sky || stone || ice || buff || amber || tree || coffee)
       for (const x of stone ? [4.33, 7.13] : ice ? [2.89, 3.74] : [0.48, 3.23])
