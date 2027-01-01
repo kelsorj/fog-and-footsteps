@@ -1,5 +1,6 @@
 {
   "name": "nob-hill",
+  "license": "SEE LICENSE IN LICENSE",
   "private": true,
   "type": "module",
   "scripts": {

@@ -1,5 +1,7 @@
 # Walk San Francisco
 
+**Noncommercial use only.** You may play, study, modify and share this application for free under the [project license](LICENSE). Commercial use and monetization of the application or its forks are prohibited. [Third-party materials](#data-and-asset-credits) retain their own licenses.
+
 A 3D walking game for San Francisco in a desktop browser. Start at California and Powell, facing downhill. Turn around and follow California Street west past Mason to Huntington Park and Grace Cathedral. Press **G** to pick a street anywhere on the city map or choose a mint dot to face a photographed building. Press **T** and choose a transit service to follow a vehicle.
 
 ![Looking east along California Street](docs/nob-hill.jpg)
