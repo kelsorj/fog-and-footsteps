@@ -19,6 +19,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750354005001',
+    image: 'vicentedrive',
+    title: '44th Avenue below Vicente',
+    note: 'Kept the paired driveways and entry paths clear of the roadway.',
+    walk: './#walk--9045_4714_0066922',
+    shot: '367212908001127',
+  },
+  {
     code: '060750351012005',
     image: 'irvingdrive',
     title: '42nd Avenue below Irving',

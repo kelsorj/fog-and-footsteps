@@ -175,13 +175,16 @@ export function vicente44West(b: Batch, lot: Building, near: boolean) {
   }
   if (near) {
     const round = s === 'cream' || s === 'round' || s === 'teal' || s === 'vent' || s === 'stone' || s === 'twin'
-    const gate = pairEntry(w, h, round ? 'round' : s === 'yellow' || s === 'blue' || s === 'olive' || s === 'mint' ? 'cross' : 'bars')
+    // Preserve the original lot depth for fences and gate placement.
+    // Only private paving ends at the inner edge of the sidewalk.
+    const paving = { ...h, reach: h.reach - 2.65 }
+    const gate = pairEntry(w, paving, round ? 'round' : s === 'yellow' || s === 'blue' || s === 'olive' || s === 'mint' ? 'cross' : 'bars')
     const panels = s === 'blue' || s === 'balcony' || s === 'roses' ? 0xafb7c5 : s === 'round' ? paint
       : s === 'clay' || s === 'cocoa' ? 0xc7ad99 : s === 'pistachio' ? 0xa4b3a7 : enamel
     const glazed = s === 'green' || s === 'balcony' || s === 'linen' || s === 'roses' ||
       s === 'blue' || s === 'mint' || s === 'schist' || s === 'wawona'
-    const grade = pairDrive(w, h, panels, glazed ? 2 : 0, 0xb1a699, s === 'twin' || s === 'round' || s === 'ivory' ? 3 : 2)
-    if (double) pairDrive(w, { ...h, garage: 6.19, cut: 6.19 }, panels, glazed ? 2 : 0)
+    const grade = pairDrive(w, paving, panels, glazed ? 2 : 0, 0xb1a699, s === 'twin' || s === 'round' || s === 'ivory' ? 3 : 2)
+    if (double) pairDrive(w, { ...paving, garage: 6.19, cut: 6.19 }, panels, glazed ? 2 : 0)
     if (s === 'orange') {
       const center = r.len / 2
       for (const lift of [0.73, 1.26]) r.ledge(iron, center, y + lift, 1.95, 0.037, 0.05, 0.26)

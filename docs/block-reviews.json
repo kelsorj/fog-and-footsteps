@@ -1,4 +1,10 @@
 {
+  "060750354005001": {
+    "name": "44th Avenue south of Vicente",
+    "checked": "Compared 0055368, 0066922, 0068895 and 0078220. Shortened private driveways and entry paths.",
+    "open": "Check precise sidewalk widths, curb cuts and facade alignment, especially around 0066922.",
+    "evidence": "https://www.mapillary.com/app/?pKey=367212908001127"
+  },
   "060750351012005": {
     "name": "42nd Avenue between Irving and Judah",
     "checked": "Compared 0048357 and 0095600. Adjusted driveway lengths and modeled four garage panel columns.",

@@ -123,3 +123,7 @@ Compared [41st Avenue](https://www.mapillary.com/app/?pKey=286425832954403) and 
 ### East side of 42nd Avenue between Irving and Judah
 
 [Garage close-up](https://www.mapillary.com/app/?pKey=3797441523665159) and [Street view](https://www.mapillary.com/app/?pKey=130047469156691) by bhousel on September 13, 2016, Mapillary CC BY-SA 4.0. Shortened private paving by an estimated 2.65 m and adjusted garage paneling. Exact curb cuts, sidewalk widths and facade alignment remain open.
+
+### West side of 44th Avenue south of Vicente
+
+[Single garage](https://www.mapillary.com/app/?pKey=762150491127793) and [paired garages](https://www.mapillary.com/app/?pKey=367212908001127) by bhousel on September 13, 2016, Mapillary CC BY-SA 4.0. Shortened private paving by an estimated 2.65 m while preserving gate placement. Exact curb cuts, sidewalk widths and facade alignment remain open.
