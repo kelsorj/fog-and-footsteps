@@ -24,6 +24,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750352013000',
+    image: 'lawton44gold',
+    title: '44th Avenue south of Lawton',
+    note: 'Paired the balcony posts, lightened the yellow stucco and corrected neighboring garage doors.',
+    walk: './#walk--8837_2710_0112772',
+    shot: '457298808903801',
+  },
+  {
+    code: '060750352013000',
     image: 'lawton43drives',
     title: '43rd Avenue south of Lawton',
     note: 'Cleared driveway slabs from the street and corrected garage panel divisions.',

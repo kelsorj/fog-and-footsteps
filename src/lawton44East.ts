@@ -69,8 +69,8 @@ const homes = new Map<string, Home>([
     paint: 0xdfd3ad, roof: 'hip', eave: 27.93, peak: 29.14, door: 1.92, garage: 5.52, cut: 5.64, reach: 6.51,
     enamel: 0xccc0a3, span: 2.57, width: 1.34, recess: 0.79 }],
   ['0112772', { anchor: -8828.16, count: 4, edge: 0, outline: 'plain', style: 'gold', trim: 0x373539,
-    paint: 0xd2b35f, roof: 'slope', eave: 27.88, peak: 28.84, door: 1.69, garage: 5.76, cut: 5.81, reach: 5.64,
-    enamel: 0xd4ae72, span: 2.48, width: 1.34, recess: 0.53 }],
+    paint: 0xdacf85, roof: 'slope', eave: 27.88, peak: 28.84, door: 1.69, garage: 5.76, cut: 5.81, reach: 5.64,
+    enamel: 0xf0e4c2, span: 2.48, width: 1.34, recess: 0.53 }],
   ['0140321', { anchor: -8828.45, count: 8, edge: 0, end: 5, outline: 'plain', style: 'moss', trim: 0xe9e4d6,
     paint: 0x827d6d, roof: 'gable', eave: 26.65, peak: 27.85, door: 4.34, garage: 1.84, cut: 1.96, reach: 6.1,
     enamel: 0x686455, span: 2.56, width: 1.34, recess: 0.73 }],
@@ -216,7 +216,7 @@ function sideRooms(w: Wall, parts: Part[], h: Home, near: boolean) {
       windowPane(w, a, y, 1.47, 2.18, 1, 0.065, trim)
       shutters(panel(w, a - 1.46, a + 1.46, 0), y, 1.48, paint, true)
     }
-    for (const a of [0.08, 3.73, 7.55]) w.ledge(trim, a, y + 1.17, 0.097, 2.59, 0.085, 0.52)
+    for (const a of [0.08, 0.36, 3.59, 3.87, 7.27, 7.55]) w.ledge(trim, a, y + 1.17, 0.056, 2.59, 0.085, 0.52)
     for (const a of [0.57, 3.01, 3.71]) shrub(w, a, 1.73, 1.23)
     return
   }
@@ -359,8 +359,10 @@ export function lawton44East(b: Batch, lot: Building, near: boolean, access?: Ac
   if (near && span) {
     const dark = ['timber', 'arch', 'mauve', 'moraga', 'lilac'].includes(style)
     const red = ['veranda', 'rose', 'khaki', 'lemon', 'stepped', 'bow', 'arch', 'gold'].includes(style)
-    const y = pairDrive(w, h, dark ? 0xb5a49c : enamel, ['ice', 'moss', 'diamond', 'crossed', 'gold'].includes(style) ? 0 : 3,
-      red ? 0xaa6258 : 0xb7ab9b)
+    const fill = style === 'gold' ? 0xc69b51 : style === 'crossed' ? 0xe5dbbd : dark ? 0xb5a49c : enamel
+    const lights = ['ice', 'diamond', 'crossed', 'gold'].includes(style) ? 0 : style === 'red' || style === 'moss' ? 2 : 3
+    const y = pairDrive(w, h, fill, lights, red ? 0xaa6258 : 0xb7ab9b,
+      style === 'gold' || style === 'crossed' ? 3 : 2)
     if (['arch', 'fluted', 'cream', 'fanlight'].includes(style))
       garageArch(w, garage, span, y, paint, style === 'cream' ? 1.41 : 0.34)
     if (style === 'ice' || style === 'red' || style === 'moss') w.ledge(enamel, garage, y + 1.17, 0.084, 2.23, 0.12, 0.119)
