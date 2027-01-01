@@ -20,6 +20,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750354004007',
+    image: 'ulloa45',
+    title: '45th Avenue below Ulloa',
+    note: 'Shortened private paving on both sides of the street.',
+    walk: './#walk--9121_4489_0076415',
+    shot: '474389586976167',
+  },
+  {
+    code: '060750354004007',
     image: 'ulloadrive',
     title: '44th Avenue below Ulloa',
     note: 'Kept the driveways and entry paths clear of the roadway.',

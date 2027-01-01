@@ -258,7 +258,9 @@ function twin(b: Batch, lot: Building, parts: Part[], h: Home, near: boolean) {
 }
 
 export function ulloa45West(b: Batch, lot: Building, near: boolean) {
-  const h = homes.get(lot.id)
+  const site = homes.get(lot.id)
+  // Exclude sidewalk width from the private approach to 45th Avenue.
+  const h = site && { ...site, reach: site.reach - 2.85 }
   if (!h || lot.p.length !== h.count || lot.p[0][0] !== h.anchor) return
   const parts: Part[] = []
   if (h.style === 'ulloa' || h.style === 'vicente') corner(b, lot, parts, h, near)
