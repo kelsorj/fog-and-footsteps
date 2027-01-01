@@ -692,7 +692,8 @@ async function checkStreetRoutes(page) {
         [1138, -155.2],
       ].map((p) => hit('Embarcadero Center', p)),
       park: hit('Park Tower', [1265, 385]),
-      hilton: hit('Kearny at Portsmouth Square', [473, -268]),
+      // Middle of the rooftop pool at 750 Kearny. The lidar roof is at 95.3, not 119.
+      hilton: hit('Kearny at Portsmouth Square', [480.5, -272.95]),
       heights: [
         hit('Moscone Center', at(-160, -41)),
         hit('Moscone Center', at(98.8, 10)),
@@ -746,7 +747,7 @@ async function checkStreetRoutes(page) {
   assert.equal(paths.deck.length, 7)
   for (const step of paths.deck.slice(0, -1)) assert.ok(Math.abs(step[2] - towers[4]) < 0.15)
   assert.ok(paths.deck.at(-1)[2] < 5)
-  assert.ok(park > 180 && hilton > 110)
+  assert.ok(park > 180 && Math.abs(hilton - 97.5) < 0.01)
   console.log(
     'Embarcadero Center stairs, promenade, four underpasses, downtown passages and both directions of Winston passed.',
   )
