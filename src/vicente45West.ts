@@ -174,8 +174,9 @@ export function vicente45West(b: Batch, lot: Building, near: boolean, access?: A
         at.ledge(iron, u, floor + 0.45, 0.036, 0.91, 0.036, 0.51)
       }
     }
-    approach(w, h.garage, h.cut, reach, style === 'wawona' || style === 'mint' ? paint : ivory, 2.55, style === 'mint')
-    driveway(at, door, door, reach + setback, 0xbeb5a4, width)
+    const paving = reach - 2.85
+    approach(w, h.garage, h.cut, paving, style === 'wawona' || style === 'mint' ? paint : ivory, 2.55, style === 'mint')
+    driveway(at, door, door, paving + setback, 0xbeb5a4, width)
     if (style === 'vicente') {
       arch(at, door, floor, 0.62, 1.98, 0.38, 0.115, paint, trim)
       const side = wall(3)

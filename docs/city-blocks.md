@@ -127,3 +127,7 @@ Compared [41st Avenue](https://www.mapillary.com/app/?pKey=286425832954403) and 
 ### West side of 44th Avenue south of Vicente
 
 [Single garage](https://www.mapillary.com/app/?pKey=762150491127793) and [paired garages](https://www.mapillary.com/app/?pKey=367212908001127) by bhousel on September 13, 2016, Mapillary CC BY-SA 4.0. Shortened private paving by an estimated 2.65 m while preserving gate placement. Exact curb cuts, sidewalk widths and facade alignment remain open.
+
+### 45th Avenue south of Vicente
+
+[North view location](https://www.mapillary.com/app/?pKey=1061991280875612) and [midblock](https://www.mapillary.com/app/?pKey=2936501603300903) by andrewsnow on July 10, 2016, Mapillary CC BY-SA 4.0. Shortened private paving by an estimated 2.85 m on both sides. Precise curb cuts, sidewalk widths and centerline markings remain open.

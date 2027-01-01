@@ -20,6 +20,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750354005001',
+    image: 'vicente45',
+    title: '45th Avenue below Vicente',
+    note: 'Shortened private paving on both sides of the street.',
+    walk: './#walk--9143_4699_0134023',
+    shot: '2936501603300903',
+  },
+  {
+    code: '060750354005001',
     image: 'vicentedrive',
     title: '44th Avenue below Vicente',
     note: 'Kept the paired driveways and entry paths clear of the roadway.',

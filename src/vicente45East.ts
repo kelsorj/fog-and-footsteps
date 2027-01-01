@@ -167,7 +167,8 @@ function steps(b: Batch, lot: Building, parts: Part[], h: Home, near: boolean, a
       w.ledge(paint, x, eave - 1.47, 0.58, 3.18, 0.12, 0.08)
     }
   }
-  avenueSteps(f, h, floor, 3.95, depth, near, access, right ? -1 : 1, s === 'sand' ? 0x674c3d : s === 'snow' ? 0x9b7869 : 0x934035)
+  const paving = { ...h, reach: h.reach - 2.85 }
+  avenueSteps(f, paving, floor, 3.95, depth, near, access, right ? -1 : 1, s === 'sand' ? 0x674c3d : s === 'snow' ? 0x9b7869 : 0x934035)
   if (!near) return
   const sienna = s === 'sienna', sand = s === 'sand'
   const outside = door + (right ? -1 : 1) * h.width / 2
@@ -178,7 +179,7 @@ function steps(b: Batch, lot: Building, parts: Part[], h: Home, near: boolean, a
       f.pt(u, end + 1.02, 5.05), f.pt(u, floor + 1.02, 1.1))
   }
   b.rod(paint, f.pt(outside, floor + 1, 1.1), f.pt(outside, end + 1, 5.05), 0.16, 'matte', 'box')
-  const ground = pairDrive(w, h, sienna ? 0xf5eee4 : h.enamel, 0)
+  const ground = pairDrive(w, paving, sienna ? 0xf5eee4 : h.enamel, 0)
   if (sienna || s === 'wawona' || s === 'pink')
     sash(w, h.garage, ground + 1.78, h.span - 0.28, 0.41, s === 'wawona' ? 6 : 2, 0, h.enamel, 0.132)
   if (sand) for (const y of [1.69, 2.13])
@@ -224,7 +225,8 @@ function pair(b: Batch, lot: Building, parts: Part[], h: Home, near: boolean) {
     block(w, parts, w.len / 2, w.len, 0.87, 0.91, y - 0.19, y, paint)
   }
   if (!near) return
-  const garage = pairDrive(w, h, h.enamel, s === 'pebble' || s === 'yellow' || s === 'taupe' ? 4 : 0)
+  const paving = { ...h, reach: h.reach - 2.85 }
+  const garage = pairDrive(w, paving, h.enamel, s === 'pebble' || s === 'yellow' || s === 'taupe' ? 4 : 0)
   if (s === 'gray') {
     for (const dx of [-0.76, 0, 0.76])
       sash(w, h.garage + dx, garage + 1.73, 0.62, 0.43, 2, 0.21, ivory, 0.14)
@@ -238,7 +240,7 @@ function pair(b: Batch, lot: Building, parts: Part[], h: Home, near: boolean) {
     const width = r.len * (1 - j / 7)
     r.ledge(0x928578, r.len / 2, eave + j * (h.peak - eave) / 7, width, 0.04, 0.05, 0.027)
   }
-  pairEntry(w, h, s === 'taupe' || s === 'balcony' || s === 'sage' || s === 'chalk' ? 'round' : 'bars')
+  pairEntry(w, paving, s === 'taupe' || s === 'balcony' || s === 'sage' || s === 'chalk' ? 'round' : 'bars')
   for (const f of [l, r]) {
     const small = f === l ? s === 'gray' || s === 'clapboard' : s === 'yellow' || s === 'silver'
     const span = small ? 1.69 : s === 'gallery' ? 3.21 : 2.34
