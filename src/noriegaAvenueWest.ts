@@ -164,9 +164,11 @@ function upper(w: Wall, left: Wall, right: Wall, id: string, h: House) {
 }
 
 function streetLevel(w: Wall, id: string, h: House) {
-  const { door: u, garage: g, span, reach, cut, enamel, width = 1.43, trim = ivory, paint, recess = 0 } = h
+  const { door: u, garage: g, span, cut, enamel, width = 1.43, trim = ivory, paint, recess = 0 } = h
   const floor = w.b.at(...point(w, g, 0))
   const red = id === '0153420'
+  // Stop the private paving before the sidewalk on this block.
+  const reach = h.reach - 2.6
   driveway(w, g, cut, reach, red ? 0xa46e61 : 0xbcb8b2, span + 0.36)
   const grid = ['0138784', '0143523', '0142668', '0138362', '0070420', '0119667', '0043162', '0077059', '0154187', '0153252']
   if (grid.includes(id)) paneled(w, g, span, floor, id === '0119667' ? 0xc58e86 : trim, enamel)
@@ -276,7 +278,7 @@ export function noriegaAvenueWest(b: Batch, lot: Building, near: boolean, access
       b.rod(iron, landing.pt(1.19, y + 0.89, 1.1), landing.pt(1.19, foot + 0.89, 4.78), 0.049)
       for (let j = 0; j <= 5; j++)
         b.post(iron, ...landing.pt(1.19, y + (foot - y) * j / 5, 1.1 + 3.68 * j / 5), 0.9, 0.029)
-      driveway(landing, h.door, h.door, 14.16, 0xa59b8d, 1.13)
+      driveway(landing, h.door, h.door, 14.16 - 2.6, 0xa59b8d, 1.13)
     }
   }
   if (near) {

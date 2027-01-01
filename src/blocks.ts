@@ -20,6 +20,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750351024005',
+    image: 'road41',
+    title: '41st Avenue street edge',
+    note: 'Ended private paving at the sidewalk to keep the roadway clear.',
+    walk: './#walk--8588_3065_0051731',
+    shot: '803597873886229',
+  },
+  {
+    code: '060750351024005',
     image: 'fans41',
     title: '41st Avenue garage fanlights',
     note: 'Added paired garage fanlights, an arched entry and a taller gable window.',
