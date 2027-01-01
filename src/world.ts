@@ -1,4 +1,4 @@
-import { eastPair, fortySeventh } from './fortySeventh'
+import { creamFront, eastPair, fortySeventh } from './fortySeventh'
 import { blueSiding, roseGable, yellowSiding } from './fortySixthSiding'
 import { countryClubFront, pairedGarageFront, lakeshoreCorner, countryClubBay } from './countryClub'
 import { pierGarage, jonesGarage } from './pierGarage'
@@ -2013,6 +2013,10 @@ function architecture(
       continue
     }
     if (id === '0056781' && a[0] === -9201.69) roseGable(w, top, near)
+    if (id === '0045086' && p[6]?.[0] === -9296.27 && i >= 6 && i <= 8) {
+      creamFront(w, base, top, near, i)
+      continue
+    }
     if ((id === '0140935' && a[0] === -9296.75) || (id === '0053539' && a[0] === -9297.11)) {
       eastPair(w, base, top, near, id === '0140935')
       continue

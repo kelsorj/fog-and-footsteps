@@ -20,6 +20,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750354003004',
+    image: 'cream47',
+    title: '47th Avenue cream house',
+    note: 'Added a glazed garage, recessed entry, balcony and sloping roof sections.',
+    walk: './#walk--9310_4490_0045086',
+    shot: '316605766522225',
+  },
+  {
+    code: '060750354003004',
     image: 'eastpair',
     title: '47th Avenue balcony and shutters',
     note: 'Restored the red balcony and garage and added white shutters to the blue neighbor.',

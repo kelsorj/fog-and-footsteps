@@ -1,6 +1,6 @@
 import type { Wall } from './geometry'
-import { arch, garage, panel, windowPane } from './houseDetails'
-import { balcony } from "./rowHouse"
+import { arch, garage, hip, panel, windowPane } from './houseDetails'
+import { balcony } from './rowHouse'
 
 // West side of 47th Avenue. bhousel 316005516820335 and 369702814421529.
 export function fortySeventh(w: Wall, base: number, top: number, near: boolean, gable: boolean) {
@@ -77,4 +77,29 @@ export function eastPair(w: Wall, base: number, top: number, near: boolean, red:
   if (!near) return
   for (let i=0;i<=9;i++)
     w.ledge(0x514952,right-width/2+i*width/9,floor+1.15,.04,2.3,.05,.095)
+}
+
+// The two front walls of 0045086 meet across a short return.
+export function creamFront(w: Wall, base: number, top: number, near: boolean, edge: number) {
+  const paint = 0xded6ba, trim = 0x60463c
+  w.face('flat', paint, 0, base - 1, w.len, top - base + 1, .01)
+  if (edge === 7) return
+  const entry = edge === 8
+  const mid = w.len / 2
+  const [x,,z] = w.pt(mid, 0)
+  const floor = w.b.at(x,z)
+  hip(w, w.len, 4.2, top, entry ? .86 : .69, 0x906d55, true)
+  if (entry) {
+    w.face('flat', 0x43362f, mid - .74, floor - .25, 1.48, 2.62, .04)
+    w.ledge(paint, mid, top - 1.56, w.len, 3.12, .48, .22)
+    windowPane(w, mid, top - 2.59, 1.93, 2.08, 3, .48, trim)
+    balcony(panel(w, 0, w.len, .47), 2.42, top - 2.64, trim, false)
+  } else {
+    garage(w, 1.92, floor, 2.73, 0xb6b7b4, false)
+    windowPane(w, 1.92, floor + 1.34, 2.59, .47, 2, .13, 0x999c9b)
+    windowPane(w, 1.92, top - 2.31, 1.94, 1.68, 2, .035, trim)
+    w.ledge(trim, 1.92, top - 2.38, 2.23, .11, .26, .13)
+    if (near) for (let j = 0; j < 9; j++)
+      w.ledge(paint, w.len - .23, top - .21 - j * .32, .46, .29, .14, .09)
+  }
 }

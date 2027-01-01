@@ -75,3 +75,5 @@ Follow-up for 0108110 using two angles of the same September 2024 panorama. Remo
 ### 47th Avenue east side
 
 Compared [the red balcony and blue house](https://www.mapillary.com/app/?pKey=578349093324087) and [the view from the north](https://www.mapillary.com/app/?pKey=316605766522225) by bhousel on September 13, 2016, Mapillary CC BY-SA 4.0. Updated 0140935 and 0053539 with garage doors, gates, projected upper windows, balcony and shutters. Setbacks, roof slopes, utility pole and current finishes remain open.
+
+The [cream house beside the red garage](https://www.mapillary.com/app/?pKey=316605766522225) by bhousel, September 13, 2016, Mapillary CC BY-SA 4.0, shows an inset entrance beneath a brown balcony. Updated 0045086 including the garage glazing, upper windows and two sloping roof sections. The roof pitch and front setback remain estimates.
