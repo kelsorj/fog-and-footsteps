@@ -445,3 +445,7 @@ Compared [41st Avenue](https://www.mapillary.com/app/?pKey=286425832954403) and 
 ### 42nd Avenue south of Ortega
 
 [Rose and white homes](https://www.mapillary.com/app/?pKey=300821705011289) and [next angle](https://www.mapillary.com/app/?pKey=898766174299604) by bhousel, September 13, 2016, Mapillary CC BY-SA 4.0. Matched three-column doors at 0087859, 0090000, 0138995 and 0104426. Replaced the pots with a narrow grille and adjusted the rose paint. Rail spacing and finishes are approximate.
+
+### East side of 43rd Avenue south of Ortega
+
+[Front garden at 0046329](https://www.mapillary.com/app/?pKey=2915624392091386) by bhousel, September 13, 2016, Mapillary CC BY-SA 4.0. Added brick paving on both sides of the entry walk, a low hedge and vent slats, and corrected the panel counts on both visible garage doors. Bed widths and hedge height remain estimates. The car obscures part of the neighboring garage.

@@ -126,7 +126,8 @@ export function ortega43East(b: Batch, lot: Building, near: boolean) {
     const lights = [mist, crest, yellow, spruce, wine, pacheco, ortega].includes(id)
     const infill = [coral, shakes, tunnel, spruce, ice, terra, aqua, sand, ortega, earth].includes(id) ? paint
       : id === wine ? 0x793f42 : id === dark ? 0xd2bba1 : id === rose ? 0xe2dcd6 : h.enamel
-    const base = pairDrive(w, h, infill, lights ? id === mist ? 6 : id === wine || id === ortega ? 3 : 2 : 0)
+    const base = pairDrive(w, h, infill, lights ? id === mist ? 6 : id === wine || id === ortega ? 3 : 2 : 0,
+      0xb9af9e, id === pale || id === earth ? 3 : 2)
     if ([coral, wire, tunnel, pink].includes(id)) fanlights(w, h, base, id === pink ? 4 : id === coral ? 3 : 2)
     if ([tunnel, railing, dark, crest, yellow, pale, sand].includes(id)) {
       if ([railing, crest, yellow, pale].includes(id)) garageArch(w, door, width, base, paint)
@@ -182,13 +183,20 @@ export function ortega43East(b: Batch, lot: Building, near: boolean) {
     }
     if (id === crest) for (const x of [0.32, l.len - 0.32])
       l.ledge(paint, x, eave + 0.186, 0.68, 0.47, 0.147, 0.044)
-    if (id === pale) driveway(w, 3.29, 3.19, reach, 0xb57d67, 1.41)
+    if (id === pale) {
+      // Brick beds flank the straight walk between the pickets and garage.
+      driveway(w, 0.65, 0.65, reach, 0x9e6651, 0.69)
+      driveway(w, 3.22, 3.13, reach, 0x9e6651, 1.13)
+      for (const x of [0.89, 2.75, 3.85]) shrub(w, x, 1.01, 0.78)
+      for (let i = 0; i < 4; i++)
+        l.ledge(0x716958, mid, eave + 0.57 + i * 0.079, 0.28, 0.039, 0.042, 0.202)
+    }
     if (id === terra) for (const x of [0.43, 3.36]) for (let j = 0; j < 3; j++)
       shrub(w, x, 1.61 + 0.81 * j, 0.87)
     if ([pale, railing, mist, pink].includes(id)) for (const x of [0, l.len])
       b.rod(ivory, l.pt(x, eave, 0.129), l.pt(mid, peak, 0.129), 0.079)
     if (id === mist || id === pink) gableSweeps(l, eave, id === pink ? ivory : 0xc6d4de)
-    if (id === railing || id === dark || id === pale || id === mist) {
+    if (id === railing || id === dark || id === mist) {
       if (id === dark) b.triangle('flat', 0x382c32, l.pt(0, eave, 0.135), l.pt(mid, peak, 0.135), l.pt(l.len, eave, 0.135))
       roundel(l, mid, eave + 0.69, 0.203, 14, 0.18)
     }

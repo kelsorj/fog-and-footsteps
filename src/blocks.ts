@@ -24,6 +24,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750351024007',
+    image: 'ortega43garden',
+    title: '43rd Avenue south of Ortega',
+    note: 'Adjusted the brick beds, front hedge, gable vent and garage panels.',
+    walk: './#walk--8804_3334_0046329',
+    shot: '2915624392091386',
+  },
+  {
+    code: '060750351024007',
     image: 'ortega42rose',
     title: '42nd Avenue south of Ortega',
     note: 'Corrected garage glazing, the rose facade and the narrow window rail next door.',
