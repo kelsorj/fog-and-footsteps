@@ -485,3 +485,7 @@ Compared [41st Avenue](https://www.mapillary.com/app/?pKey=286425832954403) and 
 ### 42nd Avenue south of Lincoln Way
 
 [West frontage](https://www.mapillary.com/app/?pKey=746558572698877) and [next angle](https://www.mapillary.com/app/?pKey=302294574702643) by bhousel, September 13, 2016, Mapillary CC BY-SA 4.0. Shortened private paving by an estimated 3.8 m, keeping its direction. The Lincoln Way corner apartment garages and fire escapes still need work. Camera offsets and individual setbacks remain open.
+
+### 21st Avenue south of Vicente
+
+[East frontage](https://www.mapillary.com/app/?pKey=564132727905629) and [next angle](https://www.mapillary.com/app/?pKey=294401762256359) by bhousel, September 14, 2016, Mapillary CC BY-SA 4.0. Replaced generic windows and doors on 0046471 and 0048217 with estimated angled bay geometry, contrasting trim and garage panels. Side stairs and roof forms remain incomplete. Camera offsets and individual setbacks remain open.

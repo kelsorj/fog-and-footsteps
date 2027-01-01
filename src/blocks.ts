@@ -23,6 +23,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750330023001',
+    image: 'vicente21bays',
+    title: '21st Avenue south of Vicente',
+    note: 'Rebuilt two projecting bays and garage fronts.',
+    walk: './#walk--6891_4999_0048217',
+    shot: '564132727905629',
+  },
+  {
     code: '060750351011006',
     image: 'lincoln42aprons',
     title: '42nd Avenue south of Lincoln Way',
