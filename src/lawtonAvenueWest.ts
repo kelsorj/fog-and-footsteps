@@ -159,7 +159,9 @@ function lower(w: Wall, lot: Building, h: House, left: Wall) {
   const { garage: g, door: u, width = 1.44, cut, reach, span, trim = ivory, enamel } = h
   const floor = w.b.at(...point(w, g, 0))
   const red = ['0074103', '0075988', '0113914'].includes(id)
-  driveway(w, g, cut, reach, red ? 0xa95748 : 0xb1a89a, span + 0.37)
+  // Preserve the angle to the original curb cut, ending private paving at the sidewalk.
+  const apron = reach - 3.8
+  driveway(w, g, g + (cut - g) * apron / reach, apron, red ? 0xa95748 : 0xb1a89a, span + 0.37)
   if (['0144866', '0119188', '0113914', '0078831', '0115268', '0048522', '0131014', '0148352'].includes(id))
     paneled(w, g, span, floor, trim, enamel)
   else garage(w, g, floor, span, enamel, ['0080209', '0074103', '0070439', '0070211', '0134259'].includes(id))
@@ -186,7 +188,7 @@ function lower(w: Wall, lot: Building, h: House, left: Wall) {
     return
   }
   const door = id === '0138877' ? left : w
-  driveway(door, u, u, id === '0138877' ? reach + 0.8 : reach, id === '0075988' ? 0xa95748 : 0xb4ada6, width)
+  driveway(door, u, u, id === '0138877' ? apron + 0.8 : apron, id === '0075988' ? 0xa95748 : 0xb4ada6, width)
   gate(door, u, width - 0.06, iron, true)
   if (['0119188', '0113048', '0113914', '0078831', '0073959', '0058231', '0135440', '0131014'].includes(id)) {
     const high = id === '0113914'
@@ -256,7 +258,7 @@ export function lawtonAvenueWest(b: Batch, lot: Building, near: boolean, access?
   if (stairs[id]) {
     const [e, y, run, setback] = stairs[id]
     const at = new Wall(b, ...p[e], ...p[e + 1])
-    avenueSteps(at, h, y, run, setback, near, access, narrow ? 1 : -1)
+    avenueSteps(at, { ...h, reach: h.reach - 3.8 }, y, run, setback, near, access, narrow ? 1 : -1)
     if (near && narrow) {
       for (let j = 0; j < 8; j++) {
         const v = 1.1 + run * (j + 0.5) / 8, base = b.at(...point(at, 0, v))

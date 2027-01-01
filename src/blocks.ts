@@ -23,6 +23,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750351022005',
+    image: 'lawton41drives',
+    title: '41st Avenue south of Lawton',
+    note: 'Cleared the asphalt while retaining the angle of each driveway.',
+    walk: './#walk--8550_2713_0058231',
+    shot: '1114726632341081',
+  },
+  {
     code: '060750351023006',
     image: 'moraga42hedge',
     title: '42nd Avenue south of Moraga',

@@ -457,3 +457,7 @@ Compared [41st Avenue](https://www.mapillary.com/app/?pKey=286425832954403) and 
 ### 42nd Avenue south of Moraga
 
 [Pink home](https://www.mapillary.com/app/?pKey=281998153552116) and [next angle](https://www.mapillary.com/app/?pKey=2979497588997581) by bhousel, September 13, 2016, Mapillary CC BY-SA 4.0. Matched the pink home and its olive neighbor by their relative positions in two offset photos. Corrected the path color and projecting sill, added the low hedge, paired fixtures and three-column garage. Hedge length and finishes are estimates.
+
+### 41st Avenue south of Lawton
+
+[West frontage](https://www.mapillary.com/app/?pKey=1114726632341081) and [next angle](https://www.mapillary.com/app/?pKey=319815243060914) by bhousel, September 13, 2016, Mapillary CC BY-SA 4.0. Shortened private paving by an estimated 3.8 m, maintaining driveway angles. The first pass still showed a slab from the staircase approach, which was shortened separately. Individual setbacks remain open.
