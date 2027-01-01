@@ -121,14 +121,14 @@
   },
   "060750331003007": {
     "name": "Lakeshore Drive and Berkshire Way",
-    "checked": "Compared the long street elevation of 0025519 and restored shuttered windows, steps and garages. Compared the bay and garages of 0053970.",
+    "checked": "Compared the long street elevation of 0025519 and restored shuttered windows, steps and garages. Compared the bay and garages of 0053970. Moved the blue gable and peach fronts here to 0069979 and 0087392 from a south-facing frame.",
     "open": "Check roof depth, driveway, planting, recent finishes and remaining homes.",
     "evidence": "https://www.mapillary.com/app/?pKey=887130248511973"
   },
   "060750331003004": {
     "name": "Country Club Drive and Huntington Drive",
-    "checked": "Compared 0022183 from two 2016 views. Added stepped massing, grouped windows, brick base and garage doors. Reviewed garage fronts 0039573, 0050410, 0055282, 0057721 and 0057223.",
-    "open": "Check current appearance, roof heights, landscaping, driveway and remaining buildings.",
+    "checked": "Compared 0022183 from two 2016 views. Added stepped massing, grouped windows, brick base and garage doors. Matched both rows to fixed features and corrected the fronts of 0050410, 0055282, 0057223 and 0057721. Moved the porch front to 0059766 and the cream front to 0080012. Kept 0039573.",
+    "open": "Check current appearance, roof heights, stairs, landscaping, driveways and the remaining buildings. Lead frames sit about one house behind their footprints.",
     "evidence": "https://www.mapillary.com/app/?pKey=425457578485430"
   },
   "060750112002002": {

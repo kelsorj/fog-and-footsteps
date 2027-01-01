@@ -60,9 +60,27 @@ export function countryClubFront(b: Batch, p: Point[], base: number, top: number
   }
 }
 
-// Two separate Country Club Drive frontages, Mapillary 752831168603034
-// and 3983654321729131. Keep the original side walls and roof heights.
-export function pairedGarageFront(w: Wall, base: number, top: number, near: boolean, style: 'balcony' | 'cream' | 'gable' | 'peach' | 'porch') {
+type Side = -1 | 1
+type PairStyle = 'balcony' | 'cream' | 'gable' | 'peach' | 'porch'
+
+// The survey car carried four cameras and its recorded positions trail
+// the car by most of a house. Footprints were matched by the wide gap
+// north of 0050524, the tall 0061902 and the Huntington corner, not by
+// the centre of each frame. 1145074729252501 looks south, so the blue
+// gable and the peach house stand across the street from this block.
+// Each entry names the first corner of the wall that faces the street.
+export const pairedFronts: Record<string, [number, PairStyle]> = {
+  '0039573': [-8628.8, 'balcony'],
+  '0080012': [-8677.11, 'cream'],
+  '0069979': [-8619.59, 'gable'],
+  '0087392': [-8609.56, 'peach'],
+  '0059766': [-8684.38, 'porch'],
+}
+
+// Country Club Drive frontages, Mapillary 752831168603034,
+// 926829021224446, 1145074729252501 and 836920153839649. Keep the
+// original side walls and roof heights.
+export function pairedGarageFront(w: Wall, base: number, top: number, near: boolean, style: PairStyle) {
   const balcony = style === 'balcony'
   const gable = style === 'gable'
   const peach = style === 'peach'
@@ -115,6 +133,131 @@ export function pairedGarageFront(w: Wall, base: number, top: number, near: bool
       for (const dx of [-1.64,1.26]) w.face('flat',balcony ? blue : 0xb2aba4,u+dx,top-2.08,0.38,1.65,0.1)
     }
   }
+}
+
+export type RowFront = {
+  wall: number
+  trim: number
+  door: number
+  frame?: number
+  // Colour of the glazed row across each garage door.
+  lights?: number
+  // A lone garage door under one half.
+  single?: Side
+  // Half whose upper floor overhangs the garage.
+  bay?: Side
+  gable?: Side
+  // Half that stops short of the roof line under a hipped roof.
+  wing?: Side
+  end?: number
+  tile?: number
+  // Width and height of the left and right upper windows.
+  windows: [[number, number], [number, number]]
+  glass?: number
+  shutters?: number
+  shelf?: Side
+  brick?: number
+  plants?: number[]
+}
+
+// Fronts seen beside or behind the centre of the lead photographs.
+// 0057721 and 0055282 from 752831168603034 and 288760992901974,
+// 0057223 from 912726276240823, 0050410 from 766961440683510.
+export const rowFronts: Record<string, [number, RowFront]> = {
+  '0057721': [-8618.95, {
+    wall: 0xb7afab, trim: 0xefebe5, door: 0xe6e2dc, end: 0xd2cdc8, tile: 0x6d6864, brick: 0x8c4a3d,
+    bay: 1, gable: 1, shelf: -1, windows: [[1.7, 1.45], [2.5, 1.5]], plants: [0.6, 4.3],
+  }],
+  '0055282': [-8608.54, {
+    wall: 0xbab29f, trim: 0xe6dfcb, door: 0xe3dcc6, brick: 0x8c4a3d,
+    bay: 1, shelf: -1, windows: [[2.2, 1.45], [2.5, 1.5]], plants: [4.15, 7.9],
+  }],
+  '0057223': [-8691.07, {
+    wall: 0xd7d0bf, trim: 0x7c5b45, door: 0xbfa080, lights: 0x2b2a2e, glass: 0x454750,
+    bay: -1, shelf: 1, windows: [[2.8, 1.6], [2.1, 1.45]], plants: [0.35, 4.3],
+  }],
+  '0050410': [-8674.34, {
+    wall: 0xb1aaa0, trim: 0xddd8ce, door: 0xd9d2c2, lights: 0x3a3d44, end: 0xa59e95, tile: 0x736c66,
+    shutters: 0x9a9389, single: 1, wing: -1, gable: 1, windows: [[1.5, 1.5], [2.1, 1.7]],
+    plants: [0.7, 2.1, 3.5, 7.9],
+  }],
+}
+
+// One stucco or sided front over its garages. Heights follow the
+// existing roof line, so only the street wall is replaced.
+export function rowFront(w: Wall, base: number, top: number, near: boolean, s: RowFront) {
+  const half = w.len / 2
+  const floor = top - 2.96
+  const frame = s.frame ?? s.trim
+  const tile = s.tile ?? 0x5f5a56
+  const glass = s.glass ?? 0x5d6872
+  for (const side of [-1, 1] as const) {
+    const i = side < 0 ? 0 : 1
+    const start = i * half
+    const u = start + half / 2
+    const out = s.bay === side ? 0.48 : 0
+    const head = s.wing === side ? top - 0.86 : top
+    w.face('flat', s.wall, start, base, half, head - base)
+    if (out) {
+      w.ledge(s.wall, u, (floor + top) / 2, half, top - floor, out, out / 2)
+      w.ledge(s.trim, u, floor - 0.05, half + 0.08, 0.1, out + 0.08, out / 2)
+    }
+    if (s.gable === side) {
+      const o = out + 0.3
+      const l = w.pt(start - 0.14, top, o), r = w.pt(start + half + 0.14, top, o), peak = w.pt(u, top + 1.25, o)
+      const bl = w.pt(start - 0.14, top, -4), br = w.pt(start + half + 0.14, top, -4), back = w.pt(u, top + 1.25, -4)
+      w.b.triangle('flat', s.end ?? s.wall, l, r, peak)
+      w.b.quad('flat', tile, bl, l, peak, back)
+      w.b.quad('flat', tile, r, br, back, peak)
+      w.b.triangle('flat', tile, br, bl, back)
+      for (const eave of [l, r]) w.b.rod(s.trim, eave, peak, 0.13)
+      w.ledge(s.trim, u, top, half + 0.28, 0.12, out + 0.34, out / 2 + 0.15)
+    } else if (s.wing === side) {
+      // The slope hides the step between the low eave and the roof behind.
+      const edge = side < 0 ? start - 0.14 : start + half + 0.14
+      const join = side < 0 ? start + half : start
+      const a = w.pt(edge, head, 0.36), b = w.pt(join, head, 0.36)
+      const c = w.pt(join, head + 1.02, -1.9), d = w.pt(edge + side * -1.3, head + 1.02, -1.9)
+      const rear = w.pt(edge, head, -3.8)
+      if (side < 0) {
+        w.b.quad('flat', tile, a, b, c, d)
+        w.b.triangle('flat', tile, rear, a, d)
+        w.b.quad('flat', s.wall, w.pt(join, head, -2.4), w.pt(join, head, 0), w.pt(join, top, 0), w.pt(join, top, -2.4))
+      } else {
+        w.b.quad('flat', tile, b, a, d, c)
+        w.b.triangle('flat', tile, a, rear, d)
+        w.b.quad('flat', s.wall, w.pt(join, head, 0), w.pt(join, head, -2.4), w.pt(join, top, -2.4), w.pt(join, top, 0))
+      }
+      w.ledge(s.trim, u, head, half + 0.2, 0.1, 0.16, 0.36)
+    } else w.ledge(s.trim, u, top + 0.02, half + 0.26, 0.2, 0.86 + out, 0.3 + out / 2)
+    const [span, height] = s.windows[i]
+    const sill = head - 0.5 - height
+    const o = out + 0.03
+    w.face('flat', s.trim, u - span / 2, sill, span, height, o)
+    w.face('flat', glass, u - span / 2 + 0.09, sill + 0.09, span - 0.18, height - 0.18, o + 0.02)
+    if (s.shutters !== undefined) for (const dx of [-1, 1])
+      w.face('flat', s.shutters, u + dx * (span / 2 + 0.22) - 0.18, sill, 0.36, height, o)
+    if (s.shelf === side) w.ledge(s.trim, u, sill - 0.42, span + 0.2, 0.1, 0.3, out + 0.15)
+    if (near) {
+      for (const t of [0.25, 0.75]) w.face('flat', s.trim, u + span * (t - 0.5) - 0.025, sill, 0.05, height, o + 0.04)
+      w.ledge(s.trim, u, sill - 0.05, span + 0.14, 0.1, 0.2, o + 0.08)
+    }
+    if (s.single !== undefined && s.single !== side) continue
+    const door = 2.9
+    w.face('flat', frame, u - door / 2 - 0.09, base, door + 0.18, floor - base - 0.12, 0.03)
+    w.face('flat', s.door, u - door / 2, base, door, floor - base - 0.22, 0.05)
+    if (near) for (let j = 0; j < 4; j++) {
+      w.face('flat', frame, u - door / 2, floor - 0.72 - j * 0.49, door, 0.025, 0.07)
+      if (s.lights !== undefined)
+        w.face('flat', s.lights, u - door / 2 + 0.11 + j * door / 4, floor - 0.63, door / 4 - 0.22, 0.29, 0.08)
+    }
+    if (s.brick !== undefined) {
+      const [gx, , gz] = w.pt(u, 0)
+      const grade = w.b.at(gx, gz)
+      for (const dx of [-1, 1]) w.ledge(s.brick, u + dx * (door / 2 + 0.3), grade + 0.38, 0.34, 0.76, 0.3, 0.15)
+    }
+  }
+  if (near) for (const u of s.plants ?? []) shrub(w, u, 0.9, 1.45)
 }
 
 // Lakeshore corner, photograph 887130248511973. The long elevation

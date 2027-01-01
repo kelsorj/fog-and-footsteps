@@ -1,7 +1,9 @@
 import { apartmentFront, glassFront } from './fortyEighth'
 import { creamFront, eastPair, fortySeventh } from './fortySeventh'
 import { blueSiding, roseGable, yellowSiding } from './fortySixthSiding'
-import { countryClubFront, pairedGarageFront, lakeshoreCorner, countryClubBay } from './countryClub'
+import {
+  countryClubFront, pairedGarageFront, pairedFronts, rowFront, rowFronts, lakeshoreCorner, countryClubBay,
+} from './countryClub'
 import { pierGarage, jonesGarage } from './pierGarage'
 import { aquaticSeats } from './aquaticSeats'
 import { aquaticSand, gradeAquaticBeach } from './aquaticBeach'
@@ -2046,13 +2048,14 @@ function architecture(
       fortySeventh(w, base, top, near, id === '0059343')
       continue
     }
-    const garageStyle = id === '0039573' && a[0] === -8628.8 ? 'balcony'
-      : id === '0050410' && a[0] === -8674.34 ? 'cream'
-      : id === '0055282' && a[0] === -8608.54 ? 'gable'
-      : id === '0057721' && a[0] === -8618.95 ? 'peach'
-      : id === '0057223' && a[0] === -8691.07 ? 'porch' : undefined
-    if (garageStyle) {
-      pairedGarageFront(w, base, top, near, garageStyle)
+    const paired = pairedFronts[id]
+    if (paired?.[0] === a[0]) {
+      pairedGarageFront(w, base, top, near, paired[1])
+      continue
+    }
+    const row = rowFronts[id]
+    if (row?.[0] === a[0]) {
+      rowFront(w, base, top, near, row[1])
       continue
     }
     if (l < 0.04) continue
