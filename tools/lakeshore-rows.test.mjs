@@ -92,6 +92,8 @@ const eucalyptus = ['0093648', '0090485']
 // Eucalyptus Drive.
 const havensideEast = ['0026195', '0067278', '0048573', '0086762', '0085521', '0052061', '0024442']
 const evergladeOcean = ['0031718', '0062310', '0089488', '0094252', '0085991', '0081963', '0020528']
+const evergladeEast = ['0025760', '0058411', '0063008', '0100333', '0088990', '0085861', '0076628', '0028004']
+const springfieldOcean = ['0030998', '0094654', '0090521', '0097939', '0097089', '0041088', '0040403', '0016964']
 
 test('every Lakeshore row front names one street wall of its own footprint', async (t) => {
   const { lakeshoreRows } = await load(t)
@@ -124,7 +126,11 @@ test('every Lakeshore row front names one street wall of its own footprint', asy
       // Between Havenside and Everglade a whole front is 7.8 to 8.4 m wide, and the two walls of the pink corner
       // house are 3.9 and 5.9 m.
       const glade = havensideEast.includes(id) || evergladeOcean.includes(id)
-      const [least, most] = glade ? (spec.solo ? [3.8, 6] : [7.8, 8.4])
+      // Between Everglade and Springfield a whole front is 7.9 to 8.8 m wide and a part of a stepped house 3.6 to
+      // 4.9 m.
+      const field = evergladeEast.includes(id) || springfieldOcean.includes(id)
+      const [least, most] = field ? (spec.solo ? [3.5, 4.9] : [7.9, 8.8])
+        : glade ? (spec.solo ? [3.8, 6] : [7.8, 8.4])
         : haven ? (spec.solo ? (spec.double ? [7.5, 7.7] : [3.5, 5.7])
         : spec.garage === false ? [13.4, 13.6] : [6.8, 8.7])
         : split ? (spec.solo ? [4.3, 7.8] : spec.wing ? [12, 14.8] : [6.3, 10.6])
@@ -137,14 +143,15 @@ test('every Lakeshore row front names one street wall of its own footprint', asy
       if (spec.double) assert.ok(length / (spec.solo ? 1 : 2) > 5.1 || (!spec.solo && spec.single && length > 5.6),
         id + ' has room for a two-car door')
       for (const [span] of spec.windows) assert.ok(span < length / (spec.solo ? 1 : 2) - 0.3, id + ' window fits')
+      if (spec.room) assert.ok(!spec.solo && spec.single !== undefined && spec.room[0] < length / 2 - 0.3, id + ' room fits')
       return { a, b, spec }
     })
     assert.notEqual(walls[0].a, walls[1]?.a)
     // Each row faces its own street: the west row of a block runs north to south, the east row south to north.
     const west = [middlefield, riverton, springfield, everglade, evergladeSouth, gellert, morningsideEast,
-      gellertSouth, morningsideOcean, westmoorlandEast, havensideEast].some((row) => row.includes(id))
+      gellertSouth, morningsideOcean, westmoorlandEast, havensideEast, evergladeEast].some((row) => row.includes(id))
     assert.ok(west || [sylvan, middlefieldWest, rivertonWest, springfieldWest, springfieldSouth, morningsideWest,
-      clearfield, morningsideSouth, clearfieldSouth, westmoorland, havenside, evergladeOcean]
+      clearfield, morningsideSouth, clearfieldSouth, westmoorland, havenside, evergladeOcean, springfieldOcean]
       .some((row) => row.includes(id)), id)
     for (const { a, b } of walls) assert.ok(west ? b[1] > a[1] : b[1] < a[1], id + ' faces its street')
   }
@@ -160,7 +167,8 @@ test('both rows keep the street order counted from Sloat Boulevard', async (t) =
   }
   for (const row of [rivertonWest, springfield, springfieldWest, everglade, evergladeSouth, springfieldSouth,
     morningsideWest, gellert, morningsideEast, clearfield, morningsideSouth, gellertSouth, morningsideOcean,
-    clearfieldSouth, westmoorland, westmoorlandEast, havenside, havensideEast, evergladeOcean])
+    clearfieldSouth, westmoorland, westmoorlandEast, havenside, havensideEast, evergladeOcean, evergladeEast,
+    springfieldOcean])
     for (let i = 1; i < row.length; i++) assert.ok(mid(row[i]) > mid(row[i - 1]), row[i] + ' is south of ' + row[i - 1])
   // The corner houses, the house seen only at a frame edge and the one never photographed stay as they were.
   const plain = [...middlefield, ...sylvan].filter((id) => !lakeshoreRows[id])
@@ -1002,6 +1010,129 @@ test('between Havenside and Everglade each front keeps the doors, bay and balcon
   // Only 110 Havenside and 111 Everglade have a balcony, and only they have a steep roof.
   assert.deepEqual(one.filter((id) => spec(id).rail !== undefined), ['0067278', '0062310'])
   assert.deepEqual(one.filter((id) => spec(id).steep), ['0067278', '0062310'])
+})
+
+test('between Everglade and Springfield each front keeps the doors, bay and wing the photographs show', async (t) => {
+  const { lakeshoreRows, rowFront } = await load(t)
+  const found = lots()
+  const block = [...evergladeEast, ...springfieldOcean]
+  assert.equal(block.length, 16)
+  // The four corner houses stay as they were, and so does the remodelled house at 160 Everglade, whose stepped
+  // parapets and recessed stair the row front cannot draw.
+  assert.deepEqual(block.filter((id) => !lakeshoreRows[id]), ['0025760', '0076628', '0028004', '0030998', '0016964'])
+  const one = ['0058411', '0063008', '0100333', '0088990', '0094654', '0090521', '0097939', '0097089']
+  const stepped = ['0085861', '0041088', '0040403']
+  for (const id of one) assert.ok(lakeshoreRows[id].length === 1 && !lakeshoreRows[id][0][1].solo, id)
+  const spec = (id) => lakeshoreRows[id][0][1]
+  const draw = (front, len, top = 5.7) => {
+    const faces = [], boxes = [], quads = []
+    const batch = { at: () => 0, quad: (key, colour, ...pts) => quads.push({ colour, pts }), triangle() {}, rod() {},
+      box() {}, solid() {} }
+    rowFront({
+      b: batch, len, pt: (u, y, out = 0) => [u, y, out],
+      face: (key, colour, u, y, w, h, out = 0) => faces.push({ colour, u, y, w, h, out }),
+      ledge: (colour, u, y, w, h, d, out = 0) => boxes.push({ colour, u, y, w, h, d, out }),
+    }, 0, top, true, front)
+    return { faces, boxes, quads }
+  }
+  const doors = (s, len) => draw(s, len).faces.filter((f) => f.colour === s.door && f.w === 2.9)
+  // Everglade faces west, so the first half of a wall is its north half. Springfield faces east, so it is the
+  // south. On both streets the upper floor stands out on the north half.
+  for (const id of one) assert.equal(spec(id).bay, evergladeEast.includes(id) ? -1 : 1, id)
+  // 110 Everglade: a flat roof with a dark edge over two doors between stone piers.
+  {
+    const s = spec('0058411')
+    assert.ok(!s.hip && s.gable === undefined && s.fascia !== undefined && s.fascia !== s.trim && s.brick !== undefined)
+    assert.equal(doors(s, 8.7).length, 2)
+  }
+  // 120 Everglade: boards over a brick garage storey, with shutters at the south window only.
+  {
+    const s = spec('0063008')
+    assert.ok(s.lower !== undefined && s.lower !== s.wall && s.shutters !== undefined && s.plain === -1 && !s.hip)
+    assert.ok(s.frame === s.trim && s.windows[0][0] > s.windows[1][0] + 0.8)
+    assert.equal(doors(s, 8.3).length, 2)
+    assert.equal(draw(s, 8.3).faces.filter((f) => f.colour === s.shutters).length, 2)
+  }
+  // 130 Everglade: a steep dark roof over the bay on the north, and a lower south half under its own slope.
+  {
+    const s = spec('0100333')
+    assert.ok(s.wing === 1 && s.eave > 0.7 && s.eave < 1.1 && s.hip && s.steep && s.shutters !== undefined && s.plain === -1)
+    const slope = draw(s, 8).quads.filter((q) => q.colour === s.tile && q.pts.some((v) => v[1] > 5.7 + 1.3))
+    assert.equal(slope.length, 1)
+    assert.ok(Math.abs(Math.min(...slope[0].pts.map((v) => v[0])) + 0.3) < 0.01)
+    assert.ok(Math.abs(Math.max(...slope[0].pts.map((v) => v[0])) - 4) < 0.01)
+  }
+  // 140 Everglade and 111 Springfield have one garage, under the bay, and a window where the other was made
+  // into a room: at door height, and at 140 over a low brick wall.
+  assert.deepEqual(Object.keys(lakeshoreRows).filter((id) => lakeshoreRows[id].some(([, s]) => s.room)),
+    ['0088990', '0094654'])
+  for (const [id, len] of [['0088990', 8.6], ['0094654', 8.2]]) {
+    const s = spec(id), { faces, boxes } = draw(s, len), [span, height, wall] = s.room
+    assert.ok(s.single === s.bay && s.shelf === 1 && s.entry === undefined && s.gate === undefined, id)
+    const door = faces.filter((f) => f.colour === s.door && f.w === 2.9)
+    assert.equal(door.length, 1, id)
+    const mid = s.single < 0 ? len * 0.75 : len * 0.25
+    assert.ok(Math.abs(door[0].u + 1.45 - (len - mid)) < 0.001, id + ' door is under the bay')
+    const pane = faces.filter((f) => f.colour === s.trim && f.w === span && f.h === height && f.y < 5.7 - 2.96)
+    assert.equal(pane.length, 1, id)
+    assert.ok(Math.abs(pane[0].u + span / 2 - mid) < 0.001 && Math.abs(pane[0].y + height - (5.7 - 2.96 - 0.3)) < 0.001, id)
+    assert.ok(pane[0].y > 0.9, id + ' room window clears its low wall')
+    const low = boxes.filter((b) => wall !== undefined && b.colour === wall)
+    assert.equal(low.length, wall === undefined ? 0 : 1, id)
+    for (const b of low) assert.ok(Math.abs(b.u - mid) < 0.001 && b.w < len / 2 && b.y + b.h / 2 < pane[0].y, id)
+  }
+  assert.ok(spec('0088990').gable === -1 && spec('0088990').plain === -1 && spec('0088990').room[2] !== undefined)
+  assert.ok(spec('0094654').gable === undefined && spec('0094654').room[2] === undefined && spec('0094654').lights !== undefined)
+  // 119, 127 and 135 Springfield each have two doors. 119 has blue-grey window frames and glazed doors, 127 dark
+  // frames under a pale roof edge, and 135 a blue-grey bay and garage storey under white boards and a hipped roof.
+  for (const [id, len] of [['0090521', 8.5], ['0097939', 8], ['0097089', 8]]) {
+    assert.ok(spec(id).single === undefined && spec(id).brick !== undefined, id)
+    assert.equal(doors(spec(id), len).length, 2, id)
+  }
+  assert.ok(spec('0090521').lights !== undefined && spec('0090521').fascia !== spec('0090521').trim && !spec('0090521').hip)
+  assert.ok(spec('0097939').lights === undefined && spec('0097939').fascia !== spec('0097939').trim && !spec('0097939').hip)
+  {
+    const s = spec('0097089')
+    assert.ok(s.hip && s.lower === s.upper && s.lower !== s.wall && s.lights !== undefined)
+    assert.ok(draw(s, 8).boxes.some((b) => b.colour === s.upper && b.u > 4))
+  }
+  // Three houses are stepped: the garage half stands back, and a lower wing without a garage stands forward
+  // under a hipped roof that climbs to the roof line behind.
+  for (const id of stepped) {
+    const p = found.get(id)
+    const walls = lakeshoreRows[id].map(([x, s]) => {
+      const i = p.findIndex((v) => v[0] === x), a = p[i], b = p[(i + 1) % p.length]
+      return { s, a, b, length: Math.hypot(b[0] - a[0], b[1] - a[1]) }
+    }).sort((l, r) => l.length - r.length)
+    assert.equal(walls.length, 2, id)
+    const [garage, wing] = walls
+    assert.ok(garage.length < 3.9 && wing.length > 4.7, id)
+    assert.ok(garage.s.solo && garage.s.garage !== false && garage.s.rail === 1 && garage.s.drop === undefined, id)
+    assert.ok(wing.s.solo && wing.s.garage === false && wing.s.hip && wing.s.drop > 1.1 && wing.s.drop < 1.8, id)
+    assert.ok(wing.s.rail === undefined && wing.s.third === undefined, id)
+    const nx = -(garage.b[1] - garage.a[1]) / garage.length, nz = (garage.b[0] - garage.a[0]) / garage.length
+    const out = Math.abs(((wing.a[0] + wing.b[0]) / 2 - garage.a[0]) * nx + ((wing.a[1] + wing.b[1]) / 2 - garage.a[1]) * nz)
+    assert.ok(out > 2.3 && out < 3.9, id + ' ' + out.toFixed(2))
+    // The wing is north of the garage half on both streets.
+    assert.ok(wing.a[1] + wing.b[1] < garage.a[1] + garage.b[1], id)
+    assert.equal(doors(garage.s, garage.length).length, 1, id)
+    assert.equal(doors(wing.s, wing.length).length, 0, id)
+  }
+  const part = (id, garage) => lakeshoreRows[id].map(([, s]) => s).find((s) => (s.garage !== false) === garage)
+  // 150 Everglade: brown boards over a brick base on the wing, and an iron balcony under a gable on the garage half.
+  assert.ok(part('0085861', false).lower !== undefined && part('0085861', false).gable === undefined)
+  assert.ok(part('0085861', true).gable === 1 && part('0085861', true).iron !== undefined && part('0085861', true).shutters !== undefined)
+  // 143 Springfield: brown boards over a stucco garage storey under a hipped roof, a braced white balcony, and
+  // a gabled wing. 151: a gabled garage half with a braced white balcony, and a hipped wing.
+  assert.ok(part('0041088', true).hip && part('0041088', true).lower !== undefined && part('0041088', true).iron === undefined)
+  assert.ok(part('0041088', false).gable === 1 && part('0041088', false).wall === part('0041088', true).lower)
+  assert.ok(part('0040403', true).gable === 1 && !part('0040403', true).hip && part('0040403', true).iron === undefined)
+  assert.ok(part('0040403', false).gable === undefined)
+  // Only 130 Everglade has a steep roof, and no front has a two-car door.
+  const all = block.flatMap((id) => (lakeshoreRows[id] ?? []).map(([, s]) => [id, s]))
+  assert.deepEqual(all.filter(([, s]) => s.steep).map(([id]) => id), ['0100333'])
+  assert.equal(all.filter(([, s]) => s.double).length, 0)
+  assert.deepEqual([...new Set(all.filter(([, s]) => s.rail !== undefined).map(([id]) => id))], stepped)
 })
 
 test('a stepped Sylvan front has its garage south of a gated tunnel', async (t) => {

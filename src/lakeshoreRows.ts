@@ -1716,4 +1716,78 @@ export const lakeshoreRows: Record<string, [number, RowFront, number?][]> = {
     wall: 0x554c55, trim: 0x3a3238, door: 0x8e949a, frame: 0xf0f0ee, bay: 1, upper: 0x5e3430, hip: true,
     tile: 0x4a4d54, fascia: 0x3a3238, glass: 0xb4b6b8, windows: [[2, 1.4], [2.8, 1.5]],
   }]],
+  // Block 060750331004015 between Ocean Avenue and Eucalyptus Drive, from
+  // the right camera on Everglade Drive and the left camera on Springfield
+  // Drive of the 2016 drive, which went north on both. The address points
+  // number the rows 110 to 160 Everglade and 111 to 151 Springfield; each
+  // row was counted from its corner house on Ocean Avenue, and the stepped
+  // footprints are the houses photographed with a part standing forward.
+  // Everglade Drive, east side, north to south. 738394843510271,
+  // 838402767087187, 305190077944667 and 210781670558258.
+  '0058411': [[-7975.46, {
+    wall: 0xa6b0b7, trim: white, door: 0xdedcd2, frame: white, bay: -1, fascia: 0x5f6e7a, brick: 0xac8f7a,
+    windows: [[2.6, 1.6], [3.1, 1.6]],
+  }]],
+  '0063008': [[-7976.25, {
+    wall: 0xd9c8a0, lower: 0x9a6a60, trim: 0x8a4a3e, door: 0xdcc9a0, frame: 0x8a4a3e, bay: -1, fascia: 0x7c4a40,
+    shutters: 0x8e4840, plain: -1, windows: [[2.9, 1.7], [1.9, 1.7]],
+  }]],
+  '0100333': [[-7977.23, {
+    wall: 0x8fb2d6, trim: white, door: 0xf2f2ee, frame: white, bay: -1, wing: 1, eave: 0.9, hip: true, steep: true,
+    tile: 0x33353c, shutters: white, plain: -1, windows: [[2.3, 1.8], [1, 1.6]],
+  }]],
+  '0088990': [[-7978.32, {
+    wall: 0xbfa98a, trim: white, door: 0xcbb99c, frame: white, single: -1, bay: -1, gable: -1, end: 0xbfa98a,
+    tile: 0x4a4a4e, shutters: white, plain: -1, shelf: 1, room: [3.2, 1.25, 0x8c4a44], windows: [[3, 1.6], [1.5, 1.5]],
+  }]],
+  // 150: a low wing on a brick base stands 3.2 m forward of the garage half.
+  '0085861': [
+    [-7978.88, box({
+      wall: 0x9c7e62, lower: 0x9a6a5c, trim: 0x7c3040, door: 0x9c7e62, garage: false, hip: true, drop: 1.2,
+      tile: 0x3e4048, fascia: 0x4a3a34,
+    }, 2.25, 1.7)],
+    [-7976.23, box({
+      wall: 0xa9aa98, trim: 0xe8e4da, door: 0x8c5a48, frame: 0x6c2c2c, gable: 1, end: 0xa9aa98, tile: 0x3e4048,
+      shutters: 0x9b8068, rail: 1, iron,
+    }, 1.2, 1.7)],
+  ],
+  // Springfield Drive, west side, north to south. 899477017570823,
+  // 2838768206334813, 2918056431850044, 470519844058334, 158991212821593
+  // and 905559113563216.
+  '0094654': [[-7923, {
+    wall: 0xebe0b2, trim: 0xf4f2ea, door: 0xe8dfba, frame: 0xf4f2ea, lights: 0x2c2e36, single: 1, bay: 1, shelf: 1,
+    room: [1.8, 1.25], windows: [[1.8, 1.6], [2.5, 1.4]],
+  }]],
+  '0090521': [[-7923.73, {
+    wall: 0xeeece4, trim: 0x66738c, door: 0xcfd0d4, frame: white, lights: 0x3a3d48, bay: 1, fascia: white,
+    brick: 0xb89e8a, windows: [[2.7, 1.5], [2.7, 1.6]],
+  }]],
+  '0097939': [[-7925.15, {
+    wall: 0xe6e2c0, trim: 0x26282e, door: 0xe2dec0, frame: 0xd4d0b2, bay: 1, fascia: 0xecead0, brick: 0xa04a40,
+    windows: [[2.9, 1.4], [3.2, 1.5]],
+  }]],
+  '0097089': [[-7926.34, {
+    wall: 0xdedfdb, lower: 0x8e9aa8, upper: 0x8e9aa8, trim: white, door: 0xa9afb8, frame: white, lights: 0x30323a,
+    bay: 1, hip: true, tile: 0x37393f, brick: 0xa04a3c, windows: [[2, 1.5], [2.7, 1.5]],
+  }]],
+  // 143 and 151: the garage half stands back and a low wing stands forward.
+  '0041088': [
+    [-7929.3, box({
+      wall: 0x5e4a42, lower: 0xa6aa98, trim: white, door: 0xe9e9e4, frame: white, lights: 0x2c3040, hip: true,
+      tile: 0x403e46, rail: 1,
+    }, 1.5, 1.9)],
+    [-7926.51, box({
+      wall: 0xa6aa98, trim: white, door: 0xa6aa98, garage: false, gable: 1, end: 0xa6aa98, hip: true, drop: 1.6,
+      tile: 0x403e46,
+    }, 1.65, 1.5)],
+  ],
+  '0040403': [
+    [-7927.06, box({
+      wall: 0xc0b6b0, trim: white, door: 0xc0b6b0, garage: false, hip: true, drop: 1.45, tile: 0x6a6462,
+    }, 2, 1.5)],
+    [-7930.62, box({
+      wall: 0xc6bdb6, trim: 0xe8e4de, door: 0xb8aea8, frame: 0xe6e2dc, lights: 0x30323c, gable: 1, end: 0xc6bdb6,
+      tile: 0x6a6462, rail: 1,
+    }, 1.3, 1.4)],
+  ],
 }

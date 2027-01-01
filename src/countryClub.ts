@@ -204,6 +204,9 @@ export type RowFront = {
   // A boarded balcony front in this colour across the house under the
   // upper windows, with slim posts up to the eave.
   band?: number
+  // A window this wide and high where the half without a garage was made
+  // into a room, over a low wall in the third colour where one is given.
+  room?: [number, number, number?]
 }
 
 // Fronts seen beside or behind the centre of the lead photographs.
@@ -1155,6 +1158,13 @@ export function rowFront(w: Wall, base: number, roofline: number, near: boolean,
         w.face('flat', 0x2f2c2a, u - 0.9, grade, 1.8, 2.3, 0.02)
         w.face('flat', s.trim, u - 0.56, grade, 1.12, 2.15, 0.04)
         w.face('flat', s.entry, u - 0.47, grade, 0.94, 2.06, 0.06)
+      } else if (s.room !== undefined) {
+        const [span, height, wall] = s.room, sill = floor - 0.3 - height
+        w.face('flat', s.trim, u - span / 2, sill, span, height, 0.03)
+        w.face('flat', glass, u - span / 2 + 0.09, sill + 0.09, span - 0.18, height - 0.18, 0.05)
+        if (near) for (const t of span < 2.2 ? [0.5] : [1 / 3, 2 / 3])
+          w.face('flat', s.trim, u + span * (t - 0.5) - 0.025, sill, 0.05, height, 0.07)
+        if (wall !== undefined) w.ledge(wall, u, grade + 0.45, half - 0.12, 0.9, 0.12, 0.06)
       } else if (s.garage === false && s.brick !== undefined)
         // A planter stands where the other houses have a garage.
         w.ledge(s.brick, u, grade + 0.42, half - 0.5, 0.84, 0.5, 0.25)
