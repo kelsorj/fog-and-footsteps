@@ -20,6 +20,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750354005003',
+    image: 'bluecurb',
+    title: '46th Avenue curb trees',
+    note: 'Removed the tree blocking the blue house and reduced the adjacent canopy.',
+    walk: './#walk--9234_4693_0108110',
+    shot: '500167869575513',
+  },
+  {
+    code: '060750354005003',
     image: 'blue46',
     title: '46th Avenue blue house',
     note: 'Added blue siding, a gabled bay, garage, arched gate and window rails.',

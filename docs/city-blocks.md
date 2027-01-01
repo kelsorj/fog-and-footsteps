@@ -69,3 +69,5 @@ At 0038944 the [44th Avenue entry](https://www.mapillary.com/app/?pKey=295766908
 ### 46th Avenue west side
 
 Used [the blue house](https://www.mapillary.com/app/?pKey=500167869575513) photographed by marker_geo1 on September 11, 2024, Mapillary CC BY-SA 4.0, to update 0108110. Added siding, a gabled bay, window rails, garage and arched gate. A tree in the model obscures the upper floor and is absent from this view in the photograph. Its location, the driveway and bay depth remain open.
+
+Follow-up for 0108110 using two angles of the same September 2024 panorama. Removed the tree obscuring the blue front and reduced the canopy beside the adjacent gate. Tree size is approximate and later planting is unknown.

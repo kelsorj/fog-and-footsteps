@@ -3539,6 +3539,12 @@ export class CityWorld {
         limits.set('-8789.2,4151', 0.65)
         limits.set('-8790.4,4158.1', 0.62)
       }
+      // September 2024, Mapillary 500167869575513. The only tree here
+      // stands by the neighboring gate, clear of the blue house.
+      if (key === '-37_18') {
+        limits.set('-9241.1,4692.8', 0)
+        limits.set('-9240.8,4685.3', .51)
+      }
       urbanTrees(
         b,
         data.t.filter(([a, d]) => plazaHeight(a, d) === undefined &&

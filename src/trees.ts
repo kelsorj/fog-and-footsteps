@@ -166,6 +166,11 @@ export function urbanTrees(b: Batch, trees: TreeLocation[], size = 1, limits?: M
     const jones = x >= -433.3 && x <= -433.1 && z >= -484.7 && z <= -462.2
     const plum = jones || (x === -155.8 && (z === -167.3 || z === -162.4))
     const c = choose(plum ? [0x80425d, 0x6f3451] : [0x88a553, 0x96a75b, 0x607c40, 0x748642], r)
+    // Consume the same branch heights even for a removed tree so the rest of the tile stays unchanged.
+    if (scale === 0) {
+      for (let k = 0; k < 5; k++) r()
+      continue
+    }
     b.solid('cone', 0x635445, x, y + h / 2, z, 0.29 * scale, h, 0.29 * scale)
     for (let k = 0; k < 5; k++) {
       const a = k * 2.4,
