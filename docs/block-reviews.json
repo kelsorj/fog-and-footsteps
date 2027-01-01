@@ -1,4 +1,10 @@
 {
+  "060750354001011": {
+    "name": "48th Avenue south of Rivera",
+    "checked": "Compared 0041416 and the adjacent view 0141661. Modeled projecting upper floor, hip roof, chimney, shutters, garage and red stair detail.",
+    "open": "Check current finish, garage door, stair depth, driveway and adjacent homes. Both views share a single source.",
+    "evidence": "https://www.mapillary.com/app/?pKey=461207338488472"
+  },
   "060750354002006": {
     "name": "43rd Avenue south of Rivera",
     "checked": "Compared 0068221 with the street photograph and restored lawns and hedges on both sides of the driveway.",

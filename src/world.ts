@@ -343,6 +343,7 @@ import { pacheco43East, pacheco43EastSite } from './pacheco43East'
 import { quintara43West, quintara43WestSite } from './quintara43West'
 import { quintara43East, quintara43EastSite } from './quintara43East'
 import { rivera43East, rivera43EastSite } from './rivera43East'
+import { rivera48House } from './rivera48House'
 import { rivera43West, rivera43WestSite } from './rivera43West'
 import { santiago43East, santiago43EastSite } from './santiago43East'
 import { taraval43West, taraval43WestSite } from './taraval43West'
@@ -1639,6 +1640,7 @@ function architecture(
         (quintara43EastSite(id) ? quintara43East(batch, item, near,
           near ? { walker: world, colliders: entry.colliders } : undefined) : undefined) ??
         (rivera43EastSite(id) ? rivera43East(batch, item, near) : undefined) ??
+        (id === '0041416' ? rivera48House(batch, item, near) : undefined) ??
         (rivera43WestSite(id) ? rivera43West(batch, item, near,
           near ? { walker: world, colliders: entry.colliders } : undefined) : undefined) ??
         (santiago43WestSite(id) ? santiago43West(batch, item, near,

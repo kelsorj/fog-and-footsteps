@@ -19,6 +19,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750354001011',
+    image: 'riverahouse',
+    title: '48th Avenue south of Rivera',
+    note: 'Added pale siding, shutters, a chimney, garage and stair detail.',
+    walk: './#walk--9337_3840_0041416',
+    shot: '461207338488472',
+  },
+  {
     code: '060750354002006',
     image: 'riveralawn',
     title: '43rd Avenue below Rivera',

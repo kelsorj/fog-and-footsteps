@@ -99,3 +99,7 @@ Compared [41st Avenue](https://www.mapillary.com/app/?pKey=286425832954403) and 
 ### West side of 43rd Avenue south of Rivera
 
 [Street photograph](https://www.mapillary.com/app/?pKey=3907668212658186) by bhousel on September 13, 2016, Mapillary CC BY-SA 4.0. Restored the two lawn strips and low hedges at 0068221. Dimensions are approximate. Present landscaping, projecting windows, adjacent stairs and remaining frontages need review.
+
+### 48th Avenue south of Rivera
+
+[Photo](https://www.mapillary.com/app/?pKey=461207338488472) by bhousel on September 13, 2016, Mapillary CC BY-SA 4.0. Replaced the generic frontage at 0041416 with a projecting upper floor, pale siding, shutters, chimney and hip roof. The closed garage door is inferred and the stair is a surface detail. Both camera crops use the same photograph. Current finishes and nearby homes remain open.
