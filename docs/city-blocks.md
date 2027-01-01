@@ -193,3 +193,7 @@ Compared [41st Avenue](https://www.mapillary.com/app/?pKey=286425832954403) and 
 ### Gray house on east 44th below Pacheco
 
 [Oblique view](https://www.mapillary.com/app/?pKey=504617280896611) and [shifted comparison](https://www.mapillary.com/app/?pKey=203625661388417) by bhousel on September 13, 2016, Mapillary CC BY-SA 4.0. The gray garage with four fanlights is at left in the second photo. Added pale bed borders and planting beside the gate at 0089853. Depth, current planting and camera alignment remain uncertain.
+
+### West side of 41st Avenue north of Sloat
+
+[Photo](https://www.mapillary.com/app/?pKey=203868611328432) by bhousel on September 13, 2016, Mapillary CC BY-SA 4.0. The house at left with ten arches corresponds to 0053517. Added brackets beneath the eaves and pale inset panes with dark sills. The camera is offset and the roof profile and current finishes remain open.

@@ -19,6 +19,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750353005006',
+    image: 'sloatarches',
+    title: '41st Avenue north of Sloat',
+    note: 'Added eave brackets and pale inset panels to the two rows of arches.',
+    walk: './#walk--8783_4969_0053517',
+    shot: '203868611328432',
+  },
+  {
     code: '060750354002000',
     image: 'pachecosteel',
     title: 'Gray house on 44th Avenue',

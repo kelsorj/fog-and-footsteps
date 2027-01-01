@@ -242,11 +242,22 @@ function archedHouse(b: Batch, lot: Building, parts: Part[], near: boolean) {
   }
   for (const x of [0.27, w.len - 0.27]) for (let i = 0; i < 16; i++)
     w.ledge(dark, x, y + 0.22 + i * 0.374, i % 2 ? 0.52 : 0.31, 0.38, 0.09, 0.05)
+  // 203868611328432 shows pale corbels under the dark fascia.
+  for (const face of [w, ...walls]) {
+    const n = Math.round(face.len / 0.43)
+    for (let j = 0; j < n; j++) {
+      const u = (j + 0.5) * face.len / n
+      if (face === w && u > 1.56 && u < 6.19) continue
+      face.ledge(cream, u, eave - 0.14, 0.11, 0.19, 0.24, 0.13)
+    }
+  }
   for (const [i, pane] of walls.entries()) {
     const count = i === 1 ? 3 : 1
     for (let j = 0; j < count; j++) for (const floor of [y + 0.74, y + 3.72]) {
       const x = (j + 0.5) * pane.len / count
-      arch(pane, x, floor, 0.345, 1.39, 0.35, 0.058, dark, 0x253740)
+      arch(pane, x, floor, 0.345, 1.39, 0.35, 0.058, dark, 0x84939b)
+      pane.face('flat', 0xb7bdbd, x - 0.27, floor + 0.04, 0.54, 1.23, 0.078)
+      pane.ledge(dark, x, floor, 0.73, 0.065, 0.14, 0.09)
       pane.ledge(dark, x, floor + 1.32, 0.69, 0.07, 0.07, 0.109)
     }
   }
