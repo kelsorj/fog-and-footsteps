@@ -20,6 +20,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750352012006',
+    image: 'ortegagate',
+    title: 'Olive bay on 44th Avenue',
+    note: 'Restored the olive base, metal grille and paneled garage.',
+    walk: './#walk--8899_3296_0115749',
+    shot: '313511313592519',
+  },
+  {
+    code: '060750352012006',
     image: 'ortegadiamond',
     title: '44th Avenue south of Ortega',
     note: 'Rebuilt the diamond balcony rail and reshaped the neighboring tree.',

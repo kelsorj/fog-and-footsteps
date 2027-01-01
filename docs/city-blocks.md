@@ -221,3 +221,7 @@ Compared [41st Avenue](https://www.mapillary.com/app/?pKey=286425832954403) and 
 ### East side of 44th Avenue south of Ortega
 
 [Photo](https://www.mapillary.com/app/?pKey=469928187569196) by bhousel on September 13, 2016, Mapillary CC BY-SA 4.0. Replaced the crossed balcony rails with a single central diamond and rectangular side panels at 0046519. Raised and widened the canopy at 0115667. Current tree shape and precise balcony dimensions remain open.
+
+### Olive bay on 44th south of Ortega
+
+[Photo](https://www.mapillary.com/app/?pKey=313511313592519) by bhousel on September 13, 2016, Mapillary CC BY-SA 4.0. Restored the low olive base, solid three-column garage panels, brown trim and pale grille at 0115749. Exact grille details and current colors remain open.

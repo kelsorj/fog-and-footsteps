@@ -192,8 +192,21 @@ export function ortega44East(b: Batch, lot: Building, near: boolean) {
     const infill = pink || violet || coral || lilac || wine || mint || blue ? paint :
       smoke ? 0xd6cdc3 : olive ? 0x614532 : h.enamel
     const floor = pairDrive(w, h, infill, rust || white || canopy || gray || style === 'beige' ? 3 :
-      style === 'iron' || style === 'custard' || olive || ochre || cocoa ? 2 : 0, blue ? 0x9cabb0 : 0xbeb2a1,
-      blue || pink || gray || smoke || coral ? 3 : 2)
+      style === 'iron' || style === 'custard' || ochre || cocoa ? 2 : 0, blue ? 0x9cabb0 : 0xbeb2a1,
+      blue || pink || gray || smoke || coral || olive ? 3 : 2)
+    if (olive) {
+      // 313511313592519 shows solid garage panels and a low olive base.
+      const left = garage + h.span / 2, right = door - h.width / 2
+      for (const [a, z] of [[0, garage - h.span / 2], [left, right], [door + h.width / 2, w.len]])
+        w.ledge(accent, (a + z) / 2, floor + 0.28, z - a, 0.82, 0.08, 0.02)
+      r.ledge(trim, r.len / 2, y + 0.06, r.len, 0.11, 0.16, 0.07)
+      for (const side of [-1, 1])
+        w.ledge(iron, garage + side * 1.53, floor + 1.69, 0.155, 0.27, 0.14, 0.09)
+      for (let i = -4; i <= 4; i++)
+        w.ledge(0xb2afa4, door + i * 0.14, floor + 1.02, 0.038, 2.04, 0.04, 0.07)
+      for (const dy of [0.85, 1.91])
+        w.ledge(0xb2afa4, door, floor + dy, 1.21, 0.047, 0.04, 0.07)
+    }
     if (fan) fanlights(w, h, floor, 2)
     if (rust) for (let j = -3; j <= 3; j++) windowPane(w, garage + j * 0.297, floor + 1.8, 0.23, 0.17, 1, 0.138, h.enamel)
     if (cedar) sideDoor(panel(w, 0, w.len, -(h.recess ?? 0)), door, 1.23, 0x875133, h.reach + (h.recess ?? 0))
