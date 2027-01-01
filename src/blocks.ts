@@ -23,6 +23,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750354004004',
+    image: 'taraval44drives',
+    title: '44th Avenue south of Taraval',
+    note: 'Cleared the asphalt while retaining the angle of each driveway.',
+    walk: './#walk--9008_4341_0067244',
+    shot: '3002432640028778',
+  },
+  {
     code: '060750351022005',
     image: 'lawton42drives',
     title: '42nd Avenue south of Lawton',

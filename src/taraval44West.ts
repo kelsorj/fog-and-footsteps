@@ -156,6 +156,12 @@ function clinic(b: Batch, lot: Building, parts: Part[], near: boolean, owned: Me
 
 // The narrow stair slots at the Taraval end rise alongside the principal
 // room. Leave them open all the way to the top landing.
+// Keep the sidewalk clear without moving the fences or changing stair runs.
+function privateApproach(h: PairHouse) {
+  const reach = h.reach - 3.6
+  return { ...h, reach, cut: h.garage + (h.cut - h.garage) * reach / h.reach }
+}
+
 function narrow(b: Batch, lot: Building, parts: Part[], h: Home, near: boolean, access?: Access) {
   const { style, eave, paint, trim, door, garage, recess } = h
   const blue = style === 'bow', flat = style === 'porthole'
@@ -179,7 +185,7 @@ function narrow(b: Batch, lot: Building, parts: Part[], h: Home, near: boolean, 
       }
     }
     if (!near) return
-    pairEntry(w, h, blue ? 'round' : 'bars')
+    pairEntry(w, privateApproach(h), blue ? 'round' : 'bars')
     if (blue) shrub(w, 1.24, 1.46, 1.34)
   } else {
     const room = panel(w, 1.52, w.len, 0)
@@ -190,7 +196,7 @@ function narrow(b: Batch, lot: Building, parts: Part[], h: Home, near: boolean, 
     block(w, parts, chimney, 0.78, 0.11, 0.97, lot.base, h.peak + 0.64, paint)
     block(w, parts, chimney, 0.84, 0.16, 1.06, h.peak + 0.58, h.peak + 0.69, tile)
     const front = projection(w, parts, 1.52 + (room.len - 0.79) / 2, room.len - 0.79, y, eave, paint)
-    avenueSteps(back, h, y, 4.19, recess, near, access, -1, 0x998b81)
+    avenueSteps(back, privateApproach(h), y, 4.19, recess, near, access, -1, 0x998b81)
     if (!near) return
     front.ledge(ivory, front.len / 2, eave, front.len + 0.11, 0.13, 0.22, 0.06)
     windowPane(back, door, y + 0.89, 0.8, 1.08, 2, 0.075, ivory)
@@ -212,7 +218,7 @@ function narrow(b: Batch, lot: Building, parts: Part[], h: Home, near: boolean, 
         b.rod(iron, back.pt(u, y + 0.92, 1.06), back.pt(u, lot.base + 0.94, 5.29), 0.061)
     }
   }
-  const ground = pairDrive(w, h, h.enamel, blue || style === 'veranda' ? 0 : 2)
+  const ground = pairDrive(w, privateApproach(h), h.enamel, blue || style === 'veranda' ? 0 : 2)
   if (style === 'arc' || style === 'veranda') garageArch(w, garage, h.span, ground, paint)
 }
 
@@ -230,7 +236,7 @@ function pair(b: Batch, lot: Building, parts: Part[], h: Home, near: boolean) {
   }
   if (!near) return
   const arch = s === 'vent' || s === 'apricot' || s === 'gold' || fan
-  pairEntry(w, h, arch ? 'round' : s === 'balcony' || ironwork || s === 'lattice' ? 'bars' : 'cross')
+  pairEntry(w, privateApproach(h), arch ? 'round' : s === 'balcony' || ironwork || s === 'lattice' ? 'bars' : 'cross')
   if (brick) {
     w.face('brick', 0xb17c66, 0, lot.base - 0.53, w.len, y - lot.base + 0.53, 0.018)
     shrub(w, door - 1.44, 1.58, 2.56)
@@ -241,7 +247,7 @@ function pair(b: Batch, lot: Building, parts: Part[], h: Home, near: boolean) {
       b.rod(0xa9a4a0, back.pt(door + dx - 0.27, lot.base + z - sign * 0.31, 0.19),
         back.pt(door + dx + 0.27, lot.base + z + sign * 0.31, 0.19), 0.025)
   }
-  const floor = pairDrive(w, h, teal || s === 'apricot' || s === 'quoins' ? ivory : h.enamel,
+  const floor = pairDrive(w, privateApproach(h), teal || s === 'apricot' || s === 'quoins' ? ivory : h.enamel,
     fan || ironwork || s === 'balcony' ? 0 : 2)
   if (fan) fanlights(w, h, floor, 2)
   if (ironwork) for (const dx of [-0.61, 0.61])
