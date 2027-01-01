@@ -197,3 +197,7 @@ Compared [41st Avenue](https://www.mapillary.com/app/?pKey=286425832954403) and 
 ### West side of 41st Avenue north of Sloat
 
 [Photo](https://www.mapillary.com/app/?pKey=203868611328432) by bhousel on September 13, 2016, Mapillary CC BY-SA 4.0. The house at left with ten arches corresponds to 0053517. Added brackets beneath the eaves and pale inset panes with dark sills. The camera is offset and the roof profile and current finishes remain open.
+
+### East side of 42nd Avenue south of Wawona
+
+[Photo](https://www.mapillary.com/app/?pKey=292444605681402) by bhousel on September 13, 2016, Mapillary CC BY-SA 4.0. Added the clipped hedge beside the entry walk and low white window guard above the garage at 0134418. Vehicles obscure the garage panels. Hedge dimensions are estimates.

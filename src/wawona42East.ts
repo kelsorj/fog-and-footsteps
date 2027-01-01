@@ -80,6 +80,13 @@ function upper(l: Wall, r: Wall, h: PairHouse, id: string) {
   const right = id === rose ? 2.16 : [sand, pots, coral, mint, sage].includes(id) ? 1.59 : 1.38
   windowPane(l, a, y, left, 1.91, left < 1.6 ? 2 : 3, 0.073, trim)
   windowPane(r, a, y + 0.17, right, 1.74, id === rose ? 3 : 2, 0.073, trim)
+  if (id === ochre) {
+    // 292444605681402 shows a low white guard across the garage-side window.
+    for (const height of [0.06, 0.48])
+      l.ledge(ivory, a, y + height, left, 0.043, 0.05, 0.19)
+    for (let i = -5; i <= 5; i++)
+      l.ledge(ivory, a + i * 0.2, y + 0.27, 0.024, 0.43, 0.03, 0.19)
+  }
   if (id === tan || id === sand) {
     l.ledge(trim, a, y + 0.44, left, 0.064, 0.067, 0.13)
     if (id === tan) for (const s of [-1, 1]) r.ledge(trim, a + s * 0.21, y + 1.03, 0.052, 1.72, 0.066, 0.13)
@@ -197,6 +204,10 @@ function lower(w: Wall, h: PairHouse, id: string) {
 
 function gardens(w: Wall, parts: Part[], h: PairHouse, id: string, near: boolean) {
   const { reach } = h
+  if (id === ochre) {
+    const x = w.len - 0.54, y = w.b.at(...point(w, x, reach))
+    block(w, parts, x, 1.04, reach - 0.09, 2.63, y - 0.17, y + 1.12, 0x30442a, 0x49603a)
+  }
   if (id === wawona || id === gold) {
     const x = w.len - 0.12, y = w.b.at(...point(w, x, reach))
     const color = id === wawona ? 0x814e37 : 0xae915d

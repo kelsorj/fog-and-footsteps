@@ -20,6 +20,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750353005006',
+    image: 'sloathedge',
+    title: '42nd Avenue south of Wawona',
+    note: 'Added the clipped hedge and low white window guard.',
+    walk: './#walk--8879_4938_0134418',
+    shot: '292444605681402',
+  },
+  {
+    code: '060750353005006',
     image: 'sloatarches',
     title: '41st Avenue north of Sloat',
     note: 'Added eave brackets and pale inset panels to the two rows of arches.',
