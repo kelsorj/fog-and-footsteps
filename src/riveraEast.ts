@@ -175,7 +175,8 @@ function parking(w: Wall, h: Front, id: string) {
     w.ledge(h.trim!, u, floor + 2.31, span + 0.1, 0.095, 0.079, 0.073)
   }
   if (paired) garage(w, u + 2.6, floor, span, enamel, !solid)
-  driveway(w, u + (paired ? 1.3 : 0), cut, reach, 0xbfb6a9, paired ? 5.26 : span + 0.18)
+  // Leave the public sidewalk and roadway clear of private paving.
+  driveway(w, u + (paired ? 1.3 : 0), cut, reach - 3.6, 0xbfb6a9, paired ? 5.26 : span + 0.18)
   if (grid) {
     const color = h.trim ?? ivory
     if (id === '0079535') w.ledge(0x424046, u, floor + 1.09, span, 2.25, 0.02, 0.069)
@@ -237,7 +238,7 @@ function level(b: Batch, lot: Building, h: Front, parts: Part[], near: boolean) 
       }
     }
   }
-  driveway(w, door, door, h.reach + setback, 0xb1a99f, width)
+  driveway(w, door, door, h.reach - 3.6 + setback, 0xb1a99f, width)
   if (russet || rose || id === '0094622') {
     shrub(w, 0.54, 1.32, rose ? 1.31 : 1.65)
     shrub(w, 3.36, 1.09, russet ? 1.37 : 0.69)

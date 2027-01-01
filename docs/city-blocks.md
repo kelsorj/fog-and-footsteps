@@ -237,3 +237,7 @@ Compared [41st Avenue](https://www.mapillary.com/app/?pKey=286425832954403) and 
 ### West side of 42nd Avenue south of Rivera
 
 [Photo](https://www.mapillary.com/app/?pKey=943096296492588) by bhousel on September 13, 2016, Mapillary CC BY-SA 4.0. Camera 0072925 shows four glazed fanlights, four rows of panels and two exterior lights at 0055152. The closer camera is obstructed by a container. Alignment and current finishes remain open.
+
+### Both sides of 41st Avenue south of Rivera
+
+[Photo](https://www.mapillary.com/app/?pKey=916989979153340) by bhousel on September 13, 2016, Mapillary CC BY-SA 4.0. Compared the roadway here and at [another angle](https://www.mapillary.com/app/?pKey=3754492488013382) by the same contributor. Shortened private paving by an estimated 3.6 m east and 3.8 m west to clear both traffic lanes. Individual setbacks and facade alignment remain open.

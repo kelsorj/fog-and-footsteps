@@ -164,7 +164,8 @@ function entrance(w: Wall, h: House, id: string) {
           w.pt(g + dx, floor + 1.91 + 0.15 * s, 0.14), w.pt(g + dx + 0.16, floor + 1.91, 0.14))
     }
   }
-  driveway(w, g, cut, reach, 0xb7afa3, span + 0.28)
+  // Leave the public sidewalk and roadway clear of private paving.
+  driveway(w, g, cut, reach - 3.8, 0xb7afa3, span + 0.28)
   const back = panel(w, 0, w.len, -recess)
   const gateFloor = w.b.at(...point(back, door, 0))
   if (recess) gate(back, door, width - 0.08, iron, false)
@@ -173,7 +174,7 @@ function entrance(w: Wall, h: House, id: string) {
     if (['0135905', '0118357', '0118662', '0118836', '0143500', '0148092'].includes(id))
       arch(back, door, gateFloor, width / 2, 2.14, 0.35, 0.09, h.paint, iron)
   }
-  driveway(w, door, door, reach, 0xc1b6a6, width + 0.16)
+  driveway(w, door, door, reach - 3.8, 0xc1b6a6, width + 0.16)
   if (id === '0118357' || id === '0118662') {
     arch(w, 0.58, gateFloor + 0.92, 0.38, 1.13, 0.18, 0.08, h.paint, iron)
     for (const dx of [-0.21, 0, 0.21]) w.ledge(0xaba39a, 0.58 + dx, gateFloor + 1.51, 0.04, 1.16, 0.04, 0.14)
