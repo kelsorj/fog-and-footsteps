@@ -172,6 +172,39 @@ test('the block west of Country Club Drive keeps both rows in street order', asy
     if (front.steep || front.twin) assert.ok(front.steep ? front.hip : front.rail, 'steep needs a hip, twin a balcony')
 })
 
+test('the row facing the lake keeps its street order and its three-storey end', async (t) => {
+  const { rowFronts, setBacks } = await load(t)
+  const lot = new Map()
+  for (const tile of ['-36_21', '-36_22', '-35_21', '-35_22'])
+    for (const b of JSON.parse(readFileSync(`public/world/${tile}.json`)).b) if (!lot.has(b.id)) lot.set(b.id, b)
+  const mean = (id, axis) => lot.get(id).p.reduce((sum, v) => sum + v[axis], 0) / lot.get(id).p.length
+  const height = (id) => lot.get(id).top - lot.get(id).base
+  // North to south, from the one-storey corner house to the bend.
+  const row = ['0029468', '0057927', '0052243', '0056014', '0057541', '0092254', '0092981', '0077751', '0048629',
+    '0039006', '0065028', '0066569', '0070466', '0087273', '0077260', '0056858', '0060380', '0037135', '0062859',
+    '0064566', '0049736', '0065541']
+  for (let i = 1; i < row.length; i++) assert.ok(mean(row[i], 1) > mean(row[i - 1], 1), row[i])
+  for (const id of row) assert.equal(Boolean(rowFronts[id]), id !== '0029468', id)
+  assert.ok(height('0029468') < 5.5)
+  // Only the houses the lidar measures above two storeys carry a third.
+  for (const id of row.slice(1)) {
+    const [, front] = rowFronts[id]
+    assert.equal(Boolean(front.drop), height(id) > 7.5, id)
+    assert.equal(Boolean(front.third), height(id) > 7.5, id)
+    if (front.deck) assert.ok(front.third.length, id)
+  }
+  assert.deepEqual(row.filter((id) => rowFronts[id]?.[1].deck), ['0037135', '0049736', '0065541'])
+  // The house set back behind its skirt roof shows no window above it.
+  assert.deepEqual(rowFronts['0056014'][1].third, [])
+  assert.ok(rowFronts['0062859'][1].steep && rowFronts['0062859'][1].third.length === 1)
+  assert.ok(rowFronts['0077751'][1].solo && setBacks['0077751'][1].solo)
+  assert.equal(rowFronts['0066569'][1].gables, true)
+  for (const [, front] of [...Object.values(rowFronts), ...Object.values(setBacks)]) {
+    if (front.third) assert.ok(front.drop, 'a third storey needs its height')
+    if (front.deck) assert.ok(front.third && !front.hip, 'a deck fronts a third storey')
+  }
+})
+
 test('the fronts photographed looking south stand south of the street', async (t) => {
   const { pairedFronts, rowFronts } = await load(t)
   const found = lots()
@@ -216,4 +249,52 @@ test('a row front draws one or two garage doors as specified', async (t) => {
   assert.equal(count('0057223'), 2)
   assert.equal(count('0055282'), 2)
   assert.equal(count('0050410'), 1)
+})
+
+test('a third storey is drawn above the eave, in the wall or in the roof', async (t) => {
+  const { rowFront, rowFronts } = await load(t)
+  const draw = (id, height) => {
+    const faces = [], boxes = [], quads = []
+    const batch = {
+      at: () => 0,
+      quad: (key, colour, ...points) => quads.push({ colour, points }),
+      triangle() {},
+      rod() {},
+      box() {},
+      solid() {},
+    }
+    const wall = {
+      b: batch,
+      len: 9,
+      pt: (u, y, out = 0) => [u, y, out],
+      face: (key, colour, u, y, w, h, out = 0) => faces.push({ colour, u, y, w, h, out }),
+      ledge: (colour, u, y, w, h, d, out = 0) => boxes.push({ colour, u, y, w, h, d, out }),
+    }
+    const spec = rowFronts[id][1]
+    rowFront(wall, 0, height, true, spec)
+    const eave = height - spec.drop
+    // Default glass, above the eave.
+    const upper = faces.filter((f) => f.colour === (spec.glass ?? 0x5d6872) && f.y > eave)
+    return { spec, eave, faces, boxes, quads, upper }
+  }
+  // Two windows in the wall behind a balcony that reaches the roof.
+  const gold = draw('0037135', 8.9)
+  assert.equal(gold.upper.length, 2)
+  assert.ok(gold.upper[0].u < 4.5 && gold.upper[1].u > 4.5)
+  const near = (a, b) => Math.abs(a - b) < 1e-9
+  const block = (d) => d.faces.some((f) => f.colour === d.spec.wall && near(f.y, d.eave) && near(f.h, d.spec.drop) && f.w === 9)
+  assert.ok(block(gold))
+  const posts = gold.boxes.filter((b) => b.out === 0.95 && near(b.h, gold.spec.drop))
+  assert.equal(posts.length, 5)
+  // One dormer stands out of a slope that climbs the whole storey.
+  const dark = draw('0062859', 9.1)
+  assert.equal(dark.upper.length, 1)
+  assert.ok(near(dark.upper[0].u + dark.upper[0].w / 2, 4.5))
+  const slope = dark.quads.find((q) => q.colour === dark.spec.tile)
+  assert.ok(near(slope.points[2][1], 9.1) && slope.points[2][2] < slope.points[0][2])
+  assert.ok(dark.upper[0].out > slope.points[2][2])
+  // A blank upper wall carries no window of its own.
+  const cream = draw('0056014', 8.1)
+  assert.equal(cream.upper.length, 0)
+  assert.ok(block(cream))
 })

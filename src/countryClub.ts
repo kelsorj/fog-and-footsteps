@@ -184,6 +184,14 @@ export type RowFront = {
   twin?: true
   // The hipped roof rises steeply from the eave, as a mansard does.
   steep?: true
+  // Windows of a third storey in the taller block: one centred, or one over
+  // each half, or none for a blank wall. Under a steep roof they stand out
+  // of the slope as dormers.
+  third?: [number, number][]
+  // The third storey opens onto a balcony the width of the house.
+  deck?: true
+  // Each half has its own gable.
+  gables?: true
 }
 
 // Fronts seen beside or behind the centre of the lead photographs.
@@ -729,6 +737,104 @@ export const rowFronts: Record<string, [number, RowFront]> = {
     wall: 0xe9cfcf, trim: 0xe0b2af, door: 0xe6bcb8,
     solo: true, bay: 1, windows: [[2.3, 1.6], [2.3, 1.6]],
   }],
+  // The same block's row facing Lakeshore Drive and the lake, north to
+  // south, from panoramas taken on the far side of the street in 2024 and
+  // 2026: 29829017420033945, 1090353127116571, 1056799219280423,
+  // 534386012615830, 1591264168437274, 879515660414467, 1145925634781192,
+  // 1692515089167978, 2285896058433390, 1464848788892110, 1146208047940997,
+  // 1057579972738122 and 846290514316914. Each house is about ninety pixels
+  // wide in them, enough for colour, storeys, roof and openings.
+  '0057927': [-8768.32, {
+    wall: 0x97928a, trim: 0xe9e4d8, door: 0xeeeae2, lights: 0x3a3d44, tile: 0x6a625a,
+    gable: -1, wing: 1, windows: [[2.6, 1.5], [1.6, 1.5]],
+  }],
+  '0052243': [-8766.89, {
+    wall: 0xddd3ae, trim: 0xf1eddc, door: 0xe4dab8, lights: 0x4a4a48,
+    windows: [[2.6, 1.5], [2.6, 1.5]],
+  }],
+  '0056014': [-8764.44, {
+    wall: 0xe3dcc0, trim: 0xf1efe8, door: 0xeeece6, glass: 0x5f7f8a, fascia: 0x6e5c4c,
+    drop: 2.3, third: [], windows: [[2.2, 1.5], [2.2, 1.5]],
+  }],
+  '0057541': [-8762.58, {
+    wall: 0xa5a39b, trim: 0xe9e9e5, door: 0x4a2c2c, frame: 0x93918a, fascia: 0x3b3f45, brick: 0x8c4a3d,
+    shelf: 1, windows: [[2.5, 1.6], [1.9, 1.5]],
+  }],
+  // Cream in the 2024 panorama 534386012615830, coral by 2026.
+  '0092254': [-8759.92, {
+    wall: 0xd89a86, trim: 0xf1ece4, door: 0xeeebe3, tile: 0x7d5a4a, shutters: 0x2f4a40,
+    gable: -1, wing: 1, windows: [[2, 1.5], [1.8, 1.5]],
+  }],
+  '0092981': [-8758, {
+    wall: 0x8997a3, trim: 0xf1efe8, door: 0xcfd6da, lights: 0xe4e8ea, tile: 0x3e424a,
+    hip: true, steep: true, windows: [[1.9, 1.6], [1.9, 1.6]],
+  }],
+  '0077751': [-8756.37, {
+    wall: 0xd8c6b0, trim: 0xf0ebdf, door: 0xd3bba0, lights: 0x4a4540,
+    solo: true, windows: [[2.4, 1.7], [2.4, 1.7]],
+  }],
+  '0048629': [-8754.25, {
+    wall: 0xa49e95, lower: 0x756c63, trim: 0xf1efe8, door: 0xeeece6, tile: 0x4b4f56,
+    hip: true, windows: [[3.5, 1.5], [3.5, 1.5]],
+  }],
+  '0039006': [-8752.45, {
+    wall: 0x97a9bb, trim: 0xf1efe8, door: 0xcfd6da, lights: 0xe4e8ea, tile: 0x8b9298,
+    hip: true, steep: true, rail: 0, windows: [[2.2, 1.7], [2.2, 1.7]],
+  }],
+  '0065028': [-8749.38, {
+    wall: 0xdad4c7, trim: 0x34302e, door: 0x2c2b2b, tile: 0x4a403a, fascia: 0x3a3330,
+    hip: true, windows: [[2.5, 1.5], [2.5, 1.4]],
+  }],
+  '0066569': [-8747.31, {
+    wall: 0xa99d88, trim: 0xe6dfd0, door: 0x6a5a4c, frame: 0x6a5a4c, tile: 0x8a7e6c,
+    gables: true, windows: [[2.6, 1.7], [2.4, 1.6]],
+  }],
+  // 0070466 and 0087273 stand behind a street tree. Their upper floors are
+  // seen past it from 1145925634781192 and 2285896058433390.
+  '0070466': [-8746.03, {
+    wall: 0x8b99a7, lower: 0x8a6a5c, trim: 0xe9e4d6, door: 0xd9d0b6, lights: 0x4a4540,
+    bay: 0, windows: [[2.4, 1.5], [2.4, 1.5]],
+  }],
+  '0087273': [-8743.31, {
+    wall: 0x8e9ba6, trim: 0xf1efe8, door: 0xcfd6da, lights: 0xe4e8ea, tile: 0x3e424a,
+    hip: true, steep: true, windows: [[1.9, 1.6], [1.9, 1.6]],
+  }],
+  '0077260': [-8741.8, {
+    wall: 0xd0b893, trim: 0xf0ebdc, door: 0xeeeae2, lights: 0x3a3d44, brick: 0x8c4a3d,
+    windows: [[1.2, 1.4], [2.6, 1.6]],
+  }],
+  '0056858': [-8739.45, {
+    wall: 0xcfb48c, trim: 0xf1ede2, door: 0xeeeae2, lights: 0x3a3d44, glass: 0x6f8f8c,
+    bay: 0, windows: [[2.6, 1.6], [2.6, 1.6]],
+  }],
+  '0060380': [-8737.05, {
+    wall: 0xc9b9a3, trim: 0xefe9dd, door: 0xeeeae2, tile: 0x7a6a5c,
+    hip: true, bay: 0, shelf: 1, windows: [[3, 1.8], [2.2, 1.6]],
+  }],
+  // The last five stand three storeys high where the street turns.
+  '0037135': [-8733.17, {
+    wall: 0xd0ae64, trim: 0xf1eee4, door: 0xd6bf88, lights: 0x4a4540, entry: 0x3a3028,
+    single: 1, drop: 2.9, third: [[1.6, 1.6], [1.6, 1.6]], deck: true, windows: [[2.2, 1.7], [2.2, 1.7]],
+  }],
+  '0062859': [-8729.21, {
+    wall: 0x55504b, trim: 0xf1efe8, door: 0x8f8b84, frame: 0x6a655e, tile: 0x4c4844,
+    hip: true, steep: true, drop: 3.1, third: [[3.2, 1.5]], windows: [[2, 1.5], [2, 1.5]],
+    plants: [0.6, 4.55, 8.5],
+  }],
+  '0064566': [-8722.95, {
+    wall: 0xa3907c, lower: 0x9a8876, trim: 0xf1efe8, door: 0xeeece6, lights: 0x3a3d44, tile: 0x7a6552,
+    fascia: 0x7a6552, shutters: 0xf1efe8, gable: -1, drop: 3.1, third: [[2, 1.4], [1.9, 1.4]],
+    windows: [[2.2, 1.6], [2, 1.5]],
+  }],
+  '0049736': [-8715.5, {
+    wall: 0x8ba0ba, trim: 0xf1efe8, door: 0xcfd6da, lights: 0xe4e8ea, brick: 0x8c4a3d,
+    rail: 1, drop: 2.7, third: [[1.8, 1.6], [1.8, 1.6]], deck: true, windows: [[2.2, 1.6], [2, 1.8]],
+  }],
+  '0065541': [-8705.44, {
+    wall: 0xcbc8cd, trim: 0xf0eff1, door: 0xeeece8, iron: 0xcbc8cd,
+    drop: 2.8, third: [[2.2, 1.4], [2.2, 1.4]], deck: true, windows: [[2.6, 1.6], [2.6, 1.6]],
+    plants: [0.5, 8.1],
+  }],
 }
 
 // Second street wall of a stepped footprint.
@@ -788,6 +894,10 @@ export const setBacks: Record<string, [number, RowFront]> = {
     wall: 0xe9cfcf, trim: 0xe0b2af, door: 0xe6bcb8,
     solo: true, windows: [[1.8, 1.5], [1.8, 1.5]],
   }],
+  '0077751': [-8754.55, {
+    wall: 0xd8c6b0, trim: 0xf0ebdf, door: 0xd3bba0, lights: 0x4a4540,
+    solo: true, windows: [[2, 1.7], [2, 1.7]],
+  }],
 }
 
 // One stucco or sided front over its garages. Heights follow the
@@ -813,12 +923,47 @@ export function rowFront(w: Wall, base: number, roofline: number, near: boolean,
     for (const eave of [l, r]) w.b.rod(s.trim, eave, peak, 0.13)
     w.ledge(s.trim, mid, top, width + 0.28, 0.12, out + 0.34, out / 2 + 0.15)
   }
+  // Posts carry the roof over a balcony the width of the house.
+  const gallery = (deck: number, head: number, braced: boolean) => {
+    const paint = s.iron ?? 0xf1efe8, reach = 0.95
+    w.ledge(s.trim, w.len / 2, deck - 0.06, w.len + 0.1, 0.14, reach + 0.1, reach / 2)
+    if (!near) return
+    for (const h of [0.08, 0.86]) w.ledge(paint, w.len / 2, deck + h, w.len, 0.06, 0.06, reach)
+    for (let j = 0; j <= 4; j++) {
+      const l = j * w.len / 4, r = l + w.len / 4
+      w.ledge(paint, l, (deck + head) / 2, 0.1, head - deck, 0.1, reach)
+      if (j === 4 || !braced) continue
+      w.b.rod(paint, w.pt(l, deck + 0.08, reach), w.pt(r, deck + 0.86, reach), 0.045)
+      w.b.rod(paint, w.pt(l, deck + 0.86, reach), w.pt(r, deck + 0.08, reach), 0.045)
+    }
+  }
+  // Third-storey windows, in the wall or in boxes standing `out` from it.
+  const upperWindows = (out: number, dormer: boolean) => s.third?.forEach(([span, height], i, all) => {
+    const u = w.len * (i + 0.5) / all.length, sill = roofline - 0.5 - height
+    if (dormer) {
+      w.ledge(s.trim, u, sill + height / 2, span + 0.24, height + 0.24, 1.1, out - 0.55)
+      w.ledge(tile, u, sill + height + 0.17, span + 0.5, 0.1, 1.3, out - 0.55)
+    } else {
+      w.face('flat', s.trim, u - span / 2, sill, span, height, out + 0.03)
+      if (s.shutters !== undefined) for (const dx of [-1, 1])
+        w.face('flat', s.shutters, u + dx * (span / 2 + 0.22) - 0.18, sill, 0.36, height, out + 0.03)
+    }
+    w.face('flat', glass, u - span / 2 + 0.09, sill + 0.09, span - 0.18, height - 0.18, out + 0.05)
+    if (near) for (const t of [0.25, 0.75])
+      w.face('flat', s.trim, u + span * (t - 0.5) - 0.025, sill, 0.05, height, out + 0.07)
+  })
   if (s.drop && !s.hip) {
     // The taller block stands behind the eave in the photographs.
     w.face('flat', s.wall, 0, top, w.len, roofline - top)
-    w.face('flat', s.trim, w.len * 0.3 - 0.9, top + 0.3, 1.8, 0.85, 0.03)
-    w.face('flat', glass, w.len * 0.3 - 0.82, top + 0.38, 1.64, 0.69, 0.05)
-    w.ledge(fascia, w.len / 2, roofline + 0.02, w.len + 0.3, 0.16, 0.5, 0.1)
+    if (s.third) upperWindows(0, false)
+    else {
+      w.face('flat', s.trim, w.len * 0.3 - 0.9, top + 0.3, 1.8, 0.85, 0.03)
+      w.face('flat', glass, w.len * 0.3 - 0.82, top + 0.38, 1.64, 0.69, 0.05)
+    }
+    if (s.deck) {
+      gallery(top, roofline, s.iron === undefined)
+      w.ledge(fascia, w.len / 2, roofline + 0.02, w.len + 0.3, 0.16, 1.5, 0.55)
+    } else w.ledge(fascia, w.len / 2, roofline + 0.02, w.len + 0.3, 0.16, 0.5, 0.1)
   }
   if (s.gable === 0) gable(0, w.len, s.bay === undefined ? 0 : 0.48, 1.7)
   if (s.hip) {
@@ -828,10 +973,13 @@ export function rowFront(w: Wall, base: number, roofline: number, near: boolean,
     const a = w.pt(-0.3, top, o), b = w.pt(w.len + 0.3, top, o)
     if (s.steep) {
       // The slope faces the street only and ends square against its neighbours.
-      const c = w.pt(w.len + 0.3, top + 1.35, o - 0.95), d = w.pt(-0.3, top + 1.35, o - 0.95)
+      // Over a third storey it climbs the whole drop.
+      const up = top + (s.drop ?? 1.35)
+      const c = w.pt(w.len + 0.3, up, o - 0.95), d = w.pt(-0.3, up, o - 0.95)
       w.b.quad('flat', tile, a, b, c, d)
       w.b.triangle('flat', tile, w.pt(-0.3, top, o - 0.95), a, d)
       w.b.triangle('flat', tile, b, w.pt(w.len + 0.3, top, o - 0.95), c)
+      if (s.drop) upperWindows(o - 0.3, true)
     } else {
       const c = w.pt(w.len - inset, top + rise, back), d = w.pt(inset, top + rise, back)
       w.b.quad('flat', tile, a, b, c, d)
@@ -840,21 +988,7 @@ export function rowFront(w: Wall, base: number, roofline: number, near: boolean,
     }
     w.ledge(fascia, w.len / 2, top, w.len + 0.6, 0.12, 0.16, o)
   }
-  if (s.rail === 0) {
-    // Posts carry the eave over a gallery the width of the house.
-    const paint = s.iron ?? 0xf1efe8, reach = 0.95
-    w.ledge(s.trim, w.len / 2, floor - 0.06, w.len + 0.1, 0.14, reach + 0.1, reach / 2)
-    if (near) {
-      for (const h of [0.08, 0.86]) w.ledge(paint, w.len / 2, floor + h, w.len, 0.06, 0.06, reach)
-      for (let j = 0; j <= 4; j++) {
-        const l = j * w.len / 4, r = l + w.len / 4
-        w.ledge(paint, l, (floor + top) / 2, 0.1, top - floor, 0.1, reach)
-        if (j === 4) break
-        w.b.rod(paint, w.pt(l, floor + 0.08, reach), w.pt(r, floor + 0.86, reach), 0.045)
-        w.b.rod(paint, w.pt(l, floor + 0.86, reach), w.pt(r, floor + 0.08, reach), 0.045)
-      }
-    }
-  }
+  if (s.rail === 0) gallery(floor, top, true)
   for (let i = 0; i < count; i++) {
     const side: Side = s.solo || i ? 1 : -1
     const start = i * half
@@ -870,7 +1004,7 @@ export function rowFront(w: Wall, base: number, roofline: number, near: boolean,
       w.ledge(s.upper ?? s.wall, u, (floor + top) / 2, half, top - floor, out, out / 2)
       w.ledge(s.trim, u, floor - 0.05, half + 0.08, 0.1, out + 0.08, out / 2)
     }
-    if (s.gable === side) gable(start, half, out, 1.25)
+    if (s.gable === side || s.gables) gable(start, half, out, 1.25)
     else if (s.wing === side) {
       // The slope hides the step between the low eave and the roof behind.
       const edge = side < 0 ? start - 0.14 : start + half + 0.14
