@@ -81,3 +81,5 @@ The [cream house beside the red garage](https://www.mapillary.com/app/?pKey=3166
 ### 48th Avenue east side
 
 Compared [the glass frontage](https://www.mapillary.com/app/?pKey=1707725093361183) and [the apartment building](https://www.mapillary.com/app/?pKey=2553087304886996) by marker_geo1 on September 11, 2024, Mapillary CC BY-SA 4.0. Updated 0028624 and 0008112 with window bands, garage, projecting windows, arched entrance and approximate fire escape. Garden, setbacks, side walls and stair details remain open.
+
+Follow-up for 0008112 using the September 2024 apartment view above. Added planted beds and timber rails around the central approach, with stair treads between the fire escape platforms. The planting, rail spacing and step count are estimates because parked vehicles and shadows obscure details.

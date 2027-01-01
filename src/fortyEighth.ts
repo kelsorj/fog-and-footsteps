@@ -1,5 +1,5 @@
 import type { Wall } from './geometry'
-import { arch, iron, railing, windowPane } from './houseDetails'
+import { arch, iron, point, railing, shrub, windowPane } from './houseDetails'
 
 // 48th Avenue, September 2024. Mapillary 1707725093361183 and 2553087304886996.
 export function glassFront(w: Wall, base: number, top: number) {
@@ -44,11 +44,38 @@ export function apartmentFront(w: Wall, base: number, top: number, near: boolean
       w.b.rod(trim,w.pt(u+side*width/2,y+1.83,.46),w.pt(u,y+2.08,.46),.1)
   }
   if (!near) return
-  for (const level of [y,top-5.36,top-2.35]) {
-    w.ledge(iron,4.64,level,3.17,.12,1.14,.55)
-    railing(w,4.64,level,3.17,1.1,iron)
-    if (level < top-2.35)
-      for (const side of [-1,1])
-        w.b.rod(iron,w.pt(5.68,level,.77+side*.27),w.pt(3.6,level+3.05,.77+side*.27),.08)
+  const levels = [y, top - 5.36, top - 2.35]
+  for (const [i, level] of levels.entries()) {
+    w.ledge(iron, 4.64, level, 3.17, .12, 1.14, .55)
+    railing(w, 4.64, level, 3.17, 1.1, iron)
+    if (i === levels.length - 1) break
+    const rise = levels[i + 1] - level
+    for (const side of [-1, 1]) {
+      const depth = .77 + side * .27
+      w.b.rod(iron, w.pt(5.68, level, depth), w.pt(3.6, level + rise, depth), .08)
+    }
+    for (let j = 1; j < 16; j++) {
+      const t = j / 16
+      w.ledge(iron, 5.68 - 2.08 * t, level + rise * t, .16, .045, .56, .77)
+    }
+  }
+
+  // Low timber rails enclose two planted strips with a clear approach to the arch.
+  const wood = 0x775340
+  const ground = (u: number, depth: number) => w.b.at(...point(w, u, depth))
+  for (const start of [.52, 9.15]) {
+    const end = start + 5.05
+    const at = (u: number, d: number) => w.pt(u, ground(u, d) + .078, d)
+    w.b.quad('flat', 0x574638, at(start, .6), at(start, 3.8), at(end, 3.8), at(end, .6))
+    for (let j = 0; j <= 4; j++) {
+      const u = start + j * (end - start) / 4
+      const h = ground(u, 3.8)
+      w.ledge(wood, u, h + .44, .11, .88, .11, 3.8)
+      if (j < 4) shrub(w, u + .58, j % 2 ? 2.66 : 1.72, j % 2 ? .91 : 1.28)
+    }
+    for (const h of [.32, .7]) {
+      w.b.rod(wood, w.pt(start, ground(start, 3.8) + h, 3.8),
+        w.pt(end, ground(end, 3.8) + h, 3.8), .09)
+    }
   }
 }

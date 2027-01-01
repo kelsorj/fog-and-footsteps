@@ -20,6 +20,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750354003002',
+    image: 'garden48',
+    title: '48th Avenue apartment garden',
+    note: 'Added planted beds, timber rails and fire escape treads.',
+    walk: './#walk--9381_4257_0008112',
+    shot: '2553087304886996',
+  },
+  {
+    code: '060750354003002',
     image: 'glass48',
     title: '48th Avenue window bands',
     note: 'Added two glass window bands and garage, plus the arched entry and fire escape next door.',
