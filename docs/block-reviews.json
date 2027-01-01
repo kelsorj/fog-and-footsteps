@@ -161,6 +161,12 @@
     "open": "Check sidewalk trees, roof depth, setbacks and remaining homes.",
     "evidence": "https://www.mapillary.com/app/?pKey=316005516820335"
   },
+  "060750331004002": {
+    "name": "Riverton Drive and Springfield Drive",
+    "checked": "Matched 7 to 31 Riverton Drive by OpenStreetMap address points and the number 31 read beside a door, and counted the five Springfield Drive houses from the Sloat corner, which the reprojected frames confirm. Modelled seven fronts on Riverton Drive from 0080460 north to 0068312, five of them as two stepped walls, and five detached split-level fronts on Springfield Drive from 0047232 south to 0047931, each a bedroom over the garage beside a lower wing. The modelled fronts replace four wall photographs blocked by cars or cut off.",
+    "open": "The corner houses 0024705 and 0030082 are unchanged. The Riverton row has one stored pair, seen along the row, and four of its fronts are known only from forward frames; the lead for 0076514 is not downloaded. The steep roof of 0074380 is drawn as a gable and the Springfield wings under a plain slope. Side stairs, chimneys, corner windows, flower boxes and cornices are not modelled. Colours come from one overcast pass.",
+    "evidence": "https://www.mapillary.com/app/?pKey=142896591143241"
+  },
   "060750331004001": {
     "name": "Riverton Drive and Middlefield Drive",
     "checked": "Matched every house by its number: OpenStreetMap address points put 8 to 92 Riverton Drive and 7 to 95 Middlefield Drive on these footprints, and the numbers 40, 79, 83 and 87 read on the fronts agree, as do the third storey of 0092188 and the seven stepped footprints on Middlefield. Modelled 20 fronts on Riverton Drive from 0109504 south to 0112282 and 21 on Middlefield Drive from 0074838 south to 0096731, seven of them as a garage half standing forward of a gated tunnel half. Replaced wall photographs of other houses on eleven footprints.",

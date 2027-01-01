@@ -400,4 +400,83 @@ export const lakeshoreRows: Record<string, [number, RowFront, number?][]> = {
     wall: 0xc4b08c, upper: 0xdcd0a8, trim: 0xe9e6dc, door: 0xdcd3a6, lights: 0x3a3c42, bay: -1, hip: true,
     tile: 0x5c5d60, single: -1, gate: iron, windows: [[2.1, 1.9], [1, 1.4]],
   }]],
+  // Block 060750331004002, the north end of the next block west, between
+  // Sloat Boulevard and the footway Emerald Lane. Riverton Drive, west
+  // side, south to north, by house number: 31 is painted on the tan front
+  // beside its door. 255517726271309, 484722825907385 and
+  // 949852339108386 from the side camera, 240934627783616, 167699518596431,
+  // 269337114903219 and 204538764607828 looking along the row. The garage
+  // is the south half of every front but number 31.
+  '0080460': [[-7828.07, {
+    wall: 0xb8a98c, trim: 0xeeeae0, door: 0x70767b, fascia: 0x3a2f2c, bay: -1, hip: true, steep: true, tile: 0x2e2f33,
+    single: 1, entry: 0x2b2826, windows: [[1.5, 1.5], [2.9, 1.7]], shelf: -1, rail: 1, plants: [0.5, 3.1, 7.4],
+  }]],
+  // From 27 north five footprints are stepped at mid-width. At 27 and 23
+  // the entry half stands forward, at 15, 11 and 7 the garage half.
+  '0082011': [
+    [-7827.89, box({
+      wall: 0xdfd9bc, trim: 0xe9eef0, door: 0xf1f0ec, lights: 0x8a9096, hip: true, tile: 0x74767a, rail: 1,
+      shutters: 0xf0f2f2,
+    }, 2, 1.5)],
+    [-7826.88, tunnel(0xdfd9bc, 0xe9eef0, 0x1e1f22, 1.6, 1.5, {
+      fascia: 0x74767a, shutters: 0xf0f2f2, shelf: 1, plants: [0.5, 3.4],
+    })],
+  ],
+  '0080733': [
+    [-7827.08, box({
+      wall: 0xaab0a2, trim: 0xf0efe9, door: 0xf0efea, lights: 0x33363c, hip: true, tile: 0x505256, rail: 1,
+    }, 1.9, 1.4)],
+    [-7826.02, tunnel(0xaab0a2, 0xf0efe9, iron, 1.5, 1.4, { fascia: 0x505256, bay: 1, shelf: 1, plants: [0.5, 3.3] })],
+  ],
+  // The steep shingled roof over the garage half is drawn as a gable.
+  '0074380': [[-7826, {
+    wall: 0xddd5b8, trim: 0xf0eee6, door: 0xf0efea, bay: -1, gable: -1, end: 0x8a6c5c, tile: 0x8a6c5c, single: -1,
+    gate: iron, windows: [[2, 1.8], [0.9, 1.5]], rail: -1, plants: [4, 6.6],
+  }]],
+  '0065107': [
+    [-7825.15, box({ wall: 0xe4e4de, trim: 0xf3f3ef, door: 0xf0f0ec, gable: 1, tile: 0x4c4e52 }, 2.2, 1.8)],
+    [-7825.43, tunnel(0xe4e4de, 0xf3f3ef, iron, 1.3, 1.5, { fascia: 0x4c4e52 })],
+  ],
+  '0076514': [
+    [-7824.39, box({
+      wall: 0x6f8560, lower: 0x977368, trim: 0xe9e9e4, door: 0x8f9686, lights: 0x5e646a, bay: 1, hip: true,
+      tile: 0x4c4e52, fascia: 0x3c3e42, shutters: 0x2a2c30,
+    }, 1.3, 1.6)],
+    [-7824.68, tunnel(0x6f8560, 0xe9e9e4, 0x2a2c30, 0.7, 1.5, {
+      lower: 0x977368, fascia: 0x3c3e42, shutters: 0x2a2c30, bay: 1,
+    })],
+  ],
+  // The ground floor of the north half is hidden by a hedge.
+  '0068312': [
+    [-7823.64, box({
+      wall: 0xd8d2d8, trim: 0xf1f0f2, door: 0xeeedf0, lights: 0x8a9096, bay: 1, gable: 1, tile: 0x8f7d66,
+    }, 2.3, 1.7)],
+    [-7823.93, box({ wall: 0xd8d2d8, trim: 0xf1f0f2, door: 0xd8d2d8, garage: false, fascia: 0x8f7d66 }, 1.5, 1.6)],
+  ],
+  // Springfield Drive, east side, north to south: five detached split-level
+  // houses counted from the Sloat corner. The north half is a bedroom over
+  // the garage, the south half a lower wing with one wide window, entered
+  // from stairs at the side. 142896591143241, 312553710272860,
+  // 504396647381709 and 3686513001476979.
+  '0047232': [[-7877.91, {
+    wall: 0xd8c98f, trim: 0x5a4a42, door: 0x6a5648, lights: 0x2e3238, fascia: 0x4a3c36, single: -1, wing: 1,
+    shelf: -1, tile: 0x5a5350, windows: [[2, 1.4], [3, 1.6]], plants: [5.2, 7.6],
+  }]],
+  '0050288': [[-7879.03, {
+    wall: 0xc9b9a0, trim: 0xe9e3d3, door: 0xc9b9a0, lights: 0x2e3238, bay: -1, single: -1, wing: 1, shelf: -1,
+    tile: 0x8a8880, windows: [[2.2, 1.5], [2.6, 1.6]], plants: [5, 6.4, 7.8],
+  }]],
+  '0046775': [[-7880.17, {
+    wall: 0xdfdac8, trim: 0xf0ede2, door: 0xf1f0ec, lights: 0x8a9096, single: -1, wing: 1, shelf: -1, tile: 0x6e6560,
+    windows: [[2, 1.5], [2, 1.8]], plants: [4.6, 5.8, 8],
+  }]],
+  '0054159': [[-7881.08, {
+    wall: 0xc6bca0, trim: 0xefece2, door: 0xf0efea, bay: -1, single: -1, wing: 1, tile: 0x8a8880,
+    windows: [[2.4, 1.2], [2.2, 1.5]], plants: [3.9, 6.8],
+  }]],
+  // Red siding over the garage only. The rest is stucco.
+  '0047931': [[-7882.35, {
+    wall: 0xb9b3a0, upper: 0x8c5048, trim: 0xe6e3da, door: 0x8c5048, lights: 0x33363c, bay: -1, single: -1, wing: 1,
+    tile: 0x8a8880, windows: [[2.3, 1.4], [2.6, 1.3]], plants: [5.4, 6.6, 7.8],
+  }]],
 }
