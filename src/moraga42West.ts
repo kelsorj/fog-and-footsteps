@@ -141,7 +141,11 @@ function garage(w: Wall, h: House, id: string) {
   if (id === sage) driveway(w, 3.15, 3.15, reach, color, 5.49)
   else driveway(w, x, h.cut, reach, color, span + 0.41)
   const inset = id === sand ? 0x9f4337 : id === blue ? 0x34496b : id === gray ? 0x403d3c : enamel
-  paneled(w, x, span, y, enamel, inset)
+  paneled(w, x, span, y, enamel, id === olive ? 0x978c75 : inset, id === olive ? 3 : 2)
+  if (id === olive) {
+    for (const dx of [-1.48, 1.48]) w.ledge(iron, x + dx, y + 1.78, 0.15, 0.27, 0.18, 0.12)
+    for (let i = 0; i < 6; i++) shrub(w, 0.21, 1.04 + i * 0.85, 0.94)
+  }
   if ([white, brick, taupe, stone, noriega].includes(id)) garageArch(w, x, span, y, id === brick ? 0x737975 : paint)
   if ([white, brick, frost, stone, sand, sage, straw].includes(id)) windowPane(w, x, y + 1.41, span - 0.16, 0.39, 3, 0.13, enamel)
   if (id === moraga || id === cream) w.ledge(iron, x + 0.61, y + 1.22, 0.47, 0.072, 0.058, 0.142)
@@ -345,10 +349,11 @@ function splitLevel(w: Wall, h: House, id: string, parts: Part[], near: boolean,
           w.ledge(paint, u, base + rise / 2 - 0.12, 0.14, rise + 0.24, run / 9 + 0.01, 1.1 + run * (j + 0.5) / 9)
         }
       }
-      if (id !== sage) driveway(w, door, door, h.reach, [pink, straw].includes(id) ? 0xab5c49 : 0xb6aa9e, width)
+      if (id !== sage) driveway(w, door, door, h.reach, id === straw ? 0xab5c49 : 0xb6aa9e, width)
     }
   }
   if (!near) return
+  if (id === pink) high.ledge(trim, high.len / 2, upper - 2.42, 2.12, 0.13, 0.43, 0.21)
   const grille = reverse || id === tan
   const mid = high.len / 2
   windowPane(high, mid, upper - 2.31, grille ? 1.54 : 1.85, grille ? 1.98 : 1.69,

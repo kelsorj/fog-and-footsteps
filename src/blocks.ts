@@ -23,6 +23,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750351023006',
+    image: 'moraga42hedge',
+    title: '42nd Avenue south of Moraga',
+    note: 'Restored the hedge and garage details beside the pink home and corrected its entry paving.',
+    walk: './#walk--8670_2909_0059448',
+    shot: '281998153552116',
+  },
+  {
     code: '060750351024006',
     image: 'noriega42twins',
     title: '42nd Avenue south of Noriega',

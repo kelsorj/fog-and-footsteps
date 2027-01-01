@@ -453,3 +453,7 @@ Compared [41st Avenue](https://www.mapillary.com/app/?pKey=286425832954403) and 
 ### 42nd Avenue south of Noriega
 
 [Joined parcel](https://www.mapillary.com/app/?pKey=128385349278713) and [next angle](https://www.mapillary.com/app/?pKey=303041937943431) by bhousel, September 13, 2016, Mapillary CC BY-SA 4.0. Restored two pale chimney stacks with caps and replaced red paving with concrete. Added two diamond windows to the tan garage. The lower panels are partly obscured and stack heights are approximate.
+
+### 42nd Avenue south of Moraga
+
+[Pink home](https://www.mapillary.com/app/?pKey=281998153552116) and [next angle](https://www.mapillary.com/app/?pKey=2979497588997581) by bhousel, September 13, 2016, Mapillary CC BY-SA 4.0. Matched the pink home and its olive neighbor by their relative positions in two offset photos. Corrected the path color and projecting sill, added the low hedge, paired fixtures and three-column garage. Hedge length and finishes are estimates.
