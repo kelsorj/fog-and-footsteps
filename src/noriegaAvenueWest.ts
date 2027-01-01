@@ -2,6 +2,7 @@ import { type Batch, type Building, Wall } from './geometry'
 import { arch, garage, iron, ivory, panel, paneled, point, shrub, windowPane, type Part } from './houseDetails'
 import { gate, stoop } from './surveyDetails'
 import { driveway } from './forestView'
+import { fanlights } from './avenuePair'
 import { balcony, rowHouse, roomRoof, shortHip, type AvenueHouse as House } from './rowHouse'
 import { recordProfile } from './surveyLevels'
 import { saddle } from './escondido'
@@ -133,7 +134,7 @@ function upper(w: Wall, left: Wall, right: Wall, id: string, h: House) {
   const shade = id === '0140665' || id === '0105190' || id === '0153420'
   for (const [r, span] of [[left, lw], [right, rw]] as const) {
     const x = r.len / 2
-    const tall = full || pair || (r === right && ['0140642', '0119667', '0105190'].includes(id))
+    const tall = full || pair || (id === '0051731' && r === left) || (r === right && ['0140642', '0119667', '0105190'].includes(id))
     const color = id === '0154128' || id === '0142668' || shade && id !== '0153420' ? ivory : trim
     windowPane(r, x, eave - (tall ? 2.67 : 2.32), span, tall ? 2.15 : 1.76, span > 2.05 ? 3 : 2, 0.034, color)
     if (shade) r.ledge(paint, x, eave - 0.39, span + 0.59, 0.14, 0.42, 0.19)
@@ -141,6 +142,10 @@ function upper(w: Wall, left: Wall, right: Wall, id: string, h: House) {
       balcony(r, span + 0.35, eave - 2.81, pair ? ivory : iron, false)
     if (id === '0110416')
       for (const d of [-1, 1]) r.ledge(trim, x + d * 1.08, eave - 1.59, 0.4, 2.09, 0.091, 0.069)
+    if (id === '0051731' && r === left) {
+      r.ledge(trim, x, eave - 2.08, span, .085, .1, .14)
+      r.ledge(trim, x, eave - 2.68, span + .17, .12, .27, .13)
+    }
     if (id === '0051731' && r === left)
       for (let i = 1; i <= 5; i++) {
         const width = r.len * (1 - i / 6)
@@ -165,13 +170,18 @@ function streetLevel(w: Wall, id: string, h: House) {
   driveway(w, g, cut, reach, red ? 0xa46e61 : 0xbcb8b2, span + 0.36)
   const grid = ['0138784', '0143523', '0142668', '0138362', '0070420', '0119667', '0043162', '0077059', '0154187', '0153252']
   if (grid.includes(id)) paneled(w, g, span, floor, id === '0119667' ? 0xc58e86 : trim, enamel)
-  else garage(w, g, floor, span, enamel, ['0051731', '0074012', '0134744', '0154128', '0153420'].includes(id))
+  else garage(w, g, floor, span, enamel, ['0074012', '0134744', '0154128', '0153420'].includes(id))
   if (id === '0070420') {
     for (const s of [-1, 1]) w.ledge(ivory, g + s * span / 4, floor + 1.07, 0.067, 2.21, 0.061, 0.113)
     for (let i = 0; i < 4; i++) {
       for (let j = 0; j < 4; j++)
         w.ledge(0x71819b, g + (i - 1.5) * span / 4, floor + j * 0.55 + 0.28, 0.72, 0.23, 0.025, 0.114)
     }
+  }
+  if (id === '0051731') {
+    fanlights(w, h, floor, 2)
+    w.ledge(trim, g, floor + 2.34, span + .22, .11, .28, .13)
+    w.ledge(0x924c42, .31, floor + .14, .56, .32, .12, .07)
   }
   if (id === '0119667') {
     // Two timber planters run beside the stair path in view 1218069955277946.
@@ -194,7 +204,8 @@ function streetLevel(w: Wall, id: string, h: House) {
   driveway(at, u, u, reach + recess, red ? 0xa46e61 : 0xafa89e, Math.min(1.42, width))
   if (id === '0070420' || id === '0051731' || id === '0153420') {
     const c = id === '0070420' ? 0x213761 : red ? 0x382e29 : 0x713933
-    at.face('flat', c, u - 0.59, y - 0.25, 1.18, 2.57, 0.038)
+    if (id === '0051731') arch(at, u, y, .66, 2.01, .32, .062, paint, c)
+    else at.face('flat', c, u - 0.59, y - 0.25, 1.18, 2.57, 0.038)
     at.ledge(0xcbad73, u - 0.41, y + 1.01, 0.049, 0.16, 0.06, 0.084)
   } else if (id === '0077059' || id === '0154128') {
     const round = id === '0077059', half = width / 2

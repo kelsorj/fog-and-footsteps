@@ -160,7 +160,7 @@ export function quoins(w: Wall, y: number, paint: number, levels = 6) {
     w.ledge(paint, x, y + 0.24 + 0.49 * i, 0.41, 0.46, 0.094, 0.04)
 }
 
-export function fanlights(w: Wall, h: PairHouse, y: number, count: number) {
+export function fanlights(w: Wall, h: Pick<PairHouse, 'garage' | 'span' | 'enamel'>, y: number, count: number) {
   const step = (h.span - 0.24) / count
   for (let i = 0; i < count; i++) {
     const x = h.garage + step * (i + 0.5 - count / 2)

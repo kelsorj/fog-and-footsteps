@@ -87,3 +87,5 @@ Follow-up for 0008112 using the September 2024 apartment view above. Added plant
 ### 41st Avenue near Noriega
 
 The [pink house with a raised entrance](https://www.mapillary.com/app/?pKey=1218069955277946) photographed by bhousel on September 13, 2016, Mapillary CC BY-SA 4.0, has timber planters between the stair path and driveway. Added two beds and adjusted the garage finish at 0119667. The exact dimensions and current planting are uncertain.
+
+At 0051731 the [white gabled house](https://www.mapillary.com/app/?pKey=803597873886229) by bhousel, September 13, 2016, Mapillary CC BY-SA 4.0, has paired garage fanlights, a tall upper sash and a rounded entrance. Updated these features. Pavement extending into the street, doorway depth and tree proportions need separate review.

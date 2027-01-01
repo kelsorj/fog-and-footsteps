@@ -20,6 +20,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750351024005',
+    image: 'fans41',
+    title: '41st Avenue garage fanlights',
+    note: 'Added paired garage fanlights, an arched entry and a taller gable window.',
+    walk: './#walk--8588_3065_0051731',
+    shot: '803597873886229',
+  },
+  {
+    code: '060750351024005',
     image: 'pink41',
     title: '41st Avenue raised planters',
     note: 'Added timber planters beside the steps and corrected the red garage finish.',
