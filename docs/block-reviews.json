@@ -161,9 +161,15 @@
     "open": "Check sidewalk trees, roof depth, setbacks and remaining homes.",
     "evidence": "https://www.mapillary.com/app/?pKey=316005516820335"
   },
+  "060750331004003": {
+    "name": "Everglade Drive and Springfield Drive",
+    "checked": "Counted both rows from the Sloat corner and checked the count against Emerald Lane: six houses and six footprints on Everglade Drive, with the number 20 on the fourth, and the number 33 on the Springfield Drive house beside the lane. Modelled all six fronts on Everglade Drive from the corner house 0027592 south to 0091820: the corner as a low wing and a garage block, three split-level houses with the wing on the north half, and two houses of two full storeys over a pair of garage doors. Modelled the two split-level fronts next to the lane on the west side of Springfield Drive, 0049650 and 0049505. Every house was a plain box before: the five wall photographs catalogued here were withheld, and they show the neighbouring house.",
+    "open": "Four houses on Springfield Drive are unchanged: the corner 0027532, 0043542 and 0051235, seen only at a steep angle, and the tall pink house 0040320, seen at a frame edge. Recorded camera positions are off by about half a house along the street in three stored pairs. The glazed garage door of 0045355, the solid balcony of 0091820 and the brown apron and quoins of 0097954 are not drawn, and the wings are drawn under a plain slope. Side stairs and chimneys are not modelled. Colours come from one overcast pass.",
+    "evidence": "https://www.mapillary.com/app/?pKey=3086768411550614"
+  },
   "060750331004002": {
     "name": "Riverton Drive and Springfield Drive",
-    "checked": "Matched 7 to 31 Riverton Drive by OpenStreetMap address points and the number 31 read beside a door, and counted the five Springfield Drive houses from the Sloat corner, which the reprojected frames confirm. Modelled seven fronts on Riverton Drive from 0080460 north to 0068312, five of them as two stepped walls, and five detached split-level fronts on Springfield Drive from 0047232 south to 0047931, each a bedroom over the garage beside a lower wing. The modelled fronts replace four wall photographs blocked by cars or cut off.",
+    "checked": "Matched 7 to 31 Riverton Drive by OpenStreetMap address points and the number 31 read beside a door, and counted the five Springfield Drive houses from the Sloat corner, which the reprojected frames confirm. Modelled seven fronts on Riverton Drive from 0080460 north to 0068312, five of them as two stepped walls, and five detached split-level fronts on Springfield Drive from 0047232 south to 0047931, each a bedroom over the garage beside a lower wing. The front of 0047931 replaces a wall photograph cut off at the garage; the other four were plain boxes.",
     "open": "The corner houses 0024705 and 0030082 are unchanged. The Riverton row has one stored pair, seen along the row, and four of its fronts are known only from forward frames; the lead for 0076514 is not downloaded. The steep roof of 0074380 is drawn as a gable and the Springfield wings under a plain slope. Side stairs, chimneys, corner windows, flower boxes and cornices are not modelled. Colours come from one overcast pass.",
     "evidence": "https://www.mapillary.com/app/?pKey=142896591143241"
   },

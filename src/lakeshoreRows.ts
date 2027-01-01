@@ -479,4 +479,51 @@ export const lakeshoreRows: Record<string, [number, RowFront, number?][]> = {
     wall: 0xb9b3a0, upper: 0x8c5048, trim: 0xe6e3da, door: 0x8c5048, lights: 0x33363c, bay: -1, single: -1, wing: 1,
     tile: 0x8a8880, windows: [[2.3, 1.4], [2.6, 1.3]], plants: [5.4, 6.6, 7.8],
   }]],
+  // Block 060750331004003, west of Springfield Drive between Sloat
+  // Boulevard and Emerald Lane, counted from the Sloat corners. Everglade
+  // Drive, east side, north to south. 3086768411550614, 313283566812881,
+  // 462484878310138, 4049615365098668 and 296836862109643. Three detached
+  // split-level houses with the wing on the north half, then two houses
+  // of two full storeys over a pair of garages. The corner house comes
+  // first: its wing stands a metre forward of its garage block.
+  '0027592': [
+    [-7952.7, box({
+      wall: 0xc4ae9a, trim: 0x9a8060, door: 0xc4ae9a, garage: false, wing: 1, tile: 0x8a8880, plants: [0.9, 2.3, 3.7],
+    }, 3.4, 1.6)],
+    [-7951.78, box({
+      wall: 0xc4ae9a, upper: 0xa5875c, trim: 0x5f5a52, door: 0xc7a983, fascia: 0xb39a78, bay: 1, brick: 0x8c5244,
+    }, 2.3, 1.5)],
+  ],
+  '0045232': [[-7953.73, {
+    wall: 0xdedccb, trim: 0x8797ab, door: 0xe4e2d6, fascia: 0xe9e7dc, bay: 1, single: 1, wing: -1, shelf: 1,
+    tile: 0x8a8880, windows: [[2.6, 1.6], [2, 1.4]], plants: [1, 2.4, 3.8, 8.6],
+  }]],
+  '0047561': [[-7954.88, {
+    wall: 0xcfc7b6, trim: 0xe8e3d6, door: 0xbfb7a6, lights: 0x33363c, single: 1, wing: -1, gable: 1, tile: 0x55565a,
+    windows: [[2, 1.8], [1.4, 1.6]], rail: 1, twin: true, iron,
+  }]],
+  // Number 20 is on the grey wall beside its stairs.
+  '0045355': [[-7955.91, {
+    wall: 0x9ea39c, upper: 0xa3b0b6, trim: 0xe9ebe8, door: 0xb4bcc0, frame: 0x6f767c, bay: 1, single: 1, wing: -1,
+    shelf: 1, tile: 0x4a4c52, windows: [[2.4, 1.6], [2, 1.5]], shutters: 0x747b82, plain: 1,
+  }]],
+  '0097954': [[-7957.11, {
+    wall: 0x9a6c50, lower: 0xd2bd9e, upper: 0xd2bd9e, trim: 0xe9e4d6, door: 0x85583f, fascia: 0x7a4f42, bay: -1,
+    hip: true, tile: 0x5c4a44, brick: 0x8c5244, windows: [[2.2, 1.5], [2.4, 1.5]],
+  }, 5305.01]],
+  '0091820': [[-7958.08, {
+    wall: 0xd6b8a6, trim: 0xebe5da, door: 0xeae4d8, lights: 0x2e3238, bay: -1, brick: 0x8c5244, glass: 0x4a4f57,
+    windows: [[2.4, 1.5], [2, 1.4]],
+  }]],
+  // Springfield Drive, west side, the two houses next to Emerald Lane,
+  // south to north: 33 is on the green one. 162361639140849 and
+  // 1050362872119554. The wing is the south half of each.
+  '0049505': [[-7905.23, {
+    wall: 0xa7ae9a, trim: 0xeceee8, door: 0xcfc4b2, lights: 0x3a3f46, single: 1, wing: -1, shelf: 1, tile: 0x8a8880,
+    windows: [[2.2, 1.5], [2.3, 1.4]], plants: [1.6, 3],
+  }]],
+  '0049650': [[-7904.14, {
+    wall: 0xd5c49c, trim: 0xeeeadc, door: 0xe6dfcc, lights: 0x33363c, bay: 1, single: 1, wing: -1, rail: 1,
+    tile: 0x8a8880, windows: [[2.6, 1.5], [1.6, 1.8]], plants: [2.4, 3.6],
+  }]],
 }
