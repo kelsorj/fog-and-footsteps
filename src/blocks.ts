@@ -23,6 +23,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750351013006',
+    image: 'judah42paving',
+    title: '42nd Avenue south of Judah',
+    note: 'Cleared roadway paving extensions and restored white window bars.',
+    walk: './#walk--8606_2318_0034846',
+    shot: '459708005303298',
+  },
+  {
     code: '060750351023005',
     image: 'moraga41paving',
     title: '41st Avenue south of Moraga',

@@ -513,3 +513,7 @@ Compared [41st Avenue](https://www.mapillary.com/app/?pKey=286425832954403) and 
 ### 41st Avenue south of Moraga
 
 [West frontage](https://www.mapillary.com/app/?pKey=517312495939098) and [next angle](https://www.mapillary.com/app/?pKey=222753586290438) by bhousel, September 13, 2016, Mapillary CC BY-SA 4.0. Shortened private paving by an estimated 3.8 m, keeping its direction. Restored the yellow house’s dark window guard and projecting right sill. Porch roofs and gate styles need review. Camera offsets and individual setbacks remain open.
+
+### 42nd Avenue south of Judah
+
+[West frontage](https://www.mapillary.com/app/?pKey=459708005303298) and [next angle](https://www.mapillary.com/app/?pKey=223499942868387) by bhousel, September 13, 2016, Mapillary CC BY-SA 4.0. Shortened private paving by an estimated 3.8 m, keeping its direction. Added the vertical white window bars on the mint house. The corner view is offset and yard plantings remain incomplete. Camera offsets and individual setbacks remain open.

@@ -248,6 +248,8 @@ function paired(w: Wall, h: House, id: string, parts: Part[], near: boolean) {
   } else if (id === '0087628') {
     for (const a of [left, right]) a.ledge(trim, x, y + 2.26, 2.86, 0.14, 0.49, 0.22)
   } else if (mint) {
+    for (let i = -5; i <= 5; i++)
+      left.ledge(trim, x + i * 0.19, y + 1.01, 0.026, 2.02, 0.035, 0.17)
     for (const u of [0.19, mid - 0.19]) left.ledge(paint, u, y + 1.42, 0.27, 3.9, 0.19, 0.082)
     for (const u of [0.58, 4.41]) shrub(w, u, 1.48, 1.44)
   } else if (id === '0034846') {
@@ -257,8 +259,11 @@ function paired(w: Wall, h: House, id: string, parts: Part[], near: boolean) {
 }
 
 export function judah42West(b: Batch, lot: Building, near: boolean, access?: Access) {
-  const { id, p } = lot, h = homes.get(id)
-  if (!h || p.length !== h.count || p[0][0] !== h.anchor) return
+  const { id, p } = lot, site = homes.get(id)
+  if (!site || p.length !== site.count || p[0][0] !== site.anchor) return
+  // End the private paving at the sidewalk, preserving the garage approach angle.
+  const reach = site.reach - 3.8
+  const h = { ...site, reach, cut: site.garage + (site.cut - site.garage) * reach / site.reach }
   const parts: Part[] = []
   // Replace the surveyed narrow stair cut with the full width of the
   // ochre house's flight. Keeping both would fold the side wall across it.
