@@ -811,6 +811,10 @@ function controls(player: Walker, traffic: Traffic, world: CityWorld, subway: Su
     ['downtown', { name: 'Downtown skyline', x: 822, z: 180, yaw: -0.29, pitch: 0.47, zoom: 1.125 }],
     ['coit', { name: 'Coit Tower', x: 464, z: -1137, yaw: 1.433, pitch: 0.455, zoom: 0 }],
     [
+      'saints-peter-paul',
+      { name: 'Saints Peter and Paul Church', x: 77, z: -1000, yaw: -1.571, pitch: 0.5, zoom: 0 },
+    ],
+    [
       'palace',
       {
         name: 'Palace of Fine Arts',

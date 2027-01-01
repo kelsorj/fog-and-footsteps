@@ -8,6 +8,7 @@ import type { Elevation } from './geometry'
 import type { RailNetwork } from './railNetwork'
 import { skylineProxy } from './skylineSite'
 import { palaceProxy } from './palaceSite'
+import { churchProxy } from './saintsPeterPaul'
 
 const tileSize = 250
 const box = new T.BoxGeometry()
@@ -230,6 +231,7 @@ export class Overview {
         parkProxy(x, z) ||
         stadiumProxy(x, z) ||
         palaceProxy(x, z) ||
+        churchProxy(x, z) ||
         skylineProxy(x, z)
       )
         model.makeTranslation(0, -20000, 0)

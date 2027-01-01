@@ -11,6 +11,7 @@ import { center, parkTower, kearny, webster } from './downtownTowers'
 import { academy, deYoung, musicConcourse } from './concourse'
 import { buildPeacePlaza } from './japantown'
 import { buildCathedral, cathedral } from './cathedral'
+import { buildSaintsPeterPaul, saintsPeterPaul } from './saintsPeterPaul'
 import { urbanTrees } from './trees'
 import * as T from 'three'
 import {
@@ -220,6 +221,7 @@ export function buildDowntown(scene: T.Scene, t: Elevation, finish: Finish, data
     cathedral.base,
     cathedral.z,
   )
+  build(saintsPeterPaul.name, (b) => buildSaintsPeterPaul(b, lots))
   build('Japantown Peace Plaza', (b) => buildPeacePlaza(b, lots))
   build('de Young Museum', (b) => deYoung(b, lots, data.museum))
   build('California Academy of Sciences', (b) => academy(b, lots))

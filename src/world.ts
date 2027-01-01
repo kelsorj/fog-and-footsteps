@@ -2941,6 +2941,7 @@ export class CityWorld {
               )
                 return []
               if (lot.id === '0015294') return [] // 5th St ramp footprint
+              if (lot.id === '0001265') return [] // Saints Peter and Paul, rectory and wing: see saintsPeterPaul.ts
               if (lot.id === '0168809') return [] // Plaza infrastructure, not a residential lot
               if (key === '-1_-2' || key === '-1_-3') lot = pacificWalls(lot)
               if (!skylineLots.has(lot.id)) {
