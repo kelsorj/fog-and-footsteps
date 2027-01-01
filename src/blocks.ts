@@ -23,6 +23,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750352013000',
+    image: 'lawton43drives',
+    title: '43rd Avenue south of Lawton',
+    note: 'Cleared driveway slabs from the street and corrected garage panel divisions.',
+    walk: './#walk--8737_2689_0016798',
+    shot: '496631314781271',
+  },
+  {
     code: '060750353006000',
     image: 'pachecodrives',
     title: '41st Avenue south of Pacheco',

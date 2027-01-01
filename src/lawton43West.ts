@@ -92,14 +92,16 @@ function paired(b: Batch, lot: Building, parts: Part[], h: PairHouse, near: bool
     block(w, parts, 0.27, 0.57, 0.19, 1.2, 33.52, 33.66, trim)
   }
   if (!near) return
+  // The surveyed reach includes the public sidewalk along this frontage.
+  const apron = { ...h, reach: h.reach - 3.8 }
   const lights = moss || id === taupe || id === lemon ? 3 : 0
-  const y = pairDrive(w, h, [mustard, twins, mint].includes(id) ? 0xded4c6 : enamel, lights)
+  const y = pairDrive(w, apron, moss ? paint : [mustard, twins, mint].includes(id) ? 0xded4c6 : enamel, lights, 0xb9af9e, moss || id === mint || id === lemon ? 3 : 2)
   if (id === cedar || id === olive || id === cream) w.ledge(enamel, garage, y + 1.12, span, 2.24, 0.051, 0.16)
   if (id === twins) for (const s of [-1, 1])
     w.ledge(enamel, garage + s * span / 4, y + 1.09, 0.11, 2.22, 0.06, 0.094)
   if (id === ice) fanlights(w, h, y, 4)
   if (white) for (const s of [-1, 1]) roundel(w, garage + s * 0.64, y + 1.66, 0.16, 12, 0.17)
-  pairEntry(w, h, [lemon, taupe, ice, joined].includes(id) ? 'round' : id === cedar ? 'bars' : 'cross')
+  pairEntry(w, apron, [lemon, taupe, ice, joined].includes(id) ? 'round' : id === cedar ? 'bars' : 'cross')
   if (white || id === cedar) {
     const [a, z] = [garage, door].sort((x, y) => x - y)
     for (const [i, j] of [[0, a - 1.27], [a + 1.29, z - 1.27], [z + 1.26, w.len]])

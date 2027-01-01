@@ -433,3 +433,7 @@ Compared [41st Avenue](https://www.mapillary.com/app/?pKey=286425832954403) and 
 ### Driveways on 41st between Pacheco and Quintara
 
 [Street view at 0062387](https://www.mapillary.com/app/?pKey=875931559804786) by bhousel, September 13, 2016, Mapillary CC BY-SA 4.0. The pale slabs across the asphalt came from the west frontage. Shortened garage aprons, walks and brick edging by an estimated 3.8 m. The comparison includes the prior gable correction. Individual setback measurements remain open.
+
+### 43rd Avenue south of Lawton
+
+[White and green homes](https://www.mapillary.com/app/?pKey=496631314781271) and [next angle](https://www.mapillary.com/app/?pKey=754490385439413) by bhousel, September 13, 2016, Mapillary CC BY-SA 4.0. Trimmed the private slabs by an estimated 3.8 m for paired fronts. Adjusted three garage grids and the green panel infill. Raised entrances and the remaining parcels need separate review.
