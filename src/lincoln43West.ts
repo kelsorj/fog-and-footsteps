@@ -57,7 +57,7 @@ const homes = new Map<string, Home>([
     paint: 0xbda994, roof: 'gable', eave: 31.34, peak: 32.13, door: 5.72, garage: 2.53, cut: 2.74, reach: 11.95,
     enamel: 0xe2dfd7, span: 2.19, width: 1.34, recess: 0.48 }],
   ['0103758', { anchor: -8684.73, count: 12, edge: 6, outline: 'plain', style: 'teal', trim: 0xe6ebe7,
-    paint: 0x378b95, roof: 'flat', eave: 31.22, peak: 31.95, door: 5.68, garage: 2.71, cut: 2.9, reach: 11.92,
+    paint: 0x599ca3, roof: 'flat', eave: 31.22, peak: 31.95, door: 5.68, garage: 2.71, cut: 2.9, reach: 11.92,
     enamel: 0xcfd9da, span: 2.39, width: 1.34, recess: 0.93 }],
   ['0053828', { anchor: -8685.52, count: 9, edge: 7, outline: 'plain', style: 'clay', trim: 0xb9a68e,
     paint: 0xe3dacb, roof: 'slope', eave: 31.22, peak: 32.39, door: 5.61, garage: 2.55, cut: 2.61, reach: 12.17,
@@ -307,13 +307,21 @@ function paired(w: Wall, parts: Part[], h: Home, near: boolean) {
     roomRoof(w, parts, h, 'gable', trim, h.peak, 2.88)
     block(w, parts, half, 0.93, 0.04, 0.44, eave, h.peak + 0.06, paint)
   } else if (rose || style === 'clay' || style === 'gray') {
-    roomRoof(w, parts, h, 'slope', style === 'gray' ? 0x59433b : brick, h.peak, 4.6)
+    roomRoof(w, parts, h, 'slope', style === 'gray' ? 0x59433b : style === 'clay' ? 0x87534a : brick, h.peak, 4.6)
     if (style === 'gray') block(w, parts, w.len - 0.39, 0.77, 0.14, 0.85, eave - 2.03, h.peak + 0.43, paint)
   } else roomRoof(w, parts, h, h.roof, 0x94684d)
+  // Mapillary 289111029485935 shows a stepped parapet with a pale cap.
+  if (blue) {
+    w.ledge(trim, half, h.peak, w.len, 0.085, 0.23, 0.12)
+    for (const x of [0.16, half, w.len - 0.16])
+      w.ledge(trim, x, eave - 0.13, 0.13, 0.25, 0.64, 0.31)
+  }
   const centers = [half * 0.53, half * 1.47]
   const rooms = plain ? [] : centers.map(x => projection(w, parts, x, half - 0.67, eave - 2.75, eave, paint))
   if (blue || style === 'olive') for (const x of centers)
     block(w, parts, x, half - 0.68, 0.23, 0.43, h.peak - 0.17, h.peak + 0.18, paint)
+  if (blue) for (const x of centers)
+    w.ledge(trim, x, h.peak + 0.18, half - 0.64, 0.08, 0.32, 0.14)
   if (!near) return
   pairDrive(w, h, blue ? paint : gold ? 0xbd985f : style === 'gray' ? h.enamel : 0xe4e0d7, rose ? 0 : 2)
   if (double) {
@@ -335,7 +343,10 @@ function paired(w: Wall, parts: Part[], h: Home, near: boolean) {
   for (const [i, center] of centers.entries()) {
     const wall = rooms[i] ?? w, x = rooms[i] ? wall.len / 2 : center
     const y = eave - 2.14, span = gold && i ? 2.89 : gold ? 1.47 : rose ? 1.97 : yellow ? 2.3 : 2.04
-    windowPane(wall, x, y, span, 1.61, mint || yellow ? 4 : gold && i ? 3 : 2, 0.08, gold ? h.trim : ivory)
+    if (blue || style === 'clay') {
+      wall.face('flat', ivory, x - span / 2, y, span, 1.61, 0.104)
+      wall.ledge(ivory, x, y, span + 0.12, 0.105, 0.2, 0.15)
+    } else windowPane(wall, x, y, span, 1.61, mint || yellow ? 4 : gold && i ? 3 : 2, 0.08, gold ? h.trim : ivory)
     if (rose) {
       shutters(wall, y, span, trim, true)
       railing(wall, x, y - 0.23, 2.54, 0.21)
@@ -345,6 +356,14 @@ function paired(w: Wall, parts: Part[], h: Home, near: boolean) {
     if (style === 'gray') for (let j = 0; j < 9; j++) wall.ledge(0x918d85, x, eave - j * 0.31,
       wall.len, 0.025, 0.044, 0.021)
     if (style === 'sand') railing(wall, x, y, span, 0.22)
+    if (blue || style === 'clay') {
+      // Narrow sidelights flank the wider center pane on each bay.
+      const left = x - span / 2
+      wall.face('flat', blue ? 0x829197 : 0x91999b, left + 0.09, y + 0.09, span - 0.18, 1.43, 0.14)
+      for (const side of [-1, 1])
+        wall.face('flat', ivory, x + side * 0.58 - 0.025, y + 0.06, 0.05, 1.49, 0.15)
+      wall.face('flat', ivory, left, y + 1.29, span, 0.04, 0.15)
+    }
     if (plain || gold) wall.ledge(trim, x, y - 0.18, span + 0.18, 0.32, 0.15, 0.083)
   }
   if (mint || yellow) for (let i = 0; i < 8; i++) w.ledge(trim, 0.33 + i * (w.len - 0.66) / 7,

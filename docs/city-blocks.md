@@ -107,3 +107,7 @@ Compared [41st Avenue](https://www.mapillary.com/app/?pKey=286425832954403) and 
 ### Blue and aqua houses on 48th
 
 [Wider view](https://www.mapillary.com/app/?pKey=616765459721839) by bhousel on September 13, 2016, Mapillary CC BY-SA 4.0. The previous texture combined neighboring homes. Separated 0138258 and 0141661, including projecting bays, garage doors, trim and chimney. Entry recesses and driveway slopes remain approximate.
+
+### 43rd Avenue south of Lincoln Way
+
+[Street view](https://www.mapillary.com/app/?pKey=289111029485935) by bhousel on September 13, 2016, Mapillary CC BY-SA 4.0. Adjusted upper window divisions, roof color and trim on the stepped teal parapet at 0053828 and 0103758. Present finishes and driveway and entrance depths remain open.

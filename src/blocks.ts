@@ -19,6 +19,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750352021000',
+    image: 'lincolnteal',
+    title: '43rd Avenue below Lincoln Way',
+    note: 'Adjusted the stepped parapet, roof color and window divisions.',
+    walk: './#walk--8656_1866_0053828',
+    shot: '289111029485935',
+  },
+  {
     code: '060750354001011',
     image: 'aquapair',
     title: 'Blue and aqua homes on 48th',
