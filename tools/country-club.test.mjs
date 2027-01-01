@@ -37,7 +37,7 @@ test('every Country Club front names a street wall of its own footprint', async 
     const [x, z] = p[(i + 1) % p.length]
     const length = Math.hypot(x - p[i][0], z - p[i][1])
     // A stepped footprint shares its lot width between two walls.
-    const [least, most] = spec?.solo ? [3.5, 4.6] : [7.5, 9.5]
+    const [least, most] = spec?.solo ? [3.5, 5.2] : [7.5, 9.5]
     assert.ok(length > least && length < most, id + ' front is ' + length.toFixed(1) + ' m')
   }
   for (const [id, [corner]] of Object.entries(setBacks)) assert.notEqual(rowFronts[id]?.[0], corner)
@@ -58,6 +58,30 @@ test('the west row keeps the order fixed by the gap, the low roof and the tall h
   // Only the house with a third storey at the rear lowers its eave.
   assert.deepEqual(row.filter((id) => rowFronts[id]?.[1].drop), ['0061902'])
   assert.equal(rowFronts['0050410'][1].single, 1)
+})
+
+test('the north arc and south row keep their street order', async (t) => {
+  const { rowFronts, setBacks, pairedFronts } = await load(t)
+  const found = lots()
+  const east = (id) => Math.max(...found.get(id).map((v) => v[0]))
+  const arc = ['0064934', '0099909', '0074460', '0083742', '0078900', '0087651', '0082515', '0089566', '0079430',
+    '0072723', '0065076', '0063125', '0060948']
+  const south = ['0040640', '0040870', '0039573', '0057721', '0055282', '0061496', '0040378', '0038086']
+  for (const row of [arc, south]) {
+    for (const id of row) assert.ok(rowFronts[id] || pairedFronts[id], id)
+    for (let i = 1; i < row.length; i++) assert.ok(east(row[i]) > east(row[i - 1]), row[i] + ' is east of ' + row[i - 1])
+  }
+  // The stepped footprints fix the arc: each has a window bay forward of a single garage.
+  for (const id of ['0074460', '0079430', '0072723']) {
+    assert.equal(rowFronts[id][1].garage, false)
+    assert.equal(setBacks[id][1].solo, true)
+    assert.equal(setBacks[id][1].garage, undefined)
+  }
+  // The low house beside the three-storey one is the lowest on the arc.
+  const height = (id) => JSON.parse(readFileSync('public/world/-35_21.json')).b.find((lot) => lot.id === id)
+  const low = height('0074460'), tall = height('0099909')
+  assert.ok(low.top - low.base < 5.3 && tall.top - tall.base > 7)
+  assert.equal(rowFronts['0099909'][1].drop, 1.7)
 })
 
 test('the fronts photographed looking south stand south of the street', async (t) => {

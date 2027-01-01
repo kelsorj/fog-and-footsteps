@@ -165,8 +165,9 @@ export type RowFront = {
   glass?: number
   shutters?: number
   shelf?: Side
-  // Balcony before one window. White rails are braced, painted ones plain.
-  rail?: Side
+  // Balcony before one window, or zero for a posted gallery across the front.
+  // White rails are braced, painted ones plain.
+  rail?: Side | 0
   iron?: number
   brick?: number
   plants?: number[]
@@ -185,6 +186,11 @@ export type RowFront = {
 // 1144132716059861, 2817458155170920, 2833996580185854, 177188434261201,
 // 1117759962023235, 766530457556198, 2864445773809554, 926829021224446,
 // 1172368583214648, 235209995026994 and 798827614350619.
+// South row, west to east: 1456538754682266, 740249819974549,
+// 288760992901974 and the rear camera frame 935054210587963.
+// North arc, west to east: 806048770307695, 179220380729114,
+// 2948399818737474, 295533715573475, 1950075641821154, 484833989327374,
+// 515550526519742, 2952987254950151, 1398467563851025 and 487695552428799.
 export const rowFronts: Record<string, [number, RowFront]> = {
   '0057721': [-8618.95, {
     wall: 0xb7afab, trim: 0xefebe5, door: 0xe6e2dc, end: 0xd2cdc8, tile: 0x6d6864, brick: 0x8c4a3d,
@@ -271,10 +277,90 @@ export const rowFronts: Record<string, [number, RowFront]> = {
     wall: 0xe6d98a, trim: 0xf2efe4, door: 0xeee8d6, lights: 0x3a3d44, tile: 0x6f7278, brick: 0x8c4a3d,
     bay: 0, hip: true, windows: [[2.4, 1.6], [1.3, 1.5]],
   }],
+  '0040640': [-8648.91, {
+    wall: 0x6f86aa, trim: 0xf1efe8, door: 0xd9d3b8, lights: 0x2d2b2a, tile: 0x77797c, shutters: 0xe9e7e0,
+    hip: true, rail: 0, windows: [[2, 1.6], [2.4, 1.6]],
+  }],
+  '0040870': [-8638.89, {
+    wall: 0xa39a8d, trim: 0xeeeae2, door: 0xcfc8b8, lights: 0x2d2b2a, lower: 0x9a968f, fascia: 0x7a7068,
+    bay: 0, windows: [[2.3, 1.5], [2.3, 1.5]],
+  }],
+  '0061496': [-8598.81, {
+    wall: 0xb3bdcc, trim: 0xf2f3f5, door: 0xf1f1f1, bay: 1, windows: [[2.6, 1.7], [2.2, 1.6]], plants: [2.2, 6.4],
+  }],
+  '0040378': [-8588.71, {
+    wall: 0x857a72, upper: 0x5f5a59, trim: 0xf0efeb, door: 0x45464c, frame: 0xe9e7e2, brick: 0x8c4a3d,
+    bay: 1, windows: [[2, 1.4], [2, 1.4]],
+  }],
+  '0038086': [-8578.61, {
+    wall: 0x93a08c, trim: 0xf0efeb, door: 0x8a5a3c, lower: 0x5b4a42, brick: 0xb59a7c,
+    windows: [[1.8, 1.5], [1.8, 1.5]],
+  }],
+  '0099909': [-8665.48, {
+    wall: 0x565d70, trim: 0x363b4a, door: 0x565d70, glass: 0xb9bcc0, tile: 0x3a3c42,
+    solo: true, garage: false, drop: 1.7, bay: 1, windows: [[2.2, 1.6], [2.2, 1.6]], plants: [1, 2.4, 3.8],
+  }],
+  '0074460': [-8658.47, {
+    wall: 0xded5bd, trim: 0xf0ede4, door: 0xc9a57e, tile: 0x4a4c50,
+    solo: true, garage: false, gable: 1, shelf: 1, windows: [[2, 1.7], [2, 1.7]], plants: [1.2, 2.6, 4],
+  }],
+  '0083742': [-8651.91, {
+    wall: 0xe3dcc8, trim: 0xf3f0e6, door: 0xd9d2bd, frame: 0x9a9a98, bay: 0, windows: [[2.7, 1.5], [2.7, 1.5]],
+  }],
+  '0078900': [-8643.86, {
+    wall: 0x96604f, trim: 0xf1efe8, door: 0xa06855, bay: 0, shelf: -1,
+    windows: [[2.6, 1.5], [2.2, 1.5]], plants: [4.2, 8],
+  }],
+  '0087651': [-8634.75, {
+    wall: 0xb09a88, trim: 0xf1efe8, door: 0xb59f8c, bay: 0, rail: 1, iron: 0xf1efe8,
+    windows: [[2.4, 1.5], [2, 1.5]], plants: [4.2],
+  }],
+  '0082515': [-8624.84, {
+    wall: 0xa59d8e, trim: 0xf1efe8, door: 0xb3a592, upper: 0xb5ae9f, brick: 0x8c4a3d,
+    bay: -1, shelf: 1, windows: [[1.6, 1.4], [2, 1.5]],
+  }],
+  '0089566': [-8614.47, {
+    wall: 0xa5a59d, trim: 0x343a55, door: 0x2b3048, frame: 0xf0f0ee, glass: 0x8e939c, fascia: 0x4a4d52,
+    tile: 0x4a4d52, brick: 0x8c4a3d, bay: -1, shelf: 1, hip: true, windows: [[2.6, 1.7], [1.4, 1.5]],
+  }],
+  '0079430': [-8603.98, {
+    wall: 0xe9e7df, trim: 0xf3f1ea, door: 0xe6dcc4, lower: 0xd6c1a3, tile: 0x5b5a58,
+    solo: true, garage: false, gable: 1, shelf: 1, windows: [[2.2, 1.6], [2.2, 1.6]],
+  }],
+  '0072723': [-8592.58, {
+    wall: 0xe6e3d6, trim: 0xf3f1ea, door: 0xe3d9b8, lower: 0xd9cfb4, tile: 0x6a655f,
+    solo: true, garage: false, hip: true, windows: [[2.2, 1.7], [2.2, 1.7]], plants: [1.6, 3.2],
+  }],
+  '0065076': [-8581.48, {
+    wall: 0xcfae8e, trim: 0xf3f1ea, door: 0xf1efea, lower: 0xc9b08f, tile: 0x55524f,
+    bay: -1, gable: -1, windows: [[2.8, 1.6], [2.2, 1.5]], plants: [0.4, 4.2, 7.8],
+  }],
+  '0063125': [-8570.14, {
+    wall: 0xc0a688, trim: 0xf0ecdf, door: 0xc4aa8a, brick: 0x8c4a3d,
+    bay: -1, shelf: -1, windows: [[2.5, 1.6], [2, 1.5]], plants: [0.5, 7.8],
+  }],
+  '0060948': [-8558.03, {
+    wall: 0xb4bccb, trim: 0xf1f1f1, door: 0x9da3ae, lights: 0x2c2e36, tile: 0x5a5d63, brick: 0x8c4a3d,
+    bay: -1, shelf: -1, hip: true, windows: [[1.8, 1.5], [1.9, 1.5]], plants: [2.2, 6.3],
+  }],
 }
 
 // Second street wall of a stepped footprint.
 export const setBacks: Record<string, [number, RowFront]> = {
+  '0099909': [-8668.16, {
+    wall: 0x565d70, trim: 0x363b4a, door: 0x474d5e, glass: 0xb9bcc0, tile: 0x3a3c42,
+    solo: true, drop: 1.7, gable: 1, windows: [[1.6, 1.3], [1.6, 1.3]],
+  }],
+  '0074460': [-8660.53, {
+    wall: 0xded5bd, trim: 0xf0ede4, door: 0xc9a57e, solo: true, windows: [[1.1, 1.2], [1.1, 1.2]],
+  }],
+  '0079430': [-8606.75, {
+    wall: 0xe9e7df, trim: 0xf3f1ea, door: 0xe6dcc4, lower: 0xd6c1a3, tile: 0x5b5a58,
+    solo: true, gable: 1, shelf: 1, windows: [[1.2, 1.2], [1.2, 1.2]],
+  }],
+  '0072723': [-8596.38, {
+    wall: 0xddd3b5, trim: 0xf3f1ea, door: 0xe3d9b8, solo: true, rail: 1, windows: [[1.4, 1.5], [1.4, 1.5]],
+  }],
   '0093306': [-8686.92, {
     wall: 0xd8d3c5, trim: 0xf0eee8, door: 0xf0eeea, lights: 0x3a3d44, tile: 0x6b3a30, brick: 0x8c4a3d,
     solo: true, gable: 1, windows: [[1.2, 1.35], [1.2, 1.35]],
@@ -313,13 +399,28 @@ export function rowFront(w: Wall, base: number, roofline: number, near: boolean,
   }
   if (s.gable === 0) gable(0, w.len, s.bay === undefined ? 0 : 0.48, 1.7)
   if (s.hip) {
-    const o = (s.bay === undefined ? 0 : 0.48) + 0.4
+    const o = (s.rail === 0 ? 0.95 : s.bay === undefined ? 0 : 0.48) + 0.4
     const a = w.pt(-0.3, top, o), b = w.pt(w.len + 0.3, top, o)
     const c = w.pt(w.len - 1.7, top + 1.1, -2.6), d = w.pt(1.7, top + 1.1, -2.6)
     w.b.quad('flat', tile, a, b, c, d)
     w.b.triangle('flat', tile, w.pt(-0.3, top, -4.6), a, d)
     w.b.triangle('flat', tile, b, w.pt(w.len + 0.3, top, -4.6), c)
     w.ledge(fascia, w.len / 2, top, w.len + 0.6, 0.12, 0.16, o)
+  }
+  if (s.rail === 0) {
+    // Posts carry the eave over a gallery the width of the house.
+    const paint = s.iron ?? 0xf1efe8, reach = 0.95
+    w.ledge(s.trim, w.len / 2, floor - 0.06, w.len + 0.1, 0.14, reach + 0.1, reach / 2)
+    if (near) {
+      for (const h of [0.08, 0.86]) w.ledge(paint, w.len / 2, floor + h, w.len, 0.06, 0.06, reach)
+      for (let j = 0; j <= 4; j++) {
+        const l = j * w.len / 4, r = l + w.len / 4
+        w.ledge(paint, l, (floor + top) / 2, 0.1, top - floor, 0.1, reach)
+        if (j === 4) break
+        w.b.rod(paint, w.pt(l, floor + 0.08, reach), w.pt(r, floor + 0.86, reach), 0.045)
+        w.b.rod(paint, w.pt(l, floor + 0.86, reach), w.pt(r, floor + 0.08, reach), 0.045)
+      }
+    }
   }
   for (let i = 0; i < count; i++) {
     const side: Side = s.solo || i ? 1 : -1
