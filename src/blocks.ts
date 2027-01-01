@@ -19,6 +19,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750354005003',
+    image: 'blue46',
+    title: '46th Avenue blue house',
+    note: 'Added blue siding, a gabled bay, garage, arched gate and window rails.',
+    walk: './#walk--9234_4693_0108110',
+    shot: '500167869575513',
+  },
+  {
     code: '060750352013001',
     image: 'chestnutgate',
     title: '44th Avenue gated entry',

@@ -1,5 +1,5 @@
 import type { Wall } from './geometry'
-import { garage } from './houseDetails'
+import { arch, garage, iron, railing, windowPane } from './houseDetails'
 
 // 46th Avenue east frontage, Mapillary 1087650152985542.
 export function yellowSiding(w: Wall, base: number, top: number, near: boolean) {
@@ -39,4 +39,31 @@ export function roseGable(w: Wall, top: number, near: boolean) {
     for (let i = 0; i < 4; i++)
       w.face('flat', 0x67483e, mid - .1, top + .13 + i * .09, .2, .05, .19)
   }
+}
+
+// West side, Mapillary 500167869575513.
+export function blueSiding(w: Wall, base: number, top: number, near: boolean) {
+  const [x,,z] = w.pt(w.len / 2, 0)
+  const floor = w.b.at(x,z)
+  const paint = 0x547fa7, trim = 0xe4e1d9
+  w.face('flat', paint, 0, base - 1, w.len, top - base + 1, .005)
+  const bay = 5.65
+  w.ledge(paint, bay, top - 1.42, 3.56, 2.84, .46, .21)
+  const peak = w.pt(bay, top + 1.22, .45)
+  const ends = [w.pt(bay - 1.78, top, .45), w.pt(bay + 1.78, top, .45)]
+  w.b.triangle('flat',paint,ends[0],ends[1],peak)
+  for (const end of ends) w.b.rod(trim,end,peak,.09)
+  garage(w,bay,floor,2.39,trim,false)
+  arch(w,2.02,floor,.8,2.07,.28,.06,trim,iron)
+  windowPane(w,2.02,top - 2.42,2.37,2.02,3,.07,trim)
+  windowPane(w,bay,top - 2.19,1.63,1.72,2,.47,trim)
+  if (!near) return
+  for (let i = 0; i < 9; i++) w.ledge(0x695c55,1.34 + .17*i,floor + 1.08,.03,2.16,.04,.14)
+  for (let y = top - .16; y > floor; y -= .16) {
+    w.face('flat',0x40698d,0,y,w.len,.015,.015)
+    if (y > top - 2.84) w.face('flat',0x40698d,bay - 1.78,y,3.56,.015,.45)
+  }
+  w.ledge(trim,bay,top + .46,.36,.54,.05,.49)
+  railing(w,2.02,top - 2.42,2.37,.29)
+  railing(w,bay,top - 2.19,1.63,.68)
 }

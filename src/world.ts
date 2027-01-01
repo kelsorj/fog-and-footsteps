@@ -1,5 +1,5 @@
 import { fortySeventh } from './fortySeventh'
-import { roseGable, yellowSiding } from './fortySixthSiding'
+import { blueSiding, roseGable, yellowSiding } from './fortySixthSiding'
 import { countryClubFront, pairedGarageFront, lakeshoreCorner, countryClubBay } from './countryClub'
 import { pierGarage, jonesGarage } from './pierGarage'
 import { aquaticSeats } from './aquaticSeats'
@@ -2013,6 +2013,10 @@ function architecture(
       continue
     }
     if (id === '0056781' && a[0] === -9201.69) roseGable(w, top, near)
+    if (id === '0108110' && a[0] === -9247.37) {
+      blueSiding(w, base, top, near)
+      continue
+    }
     if (id === '0125489' && a[0] === -9200.72) {
       yellowSiding(w, base, top, near)
       continue
