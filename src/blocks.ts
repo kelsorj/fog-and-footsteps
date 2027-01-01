@@ -19,6 +19,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750353006003',
+    image: 'quintaradrives',
+    title: '41st Avenue south of Quintara',
+    note: 'Stopped private driveway and walkway surfaces from covering both traffic lanes.',
+    walk: './#walk--8656_3726_0074944',
+    shot: '480101103189546',
+  },
+  {
     code: '060750353006004',
     image: 'riverapanels',
     title: 'Two garages on 41st Avenue',

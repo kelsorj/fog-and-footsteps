@@ -207,14 +207,14 @@ function openings(w: Wall, h: Site, lot: Building) {
     w.ledge(trim, g, floor + 1.08, 0.078, 2.24, 0.042, 0.12)
   }
   const clay = id === '0125058' || id === '0120429'
-  driveway(w, g, cut, reach, clay ? 0xbb826c : 0xb9b2a5, 2.84)
+  driveway(w, g, cut, reach - 3.8, clay ? 0xbb826c : 0xb9b2a5, 2.84)
   const face = h.side ? new Wall(w.b, ...p[h.side], ...p[h.side + 1]) : w
   const back = panel(face, 0, face.len, -recess)
   const y = w.b.at(...point(back, door, 0))
   gate(back, door, width - 0.08, id === '0126170' || id === '0094391' || id === '0114247' ? ivory : iron, !recess)
   if (!h.side && !['0116309', '0115821', '0074944', '0117691'].includes(id))
     arch(back, door, y, width / 2, 2.08, 0.38, 0.071, paint, iron)
-  driveway(face, door, door, h.side ? 6.47 : reach, 0xc2b8a8, width + 0.14)
+  driveway(face, door, door, h.side ? 6.47 : reach - 3.8, 0xc2b8a8, width + 0.14)
   if (h.side) {
     const south = h.side === 5
     windowPane(w, south ? 1.97 : 5.96, floor + 1.07, 1.47, 0.89, 3, 0, h.trim)
@@ -230,7 +230,7 @@ function openings(w: Wall, h: Site, lot: Building) {
     for (const x of [0.39, 4.03, 6.98]) shrub(w, x, 0.91, id === '0114247' ? 1.74 : 0.38)
   }
   if (id === '0116923' || id === '0118853')
-    for (const x of [0.39, 3.66, 6.98]) driveway(w, x, x, reach - 2.68, 0x98574a, 0.68)
+    for (const x of [0.39, 3.66, 6.98]) driveway(w, x, x, reach - 3.8, 0x98574a, 0.68)
   if (['0119899', '0116309', '0123801', '0087747', '0112662', '0059624', '0117691', '0118853', '0122172'].includes(id)) {
     const high = id === '0059624' || id === '0122172'
     shrub(w, 3.96, 1.17, high ? 2.11 : 0.76)

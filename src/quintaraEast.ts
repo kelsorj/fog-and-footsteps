@@ -181,8 +181,8 @@ function frontage(w: Wall, h: House, id: string) {
   if (id === '0142948' || id === '0042244' || id === '0141956')
     w.ledge(id === '0141956' ? 0xac5945 : ivory, w.len / 2, eave - 3.09, w.len, 0.13, 0.14, 0.049)
   const approach = id === '0142858' ? 0x8baca0 : id === '0150044' ? 0xa86f62 : 0xbdb5ac
-  driveway(w, g, h.cut, h.reach, approach, span + 0.35)
-  driveway(w, door, door, h.reach, approach, width + 0.24)
+  driveway(w, g, h.cut, h.reach - 3.6, approach, span + 0.35)
+  driveway(w, door, door, h.reach - 3.6, approach, width + 0.24)
   if (['0149787', '0149002', '0139132', '0144102', '0142822', '0142948', '0042244', '0141665', '0141956'].includes(id)) {
     shrub(w, 3.93, 1.05, id === '0149787' || id === '0042244' ? 2.36 : 1.16)
     if (id === '0141665' || id === '0042244') shrub(w, 7.02, 1.22, 1.91)
