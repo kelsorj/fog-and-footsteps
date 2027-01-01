@@ -241,3 +241,7 @@ Compared [41st Avenue](https://www.mapillary.com/app/?pKey=286425832954403) and 
 ### Both sides of 41st Avenue south of Rivera
 
 [Photo](https://www.mapillary.com/app/?pKey=916989979153340) by bhousel on September 13, 2016, Mapillary CC BY-SA 4.0. Compared the roadway here and at [another angle](https://www.mapillary.com/app/?pKey=3754492488013382) by the same contributor. Shortened private paving by an estimated 3.6 m east and 3.8 m west to clear both traffic lanes. Individual setbacks and facade alignment remain open.
+
+### Garage details on west 41st below Rivera
+
+[Photo](https://www.mapillary.com/app/?pKey=916989979153340) by bhousel on September 13, 2016, Mapillary CC BY-SA 4.0. Matched five rows of panels on the pink and cream garages, added three panes on the pink door and rounded the entry. Planting and dimensions remain approximate. The comparison starts after the earlier paving fix.

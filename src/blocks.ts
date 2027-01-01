@@ -20,6 +20,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750353006004',
+    image: 'riverapanels',
+    title: 'Two garages on 41st Avenue',
+    note: 'Corrected both garage grids and added the pink entry arch and planting.',
+    walk: './#walk--8666_3915_0134223',
+    shot: '916989979153340',
+  },
+  {
+    code: '060750353006004',
     image: 'riveradrives',
     title: '41st Avenue south of Rivera',
     note: 'Stopped private driveway and walkway surfaces from covering both traffic lanes.',

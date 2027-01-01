@@ -156,8 +156,19 @@ function entrance(w: Wall, h: House, id: string) {
   if (trim) {
     if (id === '0147142') w.ledge(0x594338, g, floor + 1.11, span, 2.24, 0.02, 0.08)
     const line = id === '0147142' ? ivory : trim
-    for (let j = 0; j <= 4; j++) w.ledge(line, g, floor + j * 0.55, span + 0.05, 0.092, 0.04, 0.099)
-    for (const x of [-span / 2, 0, span / 2]) w.ledge(line, g + x, floor + 1.1, 0.091, 2.27, 0.049, 0.106)
+    // 916989979153340 shows two five-row doors and a glazed fourth row on the pink house.
+    const pink = id === '0134223', rows = pink || id === '0137461' ? 5 : 4
+    const columns = pink ? 3 : 2
+    for (let j = 0; j <= rows; j++) w.ledge(line, g, floor + j * 2.2 / rows, span + 0.05, 0.092, 0.04, 0.099)
+    for (let j = 0; j <= columns; j++)
+      w.ledge(line, g + span * (j / columns - 0.5), floor + 1.1, 0.091, 2.27, 0.049, 0.106)
+    if (pink) {
+      for (const dx of [-1, 0, 1])
+        w.face('flat', 0x263239, g + span * dx / 3 - span / 6 + 0.06, floor + 1.39, span / 3 - 0.12, 0.3, 0.104)
+      for (const dx of [-0.79, 0, 0.79])
+        w.ledge(line, door + dx, h.eave - 2.82, 0.1, 0.19, 0.32, 0.14)
+      for (const dx of [-1.3, 1.3]) shrub(w, door + dx, 0.63, 0.68)
+    }
     if (id === '0138241') for (const dx of [-0.91, -0.31, 0.31, 0.91]) {
       for (const s of [-1, 1])
         w.b.triangle('flat', iron, w.pt(g + dx - 0.16, floor + 1.91, 0.14),
@@ -179,14 +190,14 @@ function entrance(w: Wall, h: House, id: string) {
     arch(w, 0.58, gateFloor + 0.92, 0.38, 1.13, 0.18, 0.08, h.paint, iron)
     for (const dx of [-0.21, 0, 0.21]) w.ledge(0xaba39a, 0.58 + dx, gateFloor + 1.51, 0.04, 1.16, 0.04, 0.14)
   }
-  if (id === '0121809' || id === '0119242' || id === '0137461' || id === '0118332') {
+  if (id === '0121809' || id === '0119242' || id === '0137461' || id === '0118332' || id === '0134223') {
     for (let i = 0; i < 9; i++) {
       const a = (i - 4) / 4
       const height = 0.37 + 0.25 * (id === '0121809' ? Math.abs(a) : a * a)
       w.ledge(h.paint, door + width * 0.109 * (i - 4), h.eave - 3 - height / 2, width / 9,
         height, 0.24, -0.096)
     }
-    if (id !== '0137461') {
+    if (id !== '0137461' && id !== '0134223') {
       const x = door - width / 2 - 0.32
       windowPane(w, x, gateFloor + 0.87, 0.46, 1.39, 1, 0, iron)
       for (const y of [1.32, 1.78]) w.ledge(ivory, x, gateFloor + y, 0.46, 0.035, 0.04, 0.086)
