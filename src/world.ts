@@ -2,7 +2,7 @@ import { apartmentFront, glassFront } from './fortyEighth'
 import { creamFront, eastPair, fortySeventh } from './fortySeventh'
 import { blueSiding, roseGable, yellowSiding } from './fortySixthSiding'
 import {
-  countryClubFront, pairedGarageFront, pairedFronts, rowFront, rowFronts, lakeshoreCorner, countryClubBay,
+  countryClubFront, pairedGarageFront, pairedFronts, rowFront, rowFronts, setBacks, lakeshoreCorner, countryClubBay,
 } from './countryClub'
 import { pierGarage, jonesGarage } from './pierGarage'
 import { aquaticSeats } from './aquaticSeats'
@@ -2053,8 +2053,8 @@ function architecture(
       pairedGarageFront(w, base, top, near, paired[1])
       continue
     }
-    const row = rowFronts[id]
-    if (row?.[0] === a[0]) {
+    const row = [rowFronts[id], setBacks[id]].find((front) => front?.[0] === a[0])
+    if (row) {
       rowFront(w, base, top, near, row[1])
       continue
     }

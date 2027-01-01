@@ -25,19 +25,39 @@ async function load(t) {
 }
 
 test('every Country Club front names a street wall of its own footprint', async (t) => {
-  const { pairedFronts, rowFronts } = await load(t)
+  const { pairedFronts, rowFronts, setBacks } = await load(t)
   const found = lots()
   const entries = [...Object.entries(pairedFronts), ...Object.entries(rowFronts)]
   assert.equal(new Set(entries.map(([id]) => id)).size, entries.length, 'one front per footprint')
-  for (const [id, [corner]] of entries) {
+  for (const [id, [corner, spec]] of [...entries, ...Object.entries(setBacks)]) {
     const p = found.get(id)
     assert.ok(p, 'missing footprint ' + id)
     const i = p.findIndex((v) => v[0] === corner)
     assert.ok(i >= 0, id + ' has no wall starting at ' + corner)
     const [x, z] = p[(i + 1) % p.length]
     const length = Math.hypot(x - p[i][0], z - p[i][1])
-    assert.ok(length > 7.5 && length < 9.5, id + ' front is ' + length.toFixed(1) + ' m')
+    // A stepped footprint shares its lot width between two walls.
+    const [least, most] = spec?.solo ? [3.5, 4.6] : [7.5, 9.5]
+    assert.ok(length > least && length < most, id + ' front is ' + length.toFixed(1) + ' m')
   }
+  for (const [id, [corner]] of Object.entries(setBacks)) assert.notEqual(rowFronts[id]?.[0], corner)
+})
+
+test('the west row keeps the order fixed by the gap, the low roof and the tall house', async (t) => {
+  const { pairedFronts, rowFronts } = await load(t)
+  const found = lots()
+  const north = (id) => Math.min(...found.get(id).map((v) => v[1]))
+  const row = ['0064934', '0059766', '0057223', '0064039', '0057821', '0050524', '0058959', '0062580', '0093306',
+    '0061899', '0067599', '0065479', '0093571', '0088137', '0089983', '0080012', '0050410', '0061626', '0063744',
+    '0061902', '0068545']
+  for (const id of row) assert.ok(rowFronts[id] || pairedFronts[id], id)
+  for (let i = 1; i < row.length; i++) assert.ok(north(row[i]) > north(row[i - 1]), row[i] + ' is south of ' + row[i - 1])
+  // 2418485021631119 shows open ground between the two pink houses.
+  const south = (id) => Math.max(...found.get(id).map((v) => v[1]))
+  assert.ok(north('0050524') - south('0057821') > 4)
+  // Only the house with a third storey at the rear lowers its eave.
+  assert.deepEqual(row.filter((id) => rowFronts[id]?.[1].drop), ['0061902'])
+  assert.equal(rowFronts['0050410'][1].single, 1)
 })
 
 test('the fronts photographed looking south stand south of the street', async (t) => {
