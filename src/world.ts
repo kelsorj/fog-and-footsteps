@@ -418,6 +418,7 @@ import { hasSideSteps, sideSteps } from './sideSteps'
 import { entryBelowCrop, houseCuts, houseFront, maskedEntry } from './houseFronts'
 import { duneWall } from './greatHighway'
 import { sloatCourt } from './sloatCourt'
+import { lakeshorePlaza, plazaTop } from './lakeshorePlaza'
 import { portolaDrive, ulloaBuilding, ulloaPaving } from './ulloa'
 import { taravalBuilding, taravalDrives } from './taraval'
 import { forecourt, pachecoCuts, stationWall } from './pachecoStation'
@@ -1848,6 +1849,10 @@ function architecture(
   }
   if (sloatCourt(batch, item)) {
     if (near) entry.colliders.push(world.wall(p, item.base - 3, item.top))
+    return
+  }
+  if (lakeshorePlaza(batch, item)) {
+    if (near) entry.colliders.push(world.wall(p, item.base - 3, plazaTop(id)))
     return
   }
   if (id.startsWith('west-') || id === 'radio-yard') {
