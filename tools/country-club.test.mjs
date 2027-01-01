@@ -140,6 +140,38 @@ test('the block between Country Club and Lakeshore keeps both rows in street ord
   assert.ok(rowFronts['0061292'][1].solo && setBacks['0061292'][1].solo)
 })
 
+test('the block west of Country Club Drive keeps both rows in street order', async (t) => {
+  const { pairedFronts, rowFronts, setBacks } = await load(t)
+  const lot = new Map()
+  for (const tile of ['-35_21', '-35_22'])
+    for (const b of JSON.parse(readFileSync(`public/world/${tile}.json`)).b) if (!lot.has(b.id)) lot.set(b.id, b)
+  const mean = (id, axis) => lot.get(id).p.reduce((sum, v) => sum + v[axis], 0) / lot.get(id).p.length
+  const height = (id) => lot.get(id).top - lot.get(id).base
+  // South to north, ending at the one-storey corner house.
+  const west = ['0063884', '0057321', '0053464', '0061270', '0050196', '0078733', '0100719', '0086009', '0094100',
+    '0052615', '0060411', '0065526', '0086898', '0093169', '0053970', '0062702', '0035574']
+  for (let i = 1; i < west.length; i++) assert.ok(mean(west[i], 1) < mean(west[i - 1], 1), west[i])
+  // 0052615 is seen only at a frame edge. 0062702 keeps the bay front drawn in the world module.
+  for (const id of west) assert.equal(Boolean(rowFronts[id]), !['0052615', '0062702', '0035574'].includes(id), id)
+  assert.ok(lot.get('0062702').p.some((v) => v[0] === -8715.05) && lot.get('0062702').p.length === 6)
+  assert.equal(rowFronts['0053970'][1].rail, -1)
+  // East to west, ending at the three-storey house and the house on the bend.
+  const south = ['0089268', '0082401', '0082279', '0058355', '0068106', '0058165', '0089022', '0094529', '0085311',
+    '0087392', '0069979', '0059056', '0046970', '0027162', '0041501']
+  for (let i = 1; i < south.length; i++) assert.ok(mean(south[i], 0) < mean(south[i - 1], 0), south[i])
+  for (const id of south)
+    assert.equal(Boolean(rowFronts[id] ?? pairedFronts[id]), !['0068106', '0059056'].includes(id), id)
+  assert.ok(height('0027162') > 8 && rowFronts['0027162'][1].drop > 2)
+  for (const id of south) if (id !== '0027162') assert.ok(height(id) < 6.5, id)
+  // Stepped street walls are drawn as two halves.
+  for (const id of ['0063884', '0078733', '0094100', '0048091']) {
+    assert.ok(rowFronts[id][1].solo && setBacks[id][1].solo, id)
+    assert.notEqual(rowFronts[id][0], setBacks[id][0])
+  }
+  for (const [, front] of [...Object.values(rowFronts), ...Object.values(setBacks)])
+    if (front.steep || front.twin) assert.ok(front.steep ? front.hip : front.rail, 'steep needs a hip, twin a balcony')
+})
+
 test('the fronts photographed looking south stand south of the street', async (t) => {
   const { pairedFronts, rowFronts } = await load(t)
   const found = lots()

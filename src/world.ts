@@ -2015,10 +2015,12 @@ function architecture(
       lakeshoreCorner(w, base, top, near)
       continue
     }
-    if (id === "0053970" && a[0] === -8712.38) {
-      countryClubBay(w, base, top, near)
+    // One front spans the step in the street wall of 0062702.
+    if (id === '0062702' && a[0] === -8715.05) {
+      countryClubBay(new Wall(batch, ...a, ...p[(i + 3) % p.length]), base, top, near)
       continue
     }
+    if (id === '0062702' && (a[0] === -8715.84 || a[0] === -8715.28)) continue
     if (id === '0056781' && a[0] === -9201.69) roseGable(w, top, near)
     if (id === '0028624' && a[0] === -9368.88) {
       glassFront(w, base, top)

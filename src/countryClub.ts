@@ -180,6 +180,10 @@ export type RowFront = {
   entry?: number
   // The window on this half has no shutters.
   plain?: Side
+  // The balcony repeats before the other window.
+  twin?: true
+  // The hipped roof rises steeply from the eave, as a mansard does.
+  steep?: true
 }
 
 // Fronts seen beside or behind the centre of the lead photographs.
@@ -602,6 +606,129 @@ export const rowFronts: Record<string, [number, RowFront]> = {
     wall: 0xe3cf94, trim: 0xf1efe8, door: 0xc6c9c6, frame: 0x6a6f70, lights: 0x3a3d44, tile: 0x3f4046,
     shutters: 0x7d8a86, plain: 1, hip: true, bay: 1, rail: -1, iron: 0xf1efe8, windows: [[1.4, 1.8], [2.4, 1.5]],
   }],
+  // Block 060750331003007, left camera. West side of Country Club Drive,
+  // south to north: 568534110792109, 304382144554191, 3005370056348364,
+  // 367524921308743, 510331493331878, 939080126879402, 497061924759552,
+  // 1707653429441688, 796545857888409 and 571497200489048. That last frame
+  // is centred on 0062702, which keeps the bay front drawn from it.
+  '0063884': [-8683.7, {
+    wall: 0x343a52, lower: 0xe3e0d4, trim: 0xf1efe8, door: 0xe9e5d8, frame: 0x343a52,
+    solo: true, bay: 1, windows: [[1.7, 1.6], [1.7, 1.6]],
+  }],
+  '0057321': [-8685.24, {
+    wall: 0xd9d5c8, trim: 0xf1efe8, door: 0xe9e5da, lights: 0x4a4d55, tile: 0x6a6a68,
+    hip: true, bay: 1, rail: -1, windows: [[1.9, 1.5], [2.8, 1.6]], plants: [0.5, 4.15, 7.8],
+  }],
+  '0053464': [-8687.14, {
+    wall: 0xdadccc, lower: 0xa9b3a0, trim: 0xf0efe6, door: 0xb6bdab,
+    bay: 0, windows: [[4.1, 1.8], [4.1, 1.8]], plants: [2.9],
+  }],
+  '0061270': [-8689.84, {
+    wall: 0xcbb496, trim: 0xf1efe8, door: 0xf0eee8, tile: 0x5e3d36,
+    single: -1, hip: true, steep: true, bay: -1, windows: [[1.9, 1.6], [2.6, 1.7]], plants: [4.6, 6.2],
+  }],
+  '0050196': [-8691.89, {
+    wall: 0xe4e4e0, trim: 0x33493f, door: 0xeeece6, tile: 0x4a4f4d, shutters: 0x33493f, plain: 1,
+    single: -1, gable: -1, wing: 1, shelf: -1, windows: [[1.5, 1.4], [2.2, 1.6]], plants: [3.7, 7.7],
+  }],
+  '0078733': [-8693.81, {
+    wall: 0xb5b1ad, trim: 0xf1efe8, door: 0xe3ddd6, lights: 0x3a3d44,
+    solo: true, bay: 1, windows: [[2.7, 1.5], [2.7, 1.5]],
+  }],
+  '0100719': [-8696.14, {
+    wall: 0xe2bba9, trim: 0xf6f1ea, door: 0xdc8b72, frame: 0xf6f1ea,
+    bay: 1, shelf: -1, windows: [[1.6, 1.6], [2.5, 1.6]], plants: [0.5, 3.1, 6.4],
+  }],
+  '0086009': [-8697.48, {
+    wall: 0x8f8377, trim: 0xe9e3d3, door: 0x34505c,
+    bay: 1, rail: -1, iron: 0x8f8377, windows: [[2.5, 1.5], [2.5, 1.5]], plants: [3.95],
+  }],
+  '0094100': [-8700.73, {
+    wall: 0xc9c3b3, trim: 0xeeeae0, door: 0xf1efea, lights: 0x2c3140, tile: 0x3c3f46, fascia: 0x2f3650,
+    solo: true, hip: true, steep: true, bay: 1, windows: [[2.4, 1.6], [2.4, 1.6]],
+  }],
+  '0060411': [-8704.01, {
+    wall: 0xd9c67a, lower: 0x9c907c, trim: 0x96403a, door: 0xd9c98e, frame: 0x96403a, lights: 0x3a3d44,
+    tile: 0x4a3f3a, brick: 0x8c4a3d, hip: true, bay: 1, rail: -1, iron: 0x96403a,
+    windows: [[1.6, 1.6], [2.4, 1.5]],
+  }],
+  '0065526': [-8706.68, {
+    wall: 0xc4bcab, trim: 0xf1efe8, door: 0xeeece6,
+    bay: 1, windows: [[2.4, 1.5], [2.5, 1.5]], plants: [0.3, 4, 7.8],
+  }],
+  '0086898': [-8707.91, {
+    wall: 0xe6e4dd, trim: 0xf1efe8, door: 0xe9e4d6, fascia: 0xc9bb9c,
+    bay: 1, rail: -1, iron: 0xc9bb9c, windows: [[2.5, 1.5], [2.8, 1.6]], plants: [0.3, 7.7],
+  }],
+  '0093169': [-8710.54, {
+    wall: 0x76888a, lower: 0x8c9b9c, trim: 0xe9e7df, door: 0x9aa3a3, frame: 0xe9e7df, tile: 0x55595a,
+    shutters: 0x4a5558, hip: true, bay: 1, rail: -1, windows: [[1.6, 1.5], [1.6, 1.4]],
+  }],
+  '0053970': [-8712.38, {
+    wall: 0xdcd7c8, trim: 0xf1efe8, door: 0xe6e1d3,
+    bay: 1, rail: -1, iron: 0xe9e5da, windows: [[2, 1.5], [2.7, 1.7]],
+  }],
+  // South side of Country Club Drive, east to west: 278527537273414,
+  // 2546585875636675, 220511369412569, 822272235383178, 318268506310549,
+  // 1204393360000347, 754590045239766 and 4190364167694216. The three
+  // houses round the bend come from the front camera frame 954269835344327.
+  '0089268': [-8517.03, {
+    wall: 0x7590ad, trim: 0xe9e7e0, fascia: 0x4f6482, door: 0x8fa3b8, frame: 0x4f6482, lights: 0x2d3038,
+    bay: -1, windows: [[2.8, 1.6], [2.9, 1.6]], plants: [4.2, 8.2],
+  }],
+  '0082401': [-8528.47, {
+    wall: 0xd8cd9c, trim: 0xeeeadb, fascia: 0x9aa58c, door: 0xd6ca95,
+    bay: 1, shelf: -1, windows: [[2.9, 1.6], [2.2, 1.5]], plants: [4.3],
+  }],
+  '0082279': [-8539.33, {
+    wall: 0xcfc6b8, trim: 0x6a5750, fascia: 0x8a6f64, door: 0xd9d2c6, frame: 0xd9d2c6,
+    bay: -1, windows: [[2.6, 1.5], [1.8, 1.4]], plants: [3.2],
+  }],
+  '0058355': [-8549.65, {
+    wall: 0xd9cf9f, lower: 0xe3e0d4, trim: 0x34405e, door: 0xd9cf9f, frame: 0xe9e6da, tile: 0x4a4c50,
+    hip: true, bay: -1, rail: 1, iron: 0x34405e, windows: [[1.9, 1.6], [1.4, 1.6]],
+  }],
+  '0058165': [-8569.46, {
+    wall: 0xa5a68c, trim: 0xe9e7df, door: 0xe9e6de, frame: 0x8f8c78, lights: 0x2d2b2a,
+    bay: 1, windows: [[2.6, 1.7], [2.8, 1.6]], plants: [0.6, 4.2, 7.9],
+  }],
+  '0089022': [-8579.66, {
+    wall: 0xa4b49c, trim: 0xe9e7df, fascia: 0x2f4238, door: 0x2a3b33, frame: 0x2a3b33, brick: 0x9a5646,
+    shutters: 0x2f4238, plain: -1, bay: -1, shelf: 1, windows: [[2.7, 1.6], [2.2, 1.4]], plants: [4.05],
+  }],
+  '0094529': [-8589.54, {
+    wall: 0xc4c2a6, trim: 0xf1efe8, door: 0xf3f1ec, tile: 0x4c4d50, shutters: 0xf1efe8, plain: -1,
+    hip: true, steep: true, bay: -1, rail: 1, iron: 0xf1efe8, windows: [[2.5, 1.6], [1.3, 1.7]], plants: [2, 7.8],
+  }],
+  '0085311': [-8599.37, {
+    wall: 0xb9b4ac, trim: 0xf1efe8, door: 0xded8cc, frame: 0xf1efe8, glass: 0x3a3d44,
+    rail: 1, windows: [[2.9, 1.5], [2.6, 1.8]], plants: [0.5],
+  }],
+  '0046970': [-8639.34, {
+    wall: 0xa5a486, trim: 0x9c3f3c, door: 0x9c9a72, frame: 0x9c3f3c, tile: 0x7a7c80,
+    hip: true, steep: true, rail: -1, twin: true, iron: 0x2b2b2d, windows: [[2, 1.7], [2, 1.7]],
+    plants: [0.3, 4, 7.7],
+  }],
+  '0027162': [-8648.67, {
+    wall: 0x9093a6, trim: 0xf1efe8, door: 0xf1efea, lights: 0x2d2b35, fascia: 0x7a3b3b,
+    drop: 2.7, windows: [[2.5, 1.8], [2.4, 1.8]],
+  }],
+  '0041501': [-8657.89, {
+    wall: 0xcbbd9f, lower: 0x96604f, trim: 0xf1efe8, door: 0xf1efea,
+    windows: [[3.7, 1.8], [3.7, 1.8]],
+  }],
+  '0055763': [-8666.74, {
+    wall: 0xded8c4, lower: 0x96604f, trim: 0xc48e7e, door: 0xe6e0cf, frame: 0xe6e0cf,
+    windows: [[2.9, 1.6], [2.6, 1.6]], plants: [4.3],
+  }],
+  '0056136': [-8673.91, {
+    wall: 0x8aa0bd, lower: 0xe6e3da, trim: 0xf1efe8, door: 0xdcd7ca, frame: 0xc9c3b4, tile: 0x6a6a68,
+    hip: true, rail: 0, windows: [[1.6, 1.7], [1.6, 1.7]],
+  }],
+  '0048091': [-8679.57, {
+    wall: 0xe9cfcf, trim: 0xe0b2af, door: 0xe6bcb8,
+    solo: true, bay: 1, windows: [[2.3, 1.6], [2.3, 1.6]],
+  }],
 }
 
 // Second street wall of a stepped footprint.
@@ -644,6 +771,23 @@ export const setBacks: Record<string, [number, RowFront]> = {
     wall: 0xd8d3c5, trim: 0xf0eee8, door: 0xf0eeea, lights: 0x3a3d44, tile: 0x6b3a30, brick: 0x8c4a3d,
     solo: true, gable: 1, windows: [[1.2, 1.35], [1.2, 1.35]],
   }],
+  '0063884': [-8683.72, {
+    wall: 0xe3e0d4, trim: 0xf1efe8, door: 0xe9e5d8, frame: 0x343a52,
+    solo: true, rail: 1, iron: 0x343a52, windows: [[1.7, 1.7], [1.7, 1.7]],
+  }],
+  '0078733': [-8693.73, {
+    wall: 0xb5b1ad, trim: 0xf1efe8, door: 0xe3ddd6, lights: 0x3a3d44,
+    solo: true, shelf: 1, windows: [[2.1, 1.5], [2.1, 1.5]],
+  }],
+  '0094100': [-8700.49, {
+    wall: 0xc9c3b3, trim: 0xeeeae0, door: 0xf1efea, lights: 0x2c3140, tile: 0x3c3f46, fascia: 0x2f3650,
+    shutters: 0xeeeae0, solo: true, hip: true, steep: true, rail: 1, iron: 0x2c3140,
+    windows: [[1.5, 1.5], [1.5, 1.5]],
+  }],
+  '0048091': [-8681.63, {
+    wall: 0xe9cfcf, trim: 0xe0b2af, door: 0xe6bcb8,
+    solo: true, windows: [[1.8, 1.5], [1.8, 1.5]],
+  }],
 }
 
 // One stucco or sided front over its garages. Heights follow the
@@ -682,10 +826,18 @@ export function rowFront(w: Wall, base: number, roofline: number, near: boolean,
     // With a drop the hip climbs from the eave to the measured roofline.
     const rise = s.drop ?? 1.1, inset = s.drop ? 2.3 : 1.7, back = s.drop ? -3.4 : -2.6
     const a = w.pt(-0.3, top, o), b = w.pt(w.len + 0.3, top, o)
-    const c = w.pt(w.len - inset, top + rise, back), d = w.pt(inset, top + rise, back)
-    w.b.quad('flat', tile, a, b, c, d)
-    w.b.triangle('flat', tile, w.pt(-0.3, top, back - 2), a, d)
-    w.b.triangle('flat', tile, b, w.pt(w.len + 0.3, top, back - 2), c)
+    if (s.steep) {
+      // The slope faces the street only and ends square against its neighbours.
+      const c = w.pt(w.len + 0.3, top + 1.35, o - 0.95), d = w.pt(-0.3, top + 1.35, o - 0.95)
+      w.b.quad('flat', tile, a, b, c, d)
+      w.b.triangle('flat', tile, w.pt(-0.3, top, o - 0.95), a, d)
+      w.b.triangle('flat', tile, b, w.pt(w.len + 0.3, top, o - 0.95), c)
+    } else {
+      const c = w.pt(w.len - inset, top + rise, back), d = w.pt(inset, top + rise, back)
+      w.b.quad('flat', tile, a, b, c, d)
+      w.b.triangle('flat', tile, w.pt(-0.3, top, back - 2), a, d)
+      w.b.triangle('flat', tile, b, w.pt(w.len + 0.3, top, back - 2), c)
+    }
     w.ledge(fascia, w.len / 2, top, w.len + 0.6, 0.12, 0.16, o)
   }
   if (s.rail === 0) {
@@ -745,7 +897,7 @@ export function rowFront(w: Wall, base: number, roofline: number, near: boolean,
     if (s.shutters !== undefined && s.plain !== side) for (const dx of [-1, 1])
       w.face('flat', s.shutters, u + dx * (span / 2 + 0.22) - 0.18, sill, 0.36, height, o)
     if (s.shelf === side) w.ledge(s.trim, u, sill - 0.42, span + 0.2, 0.1, 0.3, out + 0.15)
-    if (s.rail === side) {
+    if (s.rail === side || (s.twin && s.rail)) {
       const paint = s.iron ?? 0xf1efe8, deck = sill - 0.45, width = span + 0.4, reach = out + 0.66
       w.ledge(s.trim, u, deck - 0.05, width + 0.1, 0.1, 0.7, out + 0.35)
       if (near && s.iron !== undefined) railing(w, u, deck, width, reach, paint)
