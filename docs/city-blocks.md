@@ -441,3 +441,7 @@ Compared [41st Avenue](https://www.mapillary.com/app/?pKey=286425832954403) and 
 ### East side of 44th Avenue below Lawton
 
 [Yellow balcony home](https://www.mapillary.com/app/?pKey=457298808903801) and [red balcony home](https://www.mapillary.com/app/?pKey=2345534755581625) by bhousel, September 13, 2016, Mapillary CC BY-SA 4.0. Paired the dark balcony supports and lightened the yellow finish. Adjusted garage grids at 0112772 and 0116369 and glazing at 0140321 and 0086278. Parked vehicles obscure lower panels. Colors and post spacing remain approximate.
+
+### 42nd Avenue south of Ortega
+
+[Rose and white homes](https://www.mapillary.com/app/?pKey=300821705011289) and [next angle](https://www.mapillary.com/app/?pKey=898766174299604) by bhousel, September 13, 2016, Mapillary CC BY-SA 4.0. Matched three-column doors at 0087859, 0090000, 0138995 and 0104426. Replaced the pots with a narrow grille and adjusted the rose paint. Rail spacing and finishes are approximate.

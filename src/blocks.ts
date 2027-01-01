@@ -23,6 +23,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750351024007',
+    image: 'ortega42rose',
+    title: '42nd Avenue south of Ortega',
+    note: 'Corrected garage glazing, the rose facade and the narrow window rail next door.',
+    walk: './#walk--8708_3275_0090000',
+    shot: '300821705011289',
+  },
+  {
     code: '060750352013000',
     image: 'lawton44gold',
     title: '44th Avenue south of Lawton',

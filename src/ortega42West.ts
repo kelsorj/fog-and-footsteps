@@ -35,7 +35,7 @@ const homes = new Map<string, PairHouse>([
     paint: 0xd5d4d5, roof: 'flat', eave: 31.66, peak: 32.26, door: 1.96, garage: 5.73, cut: 5.85, reach: 7.21,
     enamel: 0x50607b, span: 2.51, width: 1.33, recess: 0 }],
   ['0090000', { anchor: -8721.57, count: 4, edge: 0, outline: 'plain', project: 'left', trim: 0x70353e,
-    paint: 0xb08970, roof: 'gable', gambrel: true, eave: 31.45, peak: 32.69, door: 1.99, garage: 5.77, cut: 5.37, reach: 6.98,
+    paint: 0xb69087, roof: 'gable', gambrel: true, eave: 31.45, peak: 32.69, door: 1.99, garage: 5.77, cut: 5.37, reach: 6.98,
     enamel: 0x74353c, span: 2.55, width: 1.43, recess: 0 }],
   ['0087859', { anchor: -8738.84, count: 4, edge: 2, outline: 'plain', project: 'left', trim: 0xf6f1e9,
     paint: 0xe7e5db, roof: 'flat', eave: 31.41, peak: 32.39, door: 2.07, garage: 5.73, cut: 6.34, reach: 7.34,
@@ -233,7 +233,11 @@ function upper(w: Wall, l: Wall, r: Wall, h: PairHouse, id: string) {
     balcony(r, r.len - 0.81, eave - 2.64, id === yellow || id === sage ? trim : ivory, id !== yellow)
   if (id === vine || id === tile) {
     r.ledge(id === vine ? trim : iron, r.len / 2, eave - 2.35, 2.13, 0.12, 0.4, 0.16)
-    for (let j = -1; j <= 1; j++) r.ledge(0xa56d4f, r.len / 2 + 0.57 * j, eave - 2.19, 0.36, 0.21, 0.22, 0.18)
+    if (id === tile) {
+      r.ledge(iron, r.len / 2, eave - 1.93, 2.12, 0.045, 0.044, 0.32)
+      for (let j = -6; j <= 6; j++)
+        r.ledge(iron, r.len / 2 + j * 0.17, eave - 2.14, 0.025, 0.42, 0.025, 0.32)
+    } else for (let j = -1; j <= 1; j++) r.ledge(0xa56d4f, r.len / 2 + 0.57 * j, eave - 2.19, 0.36, 0.21, 0.22, 0.18)
   }
 }
 
@@ -242,8 +246,10 @@ function ground(w: Wall, h: PairHouse, id: string) {
   const path = id === green || id === vine ? 0xa96757 : id === taupe ? 0x84978b : id === blush ? 0xb6bcc1 : 0xb4a796
   const panels = id === slate ? 0x766e63 : id === blue || id === cloud ? 0x969ea4 :
     [marine, ivoryFlat, ochre, rose].includes(id) ? h.enamel : 0xd8d5cc
-  const lights = [white, sage, ochre, rose, taupe, marine, siding, blush, ice, tile].includes(id)
-  const y = pairDrive(w, h, panels, lights ? id === tile || id === ice ? 3 : 2 : 0, id === vine ? 0xb6a899 : path)
+  const lights = [white, sage, taupe, marine, siding, blush].includes(id)
+  const threeLights = [tile, ice, cloud, rose, ochre].includes(id)
+  const columns = [cloud, rose, ochre, tile].includes(id) ? 3 : 2
+  const y = pairDrive(w, h, panels, threeLights ? 3 : lights ? 2 : 0, id === vine ? 0xb6a899 : path, columns)
   const kind = [yellow, marine, green, ivoryFlat, shutters, rose].includes(id) ? 'bars' :
     [vine, mint, cream, cloud].includes(id) ? 'cross' : 'round'
   const floor = pairEntry(w, h, kind, id === taupe ? 0xb6aa9e : path, id === ochre || id === taupe ? ivory : h.paint)
@@ -255,7 +261,7 @@ function ground(w: Wall, h: PairHouse, id: string) {
       for (const dir of [-1, 1]) w.ledge(trim, door + dir * 0.655, floor + 1.19, 0.09, 2.43, 0.13, offset)
     }
   }
-  if ([slate, marine, yellow, cloud].includes(id)) {
+  if ([slate, marine, yellow].includes(id)) {
     for (const sign of [-1, 1]) w.ledge(h.enamel, garage + sign * span / 6, y + 1.09, 0.072, 2.23, 0.07, 0.147)
   }
   if (id === green || id === cream) for (const x of [garage - 0.61, garage + 0.61]) {
