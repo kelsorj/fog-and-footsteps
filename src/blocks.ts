@@ -20,6 +20,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750354004001',
+    image: 'santiago45',
+    title: '45th Avenue below Santiago',
+    note: 'Removed the center stripe and cleared both road edges.',
+    walk: './#walk--9080_4081_0107333',
+    shot: '266544691863864',
+  },
+  {
+    code: '060750354004001',
     image: 'santiago44',
     title: '44th Avenue below Santiago',
     note: 'Added the stepped parapet and garage canopy and shortened driveway paving.',

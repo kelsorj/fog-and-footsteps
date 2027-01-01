@@ -987,6 +987,8 @@ function groundTexture(
         g.stroke()
         continue
       }
+      // 45th between Santiago and Taraval, Mapillary 311482327105215 and 474389586976167.
+      if (ax === -9065.65 && az === 3985.34 && bx === -9087.13 && bz === 4192.82) continue
       // Unstriped residential approaches at Jones and Francisco.
       if ((ax === -383.45 && bx === -440.89 && bz === -1444.68) ||
           (ax === -440.86 && bx === -440.89 && bz === -1444.68) ||

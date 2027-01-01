@@ -143,3 +143,7 @@ Compared [41st Avenue](https://www.mapillary.com/app/?pKey=286425832954403) and 
 ### West side of 44th Avenue south of Santiago
 
 [Adjacent view](https://www.mapillary.com/app/?pKey=1375363779490131) and [pink house](https://www.mapillary.com/app/?pKey=276708507512005) by bhousel on September 13, 2016, Mapillary CC BY-SA 4.0. Shortened private paving by an estimated 2.75 m and added the stepped parapet, garage canopy and adjacent balcony slab. Exact curb cuts, sidewalk widths and facade alignment remain open.
+
+### 45th Avenue south of Santiago
+
+[North view location](https://www.mapillary.com/app/?pKey=311482327105215) by andrewsnow on July 10, 2016 and [midblock](https://www.mapillary.com/app/?pKey=266544691863864) by andrewsnow on July 10, 2016, Mapillary CC BY-SA 4.0. Shortened private paving by an estimated 2.75 m on both sides and removed the center stripe absent in both images. Precise curb cuts, sidewalk widths and current markings remain open.

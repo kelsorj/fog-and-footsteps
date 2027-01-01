@@ -123,7 +123,7 @@ function addition(w: Wall, parts: Part[], near: boolean, eave: number) {
 // Stop at the edges of the paved approaches. Keep the opening by the
 // stairs free at both detail levels, including the bottom landing.
 function pickets(w: Wall, parts: Part[], near: boolean, h: Home) {
-  const depth = h.reach - 2.61
+  const depth = h.reach + 0.14
   const center = h.garage + (h.cut - h.garage) * depth / h.reach
   const left = Math.min(h.door + h.width / 2, center + h.span / 2) + 0.19
   const right = Math.max(h.door - h.width / 2, center - h.span / 2) - 0.19
@@ -246,7 +246,9 @@ function details(w: Wall, l: Wall, r: Wall, h: Home, floor: number, y: number) {
 }
 
 export function santiago45East(b: Batch, lot: Building, near: boolean, access?: Access) {
-  const h = homes.get(lot.id)
+  const site = homes.get(lot.id)
+  // Stop the private drive and entry paving at the sidewalk.
+  const h = site && { ...site, reach: site.reach - 2.75 }
   if (!h || lot.p.length !== h.count || lot.p[0][0] !== h.anchor) return
   const parts: Part[] = []
   const { style: s, paint, door, eave, recess = 0 } = h

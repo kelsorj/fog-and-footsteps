@@ -295,7 +295,9 @@ function details(w: Wall, l: Wall, r: Wall, h: Home, floor: number, y: number) {
 }
 
 export function santiago45West(b: Batch, lot: Building, near: boolean, access?: Access) {
-  const h = homes.get(lot.id)
+  const site = homes.get(lot.id)
+  // Stop the private drive and entry paving at the sidewalk.
+  const h = site && { ...site, reach: site.reach - 2.75 }
   if (!h || lot.p.length !== h.count || lot.p[0][0] !== h.anchor) return
   const parts: Part[] = []
   if (h.flight && h.flight.edge !== h.edge) inset(b, lot, parts, h, near, access)
