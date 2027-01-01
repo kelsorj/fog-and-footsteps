@@ -113,6 +113,33 @@ test('the inner street keeps its order from the gap and the low corner house', a
   }
 })
 
+test('the block between Country Club and Lakeshore keeps both rows in street order', async (t) => {
+  const { rowFronts, setBacks } = await load(t)
+  const lot = new Map()
+  for (const tile of ['-35_21', '-35_22', '-34_21', '-34_22'])
+    for (const b of JSON.parse(readFileSync(`public/world/${tile}.json`)).b) if (!lot.has(b.id)) lot.set(b.id, b)
+  const z = (id) => lot.get(id).p.reduce((sum, v) => sum + v[1], 0) / lot.get(id).p.length
+  const height = (id) => lot.get(id).top - lot.get(id).base
+  // North to south. The first and last of each row are one-storey corner houses.
+  const west = ['0033587', '0124204', '0102734', '0118799', '0126425', '0118640', '0096874', '0093117', '0039055',
+    '0039075', '0062392', '0057968', '0054062', '0066880', '0161638', '0093717', '0032489']
+  const east = ['0026041', '0095197', '0092551', '0048023', '0061182', '0044810', '0061292', '0053912', '0062252',
+    '0067148', '0046119', '0063713', '0060383', '0053063', '0088931', '0092823', '0029846']
+  for (const row of [west, east]) {
+    for (let i = 1; i < row.length; i++) assert.ok(z(row[i]) > z(row[i - 1]), row[i])
+    for (const id of [row[0], row.at(-1)]) {
+      assert.ok(height(id) < 5.6, id)
+      assert.equal(rowFronts[id], undefined, id)
+    }
+    for (const id of row.slice(1, -1)) assert.ok(rowFronts[id], id)
+  }
+  // The tall house, the steep hip and the low mid-row house fix the count.
+  assert.ok(height('0126425') > 8.5 && rowFronts['0126425'][1].drop > 2.5)
+  assert.ok(height('0102734') > 7 && rowFronts['0102734'][1].hip && rowFronts['0102734'][1].drop)
+  assert.ok(height('0046119') < 5.5 && rowFronts['0046119'][1].wing === 1)
+  assert.ok(rowFronts['0061292'][1].solo && setBacks['0061292'][1].solo)
+})
+
 test('the fronts photographed looking south stand south of the street', async (t) => {
   const { pairedFronts, rowFronts } = await load(t)
   const found = lots()

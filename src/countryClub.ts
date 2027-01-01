@@ -477,10 +477,139 @@ export const rowFronts: Record<string, [number, RowFront]> = {
     wall: 0xa39d94, lower: 0xd9d0b8, upper: 0xd9d0b8, trim: 0x6a6b70, door: 0x77787c, lights: 0xa9adb3,
     entry: 0x6b5a4a, single: -1, bay: 1, windows: [[1.5, 1.7], [1.6, 1.7]],
   }],
+  // Block 060750331003006, between Country Club Drive and Lakeshore Drive,
+  // from the same drive. Country Club Drive side, north to south, left and
+  // right cameras: 514171879948965, 302498394651453, 2362994323834738,
+  // 781558209172189, 2782689325314458, 453929579233109, 2667004326924077,
+  // 954601582025099, 576706829970241 and 482366839554733.
+  '0124204': [-8523.48, {
+    wall: 0xe9e9e6, trim: 0xf3f3f1, door: 0xf1f1ef, frame: 0x4a5068, entry: 0x3f4556, shutters: 0x4a5068,
+    tile: 0x4a4b50, single: 1, hip: true, bay: -1, windows: [[1.8, 1.5], [2.5, 1.7]], plants: [3.4],
+  }],
+  '0102734': [-8524.59, {
+    wall: 0xad9d8a, trim: 0xf1efe8, door: 0xf1efe8, lights: 0x2d2b2a, entry: 0xa0252b, tile: 0x3a3b40,
+    single: 1, hip: true, drop: 1.5, bay: -1, rail: 1, iron: 0x2b2b2d, windows: [[1.9, 1.6], [2.3, 1.6]],
+  }],
+  '0118799': [-8525.82, {
+    wall: 0x93a283, trim: 0xe9ead8, door: 0xa9b596, frame: 0xe9ead8, glass: 0x4a4f58, fascia: 0xe9ead8,
+    single: 1, bay: -1, windows: [[2.2, 1.6], [1.5, 1.6]], plants: [1.2, 2.4, 3.6],
+  }],
+  '0126425': [-8526.3, {
+    wall: 0xe9e9e6, trim: 0x34406a, door: 0xdfe3ea, frame: 0x34406a, lights: 0x3a4a6a, entry: 0xa0252b,
+    single: 1, drop: 3.2, bay: -1, windows: [[1.5, 1.6], [2.3, 1.7]],
+  }],
+  '0118640': [-8527.98, {
+    wall: 0x9a998c, upper: 0x87877a, trim: 0xf1efe8, door: 0xdedacb, entry: 0x4a4a52,
+    single: 1, bay: -1, windows: [[2.5, 1.5], [2.2, 1.6]],
+  }],
+  '0096874': [-8528.62, {
+    wall: 0xbfb7a3, trim: 0xe9e4d6, door: 0xeeece6, glass: 0x2f3338, tile: 0x3f4046,
+    hip: true, bay: 0, windows: [[1.9, 1.5], [1.9, 1.5]],
+  }],
+  '0093117': [-8529.7, {
+    wall: 0xd2bb9b, trim: 0xf1efe8, door: 0xeeece6, tile: 0x4a4b50, brick: 0xa5523f,
+    gable: -1, bay: -1, windows: [[2, 1.5], [2, 1.5]],
+  }],
+  '0039055': [-8531.3, {
+    wall: 0x9d958c, trim: 0xe9e6e0, door: 0x3d3d44, frame: 0x9d958c, tile: 0x5a5b60,
+    hip: true, rail: -1, iron: 0x6f675f, windows: [[1.6, 1.9], [2, 1.6]],
+  }],
+  '0039075': [-8532.25, {
+    wall: 0x8f9686, lower: 0x9a6a5a, trim: 0xf1efe8, door: 0xe3e3df, lights: 0x3a3d44, fascia: 0x4a4b4a,
+    bay: 0, windows: [[2.2, 1.5], [2.2, 1.5]], plants: [0.6, 4.3],
+  }],
+  '0062392': [-8532.9, {
+    wall: 0xd6ada0, trim: 0xf1efe8, door: 0xe9e2d4, fascia: 0x3f3f42,
+    bay: 0, windows: [[2.4, 1.5], [1.8, 1.5]], plants: [0.5, 4, 7.4],
+  }],
+  '0057968': [-8534.34, {
+    wall: 0xd9a57c, trim: 0xe6b896, door: 0xd59a7a, glass: 0x3f4448,
+    rail: 1, iron: 0xd9a57c, bay: -1, windows: [[2.6, 1.7], [2.6, 1.7]],
+  }],
+  '0054062': [-8535.41, {
+    wall: 0xb9c0c2, trim: 0xf1f1ee, door: 0xb9bcba, bay: -1, windows: [[2.6, 1.5], [2.2, 1.5]], plants: [4.2],
+  }],
+  '0066880': [-8535.86, {
+    wall: 0xd6c98a, trim: 0xf3f1ea, door: 0xd6c782, tile: 0x6a4a40, shutters: 0xf1efe8,
+    hip: true, shelf: 1, windows: [[2.2, 1.5], [2.2, 1.5]], plants: [0.4, 4],
+  }],
+  '0161638': [-8536.84, {
+    wall: 0x8f9488, trim: 0x2f2f36, door: 0x5e2428, frame: 0x2f2f36, shutters: 0x2f2f36, plain: 1,
+    tile: 0x5a5b60, single: -1, gable: -1, bay: -1, windows: [[2.4, 1.6], [1.6, 1.5]],
+  }],
+  '0093717': [-8538.03, {
+    wall: 0xcdb99a, trim: 0xf1efe8, door: 0xd9cdb2, lights: 0x2d2b2a, fascia: 0x4a4340,
+    rail: 1, windows: [[2, 1.6], [1.6, 1.9]],
+  }],
+  // Lakeshore Drive side, north to south, right camera: 837249633815534,
+  // 273820154440543, 290030309258894, 912360136000574, 788505635436262,
+  // 2889621161288260, 303227044663179, 227733409126756, 541014630442127,
+  // 516736162693809, 472054734026022, 137173961724093, 500530381133890,
+  // 258844322597302 and 470693524198291.
+  '0095197': [-8471.94, {
+    wall: 0xe6d9a2, trim: 0x2f3f72, door: 0xe3d28f, brick: 0xa0523c,
+    bay: 0, windows: [[2.5, 1.5], [2.5, 1.5]],
+  }],
+  '0092551': [-8472.72, {
+    wall: 0xcdbfa8, trim: 0xf1efe8, door: 0xe3ddd4, frame: 0x6a2a35, lights: 0x6a2a35, shutters: 0x6a2a35,
+    plain: 1, bay: -1, windows: [[2, 1.4], [2.2, 1.5]],
+  }],
+  '0048023': [-8473.04, {
+    wall: 0xd98f6c, upper: 0xe6e6e2, trim: 0xf1f1ee, door: 0xe3eadf, frame: 0xa9c4b4, glass: 0xc9cccc,
+    bay: 0, windows: [[3.7, 1.4], [3.7, 1.4]],
+  }],
+  '0061182': [-8474.48, {
+    wall: 0xa9a196, trim: 0xf1efe8, door: 0xeeece6, lights: 0x2d2b2a,
+    rail: -1, bay: 1, windows: [[1.6, 1.8], [2.3, 1.6]],
+  }],
+  '0044810': [-8475.82, {
+    wall: 0xb39a78, lower: 0xe6dfc8, trim: 0xf1efe8, door: 0xeeece6, lights: 0xb9bcc0,
+    bay: 0, windows: [[2.2, 1.5], [2.6, 1.5]], plants: [0.3, 7.9],
+  }],
+  '0061292': [-8476.06, {
+    wall: 0x7f93b5, lower: 0xb3b1ab, trim: 0xf1efe8, door: 0xeeece6, lights: 0x2d2b2a,
+    solo: true, bay: 1, windows: [[2.4, 1.6], [2.4, 1.6]],
+  }],
+  '0053912': [-8477.63, {
+    wall: 0xb5a88f, trim: 0xf1efe8, door: 0xe9e2cc, rail: -1, bay: 1, windows: [[2.2, 1.7], [2.6, 1.7]],
+  }],
+  '0062252': [-8479.19, {
+    wall: 0xa9aa94, trim: 0xf1efe8, door: 0xeeece6, lights: 0x2d2b2a, bay: 0, windows: [[2.4, 1.5], [2.4, 1.5]],
+  }],
+  '0067148': [-8480.37, {
+    wall: 0xb9c6c4, trim: 0xf1efe8, door: 0xe9e6dc, rail: -1, bay: 1, windows: [[2.2, 1.6], [2.2, 1.5]],
+  }],
+  '0046119': [-8480.73, {
+    wall: 0xc2b09a, trim: 0xe9e2d6, door: 0xc9b79f, single: -1, wing: 1, shelf: 1,
+    windows: [[2.6, 1.2], [1.8, 1.5]], plants: [4.6, 8.2],
+  }],
+  '0063713': [-8482.28, {
+    wall: 0x7f93bb, trim: 0xf1f1ee, door: 0xdfe3ea, frame: 0x5f78aa, lights: 0x3a4a6a, brick: 0xa0523c,
+    bay: 0, windows: [[2.4, 1.5], [2.2, 1.5]],
+  }],
+  '0060383': [-8483.26, {
+    wall: 0xe3ddcf, lower: 0xbdb9b0, trim: 0xf1efe8, door: 0xe9e3d0, brick: 0xa5684e,
+    bay: 0, windows: [[2.2, 1.5], [2.4, 1.5]],
+  }],
+  '0053063': [-8483.46, {
+    wall: 0xa3b27a, trim: 0xe6ead6, door: 0xe3e8d6, glass: 0x4a4f52, bay: 0, windows: [[2.4, 1.4], [2.6, 1.4]],
+  }],
+  '0088931': [-8485.35, {
+    wall: 0xe9aea6, trim: 0xf6efec, door: 0xf1dbd6, brick: 0xa5684e,
+    rail: -1, iron: 0x2b2b2d, windows: [[1.6, 1.8], [2.6, 1.6]],
+  }],
+  '0092823': [-8486.39, {
+    wall: 0xe3cf94, trim: 0xf1efe8, door: 0xc6c9c6, frame: 0x6a6f70, lights: 0x3a3d44, tile: 0x3f4046,
+    shutters: 0x7d8a86, plain: 1, hip: true, bay: 1, rail: -1, iron: 0xf1efe8, windows: [[1.4, 1.8], [2.4, 1.5]],
+  }],
 }
 
 // Second street wall of a stepped footprint.
 export const setBacks: Record<string, [number, RowFront]> = {
+  '0061292': [-8476.95, {
+    wall: 0xb3b1ab, trim: 0xf1efe8, door: 0xeeece6, lights: 0x2d2b2a, shutters: 0x6f7f9a,
+    solo: true, windows: [[1.8, 1.5], [1.8, 1.5]],
+  }],
   '0098387': [-8623.33, {
     wall: 0xa9a59c, trim: 0xf1efe8, door: 0x77777a, tile: 0x6b5048,
     solo: true, hip: true, windows: [[1.6, 1.5], [1.6, 1.5]],
@@ -540,7 +669,7 @@ export function rowFront(w: Wall, base: number, roofline: number, near: boolean,
     for (const eave of [l, r]) w.b.rod(s.trim, eave, peak, 0.13)
     w.ledge(s.trim, mid, top, width + 0.28, 0.12, out + 0.34, out / 2 + 0.15)
   }
-  if (s.drop) {
+  if (s.drop && !s.hip) {
     // The taller block stands behind the eave in the photographs.
     w.face('flat', s.wall, 0, top, w.len, roofline - top)
     w.face('flat', s.trim, w.len * 0.3 - 0.9, top + 0.3, 1.8, 0.85, 0.03)
@@ -550,11 +679,13 @@ export function rowFront(w: Wall, base: number, roofline: number, near: boolean,
   if (s.gable === 0) gable(0, w.len, s.bay === undefined ? 0 : 0.48, 1.7)
   if (s.hip) {
     const o = (s.rail === 0 ? 0.95 : s.bay === undefined ? 0 : 0.48) + 0.4
+    // With a drop the hip climbs from the eave to the measured roofline.
+    const rise = s.drop ?? 1.1, inset = s.drop ? 2.3 : 1.7, back = s.drop ? -3.4 : -2.6
     const a = w.pt(-0.3, top, o), b = w.pt(w.len + 0.3, top, o)
-    const c = w.pt(w.len - 1.7, top + 1.1, -2.6), d = w.pt(1.7, top + 1.1, -2.6)
+    const c = w.pt(w.len - inset, top + rise, back), d = w.pt(inset, top + rise, back)
     w.b.quad('flat', tile, a, b, c, d)
-    w.b.triangle('flat', tile, w.pt(-0.3, top, -4.6), a, d)
-    w.b.triangle('flat', tile, b, w.pt(w.len + 0.3, top, -4.6), c)
+    w.b.triangle('flat', tile, w.pt(-0.3, top, back - 2), a, d)
+    w.b.triangle('flat', tile, b, w.pt(w.len + 0.3, top, back - 2), c)
     w.ledge(fascia, w.len / 2, top, w.len + 0.6, 0.12, 0.16, o)
   }
   if (s.rail === 0) {

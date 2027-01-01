@@ -131,6 +131,12 @@
     "open": "Check current appearance, roof heights, stairs, landscaping and driveways. 0090520 is seen only at frame edges. Corner houses 0025813, 0027079, 0023095 and 0036564 are not yet compared. Lead frames sit about one house behind their footprints.",
     "evidence": "https://www.mapillary.com/app/?pKey=425457578485430"
   },
+  "060750331003006": {
+    "name": "Country Club Drive and Lakeshore Drive",
+    "checked": "Matched both rows to the one-storey corner houses, the 9 m house 0126425 and the low house 0046119. Modelled fifteen fronts on Country Club Drive from 0124204 to 0093717 and sixteen on Lakeshore Drive from 0095197 to 0092823 from the 2016 side cameras.",
+    "open": "The one-storey corner houses 0033587, 0032489, 0026041 and 0029846 are unchanged. Check current appearance, roof forms, side stairs, entries hidden by hedges and the depth of the low wing at 0046119. 0095197 has no close staged view.",
+    "evidence": "https://www.mapillary.com/app/?pKey=290030309258894"
+  },
   "060750112002002": {
     "name": "Pacific-Union Club",
     "checked": "Compared the entrance, rear court, Mason wing and four corners. Moved the west hedge and corner piers behind curb 62. Walked the Cushman sidewalk both ways and checked the other three sides.",
