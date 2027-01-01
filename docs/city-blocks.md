@@ -425,3 +425,7 @@ Compared [41st Avenue](https://www.mapillary.com/app/?pKey=286425832954403) and 
 ### East side of 43rd Avenue south of Pacheco
 
 [Rose house](https://www.mapillary.com/app/?pKey=4208345672542200) and [cream house](https://www.mapillary.com/app/?pKey=258737379328834) by bhousel, September 13, 2016, Mapillary CC BY-SA 4.0. Identified the rose home to the right of the tile parapet in the offset photo. Added two small trapezoidal garage windows, paired entry shrubs and a simpler upper window. Adjusted the cream garage to three columns. Shrub dimensions and stucco colors are estimates. The lower rose door is partly hidden by a parked vehicle.
+
+### West side of 41st Avenue south of Pacheco
+
+[Orange house](https://www.mapillary.com/app/?pKey=943350929818829) and [neighbor with tiled canopy](https://www.mapillary.com/app/?pKey=2986088544994875) by bhousel, September 13, 2016, Mapillary CC BY-SA 4.0. Matched the pale gable, chimney and ledge, added upper grilles with approximate spacing and corrected the adjacent three-part window. Parked vehicles obscure the ground floor.

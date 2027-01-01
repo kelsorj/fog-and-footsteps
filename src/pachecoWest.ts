@@ -131,7 +131,7 @@ function roofs(w: Wall, left: Wall, right: Wall, parts: Part[], id: string, h: H
     roomRoof(right, parts, h, 'flat', tile, peak - (h.project === 'right' ? 0 : 0.17))
   } else {
     const l = h.project === 'left'
-    if (roof === 'gable') roomRoof(l ? left : right, parts, h, 'gable', 0x55534f)
+    if (roof === 'gable') roomRoof(l ? left : right, parts, id === '0113407' ? { ...h, paint: ivory } : h, 'gable', 0x55534f)
     else if (id === '0148030' || id === '0149705')
       roomRoof(l ? left : right, parts, h, 'slope', id === '0148030' ? 0x494f54 : tile)
     else shortHip(l ? left : right, parts, h, id === '0147261' ? 0x595c56 : tile)
@@ -141,8 +141,9 @@ function roofs(w: Wall, left: Wall, right: Wall, parts: Part[], id: string, h: H
   const x = chimneys.get(id)
   if (x !== undefined) {
     const top = peak + (id === '0146605' || id === '0149705' ? 0.66 : 0.33)
-    block(w, parts, x, 0.88, 0.59, 0.74, eave - 2.79, top, paint)
-    w.ledge(paint, x, top, 1.01, 0.12, 0.84, 0.22)
+    const stack = id === '0113407' ? ivory : paint
+    block(w, parts, x, 0.88, 0.59, 0.74, id === '0113407' ? eave : eave - 2.79, top, stack)
+    w.ledge(stack, x, top, 1.01, 0.12, 0.84, 0.22)
     w.ledge(iron, x, top + 0.17, 0.53, 0.23, 0.4, 0.21)
   }
 }
@@ -156,7 +157,7 @@ function upper(w: Wall, l: Wall, r: Wall, id: string, h: House) {
     for (const room of [l, r]) for (let i = 0; i < 13; i++)
       room.ledge(paint, room.len / 2, eave - 2.89 + 0.23 * i, room.len, 0.207, 0.035, 0.012)
   }
-  windowPane(l, lx, y, h.project === 'left' ? 2.51 : 1.99, 1.86, tan ? 3 : 2, 0, color)
+  windowPane(l, lx, y, h.project === 'left' ? 2.51 : 1.99, 1.86, tan || id === '0032415' ? 3 : 2, 0, color)
   windowPane(r, pink ? rx + 0.45 : rx, y, pink ? 1.57 : h.project === 'right' ? 2.42 : 2.04,
     1.92, tan || id === '0147261' ? 3 : 2, 0, color)
   if (id === '0146605') {
@@ -182,6 +183,14 @@ function upper(w: Wall, l: Wall, r: Wall, id: string, h: House) {
     const room = id === '0081054' ? w : l
     for (let u = 0.77; u < room.len - 0.39; u += 0.59)
       room.b.solid('crown', 0x526336, ...room.pt(u, y - 0.02, 0.46), 0.68, 0.57, 0.51)
+  }
+  if (id === '0113407') {
+    l.ledge(ivory, lx, eave - 2.86, l.len, 0.14, 0.23, 0.08)
+    for (const room of [l, r]) {
+      const span = room === l ? 2.51 : 2.04
+      for (let i = 1; i < 10; i++)
+        room.ledge(iron, room.len / 2 + span * (i / 10 - 0.5), y + 0.93, 0.023, 1.78, 0.025, 0.13)
+    }
   }
   if (id === '0032415') {
     for (let j = 0; j < 15; j++)
