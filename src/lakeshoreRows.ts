@@ -343,7 +343,7 @@ export const lakeshoreRows: Record<string, [number, RowFront, number?][]> = {
   ],
   '0121818': [[-7752, {
     wall: 0xdedbd6, trim: 0xd3949f, door: 0xeadbd0, lights: 0x3f4046, bay: -1, hip: true, tile: 0x55575c, single: -1,
-    gate: 0x8a8fa0, windows: [[2, 1.5], [1.2, 1.4]], shutters: 0xd3949f, plain: -1, rail: -1, iron: 0xd9dade,
+    gate: 0x8c8f99, windows: [[2, 1.5], [1.2, 1.4]], shutters: 0xd3949f, plain: -1, rail: -1, iron: 0xd9dade,
   }]],
   '0123928': [[-7752.88, {
     wall: 0xadb6c2, trim: 0xe6e6e2, door: 0xc9ccd0, bay: -1, hip: true, tile: 0x45474d, single: -1, gate: iron,
@@ -526,4 +526,151 @@ export const lakeshoreRows: Record<string, [number, RowFront, number?][]> = {
     wall: 0xd5c49c, trim: 0xeeeadc, door: 0xe6dfcc, lights: 0x33363c, bay: 1, single: 1, wing: -1, rail: 1,
     tile: 0x8a8880, windows: [[2.6, 1.5], [1.6, 1.8]], plants: [2.4, 3.6],
   }]],
+  // Block 060750331004004, the same ground from Emerald Lane south to
+  // Ocean Avenue. Everglade Drive, east side, north to south, from the ten
+  // side frames 2883666865284989 to 474857063850241. Each frame is filed
+  // one house south of the house in its middle, so the row was fixed by
+  // the lane at one end and by footprint shape: the stepped front of
+  // 0100600 and the twin plans of 0085913 and 0084516. Eight houses of
+  // two full storeys over a pair of garage doors come first.
+  '0069975': [[-7959.43, {
+    wall: 0xd6cbb0, upper: 0xdcd3bb, trim: 0xefeadb, door: 0xe2dac4, bay: -1, brick: 0x8c5244, glass: 0x3a3d44,
+    windows: [[2.7, 1.6], [1.9, 1.6]], plants: [4.3, 8.1],
+  }]],
+  '0072001': [[-7960.5, {
+    wall: 0xdcc0c6, trim: 0xf3f0f0, door: 0xe9d6da, lights: 0x2e3238, shelf: -1, hip: true, tile: 0x3f4249,
+    windows: [[2.7, 1.5], [2.5, 1.5]], plants: [3.9, 7.4],
+  }]],
+  // The yellow bay stands 1.3 m forward of the half sided in white.
+  '0100600': [
+    [-7961.88, box({
+      wall: 0xd8cc9c, trim: 0xf1efe8, door: 0xe0d6a8, lights: 0x2e3238, bay: 1, fascia: 0xe6dfc0,
+    }, 2.4, 1.5)],
+    [-7961.04, box({
+      wall: 0xe6e4dc, lower: 0xd8cc9c, trim: 0xf1efe8, door: 0xe0d6a8, lights: 0x2e3238, hip: true, tile: 0x6b5a4c,
+    }, 2.4, 1.5)],
+  ],
+  '0050892': [[-7962.67, {
+    wall: 0xbab2a6, trim: 0xd9d3c8, door: 0xcac2b4, bay: -1, gable: -1, end: 0xc4bcb0, tile: 0x5a5350,
+    glass: 0x2e3034, windows: [[2.7, 1.4], [2.8, 1.4]], plants: [4.2, 8],
+  }]],
+  '0044704': [[-7964.2, {
+    wall: 0xc2ae96, trim: 0xf0ede4, door: 0xd2c3aa, lights: 0x2e3238, bay: -1, shelf: -1, fascia: 0xc9b8a0,
+    windows: [[2.5, 1.5], [2.8, 1.5]], plants: [4],
+  }]],
+  '0093444': [[-7965.06, {
+    wall: 0xd5cab6, lower: 0x86726a, trim: 0xf1efe8, door: 0xe4ddcd, lights: 0x33363c, bay: -1,
+    windows: [[2.4, 1.5], [1.9, 1.5]], plants: [4.1, 8],
+  }]],
+  '0098357': [[-7965.75, {
+    wall: 0x7c8b7c, trim: 0xeeeee6, door: 0xa6b2a4, lights: 0x33363c, bay: -1, hip: true, steep: true,
+    tile: 0x3f434c, shutters: 0xe6e1d2, plain: -1, rail: 1, iron: 0xe9e6dc, windows: [[2.4, 1.7], [1.3, 1.8]],
+  }]],
+  '0041978': [[-7967.28, {
+    wall: 0xe2d6ca, lower: 0xd9b9a6, trim: 0xf1efe8, door: 0xf0ece4, bay: 0, brick: 0x8c4a40,
+    windows: [[2.7, 1.4], [2.9, 1.4]],
+  }]],
+  // Two lower houses of one plan: a wing with one wide window, and 2.6 to
+  // 2.8 m behind it a block over a single garage.
+  '0085913': [
+    [-7967.42, box({
+      wall: 0x8aa084, trim: 0xe9ebe4, door: 0x8aa084, garage: false, gable: 1, end: 0x8aa084, tile: 0x6e6258,
+    }, 2.6, 2)],
+    [-7965.36, box({
+      wall: 0x8aa084, trim: 0xe9ebe4, door: 0xeeeeea, lights: 0x33363c, hip: true, tile: 0x6e6258,
+    }, 1.5, 1.4)],
+  ],
+  '0084516': [
+    [-7968.86, box({
+      wall: 0x80524a, trim: 0xf0efea, door: 0x80524a, garage: false, fascia: 0xe9e9e6, brick: 0x8c4a40,
+    }, 2.8, 1.7)],
+    [-7966.51, box({ wall: 0xc6bcaa, trim: 0xf0efea, door: 0xeeeeea, lights: 0x33363c, fascia: 0xe9e9e6 }, 1.3, 1.5)],
+  ],
+  // Springfield Drive, west side, north to south from Emerald Lane. Every
+  // footprint is stepped: a wing without a garage, and a block over the
+  // garage beside it. The wing is the south wall of each and stands
+  // forward, except at number 63, where the block stands forward instead.
+  // No other footprint in the row is stepped that way, which fixes the
+  // count; 83 is painted on the half-timbered house four doors south.
+  // 162361639140849, 575628786677733, 519289442432386, 943588876454664,
+  // 333260111568921 and 505755500609567. 465889267826794 is filed 50 m
+  // south of the houses it shows, 63 and its neighbours.
+  '0086559': [
+    [-7906.64, box({
+      wall: 0xc4b596, trim: 0xe6dfcd, door: 0xc4b596, garage: false, gable: 1, end: 0xc4b596, tile: 0x6b5a4c,
+      plants: [1.2, 2.6, 4],
+    }, 2.6, 1.7)],
+    [-7908.53, box({
+      wall: 0xc4b596, trim: 0xe6dfcd, door: 0xc9c0ac, frame: 0x9c4a40, shutters: 0x9c4a40, shelf: 1, hip: true,
+      tile: 0x6b5a4c, fascia: 0x9c4a40,
+    }, 1.3, 1.4)],
+  ],
+  '0081507': [
+    [-7907.25, box({
+      wall: 0x8b8c8e, trim: 0xf0efea, door: 0x8b8c8e, garage: false, wing: 1, tile: 0x7a7d82, plants: [1.5, 3.2],
+    }, 2.2, 1.6)],
+    [-7909.63, box({ wall: 0xc2b9a4, trim: 0x6f7680, door: 0xc9c1ae, fascia: 0x6f7680 }, 1.5, 1.5)],
+  ],
+  '0083089': [
+    [-7909.4, box({
+      wall: 0xd6c8a6, trim: 0xf3f2ee, door: 0xd6c8a6, garage: false, wing: 1, tile: 0x7d8086, plants: [1, 2.4, 3.8],
+    }, 2.6, 1.7)],
+    [-7911.67, box({
+      wall: 0xd6c8a6, trim: 0xf3f2ee, door: 0xddd2b6, shutters: 0xf0efe8, shelf: 1, hip: true, tile: 0x7d8086,
+    }, 1.1, 1.3)],
+  ],
+  '0030155': [
+    [-7909.13, box({
+      wall: 0x8c8f99, trim: 0xeeeeea, door: 0xe9e9e6, frame: 0x626a7c, bay: 1, fascia: 0xeeeeea,
+    }, 2.4, 1.3)],
+    [-7910.32, box({
+      wall: 0x8c8f99, trim: 0xeeeeea, door: 0x8c8f99, garage: false, wing: 1, tile: 0xb4b7bd, plants: [1, 2.4],
+    }, 2.5, 1.6)],
+  ],
+  '0086488': [
+    [-7911.4, box({
+      wall: 0x5f6576, trim: 0xe9eaee, door: 0x5f6576, garage: false, wing: 1, tile: 0x8a8d92, plants: [0.8],
+    }, 2.6, 1.6)],
+    [-7914.06, box({
+      wall: 0x5f6576, trim: 0xe9eaee, door: 0x4a3a34, gable: 1, end: 0x5f6576, tile: 0x8a8d92,
+    }, 1.2, 1.4)],
+  ],
+  '0103719': [
+    [-7912.67, box({
+      wall: 0x9a987a, trim: 0xf0efe8, door: 0x9a987a, garage: false, hip: true, steep: true, tile: 0x3c3d42,
+      plants: [1.2, 3.2],
+    }, 2.7, 1.8)],
+    [-7915.13, box({
+      wall: 0x9a987a, trim: 0xf0efe8, door: 0x9a987a, frame: 0x4a4c40, lights: 0x4a4c40, shutters: 0x55584a,
+      shelf: 1, gable: 1, end: 0x9a987a, tile: 0x3c3d42,
+    }, 1.2, 1.4)],
+  ],
+  '0089984': [
+    [-7913.56, box({
+      wall: 0xd6ca82, trim: 0x4a4c50, door: 0xd6ca82, garage: false, wing: 1, tile: 0x6b5a4c, fascia: 0xe9e6d6,
+      plants: [1, 2.8],
+    }, 2.3, 1.9)],
+    [-7916.13, box({
+      wall: 0xd6ca82, trim: 0xe9e6d6, door: 0xd6ca82, gable: 1, end: 0xa9c0a8, tile: 0x6b5a4c,
+    }, 1.3, 1.5)],
+  ],
+  '0084460': [
+    [-7914.69, box({
+      wall: 0x8a8779, lower: 0x5e4e44, trim: 0xf1f1ee, door: 0x8a8779, garage: false, gable: 1, end: 0x8a8779,
+      tile: 0x5a4e48,
+    }, 2.6, 1.6)],
+    [-7916.38, box({
+      wall: 0x8a8779, trim: 0xf1f1ee, door: 0xeeeeea, lights: 0x2e3238, gable: 1, end: 0x8a8779, tile: 0x5a4e48,
+    }, 1.8, 1.5)],
+  ],
+  '0075147': [
+    [-7915.58, box({
+      wall: 0xd5cfbc, lower: 0xb5aea2, trim: 0xf3f2ee, door: 0xb5aea2, garage: false, wing: 1, tile: 0x5a5350,
+      plants: [1, 2.4, 3.8],
+    }, 2.6, 1.5)],
+    [-7917.18, box({
+      wall: 0xb5aea2, trim: 0xf3f2ee, door: 0xeeeeea, lights: 0x2e3238, shutters: 0xf1f0ec, shelf: 1,
+      fascia: 0xe9e6dc,
+    }, 1.2, 1.4)],
+  ],
 }
