@@ -213,3 +213,7 @@ Compared [41st Avenue](https://www.mapillary.com/app/?pKey=286425832954403) and 
 ### West side of 43rd Avenue south of Kirkham
 
 [Photo](https://www.mapillary.com/app/?pKey=180926097226018) by bhousel on September 13, 2016, Mapillary CC BY-SA 4.0. The 0037781 view shows the lilac house 0030282 on the right. Added its garage lights and brick edging. Shortened paving on the west row by an estimated 3.75 m to clear the road. Individual setbacks and current landscaping remain open.
+
+### East side of 44th below Kirkham
+
+[Photo](https://www.mapillary.com/app/?pKey=917522172365110) by bhousel on September 13, 2016, Mapillary CC BY-SA 4.0. Matched the pale pink stucco and continuous rose paving at 0065387. The tree obscures part of the house and the garage was open, leaving its door finish unknown.

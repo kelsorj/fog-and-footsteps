@@ -3,8 +3,11 @@ import { arch, archedLight, bow, iron, ivory, panel, point, railing, roundel, sh
 import { type Access } from './portalSteps'
 import { block, projection } from './surveyDetails'
 import { avenueSteps, garageArch, roomRoof, streetShell, turningSteps } from './rowHouse'
+import { driveway } from './forestView'
 import { pairDrive, pairEntry, sideDoor, type PairHouse } from './avenuePair'
 import { recordProfile } from './surveyLevels'
+
+const rosePaving = 0xa96460
 
 type Home = PairHouse & {
   style: 'primrose' | 'cloud' | 'wine' | 'moss' | 'salmon' | 'charcoal' | 'oriel' | 'cream' |
@@ -38,7 +41,7 @@ const homes = new Map<string, Home>([
     paint: 0xe4d4b4, roof: 'gable', eave: 31.15, peak: 32.13, door: 5.84, garage: 3.38, cut: 3.6, reach: 7.8,
     enamel: 0x39302a, span: 2.64, width: 1.34, recess: 4.67 }],
   ['0065387', { anchor: -8779.08, count: 6, edge: 2, end: 5, outline: 'plain', style: 'sunburst', trim: 0x9a463a,
-    paint: 0xd99887, roof: 'gable', eave: 31.32, peak: 33.34, door: 1.13, garage: 4.11, cut: 4.3, reach: 7.8,
+    paint: 0xe6bfba, roof: 'gable', eave: 31.32, peak: 33.34, door: 1.13, garage: 4.11, cut: 4.3, reach: 7.8,
     enamel: 0x412f2c, span: 2.72, width: 1.34, recess: 2.59 }],
   ['0082664', { anchor: -8780.31, count: 6, edge: 2, end: 5, outline: 'plain', style: 'diamond', trim: 0xf9f7f1,
     paint: 0xf5f1ed, roof: 'gable', eave: 31.42, peak: 32.46, door: 6.41, garage: 3.2, cut: 5.3, reach: 7.35,
@@ -183,7 +186,8 @@ function passage(w: Wall, h: Home, parts: Part[], near: boolean, access?: Access
   const spring = foot + rise + 2.02
   if (!straight) block(w, parts, door, width + 0.22, 0.04, 0.28, spring + 0.74, eave - 1.35, paint)
   avenueSteps(wall, h, y, 3.93, recess, near, access, door < 2 ? -1 : 1,
-    ['sunburst', 'coral', 'apricot'].includes(style) ? 0x9f5146 : 0x95867b)
+    ['sunburst', 'coral', 'apricot'].includes(style) ? 0x9f5146 : 0x95867b,
+    style === 'sunburst' ? rosePaving : undefined)
   if (!near) return
   if (straight) {
     arch(wall, door, y, 0.6, 1.92, 0.44, 0.095, paint, iron)
@@ -327,7 +331,7 @@ export const kirkham44EastSite = (id: string) => homes.has(id)
 export function kirkham44East(b: Batch, lot: Building, near: boolean, access?: Access) {
   const site = homes.get(lot.id)
   if (!site || lot.p.length !== site.count || lot.p[0][0] !== site.anchor) return
-  const h = { ...site, reach: site.reach - 2.31 }
+  const h = { ...site, reach: site.reach - 2.31, cut: site.style === 'sunburst' ? site.garage : site.cut }
   const { style, garage, eave, paint } = h
   const parts: Part[] = []
   const i = ['primrose', 'cloud', 'wine', 'moss', 'salmon'].indexOf(style)
@@ -351,7 +355,7 @@ export function kirkham44East(b: Batch, lot: Building, near: boolean, access?: A
   if (near) {
     const dark = ['wine', 'honey', 'cream', 'cross', 'coral', 'sunburst'].includes(style)
     const y = pairDrive(w, h, style === 'moss' ? 0xa29673 : h.enamel, dark || ['moss', 'sand', 'salmon', 'pink', 'mint', 'scallop'].includes(style) ? 0 : 2,
-      ['salmon', 'charcoal', 'coral', 'pink'].includes(style) ? 0xa35949 : style === 'scallop' ? 0x678474 : 0xbeb5a7)
+      style === 'sunburst' ? rosePaving : ['salmon', 'charcoal', 'coral', 'pink'].includes(style) ? 0xa35949 : style === 'scallop' ? 0x678474 : 0xbeb5a7)
     if (style === 'wine') windowPane(w, garage - 0.35, y + 1.34, 1.14, 0.34, 1, 0.15, h.enamel)
     if (style === 'cloud' || style === 'moss') {
       const x = style === 'cloud' ? garage + 0.41 : garage
@@ -371,6 +375,13 @@ export function kirkham44East(b: Batch, lot: Building, near: boolean, access?: A
       w.ledge(h.enamel, garage, y + 1.09, 0.082, 2.21, 0.19, 0.14)
     }
     if (style === 'sunburst') {
+      // 917522172365110 shows continuous rose paving to the side wall.
+      const half = (h.span + 0.27) / 2
+      const left = h.door + h.width / 2, right = w.len
+      const gap = garage - half - left
+      driveway(w, left + gap / 2, left + gap / 2, h.reach, rosePaving, gap)
+      const side = right - garage - half
+      driveway(w, right - side / 2, right - side / 2, h.reach, rosePaving, side)
       const bottom = b.at(...point(w, garage, 0))
       w.face('flat', 0x1a1717, garage - 1.36, bottom, 2.72, 2.19, 0.18)
     }

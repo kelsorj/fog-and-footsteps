@@ -20,6 +20,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750352014000',
+    image: 'kirkhamrose',
+    title: '44th Avenue south of Kirkham',
+    note: 'Matched the pale pink facade and continuous rose paving.',
+    walk: './#walk--8805_2417_0065387',
+    shot: '917522172365110',
+  },
+  {
+    code: '060750352014000',
     image: 'kirkhamdrives',
     title: '43rd Avenue south of Kirkham',
     note: 'Cleared the road of driveway paving and added brick edging and lights.',
