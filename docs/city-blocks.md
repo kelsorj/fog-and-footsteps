@@ -217,3 +217,7 @@ Compared [41st Avenue](https://www.mapillary.com/app/?pKey=286425832954403) and 
 ### East side of 44th below Kirkham
 
 [Photo](https://www.mapillary.com/app/?pKey=917522172365110) by bhousel on September 13, 2016, Mapillary CC BY-SA 4.0. Matched the pale pink stucco and continuous rose paving at 0065387. The tree obscures part of the house and the garage was open, leaving its door finish unknown.
+
+### East side of 44th Avenue south of Ortega
+
+[Photo](https://www.mapillary.com/app/?pKey=469928187569196) by bhousel on September 13, 2016, Mapillary CC BY-SA 4.0. Replaced the crossed balcony rails with a single central diamond and rectangular side panels at 0046519. Raised and widened the canopy at 0115667. Current tree shape and precise balcony dimensions remain open.

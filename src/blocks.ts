@@ -19,6 +19,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750352012006',
+    image: 'ortegadiamond',
+    title: '44th Avenue south of Ortega',
+    note: 'Rebuilt the diamond balcony rail and reshaped the neighboring tree.',
+    walk: './#walk--8896_3265_0046519',
+    shot: '469928187569196',
+  },
+  {
     code: '060750352014000',
     image: 'kirkhamrose',
     title: '44th Avenue south of Kirkham',

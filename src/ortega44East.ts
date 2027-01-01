@@ -148,8 +148,22 @@ export function ortega44East(b: Batch, lot: Building, near: boolean) {
     }
     if (pink || wine || mint || cedar || style === 'beige') quoins(l, y, paint)
     if (violet || white || style === 'custard') railing(l, y + 0.12, trim)
-    else if (high) balcony(l, pink || smoke ? 3.28 : 2.74, y + 0.16, fan ? ivory : trim,
-      gray || lilac || pearl || fan || olive)
+    else if (fan) {
+      // 469928187569196 shows one diamond between rectangular side panels.
+      l.ledge(ivory, mid, y + 0.09, 2.98, 0.13, 0.62, 0.27)
+      l.ledge(ivory, mid, y + 0.98, 2.98, 0.08, 0.08, 0.55)
+      for (const side of [-1, 1]) {
+        for (const dx of [0.48, 0.96, 1.44]) {
+          const u = mid + side * dx
+          l.ledge(ivory, u, y + 0.57, 0.064, 0.86, 0.07, 0.55)
+          l.ledge(ivory, u, y - 0.04, 0.085, 0.15, 0.55, 0.24)
+        }
+        l.ledge(ivory, mid + side * 0.96, y + 0.58, 0.96, 0.06, 0.07, 0.55)
+        for (const dy of [0.16, 0.98])
+          b.rod(ivory, l.pt(mid, y + dy, 0.55), l.pt(mid + side * 0.48, y + 0.57, 0.55), 0.064)
+      }
+    } else if (high) balcony(l, pink || smoke ? 3.28 : 2.74, y + 0.16, trim,
+      gray || lilac || pearl || olive)
     if (h.roof === 'gable') {
       const color = pearl || gray ? 0xe3ded4 : lilac ? 0x9c9ebb : 0x443632
       for (const sign of [1, -1])
@@ -190,7 +204,17 @@ export function ortega44East(b: Batch, lot: Building, near: boolean) {
       const radius = 0.84 * Math.sqrt(1 - (j / 9) ** 2)
       w.ledge(0x244c47, door, floor + 2.24 + j * 0.078, 2 * radius, 0.093, radius, radius * 0.47)
     }
-    if (violet || white || cedar) garden(w, cedar ? 7.38 : door - 1.35, cedar ? 5.22 : violet ? 4.11 : 2.67)
+    if (violet || white) garden(w, door - 1.35, violet ? 4.11 : 2.67)
+    if (cedar) {
+      const ground = b.at(...point(w, 7.38, 1.35))
+      b.post(0x554335, ...w.pt(7.38, ground - 0.16, 1.35), 4.38, 0.16)
+      for (const side of [-1, 0, 1]) {
+        const x = 7.54 + side * 1.04
+        b.rod(0x554335, w.pt(7.38, ground + 3.24, 1.35), w.pt(x, ground + 4.55, 1.35), 0.13)
+        b.solid('crown', 0x303c29, ...w.pt(x, ground + 4.85 - side * 0.21, 1.35), 1.96, 1.46, 2.08)
+      }
+      shrub(w, 0.17, 0.96, 0.85)
+    }
     if (cocoa || white || blue || ochre || wine || canopy || style === 'iron')
       for (const sign of [-1, 1]) {
         const x = door + 1.37 * sign
