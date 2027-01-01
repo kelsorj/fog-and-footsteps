@@ -24,6 +24,22 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750353006001',
+    image: 'pachecorose',
+    title: '43rd Avenue south of Pacheco',
+    note: 'Matched the rose stucco, garage windows and shrubs flanking the entry.',
+    walk: './#walk--8823_3514_0141839',
+    shot: '4208345672542200',
+  },
+  {
+    code: '060750353006001',
+    image: 'pachecoivory',
+    title: '43rd Avenue south of Pacheco',
+    note: 'Corrected the cream garage door to three panel columns.',
+    walk: './#walk--8828_3564_0141572',
+    shot: '258737379328834',
+  },
+  {
+    code: '060750353006001',
     image: 'pachecoclay',
     title: '42nd Avenue south of Pacheco',
     note: 'Separated the brown upper story from the cream base and restored the three-column garage panels.',

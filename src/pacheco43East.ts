@@ -55,8 +55,8 @@ const homes = new Map<string, PairHouse>([
     paint: 0xd7a589, roof: 'flat', eave: 28.76, peak: 29.4, door: 5.57, garage: 1.79, cut: 1.64, reach: 3.98,
     enamel: 0xf2dbbb, span: 2.65, width: 1.47, recess: 0.92 }],
   ['0141839', { anchor: -8803.75, count: 4, edge: 2, outline: 'plain', project: 'right', trim: 0xeedbd2,
-    paint: 0xbf7871, roof: 'hip', eave: 28.81, peak: 29.93, door: 5.66, garage: 1.8, cut: 2.1, reach: 3.94,
-    enamel: 0xb9675e, span: 2.72, width: 1.52, recess: 0.33 }],
+    paint: 0xaf777c, roof: 'hip', eave: 28.81, peak: 29.93, door: 5.66, garage: 1.8, cut: 2.1, reach: 3.94,
+    enamel: 0xa76c70, span: 2.72, width: 1.52, recess: 0.33 }],
   ['0062289', { anchor: -8804.83, count: 12, edge: 10, outline: 'plain', project: 'right', trim: 0xeee4d7,
     paint: 0xaf9f78, roof: 'flat', eave: 28.87, peak: 29.58, door: 5.63, garage: 1.9, cut: 1.48, reach: 4.02,
     enamel: 0x715d4a, span: 2.58, width: 1.49, recess: 0.28 }],
@@ -139,7 +139,15 @@ export function pacheco43East(b: Batch, lot: Building, near: boolean) {
     const infill = [pacheco, mint, gray, tile, quintara, pink].includes(id) ? paint
       : id === rail ? 0xe0d6be : id === ochre ? 0xc58a43 : id === garden ? 0x722626 : h.enamel
     const lights = [rail, gray, mint, white, ochre, blush, buff, grid, garden, quintara].includes(id)
-    const base = pairDrive(w, h, infill, lights ? id === white ? 1 : 2 : 0)
+    const base = pairDrive(w, h, infill, lights ? id === white ? 1 : 2 : 0, 0xb9af9e, id === cream ? 3 : 2)
+    if (id === salmon) {
+      for (const dx of [-0.38, 0.38]) {
+        const x = h.garage + dx
+        w.b.quad('flat', iron, w.pt(x - 0.14, base + 1.62, 0.17), w.pt(x + 0.14, base + 1.62, 0.17),
+          w.pt(x + 0.23, base + 1.86, 0.17), w.pt(x - 0.23, base + 1.86, 0.17))
+      }
+      shrub(w, w.len - 0.61, 0.91, 1.88)
+    }
     if (id === pink || id === blue || id === ivoryHouse) fanlights(w, h, base, id === pink ? 4 : id === blue ? 3 : 2)
     if (id === tile || id === garden || id === quintara) {
       garageArch(w, door, width, base, paint)
@@ -163,7 +171,7 @@ export function pacheco43East(b: Batch, lot: Building, near: boolean) {
       const span = wide ? 2.31 : 1.85
       const frame = id === ochre || id === stripe ? ivory : trim
       windowPane(side, mid, y + (wide ? 0 : 0.18), span, wide ? 1.96 : 1.58, wide ? 3 : 2, 0.071, frame)
-      if (wide && ![blush, tile, buff, terrace].includes(id) || [gray, ochre, pink].includes(id))
+      if (wide && ![blush, tile, buff, terrace, salmon].includes(id) || [gray, ochre, pink].includes(id))
         side.ledge(frame, mid, y + 0.48, span, 0.057, 0.05, 0.155)
       if (id === grid || id === green && side === r) {
         for (let j = 1; j < 11; j++)
@@ -220,7 +228,7 @@ export function pacheco43East(b: Batch, lot: Building, near: boolean) {
         b.quad('flat', 0x778749, at(a, 0.2), at(a, h.reach), at(end, h.reach), at(end, 0.2))
     }
     if ([green, ochre, blush, buff, salmon, peakHouse, quintara].includes(id))
-      shrub(w, l.len, 1.02, id === blush || id === salmon ? 1.51 : 0.91)
+      shrub(w, l.len, 1.02, id === salmon ? 1.88 : id === blush ? 1.51 : 0.91)
     if (id === pacheco || id === quintara) {
       const flank = new Wall(b, ...p[1], ...p[2])
       for (const x of [1.1, flank.len / 2, flank.len - 1.19])

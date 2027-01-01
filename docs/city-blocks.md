@@ -421,3 +421,7 @@ Compared [41st Avenue](https://www.mapillary.com/app/?pKey=286425832954403) and 
 ### Brown stucco house on 42nd Avenue, 0141285
 
 [Front](https://www.mapillary.com/app/?pKey=501618141018806) and [garage view](https://www.mapillary.com/app/?pKey=910444276199332) by bhousel, September 13, 2016, Mapillary CC BY-SA 4.0. Matched the tile strip and paired parapet posts between the gray gable and yellow home. Changed the ground floor and garage panels to cream and added a third garage column. Colors are approximate. Planting and camera alignment remain open.
+
+### East side of 43rd Avenue south of Pacheco
+
+[Rose house](https://www.mapillary.com/app/?pKey=4208345672542200) and [cream house](https://www.mapillary.com/app/?pKey=258737379328834) by bhousel, September 13, 2016, Mapillary CC BY-SA 4.0. Identified the rose home to the right of the tile parapet in the offset photo. Added two small trapezoidal garage windows, paired entry shrubs and a simpler upper window. Adjusted the cream garage to three columns. Shrub dimensions and stucco colors are estimates. The lower rose door is partly hidden by a parked vehicle.
