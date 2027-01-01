@@ -1428,4 +1428,108 @@ export const lakeshoreRows: Record<string, [number, RowFront, number?][]> = {
     wall: 0xe8decb, trim: 0x4a4038, door: 0x3e3a38, single: 1, double: true, wing: -1, eave: 1.8, blank: -1,
     hip: true, tile: 0x7a5e4c, shutters: 0x4a4038, windows: [[2.4, 1.6], [3.2, 1.7]],
   }]],
+  // Block 060750331004012, between Clearfield and Westmoorland Drives from
+  // Ocean Avenue to Eucalyptus Drive. Westmoorland Drive, west side, north
+  // to south, from the 2016 drive: the right camera in 527767734916445,
+  // 2610442215919766, 833727924164182, 3946576622093253 and 284843986632881,
+  // the rear camera in 2258536480944821, 953152795454880, 1139142863270857
+  // and 316929620014220, and the forward camera in 277335384106220. Four
+  // of the right-camera frames are filed 6 to 11 m north of what is at their
+  // centre, so the row was counted from both ends and matched by house
+  // number: the address points of OpenStreetMap put 111 to 191 on the nine
+  // footprints between the corner houses, and 181 is painted on the kerb
+  // before the beige house. The row faces east, so each wall starts at its
+  // south end.
+  // 111, cream under a hipped roof with brown edges. Its north part and the
+  // second garage door are seen only in the 2024 panorama 1056674096109769.
+  '0069548': [
+    [-8147.34, box({
+      wall: 0xf0ecc8, trim: white, door: 0xf2f0e2, lights: 0x2a2e36, hip: true, tile: 0x5c5c5e, fascia: 0x4a3c36,
+      plants: [0.4],
+    }, 1.4, 1.7)],
+    [-8146.41, box({
+      wall: 0xf0ecc8, trim: white, door: 0xf2f0e2, lights: 0x2a2e36, hip: true, tile: 0x5c5c5e, fascia: 0x4a3c36,
+      shelf: 1, plants: [4.3],
+    }, 2.6, 1.4)],
+  ],
+  // 121. The posts before its recessed south window are not drawn.
+  '0066904': [[-8147.82, {
+    wall: 0xe3e5a3, trim: white, door: 0xe9ebb4, frame: white, lights: 0x23262c, bay: 1, fascia: white, shelf: -1,
+    windows: [[2.4, 1.5], [2.4, 1.5]], plants: [0.5, 3.95, 7.4],
+  }]],
+  // 131: boards over one garage on the south wall, and a stucco bay under a
+  // gable over the other on the north wall, half a metre forward.
+  '0061183': [
+    [-8149.48, box({
+      wall: 0x9aa3ae, trim: white, door: 0xb6bcc2, frame: white, lights: 0x23262c, shelf: 1, fascia: 0x5a4c48,
+    }, 1.3, 1.5)],
+    [-8148.53, box({
+      wall: 0x9aa3ae, trim: white, door: 0xb6bcc2, frame: white, lights: 0x23262c, bay: 1, gable: 1, end: 0xa4acb4,
+      tile: 0x4e5054,
+    }, 2.6, 1.5)],
+  ],
+  // 141, seen only along the street. Its quoins are not drawn.
+  '0061622': [[-8150.43, {
+    wall: 0xa7a38a, trim: 0xf1efe6, door: 0xb9b7a6, frame: 0xe6e4d8, lights: 0x8a8c86, bay: 1, hip: true,
+    tile: 0x66645e, glass: 0x2e3034, windows: [[1.4, 1.7], [2.4, 1.7]],
+  }]],
+  // 151, seen only along the street: a tan bay under a brown shingled roof
+  // stands 2.9 m forward on the north, and a hedge hides the ground floor of
+  // the part behind it, so its garage door is a guess. The finials and the
+  // shaped parapet are not drawn.
+  '0100085': [
+    [-8154.37, box({
+      wall: 0xdcc29c, trim: 0xf1efe6, door: 0xd2b890, hip: true, steep: true, tile: 0x604038, shutters: 0xb4583c,
+    }, 1.2, 1.4)],
+    [-8151.13, box({
+      wall: 0xdcc29c, trim: 0xf1efe6, door: 0xdcc29c, garage: false, wing: 1, eave: 1.5, tile: 0x604038,
+    }, 1.6, 1.5)],
+  ],
+  // 161: a gabled part over the garage, and a low wing 3.2 m forward on
+  // the north behind a hedge.
+  '0090720': [
+    [-8155.61, box({
+      wall: 0xd8d4c8, trim: white, door: 0xecebe2, lights: 0x23262c, gable: 1, end: 0xe2e0d6, tile: 0x5c4a40,
+      shutters: 0xe8e6dc, shelf: 1,
+    }, 1.4, 1.5)],
+    [-8152.02, box({
+      wall: 0xd4d0c4, trim: white, door: 0xd4d0c4, garage: false, wing: 1, eave: 1.2, tile: 0x5c4a40,
+      plants: [0.7, 2, 3.3],
+    }, 2.4, 1.5)],
+  ],
+  // 171: a flagstone garage storey. The slanted roof fins are not drawn.
+  '0054002': [[-8152.8, {
+    wall: 0xe2cebc, lower: 0xcfa88e, trim: 0xa09086, door: 0xf0dcc8, frame: 0xa89a90, lights: 0x2a2e36, bay: 1,
+    fascia: 0xe6dccc, shelf: 1, windows: [[2.3, 1.5], [2.9, 1.6]],
+  }]],
+  // 181. A bougainvillea climbs where the two walls meet.
+  '0073465': [
+    [-8154.21, box({
+      wall: 0xe6d9c6, trim: 0x9c9088, door: 0xf1ecdc, lights: 0x2a2e36, fascia: 0xdcd0bc, plants: [3.2],
+    }, 1.9, 1.5)],
+    [-8152.99, box({
+      wall: 0xe6d9c6, trim: 0x9c9088, door: 0xf1ecdc, lights: 0x2a2e36, bay: 1, fascia: 0xdcd0bc,
+    }, 2.8, 1.6)],
+  ],
+  // 191: brown boards over two brown garage doors. Its stone piers are not
+  // drawn.
+  '0091275': [
+    [-8155.43, box({
+      wall: 0x75645a, trim: white, door: 0x6c5c52, frame: white, lights: 0x3c3836, fascia: white,
+    }, 2.4, 1.5)],
+    [-8154.4, box({
+      wall: 0x75645a, trim: white, door: 0x6c5c52, frame: white, lights: 0x3c3836, bay: 1, fascia: white,
+    }, 2.6, 1.5)],
+  ],
+  // The corner house at Eucalyptus Drive: its Westmoorland walls only. The
+  // garage stood open in the photographs, so its door is a guess.
+  '0033989': [
+    [-8161.17, box({
+      wall: 0xa9abb9, trim: 0x4e5676, door: 0xa9abb9, garage: false, wing: -1, eave: 1.1, tile: 0x5a5a58,
+      plants: [0.8, 2.2, 3.6],
+    }, 2.8, 1.5)],
+    [-8161.33, box({
+      wall: 0xa9abb9, trim: 0x4e5676, door: 0x9a9caa, hip: true, tile: 0x5a5a58, shutters: 0x4e5676, rail: 1, iron,
+    }, 1.3, 1.6)],
+  ],
 }
