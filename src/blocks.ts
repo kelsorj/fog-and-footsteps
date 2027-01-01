@@ -20,6 +20,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750354001011',
+    image: 'aquapair',
+    title: 'Blue and aqua homes on 48th',
+    note: 'Separated two neighboring facades and restored both garages.',
+    walk: './#walk--9336_3829_0138258',
+    shot: '616765459721839',
+  },
+  {
+    code: '060750354001011',
     image: 'riverahouse',
     title: '48th Avenue south of Rivera',
     note: 'Added pale siding, shutters, a chimney, garage and stair detail.',

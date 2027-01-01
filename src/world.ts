@@ -1640,7 +1640,7 @@ function architecture(
         (quintara43EastSite(id) ? quintara43East(batch, item, near,
           near ? { walker: world, colliders: entry.colliders } : undefined) : undefined) ??
         (rivera43EastSite(id) ? rivera43East(batch, item, near) : undefined) ??
-        (id === '0041416' ? rivera48House(batch, item, near) : undefined) ??
+        ((id === '0041416' || id === '0141661' || id === '0138258') ? rivera48House(batch, item, near) : undefined) ??
         (rivera43WestSite(id) ? rivera43West(batch, item, near,
           near ? { walker: world, colliders: entry.colliders } : undefined) : undefined) ??
         (santiago43WestSite(id) ? santiago43West(batch, item, near,
