@@ -108,7 +108,11 @@ function yard(w: Wall, parts: Part[], h: PairHouse, id: string, near: boolean) {
   if (id === corner || id === celery || id === sage || id === twins) {
     const x = id === celery ? w.len - 0.41 : id === sage ? 3.94 : id === corner ? 1.12 : 3.52
     const depth = id === corner ? 5.28 : 2.81
-    block(w, parts, x, 0.58, -depth, 0.63, eave - 0.12, peak + 0.41, 0xd2c7ad)
+    if (id === twins) {
+      block(w, parts, x, 0.74, -1.24, 0.73, eave - 0.12, peak + 0.63, h.paint)
+      block(w, parts, x, 0.86, -1.24, 0.84, peak + 0.63, peak + 0.76, ivory)
+      block(w, parts, x, 0.41, -1.24, 0.43, peak + 0.76, peak + 0.94, iron)
+    } else block(w, parts, x, 0.58, -depth, 0.63, eave - 0.12, peak + 0.41, 0xd2c7ad)
   }
   if (!near) return
   if (id === slate) {
@@ -176,9 +180,14 @@ function windows(w: Wall, l: Wall, r: Wall, h: PairHouse, id: string) {
 function openings(w: Wall, h: PairHouse, id: string) {
   const { door, garage, enamel, span } = h
   const fill = id === corner || id === ocher ? h.paint : id === pink ? 0xd5b3aa :
-    [slate, wheat, twins].includes(id) ? 0xdad2bd : enamel
+    [slate, wheat].includes(id) ? 0xdad2bd : enamel
   const lights = [slate, bright, chalk, moss, ivoryBay, taupe, rose].includes(id) ? 2 : 0
-  const y = pairDrive(w, h, fill, lights, id === pink || id === wheat || id === twins ? 0xa46a5d : 0xbfb5a4)
+  const y = pairDrive(w, h, fill, lights, id === pink || id === wheat ? 0xa46a5d : 0xbfb5a4)
+  if (id === twins && h !== northTwin) {
+    for (const x of [garage - 0.62, garage + 0.62])
+      w.b.quad('flat', iron, w.pt(x - 0.21, y + 1.7, 0.16), w.pt(x, y + 1.51, 0.16),
+        w.pt(x + 0.21, y + 1.7, 0.16), w.pt(x, y + 1.89, 0.16))
+  }
   const style = [gold, rose, ocher, ivoryBay, pink, ortega, taupe].includes(id) ? 'cross' :
     [corner, slate, bright, moss, wheat].includes(id) || h === northTwin ? 'round' :
       [plum, sage, lime, twins, primrose, cream].includes(id) ? 'point' : 'bars'

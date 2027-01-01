@@ -449,3 +449,7 @@ Compared [41st Avenue](https://www.mapillary.com/app/?pKey=286425832954403) and 
 ### East side of 43rd Avenue south of Ortega
 
 [Front garden at 0046329](https://www.mapillary.com/app/?pKey=2915624392091386) by bhousel, September 13, 2016, Mapillary CC BY-SA 4.0. Added brick paving on both sides of the entry walk, a low hedge and vent slats, and corrected the panel counts on both visible garage doors. Bed widths and hedge height remain estimates. The car obscures part of the neighboring garage.
+
+### 42nd Avenue south of Noriega
+
+[Joined parcel](https://www.mapillary.com/app/?pKey=128385349278713) and [next angle](https://www.mapillary.com/app/?pKey=303041937943431) by bhousel, September 13, 2016, Mapillary CC BY-SA 4.0. Restored two pale chimney stacks with caps and replaced red paving with concrete. Added two diamond windows to the tan garage. The lower panels are partly obscured and stack heights are approximate.

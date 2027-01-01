@@ -23,6 +23,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750351024006',
+    image: 'noriega42twins',
+    title: '42nd Avenue south of Noriega',
+    note: 'Corrected two chimney stacks, garage finishes and paving on the joined parcel.',
+    walk: './#walk--8687_3078_0020858',
+    shot: '128385349278713',
+  },
+  {
     code: '060750351024007',
     image: 'ortega43garden',
     title: '43rd Avenue south of Ortega',
