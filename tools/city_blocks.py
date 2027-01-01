@@ -109,7 +109,13 @@ if __name__ == '__main__':
     mode = parser.add_mutually_exclusive_group()
     mode.add_argument('--retry', action='store_true')
     mode.add_argument('--alternate', action='store_true')
+    parser.add_argument('--agent', choices=['Codex', 'Claude'])
     args = parser.parse_args()
+    if args.agent and args.block:
+        owners = json.loads(Path('docs/tract-owners.json').read_text())
+        owner = owners.get(args.block[:11], 'Unassigned')
+        if owner != args.agent:
+            parser.error(f'{args.block} belongs to {owner}')
     if args.block:
         stage(args.block, args.start, args.count, args.retry, args.alternate)
     else:

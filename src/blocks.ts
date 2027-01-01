@@ -1,3 +1,4 @@
+import tractOwners from '../docs/tract-owners.json'
 import openReviews from '../docs/block-reviews.json'
 import signoffs from '../docs/block-signoffs.json'
 import { loadIndex } from './auditIndex'
@@ -14,6 +15,9 @@ import {
   type Streets,
 } from './blockAudit'
 import { verifiedStreet, differences, inspected, obstructed } from './visualAudit'
+
+const owners: Record<string, string> = tractOwners
+const owner = (code: string) => owners[code.slice(0, 11)] ?? 'Unassigned'
 
 const reviews: Record<string, { name: string; checked: string; open: string; evidence: string; place?: string }> =
   openReviews
@@ -9556,7 +9560,7 @@ async function start() {
         node('b', streets.slice(0, 2).join(' · ') + (streets.length > 2 ? ' …' : '')),
         node(
           'small',
-          b.code + ' · ' + (b.code.startsWith('06081') ? 'San Mateo County' : (b.rows[0]?.district ?? 'San Francisco')),
+          owner(b.code) + ' · ' + b.code + ' · ' + (b.code.startsWith('06081') ? 'San Mateo County' : (b.rows[0]?.district ?? 'San Francisco')),
         ),
       )
       button.append(
@@ -9569,7 +9573,7 @@ async function start() {
       }
       results.append(button)
     }
-    el('selected').textContent = block ? 'Block ' + selected : 'No matching blocks'
+    el('selected').textContent = block ? owner(selected) + ' · Block ' + selected : 'No matching blocks'
     el('summary').textContent = block
       ? (block.rows.length
           ? block.passed +
@@ -9648,6 +9652,7 @@ async function start() {
         return false
       const match =
         !q ||
+        owner(b.code).toUpperCase() === q ||
         b.code.includes(q) ||
         b.nodes?.some((id) => id === q || sites.nodes[id].streets.includes(q)) ||
         reviews[b.code]?.name.toUpperCase().includes(q) ||
