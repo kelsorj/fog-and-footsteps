@@ -468,4 +468,8 @@ Compared [41st Avenue](https://www.mapillary.com/app/?pKey=286425832954403) and 
 
 ### 44th Avenue south of Taraval
 
-[West frontage](https://www.mapillary.com/app/?pKey=1114726632541081) and [next angle](https://www.mapillary.com/app/?pKey=520079695838264) by bhousel, September 13, 2016, Mapillary CC BY-SA 4.0. Trimmed private paving by an estimated 3.6 m while preserving driveway angles and stair runs. Camera offsets and individual setbacks remain open.
+[West frontage](https://www.mapillary.com/app/?pKey=3002432640028778) and [next angle](https://www.mapillary.com/app/?pKey=520079695838264) by bhousel, September 13, 2016, Mapillary CC BY-SA 4.0. Trimmed private paving by an estimated 3.6 m while preserving driveway angles and stair runs. Camera offsets and individual setbacks remain open.
+
+### 43rd Avenue south of Taraval
+
+[Sage house](https://www.mapillary.com/app/?pKey=931613894049248) by bhousel, September 13, 2016, Mapillary CC BY-SA 4.0. Added the narrow planted strip between the driveway and walk, three wall lights and cooler stucco. The camera is offset. Spacing and colors are approximate.

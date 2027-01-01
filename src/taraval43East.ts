@@ -63,7 +63,7 @@ const homes = new Map<string, PairHouse>([
     paint: 0xb3b8bf, roof: 'gable', eave: 33.2, peak: 34.48, door: 1.76, garage: 4.95, cut: 4.27, reach: 3.91,
     enamel: 0xf8f7f4, span: 2.23, width: 1.52, recess: 0.18 }],
   ['0102516', { anchor: -8902.75, count: 8, edge: 0, outline: 'plain', trim: 0xfcfcfa,
-    paint: 0x9b9780, roof: 'flat', eave: 33.4, peak: 34.03, door: 5.78, garage: 1.91, cut: 1.31, reach: 4.18,
+    paint: 0x939586, roof: 'flat', eave: 33.4, peak: 34.03, door: 5.78, garage: 1.91, cut: 1.31, reach: 4.18,
     enamel: 0xf4f0e6, span: 2.47, width: 1.17, recess: 0.14 }],
 ])
 
@@ -129,7 +129,19 @@ function house(b: Batch, lot: Building, parts: Part[], h: PairHouse, near: boole
   const floor = pairDrive(w, id === white ? { ...h, enamel: ivory } : h, infill, light ? 2 : 0)
   if (id === gray) w.face('flat', iron, garage - h.span / 2 + 0.08, floor, h.span - 0.16, 2.18, 0.14)
   if (id === stepped) fanlights(w, h, floor, 2)
-  if (id === sage) windowPane(w, garage, floor + 1.69, 2.19, 0.38, 8, 0.124)
+  if (id === sage) {
+    windowPane(w, garage, floor + 1.69, 2.19, 0.38, 8, 0.124)
+    driveway(w, 3.61, 3.28, h.reach, 0x705448, 0.42)
+    for (const distance of [1.38, 3.47]) {
+      const u = 3.61 - 0.33 * distance / h.reach
+      const ground = w.b.at(...point(w, u, distance))
+      w.b.solid('crown', 0x465033, ...w.pt(u, ground + 0.25, distance), 0.46, 0.49, 0.55)
+    }
+    for (const [u, height] of [[garage, 2.39], [door - 0.94, 1.96], [door + 0.94, 1.96]]) {
+      w.ledge(iron, u, floor + height, 0.13, 0.31, 0.14, 0.09)
+      w.ledge(ivory, u, floor + height, 0.092, 0.16, 0.08, 0.17)
+    }
+  }
   const at = panel(w, 0, w.len, -(h.recess ?? 0))
   if ([lemon, gray, white, brown, sage, dutch].includes(id)) {
     entry(at, door, width - 0.025, 2.19, id === sage || id === dutch ? ivory : 0x756760)

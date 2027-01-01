@@ -23,6 +23,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750353005001',
+    image: 'taraval43sage',
+    title: '43rd Avenue south of Taraval',
+    note: 'Added a planted strip, wall fixtures and cooler sage stucco.',
+    walk: './#walk--8909_4366_0102516',
+    shot: '931613894049248',
+  },
+  {
     code: '060750354004004',
     image: 'taraval44drives',
     title: '44th Avenue south of Taraval',
