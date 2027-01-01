@@ -1,3 +1,4 @@
+import { apartmentFront, glassFront } from './fortyEighth'
 import { creamFront, eastPair, fortySeventh } from './fortySeventh'
 import { blueSiding, roseGable, yellowSiding } from './fortySixthSiding'
 import { countryClubFront, pairedGarageFront, lakeshoreCorner, countryClubBay } from './countryClub'
@@ -2013,6 +2014,14 @@ function architecture(
       continue
     }
     if (id === '0056781' && a[0] === -9201.69) roseGable(w, top, near)
+    if (id === '0028624' && a[0] === -9368.88) {
+      glassFront(w, base, top)
+      continue
+    }
+    if (id === '0008112' && a[0] === -9365.28) {
+      apartmentFront(w, base, top, near)
+      continue
+    }
     if (id === '0045086' && p[6]?.[0] === -9296.27 && i >= 6 && i <= 8) {
       creamFront(w, base, top, near, i)
       continue

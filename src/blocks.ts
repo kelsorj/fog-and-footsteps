@@ -19,6 +19,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750354003002',
+    image: 'glass48',
+    title: '48th Avenue window bands',
+    note: 'Added two glass window bands and garage, plus the arched entry and fire escape next door.',
+    walk: './#walk--9380_4247_0028624',
+    shot: '1707725093361183',
+  },
+  {
     code: '060750354003004',
     image: 'cream47',
     title: '47th Avenue cream house',
