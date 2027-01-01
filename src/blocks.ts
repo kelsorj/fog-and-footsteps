@@ -19,6 +19,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750353005000',
+    image: 'taravalbed',
+    title: '42nd Avenue south of Taraval',
+    note: 'Added the brick-edged gravel bed and trim over both windows.',
+    walk: './#walk--8807_4273_0053042',
+    shot: '374972297091931',
+  },
+  {
     code: '060750353005006',
     image: 'sloathedge',
     title: '42nd Avenue south of Wawona',

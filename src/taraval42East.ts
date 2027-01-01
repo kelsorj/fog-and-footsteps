@@ -184,8 +184,23 @@ function straightStair(w: Wall, h: PairHouse, id: string, parts: Part[], y: numb
     } else for (let j = 1; j <= 3; j++) shrub(w, 3.38, 1.31 + j, 0.68)
   }
   if (id === pink) {
-    driveway(w, door, door, h.reach, 0x92433b, 1.53)
-    for (const s of [-1, 1]) driveway(w, 4.31 + s * 0.91, 4.31 + s * 0.91, h.reach, 0x94342c, 0.11)
+    // 374972297091931 shows a brick ring in gravel between the stairs and drive.
+    for (const [u, length, level] of [[1, 1.32, 2.4], [x, 2.69, 2.49]])
+      face.ledge(trim, u, y + level, length, 0.12, 0.25, 0.12)
+    const brick = 0x923e32, end = h.reach - 0.13
+    const ground = (u: number, v: number) => {
+      const p = w.pt(u, 0, v)
+      p[1] = w.b.at(p[0], p[2]) + 0.12
+      return p
+    }
+    for (let i = 0; i < 6; i++) {
+      const a = 1.66 + (end - 1.66) * i / 6, b = 1.66 + (end - 1.66) * (i + 1) / 6
+      w.b.quad('flat', 0xe7dfcc, ground(1.71, a), ground(1.71, b), ground(4.19, b), ground(4.19, a))
+      for (const u of [1.71, 4.19]) w.b.rod(brick, ground(u, a), ground(u, b), 0.14, 'matte', 'box')
+    }
+    for (const v of [1.66, end]) w.b.rod(brick, ground(1.71, v), ground(4.19, v), 0.14, 'matte', 'box')
+    const ring = (i: number) => ground(2.95 + 0.72 * Math.cos(i * Math.PI / 6), 3.7 + 0.72 * Math.sin(i * Math.PI / 6))
+    for (let i = 0; i < 12; i++) w.b.rod(brick, ring(i), ring(i + 1), 0.17, 'matte', 'box')
   }
 }
 

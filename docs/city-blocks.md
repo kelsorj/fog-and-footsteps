@@ -201,3 +201,7 @@ Compared [41st Avenue](https://www.mapillary.com/app/?pKey=286425832954403) and 
 ### East side of 42nd Avenue south of Wawona
 
 [Photo](https://www.mapillary.com/app/?pKey=292444605681402) by bhousel on September 13, 2016, Mapillary CC BY-SA 4.0. Added the clipped hedge beside the entry walk and low white window guard above the garage at 0134418. Vehicles obscure the garage panels. Hedge dimensions are estimates.
+
+### East side of 42nd Avenue south of Taraval
+
+[Photo](https://www.mapillary.com/app/?pKey=374972297091931) by bhousel on September 13, 2016, Mapillary CC BY-SA 4.0. Added the brick border, inset ring and upper window trim at 0053042. Parked vehicles obscure the garage. The gravel bed dimensions are estimates.
