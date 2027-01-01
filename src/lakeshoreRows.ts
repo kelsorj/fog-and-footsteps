@@ -959,4 +959,236 @@ export const lakeshoreRows: Record<string, [number, RowFront, number?][]> = {
     wall: 0x5f6672, trim: 0xe4e4e0, door: 0xa9b0ba, fascia: 0xb9b9b5, rail: -1, iron: 0xb4b6b8,
     windows: [[2.4, 1.6], [2.8, 1.5]], plants: [4.4],
   }]],
+  // Block 060750331004010, south of Ocean Avenue between Gellert and
+  // Morningside Drives. Detached split-level houses: a two-storey part over
+  // the garage beside a one-storey wing, mostly on walls of their own.
+  // Morningside Drive, west side, north to south, from the left camera of
+  // the 2016 drive: 522776318715968, 294899499037343, 823471361882758,
+  // 912177239573873, 917928728957137, 311945353731314, 305895344271614,
+  // 461393078476533, 958360074909942, 202692878361434, 109178511228107,
+  // 1158495171243962, 959073284862648, 767343013968904 and 200134395256592.
+  // The row faces east, so each wall starts at its south end. The order was
+  // counted from the three-level navy house, the tallest footprint here.
+  '0020634': [
+    [-8298.74, box({
+      wall: 0xe6dfb8, lower: 0xdcc59c, trim: white, door: 0xecdcba, frame: white, lights: 0x5a5c60, double: true,
+      hip: true, tile: 0x4c4e54,
+    }, 2.4, 1.3)],
+    [-8296.36, box({
+      wall: 0xd8d1c2, trim: white, door: 0xd8d1c2, garage: false, wing: -1, eave: 1.7, tile: 0x4c4e54,
+      shutters: white, brick: 0xa87a62, plants: [0.8],
+    }, 2.4, 1.5)],
+  ],
+  // The garage stood open in the photograph, so its door is a guess.
+  '0015794': [
+    [-8297.44, box({ wall: 0x7c7478, trim: white, door: 0xdedcd8, double: true, hip: true, tile: 0x505258 }, 2.6, 1.4)],
+    [-8299.2, box({
+      wall: 0x837a7e, trim: white, door: 0x837a7e, garage: false, wing: -1, eave: 1.4, tile: 0x505258, shutters: white,
+      plants: [1, 2.4],
+    }, 2.4, 1.4)],
+  ],
+  '0019527': [
+    [-8302.01, box({
+      wall: 0xe4bfa8, trim: white, door: 0xeed9c8, frame: white, lights: 0x2c2e34, double: true, hip: true,
+      tile: 0x6e4a3e, rail: 1,
+    }, 2.2, 1.8)],
+    [-8299.59, box({
+      wall: 0xe4bfa8, trim: white, door: 0xe4bfa8, garage: false, wing: -1, eave: 1.7, tile: 0x6e4a3e,
+      plants: [0.7, 2, 3.3],
+    }, 2.2, 1.6)],
+  ],
+  '0016018': [
+    [-8300.53, box({
+      wall: 0xd0d0cd, trim: 0xf1f1ee, door: 0xa4abb6, lights: 0xdfe3e8, double: true, hip: true, steep: true,
+      tile: 0x55575c,
+    }, 2.4, 1.7)],
+    [-8301.54, box({
+      wall: 0xc8c8c5, trim: 0xf1f1ee, door: 0xc8c8c5, garage: false, wing: -1, eave: 1.3, tile: 0x55575c,
+      glass: 0x3a3f4a, plants: [0.8, 5.6],
+    }, 2.8, 1.5)],
+  ],
+  // Flat roofed. The south part is a metre lower.
+  '0019654': [
+    [-8301.93, box({
+      wall: 0xa99b8c, trim: white, door: 0xf0eee8, lights: 0x4a4c50, fascia: 0xd9d4cc, shelf: 1,
+    }, 2.8, 1.3)],
+    [-8303.59, box({
+      wall: 0xa99b8c, trim: white, door: 0xa99b8c, garage: false, wing: -1, eave: 1, tile: 0x8e8478,
+      plants: [1.2, 3.4],
+    }, 3.2, 1.7)],
+  ],
+  // Seen at the edges of 311945353731314 and 305895344271614.
+  '0021148': [
+    [-8306.48, box({
+      wall: 0xa99d8e, trim: white, door: 0xe9e6de, lights: 0x3a3c40, double: true, hip: true, tile: 0x4e5056,
+      shutters: white,
+    }, 1.6, 1.5)],
+    [-8304.55, box({
+      wall: 0xb6b2a2, trim: white, door: 0xb6b2a2, garage: false, wing: -1, eave: 1.6, tile: 0x4e5056, shutters: white,
+      glass: 0x2e3036, plants: [1, 4.2],
+    }, 2.2, 1.7)],
+  ],
+  // Three levels: navy boards over a dark garage door on the north, and on
+  // the south a white bay under the dormer.
+  '0016973': [
+    [-8307.42, box({
+      wall: 0x2b3044, trim: white, door: 0x24262e, frame: white, double: true, drop: 1.5, third: [],
+    }, 2.6, 1.3)],
+    [-8305.93, box({
+      wall: 0x2b3044, lower: 0xf0f0ee, upper: 0xf0f0ee, trim: white, door: 0xf0f0ee, glass: 0x34363c, garage: false,
+      bay: 1, drop: 1.5, third: [[1.6, 1]], brick: 0x8a4a3c,
+    }, 3.2, 1.9)],
+  ],
+  '0017214': [
+    [-8306.55, box({
+      wall: 0xd6d6d4, trim: 0xf3f3f0, door: 0xf1f1ee, double: true, hip: true, steep: true, tile: 0x55575c,
+      rail: 1, iron,
+    }, 2.2, 1.7)],
+    [-8307.82, box({
+      wall: 0xd6d6d4, trim: 0xf3f3f0, door: 0xd6d6d4, garage: false, wing: -1, eave: 1.3, tile: 0x55575c,
+      plants: [1.2, 2.6, 4],
+    }, 2.8, 1.5)],
+  ],
+  // One wall: the wing under its red-brown roof on the south half, one
+  // garage under the boards on the north.
+  '0018910': [[-8308.9, {
+    wall: 0xe0dcc2, trim: 0xf1efe2, door: 0xf3f3f0, single: 1, wing: -1, eave: 1.2, tile: 0x7a5346,
+    windows: [[3.4, 1.5], [2, 1.4]], plants: [1.4, 2.8, 4.2],
+  }]],
+  // Flat roofed. The south part with the picture window stands 2.9 m forward.
+  '0017066': [
+    [-8311.29, box({ wall: 0xcfc8b6, trim: white, door: 0xcbbfa6, double: true, fascia: 0xe9e6de }, 2.2, 1.2)],
+    [-8308.34, box({
+      wall: 0xc9c2b2, trim: white, door: 0xc9c2b2, garage: false, fascia: 0xe9e6de, brick: 0xb89a78,
+      plants: [0.8, 2.2, 3.6],
+    }, 3, 1.5)],
+  ],
+  '0016848': [
+    [-8309.12, box({
+      wall: 0xd9cfb8, trim: white, door: 0xf3f3f0, double: true, gable: 1, end: 0xd9cfb8, tile: 0x5a5c60, shelf: 1,
+    }, 2.4, 1.5)],
+    [-8308.85, box({
+      wall: 0xd6ccb6, trim: white, door: 0xd6ccb6, garage: false, wing: -1, eave: 1.4, tile: 0x5a5c60,
+    }, 2.4, 1.6)],
+  ],
+  '0018564': [[-8306.19, {
+    wall: 0x8e7f70, trim: white, door: 0x9a8a7a, frame: white, lights: 0x3c3c40, single: 1, wing: -1, eave: 1.5,
+    tile: 0x5e5a58, shelf: 1, windows: [[2.8, 1.4], [2.4, 1.3]], plants: [1.8, 5.4],
+  }]],
+  '0013365': [
+    [-8303.78, box({
+      wall: 0xd0a680, trim: 0xf0ece0, door: 0xd2b290, frame: 0xecdcc4, lights: 0x4a4038, double: true,
+      fascia: 0xc79a70,
+    }, 3.4, 1.2)],
+    [-8302.46, box({
+      wall: 0xd0a680, trim: 0xf0ece0, door: 0xd0a680, garage: false, wing: -1, eave: 1, tile: 0xb89070,
+      brick: 0xc9a07c,
+    }, 3, 1.6)],
+  ],
+  '0017469': [
+    [-8290.43, box({
+      wall: 0xb9c2a8, trim: white, door: 0xb4b8a4, lights: 0xdfe3e0, double: true, hip: true, tile: 0x707478,
+      rail: 1,
+    }, 2.8, 1.8)],
+    [-8285.8, box({
+      wall: 0xb4d2b4, trim: white, door: 0xb4d2b4, garage: false, wing: -1, tile: 0x707478, shutters: white,
+      brick: 0x8a4a3c,
+    }, 2.2, 1.6)],
+  ],
+  // Gellert Drive, east side, north to south, from the left camera of the
+  // same drive: 1120277025106214, 171639054840008, 522900708729825,
+  // 301972601532181, 857437748447981, 309790363887833, 238013634743573,
+  // 458922548721665 and 1100075330513984. The row faces west, so each wall
+  // starts at its north end. Counted from the brick house with the portico
+  // and the three-storey house, the two tallest footprints in the row.
+  '0017332': [[-8349.45, {
+    wall: 0xe6e6e0, trim: white, door: 0xd9d2bc, frame: white, single: -1, wing: 1, eave: 1, tile: 0xc9c9c2, rail: -1,
+    windows: [[2.4, 1.7], [2.6, 1.2]], plants: [7, 8.2, 9.4, 10.6, 11.8],
+  }]],
+  '0014091': [[-8352.13, {
+    wall: 0xc4ccb8, trim: 0x8a2c2c, door: 0xf1f1ee, frame: 0xf1f1ee, single: -1, double: true, wing: 1, eave: 1,
+    tile: 0x7a2c2c, fascia: 0x8a2c2c, windows: [[3.2, 1.2], [3, 1.5]],
+  }]],
+  // Two garage doors under the hipped north part, then the gabled wing.
+  '0015725': [
+    [-8353.36, {
+      wall: 0xecebe7, trim: 0x80848c, door: 0xcfd2d6, frame: 0x80848c, hip: true, tile: 0x6a4a40,
+      windows: [[1.4, 1.4], [1.4, 1.4]],
+    }],
+    [-8353.68, box({
+      wall: 0xecebe7, trim: 0x80848c, door: 0xecebe7, garage: false, gable: 1, end: 0xecebe7, tile: 0x6a4a40,
+      plants: [1, 3.6],
+    }, 2.8, 1.5)],
+  ],
+  '0019058': [[-8354.29, {
+    wall: 0xa9b5a6, trim: white, door: 0xe4e2d4, frame: white, lights: 0xd9dcd8, single: -1, gable: -1, wing: 1,
+    eave: 1.5, end: 0xa9b5a6, tile: 0x6a6c70, shelf: -1, windows: [[2.2, 1.3], [2.2, 1.5]], plants: [7, 9, 11],
+  }]],
+  // Brick under cream boards. The portico wall stands 3.6 m forward.
+  '0024654': [
+    [-8353.13, {
+      wall: 0xe9e4d4, lower: 0x8a4a3c, trim: white, door: 0xe6dfd0, lights: 0x4a4a4e, single: -1, entry: 0x3a2c2a,
+      hip: true, drop: 1.4, tile: 0x6a4a3e, shutters: 0x6a4a44, rail: -1, twin: true, iron,
+      windows: [[1.6, 1.4], [1.6, 1.4]],
+    }],
+    [-8357.55, box({
+      wall: 0xe9e4d4, lower: 0x8a4a3c, trim: white, door: 0xe9e4d4, garage: false, hip: true, drop: 1.4,
+      gable: 1, end: 0xe9e4d4, tile: 0x6a4a3e, shutters: 0x6a4a44, rail: 0,
+    }, 1.6, 1.7)],
+  ],
+  '0014157': [
+    [-8359.59, box({
+      wall: 0xc9c0a4, trim: white, door: 0xf3f3f0, double: true, fascia: 0xdcd8cc, shelf: 1,
+    }, 2.8, 1.3)],
+    [-8359.35, box({
+      wall: 0xdedcd4, trim: white, door: 0xdedcd4, garage: false, wing: 1, eave: 1.7, tile: 0xb4b0a6,
+      plants: [5.8, 6.8],
+    }, 3.2, 1.6)],
+  ],
+  '0016939': [[-8359.94, {
+    wall: 0xb09a8a, trim: 0xf1efe8, door: 0xf1efe8, single: -1, wing: 1, eave: 1.2, tile: 0x6a7a74, fascia: 0x6a7a74,
+    windows: [[2.6, 1.2], [3.2, 1.5]], plants: [7.2, 8.6],
+  }]],
+  '0015516': [
+    [-8362.01, box({
+      wall: 0x9cb0d8, lower: 0x8a4a3c, trim: white, door: 0xd4dcea, frame: white, double: true, gable: 1,
+      end: 0x9cb0d8, tile: 0x6e6058, shutters: white, shelf: 1,
+    }, 2.4, 1.3)],
+    [-8360.74, box({
+      wall: 0x9cb0d8, trim: white, door: 0x9cb0d8, garage: false, wing: 1, eave: 1.5, tile: 0x8a7464, brick: 0x8a4a3c,
+    }, 2.8, 1.6), 5602.44],
+  ],
+  // Three storeys: a brown garage door under each bay, a balcony over the
+  // north bay and a gable over the south one.
+  '0036419': [
+    [-8360.42, box({
+      wall: 0x9a9078, upper: 0x8f866c, trim: 0xe9e4d0, door: 0x7d6a52, lights: 0x4a4038, bay: 1, drop: 2.9,
+      third: [[1.8, 1.6]], deck: true, iron, shutters: 0x8c8460,
+    }, 1.7, 1.4)],
+    [-8360.63, box({
+      wall: 0x9a9078, upper: 0x8f866c, trim: 0xe9e4d0, door: 0x7d6a52, lights: 0x4a4038, bay: 1, drop: 2.9,
+      third: [[1.2, 0.8]], gable: 1, end: 0x9a9078, tile: 0x6e6a60, shutters: 0x8c8460,
+    }, 1.8, 1.4)],
+  ],
+  // Its two garage doors stand side by side under the north half.
+  '0014637': [
+    [-8360.44, {
+      wall: 0xa6dcdc, trim: white, door: 0xf1f1ee, lights: 0x4a5a60, single: -1, double: true, bay: 0, hip: true,
+      drop: 1.5, tile: 0x8c9898, shutters: 0x2c6474, gate: iron, windows: [[2.2, 1.3], [2.2, 1.3]],
+    }],
+    [-8357.89, box({
+      wall: 0xa6dcdc, trim: white, door: 0xa6dcdc, garage: false, hip: true, drop: 1.5, tile: 0x8c9898,
+      shutters: 0x2c6474,
+    }, 1.5, 1.3)],
+  ],
+  // A willow hides the middle of this house in 1100075330513984.
+  '0014013': [
+    [-8355.95, box({
+      wall: 0xe6dcc0, trim: 0xf1efe2, door: 0xf3f3f0, hip: true, tile: 0x77787a, rail: 0, iron: 0x4a4038,
+    }, 1.8, 1.9)],
+    [-8352.35, box({
+      wall: 0xeadfc2, trim: 0xf1efe2, door: 0xeadfc2, garage: false, wing: 1, eave: 1.1, tile: 0x77787a,
+      shutters: 0xc9b48c, plants: [1.2, 2.6, 4.4, 5.8],
+    }, 2.6, 1.4)],
+  ],
 }
