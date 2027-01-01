@@ -673,4 +673,117 @@ export const lakeshoreRows: Record<string, [number, RowFront, number?][]> = {
       fascia: 0xe9e6dc,
     }, 1.2, 1.4)],
   ],
+  // Block 060750331004007 between Gellert Drive and Morningside Drive.
+  // Morningside Drive, west side, north to south. The side frames of the
+  // 2016 drive show two houses each and overlap by one, and the row was
+  // counted from both ends: four houses from Sloat Boulevard in the
+  // forward frames 468756511067924 and 163589879015689, and the low
+  // corner house on Ocean Avenue in 1194918624279497. The row faces east,
+  // so the first half of each front is the south one.
+  '0067766': [[-8275.05, {
+    wall: 0x9b9b99, trim: 0xf1f1ee, door: 0xf0f0ee, bay: 0, gables: true, end: 0xb9b9b6, tile: 0x5c5450,
+    brick: 0x9c4a3c, windows: [[1.5, 1.6], [1.5, 1.6]],
+  }]],
+  '0061138': [[-8275.4, {
+    wall: 0x9da272, upper: 0xb35a2e, trim: 0xf0ecd8, door: 0xa5a980, bay: 1, rail: -1, hip: true, tile: 0x5a4a40,
+    windows: [[1.6, 1.7], [2, 1.4]], plants: [0.6, 4.1, 7.6],
+  }]],
+  '0064708': [[-8276.92, {
+    wall: 0x8e6a48, trim: 0xf1efe8, door: 0x7c5a42, bay: 1, shutters: 0xf1efe8, plain: 1, brick: 0x9c4a3c,
+    windows: [[1.6, 1.6], [2.2, 1.5]],
+  }]],
+  // 168874341793459 to 516060449757978. The grey house is stepped, and its
+  // wider north wall carries the window box over one garage door.
+  '0091784': [[-8277.52, box({
+    wall: 0xa8adb4, trim: 0xf1f1ee, door: 0xeeeeec, frame: 0x5a5d63, bay: 1, fascia: 0xf1f1ee, plants: [0.5, 5.5],
+  }, 2.8, 1.6)]],
+  '0095732': [[-8279.01, {
+    wall: 0xa89b8d, trim: 0xefe9df, door: 0xb3a596, lights: 0x4a4240, bay: 1, hip: true, steep: true, tile: 0x6c4038,
+    rail: -1, iron, windows: [[1.1, 1.7], [2.6, 1.6]], plants: [4],
+  }]],
+  // Two split-level houses: boards over one garage on the south, a low
+  // wing with a picture window on the north.
+  '0057499': [[-8280.02, {
+    wall: 0xb7a595, upper: 0xae9884, trim: 0xf0ece4, door: 0xc0ae9a, lights: 0x3a3436, single: -1, bay: -1, wing: 1,
+    tile: 0xb8b2a8, windows: [[2, 1.1], [2.4, 1.6]], plants: [5, 6, 7],
+  }]],
+  '0033545': [[-8280.92, {
+    wall: 0xa3a294, upper: 0xa7a99a, trim: 0xd5d2c4, door: 0x9b998d, single: -1, bay: -1, wing: 1, tile: 0xaeada2,
+    windows: [[1.8, 1.2], [2.2, 1.5]], plants: [5.2],
+  }]],
+  // Three stepped fronts: the north wall stands a metre forward, and each
+  // wall has its own garage door.
+  '0055471': [
+    [-8281.39, box({
+      wall: 0xdad7ce, trim: 0xf3f2ee, door: 0xe8e5db, lights: 0x33363c, gable: 1, end: 0xcdcdc8, tile: 0x6e6a66,
+    }, 2.6, 1.6)],
+    [-8282.37, box({ wall: 0xdad7ce, trim: 0xf3f2ee, door: 0xe8e5db, lights: 0x33363c, fascia: 0xe6e4dc }, 1.5, 1.5)],
+  ],
+  '0056652': [
+    [-8282.31, box({
+      wall: 0xb3a89c, trim: 0x4f4a48, frame: 0xd8d0c2, door: 0xd9d2c4, lights: 0x2e3034, fascia: 0xc4baac,
+    }, 2.6, 1.5)],
+    [-8283.25, box({
+      wall: 0xb3a89c, trim: 0x4f4a48, frame: 0xd8d0c2, door: 0xd9d2c4, lights: 0x2e3034, fascia: 0xc4baac,
+    }, 1.8, 1.4)],
+  ],
+  '0054826': [
+    [-8283.27, box({
+      wall: 0xdbd6ca, trim: 0x2f2d2d, frame: 0xf1efe8, door: 0xe9e5d9, lights: 0x2e3034, fascia: 0xf1efe8,
+    }, 2.8, 1.5)],
+    [-8284.3, box({
+      wall: 0xdbd6ca, trim: 0x2f2d2d, frame: 0xf1efe8, door: 0xe9e5d9, lights: 0x2e3034, fascia: 0xf1efe8,
+    }, 2, 1.4)],
+  ],
+  // 457250565568908 and 2991780861105612 for the boarded house with two
+  // iron balconies, 1194918624279497 for the two houses south of it. The
+  // dark grey house had building work under way in 2016.
+  '0089497': [[-8287.62, {
+    wall: 0xb9b4a6, trim: 0xe9e6dc, door: 0xe6e1d2, bay: 1, gable: 1, end: 0xc9c5b8, tile: 0x6a625c, rail: -1,
+    twin: true, iron: 0x5a5c62, shutters: 0x8a8d94, windows: [[1.3, 1.5], [1.6, 1.5]],
+  }]],
+  '0042697': [[-8288.74, {
+    wall: 0x5f6368, trim: 0xf1f1ee, door: 0xe4e8f0, frame: 0x3848a0, bay: 1, windows: [[1.9, 1.9], [2.2, 1.7]],
+  }]],
+  '0075123': [[-8289.74, {
+    wall: 0xe2dbce, trim: 0xf1efe8, door: 0xe8e3d7, fascia: 0x8e7c7a, brick: 0x8c4a40, rail: -1, twin: true,
+    iron: 0xe6e1d6, windows: [[2.4, 1.5], [2.4, 1.5]],
+  }]],
+  // Gellert Drive, east side, north to south from the cul-de-sac: side
+  // frames 892697478240365, 167280808640899 and 311568787020893. The row
+  // faces west, so the first half of each front is the north one. These
+  // houses are detached and wider than a row house.
+  '0026131': [[-8335.48, {
+    wall: 0x3e4049, trim: 0xf1f1ee, door: 0x3e4049, garage: false, hip: true, drop: 1.4, tile: 0x6a6a6c,
+    windows: [[2.6, 1.5], [3.4, 1.5]], plants: [0.8, 2.3, 3.8, 5.3, 6.8, 8.3],
+  }]],
+  // The block over the garage, then the first face of its canted bay.
+  '0023719': [
+    [-8336.67, box({
+      wall: 0xe4dfd2, trim: 0xe9e4d6, door: 0xdccfa6, frame: 0xbfb394, glass: 0x34363c, hip: true, steep: true,
+      tile: 0x7c3c38,
+    }, 2.3, 1.7)],
+    [-8336.47, box({
+      wall: 0xe4dfd2, trim: 0x3a3a40, door: 0xe4dfd2, garage: false, glass: 0x4a4e58, hip: true, steep: true,
+      tile: 0x7c3c38, fascia: 0xe9e4d6,
+    }, 1.9, 1.6)],
+  ],
+  // The gabled wing stands 2.6 m forward of the block over the garage.
+  '0019379': [
+    [-8334.55, box({
+      wall: 0x9c8f80, trim: 0xf1efe8, door: 0xa89a8a, lights: 0x3c3a3a, hip: true, tile: 0x5c5a5c,
+    }, 1.8, 1.4)],
+    [-8337.81, box({
+      wall: 0x9c9080, trim: 0xf1efe8, door: 0x9c9080, garage: false, gable: 1, end: 0x9c9080, tile: 0x5c5a5c,
+      plants: [1.5, 3.6],
+    }, 3.2, 1.8)],
+  ],
+  '0024403': [[-8340.41, {
+    wall: 0xaac6bd, trim: 0xf3f3f0, door: 0xf0f0f2, frame: 0x5a7fc0, lights: 0x5a7fc0, single: -1, rail: -1,
+    iron: 0xf0f0f0, windows: [[1.7, 1.5], [3, 1.9]], plants: [4.4, 7.8],
+  }]],
+  '0022351': [[-8340.96, {
+    wall: 0xa8a48e, lower: 0x8c5a4e, trim: 0xf0efe8, door: 0xb5b09a, single: -1, bay: -1, gables: true,
+    end: 0xa8a48e, tile: 0x5a5a5e, windows: [[1.4, 1.7], [1.8, 1.5]], plants: [6.2, 8.4],
+  }]],
 }
