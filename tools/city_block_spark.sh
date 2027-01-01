@@ -8,6 +8,12 @@ for id in "${@:3}"; do
   views+=" $id"
 done
 localdir=.cache/city-blocks/$1
+# An empty retry is valid when all staged cameras hit their targets.
+if [[ $2 == pilotBefore && -f "$localdir/shots.json" ]] &&
+   grep -Eq '^[[:space:]]*[{][[:space:]]*[}][[:space:]]*$' "$localdir/shots.json"; then
+  echo "No cameras staged for $1. Skipping render."
+  exit 0
+fi
 remote=.local/share/sf-walk-survey/waterfront/renderer/blocks/$1
 cache=.cache/secondTown
 export RSYNC_RSH='ssh -oBatchMode=yes -oStrictHostKeyChecking=yes'
