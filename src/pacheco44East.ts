@@ -271,6 +271,19 @@ export function pacheco44East(b: Batch, lot: Building, near: boolean) {
       if (!brick && !amber && !petal && !coal) driveway(w, 0.49, 0.49, reach, path, 0.87)
       if (coal) driveway(w, door - 0.95, door - 0.95, reach, path, 0.36)
     }
+    if (finial) {
+      // 825936311654724 shows two brick beds flanking the recessed gate.
+      for (const [u, width] of [[0.53, 1.04], [3.47, 1.34]]) {
+        w.ledge(0x85483b, u, base + 0.16, width, 0.39, 0.76, 0.48)
+        w.ledge(0xaf7260, u, base + 0.36, width + 0.04, 0.06, 0.81, 0.48)
+        for (let j = -1; j <= 1; j++)
+          b.solid('crown', j ? 0x435237 : 0x58613b,
+            ...w.pt(u + j * width * 0.29, base + 0.52, 0.49), width * 0.46, j ? 0.39 : 0.67, 0.64)
+      }
+      for (const dx of [-0.32, 0, 0.32])
+        r.ledge(trim, mid + dx, sill - 0.29, 0.09, 0.16, 0.18, 0.11)
+      r.ledge(0x593b34, mid, sill - 0.59, 0.26, 0.37, 0.17, 0.11)
+    }
     if (brick) for (const u of [0.79, 3.45])
       b.solid('box', 0x394829, ...w.pt(u, base + 0.29, 0.88), 1.24, 0.58, 0.88, w.yaw)
     if (hedge || coral) for (const s of [-1, 1]) shrub(w, door + 1.32 * s, 1.29, 2.12)

@@ -19,6 +19,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750354002000',
+    image: 'pachecoplanter',
+    title: '44th Avenue below Pacheco',
+    note: 'Added two planted beds and decorative brackets above the garage.',
+    walk: './#walk--8912_3461_0074131',
+    shot: '825936311654724',
+  },
+  {
     code: '060750354004001',
     image: 'santiago45',
     title: '45th Avenue below Santiago',

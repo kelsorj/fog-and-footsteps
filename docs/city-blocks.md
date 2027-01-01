@@ -147,3 +147,7 @@ Compared [41st Avenue](https://www.mapillary.com/app/?pKey=286425832954403) and 
 ### 45th Avenue south of Santiago
 
 [North view location](https://www.mapillary.com/app/?pKey=311482327105215) by andrewsnow on July 10, 2016 and [midblock](https://www.mapillary.com/app/?pKey=266544691863864) by andrewsnow on July 10, 2016, Mapillary CC BY-SA 4.0. Shortened private paving by an estimated 2.75 m on both sides and removed the center stripe absent in both images. Precise curb cuts, sidewalk widths and current markings remain open.
+
+### East side of 44th Avenue south of Pacheco
+
+[Front gate](https://www.mapillary.com/app/?pKey=825936311654724) by bhousel on September 13, 2016, Mapillary CC BY-SA 4.0. Restored two brick planters and trim under the upstairs window at 0074131. Planting and dimensions are approximate. Garage panels and adjacent homes remain open.
