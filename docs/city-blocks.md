@@ -115,3 +115,7 @@ Compared [41st Avenue](https://www.mapillary.com/app/?pKey=286425832954403) and 
 ### East side of 42nd Avenue south of Kirkham
 
 [Stair approach](https://www.mapillary.com/app/?pKey=323436265871975) and [picket fence](https://www.mapillary.com/app/?pKey=280268280422811) by bhousel on September 13, 2016, Mapillary CC BY-SA 4.0. Shortened private paving by an estimated 2.65 m and pulled back fence ends. Exact curb cuts, sidewalk widths and facade alignment remain open.
+
+### 42nd and Kirkham corner house
+
+[Alternate street photograph](https://www.mapillary.com/app/?pKey=4005997936187735) by bhousel on September 13, 2016, Mapillary CC BY-SA 4.0. Added parapet bands, a low sash and iron side panels at 0118376. The stair opening stays clear. Stair depth, tree placement and gate dimensions still need checking.

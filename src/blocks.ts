@@ -20,6 +20,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750351021005',
+    image: 'kirkhamblue',
+    title: 'Corner house at 42nd and Kirkham',
+    note: 'Added parapet bands, a low window sash and iron stair panels.',
+    walk: './#walk--8612_2380_0118376',
+    shot: '4005997936187735',
+  },
+  {
+    code: '060750351021005',
     image: 'kirkhamdrive',
     title: '42nd Avenue below Kirkham',
     note: 'Shortened driveway paving and picket fences at the sidewalk.',

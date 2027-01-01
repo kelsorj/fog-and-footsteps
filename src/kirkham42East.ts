@@ -202,6 +202,12 @@ function stairHouse(w: Wall, h: House, id: string, parts: Part[], near: boolean,
   if (side) for (const s of [-1, 1]) for (let i = 0; i < 10; i++)
     main.ledge(0xadaea8, x + 1.72 * s, y + 0.43 + 0.18 * i, 0.42, 0.15, 0.14, 0.08)
   if (id === blue) {
+    // Horizontal stucco bands and low sash on the corner house, photo 4005997936187735.
+    for (const dy of [0.04, 0.23, 0.42])
+      main.ledge(0x94aabd, x, eave + dy - 0.11, span, 0.045, 0.09, 0.062)
+    main.face('flat', 0x61717e, x - 1.2, y + 0.36, 2.4, 1.78, 0.15)
+    main.face('flat', trim, x - 1.22, y + 0.73, 2.44, 0.075, 0.17)
+    for (const side of [-1, 1]) main.face('flat', trim, x + side * 0.65 - 0.03, y + 0.34, 0.06, 1.82, 0.17)
     main.ledge(0x869aa5, x, y + 2.42, 3.09, 0.15, 0.77, 0.31)
     windowPane(w, 2.96, y + 0.76, 0.41, 1.44, 1, 0.06, trim)
     shrub(w, 0.41, 1.92, 2.4)
@@ -221,6 +227,16 @@ function stairHouse(w: Wall, h: House, id: string, parts: Part[], near: boolean,
   }
   w.ledge(paint, door, eave - 0.24, width + 0.22, 0.48, recess, -recess / 2)
   windowPane(w, door, y + 1.02, width - 0.14, 1.56, 2, 0.06, trim)
+  if (id === blue) {
+    // Keep the center passage clear between the iron side panels.
+    for (const sign of [-1, 1]) {
+      const u = door + sign * 0.99
+      for (const height of [0.98, 2.36])
+        w.ledge(iron, u, y - rise + height, 0.68, 0.04, 0.045, start)
+      for (let i = -2; i <= 2; i++)
+        w.ledge(iron, u + i * 0.15, y - rise + 1.2, 0.026, 2.6, 0.032, start)
+    }
+  }
   if (id === blue || id === white) {
     for (const s of [-1, 1]) for (let i = 0; i <= 4; i++)
       w.ledge(0x7f7e7a, door + s * (width / 2 - 0.05), y - rise + 1.19, 0.034, 2.38, 0.051, start - i * 0.17)
