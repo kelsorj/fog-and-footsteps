@@ -497,3 +497,7 @@ Compared [41st Avenue](https://www.mapillary.com/app/?pKey=286425832954403) and 
 ### 44th Avenue south of Ulloa
 
 [East frontage](https://www.mapillary.com/app/?pKey=761830724514843) and [next angle](https://www.mapillary.com/app/?pKey=514741512858793) by bhousel, September 13, 2016, Mapillary CC BY-SA 4.0. Shortened private paving by an estimated 3 m, keeping its direction. Double garages and fences were left unchanged. Camera offsets and individual setbacks remain open.
+
+### 43rd Avenue south of Quintara
+
+[West frontage](https://www.mapillary.com/app/?pKey=334344658032487) and [next angle](https://www.mapillary.com/app/?pKey=278384650671220) by bhousel, September 13, 2016, Mapillary CC BY-SA 4.0. Added shallow window guards to the striped and white homes. Limited green siding to the entry under the white bay and removed the second side window. Dimensions and colors are estimates. Entry recesses, garage details and camera offsets remain open.

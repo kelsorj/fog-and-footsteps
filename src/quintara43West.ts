@@ -1,5 +1,5 @@
 import { type Batch, type Building, Wall } from './geometry'
-import { iron, ivory, panel, point, roundel, shrub, windowPane, type Part } from './houseDetails'
+import { iron, ivory, panel, point, railing, roundel, shrub, windowPane, type Part } from './houseDetails'
 import { block } from './surveyDetails'
 import { balcony, garageArch } from './rowHouse'
 import { entry } from './judahShops'
@@ -133,7 +133,7 @@ export function quintara43West(b: Batch, lot: Building, near: boolean) {
       const stripe = (x: number, n: number) => {
         if (id === stone) stoneCourses(w, x, x + n, base - 0.11, base + 2.28, false)
         else {
-          const color = id === red ? 0x9a3b30 : 0x949675
+          const color = id === red ? 0x9a3b30 : 0xb8bba2
           w.face('flat', color, x, base - 0.14, n, 2.61, 0.025)
           for (let k = 1; k < 10; k++) w.ledge(color, x + n / 2, base + k * 0.24, n, 0.044, 0.05, 0.047)
         }
@@ -143,11 +143,16 @@ export function quintara43West(b: Batch, lot: Building, near: boolean) {
         stripe(end, left - end)
         stripe(right, w.len - right)
         stoneCourses(w, 0, w.len, base + 2.36, eave - 2.91, false)
+      } else if (id === court) {
+        // Only the recessed entry side has pale green siding.
+        stripe(0, left)
+        stripe(right, l.len - right)
+        w.face('flat', 0xb8bba2, 0, base + 2.31, l.len, 0.32, 0.025)
       } else {
         stripe(0, left)
         stripe(right, a - right)
         stripe(end, w.len - end)
-        w.face('flat', id === red ? 0x9a3b30 : 0x949675, 0, base + 2.31, w.len, 0.32, 0.025)
+        w.face('flat', id === red ? 0x9a3b30 : 0xb8bba2, 0, base + 2.31, w.len, 0.32, 0.025)
       }
     }
     for (const side of [l, r]) {
@@ -162,8 +167,10 @@ export function quintara43West(b: Batch, lot: Building, near: boolean) {
         } else if (id !== stone) for (let k = 0; k < 11; k++)
           side.ledge(paint, mid, eave - 2.84 + k * 0.26, side.len, 0.035, 0.045, 0.043)
       }
-      if (id === court && side === l) for (const x of [0.62, side.len - 0.62])
-        windowPane(side, x, base + 0.9, 0.74, 1.28, 2, 0.074, 0x929179)
+      if (id === court && side === l)
+        windowPane(side, 0.62, base + 1.05, 0.68, 1.06, 1, 0.074, 0x929179)
+      if (side === l && (id === court || id === peach))
+        railing(side, mid, bottom - 0.09, span + 0.06, 0.24, trim)
       windowPane(side, mid, bottom, span, height, early && side === r || id === flat || id === sand ? 3 : 2, 0.082, trim)
       const lower = side === l && ![gray, sage, red, terrace, brown].includes(id) || side === r && id === stone
       if (lower) side.ledge(trim, mid, bottom + 0.43, span, 0.062, 0.061, 0.177)

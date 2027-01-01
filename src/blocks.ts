@@ -23,6 +23,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750354002005',
+    image: 'quintara43rails',
+    title: '43rd Avenue south of Quintara',
+    note: 'Restored upper window guards and corrected the white house’s entry cladding.',
+    walk: './#walk--8847_3736_0039636',
+    shot: '278384650671220',
+  },
+  {
     code: '060750354004006',
     image: 'ulloa44paving',
     title: '44th Avenue south of Ulloa',
