@@ -2,7 +2,7 @@ import { type Batch, type Building, Wall } from './geometry'
 import { iron, ivory, panel, point, roundel, shrub, windowPane, type Part } from './houseDetails'
 import { block, gate } from './surveyDetails'
 import { balcony, roomRoof } from './rowHouse'
-import { gallery, pairedRooms, pairDrive, pairEntry, yardFence, type PairHouse } from './avenuePair'
+import { fanlights, gallery, pairedRooms, pairDrive, pairEntry, yardFence, type PairHouse } from './avenuePair'
 import { recordProfile } from './surveyLevels'
 
 const homes = new Map<string, PairHouse>([
@@ -123,8 +123,15 @@ function garden(w: Wall, parts: Part[], id: string, h: PairHouse, near: boolean)
   if (id === fan || id === brick || id === ice || id === blue || id === red || id === pink) {
     for (const x of [door - 1.27, door + 1.27]) {
       if (id === fan && x < door || id === brick && x < door || id === red && x < door) continue
-      shrub(w, x, 0.52, id === fan || id === brick ? 1.64 : 0.83)
-      if (id === pink) w.ledge(0xaf7e76, x, eave - 5.89, 1.58, 0.17, 0.91, 0.51)
+      if (id === pink) {
+        const u = x + Math.sign(x - door) * 0.19
+        const base = w.b.at(...point(w, u, 0.6))
+        w.ledge(h.paint, u, base + 0.09, 1.38, 0.2, 1.12, 0.6)
+        for (const dx of [-0.39, 0, 0.39]) {
+          w.b.post(0x594232, ...w.pt(u + dx, base + 0.17, 0.6), 0.58, 0.046)
+          w.b.solid('crown', 0x354028, ...w.pt(u + dx, base + 0.85, 0.6), 0.62, 0.73, 0.78)
+        }
+      } else shrub(w, x, 0.52, id === fan || id === brick ? 1.64 : 0.83)
     }
   }
   if (id === red) shrub(w, 3.62, 3.31, 0.83)
@@ -220,7 +227,7 @@ function openings(w: Wall, h: PairHouse, id: string) {
       w.ledge(0x5e2c2a, x, y + i * 0.12, width, 0.014, 0.02, 0.031)
     w.ledge(0x954544, w.len / 2, y - 0.005, w.len - 0.12, 0.047, reach, reach / 2)
   }
-  const floor = pairDrive(w, h, face, glass, path)
+  const floor = pairDrive(w, h, face, glass, path, id === pink ? 3 : 2)
   const kind = [porch, ash, peach, ice, pink, stone, brick, blue].includes(id) ? 'cross' :
     [lemon, lattice, gray, red, burgundy, barn, buff, fan, pacheco].includes(id) ? 'round' : 'bars'
   const entry = pairEntry(w, h, kind, path)
@@ -228,13 +235,8 @@ function openings(w: Wall, h: PairHouse, id: string) {
     w.face('flat', id === red ? 0x492526 : 0x1c1b1c, door - h.width / 2, entry, h.width, 1.98, 0.02 - (h.recess ?? 0))
     if (id === buff) w.face('flat', 0x25282c, garage - span / 2, floor, span, 2.28, 0.16)
   }
-  if (id === pink) for (let j = -1; j <= 1; j++) {
-    const x = garage + j * 0.75
-    for (let k = 0; k < 6; k++) {
-      const a = k * Math.PI / 5
-      w.b.rod(iron, w.pt(x, floor + 1.73, 0.17), w.pt(x + Math.cos(a) * 0.29, floor + 1.73 + Math.sin(a) * 0.33, 0.17), 0.08)
-    }
-  }
+  // The three fanlights in 457012222263107 are glazed semicircles.
+  if (id === pink) fanlights(w, h, floor, 3)
   if (id === burgundy || id === stone) for (const sign of [-1, 1])
     windowPane(w, door + sign * 1.15, entry + 0.39, 0.63, 1.54, 1, 0.06, h.trim)
   if (id === barn) w.ledge(h.trim, door, entry + 2.49, 1.92, 0.11, 0.18, 0.08)

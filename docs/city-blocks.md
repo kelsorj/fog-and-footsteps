@@ -225,3 +225,7 @@ Compared [41st Avenue](https://www.mapillary.com/app/?pKey=286425832954403) and 
 ### Olive bay on 44th south of Ortega
 
 [Photo](https://www.mapillary.com/app/?pKey=313511313592519) by bhousel on September 13, 2016, Mapillary CC BY-SA 4.0. Restored the low olive base, solid three-column garage panels, brown trim and pale grille at 0115749. Exact grille details and current colors remain open.
+
+### East side of 42nd Avenue south of Ortega
+
+[Photo](https://www.mapillary.com/app/?pKey=457012222263107) by bhousel on September 13, 2016, Mapillary CC BY-SA 4.0. Matched the three glazed fanlights, three columns of garage panels and elevated shrubs beside the gate at 0103672. Current planting and exact dimensions remain open.

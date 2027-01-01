@@ -19,6 +19,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750351024008',
+    image: 'ortegafans',
+    title: '42nd Avenue south of Ortega',
+    note: 'Added three glazed fanlights and raised the shrubs in pink beds.',
+    walk: './#walk--8710_3306_0103672',
+    shot: '457012222263107',
+  },
+  {
     code: '060750352012006',
     image: 'ortegagate',
     title: 'Olive bay on 44th Avenue',
