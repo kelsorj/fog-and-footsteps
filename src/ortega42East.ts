@@ -49,7 +49,7 @@ const homes = new Map<string, PairHouse>([
     paint: 0x548bd0, roof: 'hip', eave: 31.17, peak: 32.36, door: 1.86, garage: 5.62, cut: 4.51, reach: 3.89,
     enamel: 0xe4e7ea, span: 2.52, width: 1.32, recess: 0 }],
   ['0128172', { anchor: -8688.68, count: 4, edge: 2, outline: 'plain', project: 'left', trim: 0xe6e4de,
-    paint: 0xa9a7aa, roof: 'hip', eave: 31.01, peak: 32.08, door: 1.99, garage: 5.92, cut: 4.21, reach: 3.97,
+    paint: 0x9b9da4, roof: 'hip', eave: 31.01, peak: 32.08, door: 1.99, garage: 5.92, cut: 4.21, reach: 3.97,
     enamel: 0xdddedc, span: 2.47, width: 1.29, recess: 0 }],
   ['0141459', { anchor: -8690.28, count: 4, edge: 2, outline: 'plain', project: 'right', trim: 0x59677a,
     paint: 0xb89985, roof: 'gable', gambrel: true, eave: 30.91, peak: 32.74, door: 5.63, garage: 1.83, cut: 1.62, reach: 4.15,
@@ -145,7 +145,7 @@ function windows(w: Wall, l: Wall, r: Wall, h: PairHouse, id: string) {
   for (const a of [l, r]) {
     const mid = a.len / 2
     const smaller = [red, burgundy, pink, blue, ice, coral, gray].includes(id)
-    const wide = a === main && !smaller || a === l && [red, pink, ice, fan, porch, coral, gray].includes(id) || id === peach
+    const wide = a === main && !smaller || a === l && [red, pink, ice, fan, porch, coral].includes(id) || id === peach
     const width = id === pacheco && a === r ? 1.86 : id === peach && a === r ? 2.01 : wide ? 2.47 : 1.72, bottom = eave - (wide ? 2.36 : 2.18)
     const frame = [ice, burgundy, pink, ash, pacheco].includes(id) ? iron : ivory
     windowPane(a, id === pacheco && a === r ? mid + 0.54 : mid, bottom, width, wide ? 2.06 : 1.74, wide ? 3 : 2, 0.047, frame)
@@ -161,8 +161,13 @@ function windows(w: Wall, l: Wall, r: Wall, h: PairHouse, id: string) {
       balcony(a, a.len - 0.56, eave - 2.55, ivory, false)
       a.ledge(ivory, mid, eave - 1.65, a.len - 0.56, 0.072, 0.08, 0.57)
     }
-    if ((id === red || id === coral || id === brick || id === gray) && wide)
+    if ((id === red || id === coral || id === brick) && wide)
       a.ledge(ivory, mid, bottom + 0.46, width, 0.081, 0.064, 0.143)
+    if (id === gray && a === l) {
+      a.ledge(ivory, mid, bottom - 0.087, 1.55, 0.19, 0.39, 0.22)
+      for (const dx of [-0.31, 0, 0.31])
+        a.b.solid('crown', 0x455433, ...a.pt(mid + dx, bottom + 0.045, 0.22), 0.37, 0.18, 0.28)
+    }
     if (id === coral && a === r || id === pink && a === r) for (let i = 0; i < 5; i++) {
       const y = eave - 0.48 - i * 0.49
       for (const s of [0.41, a.len - 0.41]) a.ledge(trim, s, y, 0.81, 0.026, 0.051, 0.051)
@@ -217,7 +222,7 @@ function windows(w: Wall, l: Wall, r: Wall, h: PairHouse, id: string) {
 function openings(w: Wall, h: PairHouse, id: string) {
   const { door, garage, enamel, paint, reach, span } = h
   const path = id === brick ? 0xa45b53 : id === buff ? 0xb06c58 : 0xbfb3a2
-  const glass = [ash, coral, ice, blue, gray, barn, peach, pacheco].includes(id) ? 3 : [lattice, lemon].includes(id) ? 2 : id === fan ? 4 : 0
+  const glass = [ash, coral, ice, peach, pacheco].includes(id) ? 3 : [lattice, lemon, blue, gray, barn].includes(id) ? 2 : id === fan ? 4 : 0
   const face = id === red || id === blue || id === pink ? paint :
     [stone, peach, ortega, ash, brick].includes(id) ? 0xb6a99b : id === burgundy || id === pacheco ? 0xd9d2c5 : enamel
   if (id === brick) {
@@ -241,6 +246,13 @@ function openings(w: Wall, h: PairHouse, id: string) {
     windowPane(w, door + sign * 1.15, entry + 0.39, 0.63, 1.54, 1, 0.06, h.trim)
   if (id === barn) w.ledge(h.trim, door, entry + 2.49, 1.92, 0.11, 0.18, 0.08)
   if (id === gray) {
+    // 520396362300189 shows a warm tiled base flanking the gate.
+    for (const side of [-1, 1]) {
+      const u = door + side * 1.34
+      for (let j = -1; j <= 1; j++)
+        w.ledge(j ? 0xb77b60 : 0xab715a, u + j * 0.43, entry + 0.19, 0.418, 0.56, 0.07, 0.04)
+      w.ledge(iron, door + side * 0.92, entry + 1.89, 0.16, 0.21, 0.12, 0.1)
+    }
     windowPane(w, 0.65, entry + 0.57, 0.64, 1.48, 1, 0.06, h.trim)
     for (let j = 0; j < 4; j++) w.b.solid('crown', 0x475133,
       ...w.pt(0.54, entry + 0.58 + j * 0.63, 0.76), 0.89 - j * 0.11, 1.24, 0.79)

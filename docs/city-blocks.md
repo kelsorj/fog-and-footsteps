@@ -229,3 +229,7 @@ Compared [41st Avenue](https://www.mapillary.com/app/?pKey=286425832954403) and 
 ### East side of 42nd Avenue south of Ortega
 
 [Photo](https://www.mapillary.com/app/?pKey=457012222263107) by bhousel on September 13, 2016, Mapillary CC BY-SA 4.0. Matched the three glazed fanlights, three columns of garage panels and elevated shrubs beside the gate at 0103672. Current planting and exact dimensions remain open.
+
+### Gray bay on 42nd south of Ortega
+
+[Photo](https://www.mapillary.com/app/?pKey=520396362300189) and [second angle](https://www.mapillary.com/app/?pKey=377650413494652) by bhousel on September 13, 2016, Mapillary CC BY-SA 4.0. Corrected the two-pane garage glazing on the blue, gray and tan homes. Narrowed the upper window and added a planter, warm base panels and entry lights at 0128172. Current colors and the lower section behind parked cars remain uncertain.

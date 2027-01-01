@@ -20,6 +20,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750351024008',
+    image: 'ortegagray',
+    title: 'Gray house on 42nd Avenue',
+    note: 'Corrected the upper window, planter, tiled base and garage glazing.',
+    walk: './#walk--8714_3338_0128172',
+    shot: '520396362300189',
+  },
+  {
+    code: '060750351024008',
     image: 'ortegafans',
     title: '42nd Avenue south of Ortega',
     note: 'Added three glazed fanlights and raised the shrubs in pink beds.',
