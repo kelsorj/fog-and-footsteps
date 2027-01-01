@@ -405,6 +405,7 @@ import { yorbaRow } from './yorbaRow'
 import { yorbaWest, yorbaWestSite } from './yorbaWest'
 import { yorbaBend, yorbaBendSite } from './yorbaBend'
 import { yorbaCorner, yorbaCornerSite } from './yorbaCorners'
+import { ulloa21 } from './ulloa21'
 import { vicente21 } from './vicente21'
 import { yorba, yorbaSite } from './yorba'
 import { southEscondido, southEscondidoSite } from './escondidoSouth'
@@ -1771,6 +1772,7 @@ function architecture(
         yorbaWest(batch, item, near, near && yorbaWestSite(id) ? { walker: world, colliders: entry.colliders } : undefined) ??
         yorbaBend(batch, item, near, near && yorbaBendSite(id) ? { walker: world, colliders: entry.colliders } : undefined) ??
         yorbaCorner(batch, item, near, near && yorbaCornerSite(id) ? { walker: world, colliders: entry.colliders } : undefined) ??
+        ulloa21(batch, item, near) ??
         vicente21(batch, item, near) ??
         yorba(batch, item, near, near && yorbaSite(id) ? { walker: world, colliders: entry.colliders } : undefined) ??
         southEscondido(batch, item, near, near && southEscondidoSite(id) ? { walker: world, colliders: entry.colliders } : undefined) ??

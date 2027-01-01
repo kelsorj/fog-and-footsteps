@@ -23,6 +23,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750330022001',
+    image: 'ulloa21bays',
+    title: '21st Avenue north of Vicente',
+    note: 'Added five upper windows, angled bays and two garage fronts.',
+    walk: './#walk--6867_4795_0090617',
+    shot: '204122894629940',
+  },
+  {
     code: '060750351013006',
     image: 'judah42paving',
     title: '42nd Avenue south of Judah',

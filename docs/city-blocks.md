@@ -517,3 +517,7 @@ Compared [41st Avenue](https://www.mapillary.com/app/?pKey=286425832954403) and 
 ### 42nd Avenue south of Judah
 
 [West frontage](https://www.mapillary.com/app/?pKey=459708005303298) and [next angle](https://www.mapillary.com/app/?pKey=223499942868387) by bhousel, September 13, 2016, Mapillary CC BY-SA 4.0. Shortened private paving by an estimated 3.8 m, keeping its direction. Added the vertical white window bars on the mint house. The corner view is offset and yard plantings remain incomplete. Camera offsets and individual setbacks remain open.
+
+### 21st Avenue north of Vicente
+
+[East frontage](https://www.mapillary.com/app/?pKey=204122894629940) by bhousel, September 14, 2016, Mapillary CC BY-SA 4.0. Replaced generic windows and doors on 0090617 and 0019909 using two crops of one panorama, with estimated angled bay geometry, contrasting trim and garage panels. Entry recesses and roof forms remain incomplete. Camera offsets and individual setbacks remain open.
