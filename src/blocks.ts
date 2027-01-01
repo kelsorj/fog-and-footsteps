@@ -23,6 +23,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750353006001',
+    image: 'pachecogray',
+    title: '42nd Avenue south of Pacheco',
+    note: 'Added the pale window rail and divided the right window and garage into thirds on the gray house.',
+    walk: './#walk--8725_3449_0143502',
+    shot: '280980333727522',
+  },
+  {
     code: '060750353006003',
     image: 'quintarabay',
     title: '41st Avenue south of Quintara',

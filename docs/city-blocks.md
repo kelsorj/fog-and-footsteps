@@ -413,3 +413,7 @@ Compared [41st Avenue](https://www.mapillary.com/app/?pKey=286425832954403) and 
 ### 41st Avenue, west frontage at 0115821
 
 [Alternate view](https://www.mapillary.com/app/?pKey=728445287850610) by bhousel, September 13, 2016, Mapillary CC BY-SA 4.0. Divided the left window into three panes and estimated more neutral stucco and garage colours. A car obscures part of the garage. Keep 0112515, 0116985 and 0120984 open for camera alignment.
+
+### West side of 42nd Avenue south of Pacheco
+
+[Gray house](https://www.mapillary.com/app/?pKey=280980333727522) and [adjacent angle](https://www.mapillary.com/app/?pKey=582110449588849) by bhousel, September 13, 2016, Mapillary CC BY-SA 4.0. Matched the gray home between the yellow and red-trimmed homes across both views because camera positions are offset. Added the front rail and corrected the window and garage divisions. Rail dimensions are estimated. The 43rd Avenue views also need alignment.

@@ -96,8 +96,8 @@ function windows(w: Wall, l: Wall, r: Wall, h: PairHouse, id: string) {
   const x = l.len / 2, z = r.len / 2
   const hue = id === brown || id === arch ? ivory : trim
   windowPane(l, x, y, leftWidth, 2.03, leftWidth > 2 ? 3 : 2, 0.06, hue)
-  windowPane(r, z, y, rightWidth, 1.81, 2, 0.06, hue)
-  if (id === pacheco || id === ivoryGate || id === oyster) balcony(l, leftWidth + 0.29, y, id === pacheco ? iron : ivory, false)
+  windowPane(r, z, y, rightWidth, 1.81, id === gray ? 3 : 2, 0.06, hue)
+  if (id === gray || id === pacheco || id === ivoryGate || id === oyster) balcony(l, leftWidth + 0.29, y, id === pacheco ? iron : ivory, false)
   if ([yellow, clay, cream, white, coffee, wood, snow, buff, oyster, lilac].includes(id)) {
     const width = id === lilac ? r.len - 0.15 : rightWidth + 0.27
     const color = id === yellow ? trim : id === coffee ? iron : ivory
@@ -153,7 +153,7 @@ function openings(w: Wall, h: PairHouse, id: string) {
   const grid = [yellow, clay, wine, brown, coffee, ivoryGate, stone, peach].includes(id)
   const fill = grid ? h.paint : enamel
   const y = pairDrive(w, h, fill, [pacheco, cream, almond, buff, arch, wood, quintara].includes(id) ? 0 : 3,
-    id === pacheco || id === gray ? 0x79897e : id === wine || id === white ? 0xb77368 : 0xb6aa99)
+    id === pacheco || id === gray ? 0x79897e : id === wine || id === white ? 0xb77368 : 0xb6aa99, id === gray ? 3 : 2)
   if (id === quintara) {
     roundel(w, 2.39, y + 1.46, 0.51, 18, 0.09)
     for (const s of [-1, 1]) w.ledge(ivory, 2.39, y + 1.46 + s * 0.15, 1.03, 0.044, 0.036, 0.15)
