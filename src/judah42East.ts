@@ -301,7 +301,9 @@ function center(w: Wall, h: House, id: string, parts: Part[], near: boolean) {
 }
 
 export function judah42East(b: Batch, lot: Building, near: boolean, access?: Access) {
-  const { id, p } = lot, h = homes.get(id)
+  const { id, p } = lot, site = homes.get(id)
+  // Leave the sidewalk clear of private paving between Judah and Kirkham.
+  const h = site && { ...site, reach: site.reach - 2.6 }
   if (!h || p.length !== h.count || p[0][0] !== h.anchor) return
   const parts: Part[] = []
   const w = streetShell(b, lot, parts, h, id === '0039758' ? 0 : h.recess)

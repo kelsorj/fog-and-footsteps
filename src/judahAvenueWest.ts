@@ -252,7 +252,8 @@ function sideSteps(w: Wall, parts: Part[], h: House, id: string, near: boolean, 
 
 function frontSteps(w: Wall, parts: Part[], h: House, near: boolean, access?: Access) {
   const { eave, paint } = h
-  avenueSteps(w, h, eave - 3.06, 4.01, 0, near, access)
+  // The angled frontage brings the stair foot to the sidewalk.
+  avenueSteps(w, { ...h, reach: 5.11 }, eave - 3.06, 4.01, 0, near, access)
   const left = projection(w, parts, 1.93, 3.34, eave - 2.93, eave, paint)
   roomRoof(left, parts, h, 'gable', 0x91442e)
   block(w, parts, 4.21, 0.86, 0.12, 1.32, eave - 2.53, h.peak + 0.75, paint)
@@ -318,7 +319,9 @@ function frontRooms(w: Wall, left: Wall, right: Wall, parts: Part[], h: House, i
 }
 
 export function judahAvenueWest(b: Batch, lot: Building, near: boolean, access?: Access) {
-  const { p, id } = lot, h = homes.get(id)
+  const { p, id } = lot, site = homes.get(id)
+  // Leave the sidewalk clear of private paving between Judah and Kirkham.
+  const h = site && { ...site, reach: site.reach - 2.6 }
   if (!h || p.length !== h.count || p[0][0] !== h.anchor) return
   const parts: Part[] = []
   // Use the chord across a staggered frontage as the reference for

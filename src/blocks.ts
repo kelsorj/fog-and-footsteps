@@ -19,6 +19,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750351013005',
+    image: 'judahroad',
+    title: 'Judah to Kirkham driveways',
+    note: 'Ended private paving at the sidewalk to keep the roadway clear.',
+    walk: './#walk--8505_2257_0041150',
+    shot: '286425832954403',
+  },
+  {
     code: '060750351024005',
     image: 'road41',
     title: '41st Avenue street edge',
