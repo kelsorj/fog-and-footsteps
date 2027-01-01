@@ -56,7 +56,7 @@ const homes = new Map<string, House>([
     enamel: 0xd9d4cc, span: 2.46, width: 1.42, recess: 0 }],
   ['0119667', { anchor: -8612.92, count: 14, edge: 0, outline: 'plain', project: 'left', trim: 0x8e4240,
     paint: 0xdab5b1, roof: 'gable', eave: 34.12, peak: 35.61, door: 0.63, garage: 3.18, cut: 3.8, reach: 11.36,
-    enamel: 0xcea5a0, span: 2.89, width: 1.18, recess: 0 }],
+    enamel: 0x934c48, span: 2.89, width: 1.18, recess: 0 }],
   ['0043162', { anchor: -8625.64, count: 12, edge: 10, outline: 'plain', project: 'left', trim: 0xeae6d9,
     paint: 0xded2ae, roof: 'hip', eave: 34.13, peak: 35.29, door: 1.93, garage: 5.62, cut: 5.34, reach: 11.39,
     enamel: 0xd5c9ab, span: 2.46, width: 2.36, recess: 2.58 }],
@@ -164,7 +164,7 @@ function streetLevel(w: Wall, id: string, h: House) {
   const red = id === '0153420'
   driveway(w, g, cut, reach, red ? 0xa46e61 : 0xbcb8b2, span + 0.36)
   const grid = ['0138784', '0143523', '0142668', '0138362', '0070420', '0119667', '0043162', '0077059', '0154187', '0153252']
-  if (grid.includes(id)) paneled(w, g, span, floor, trim, enamel)
+  if (grid.includes(id)) paneled(w, g, span, floor, id === '0119667' ? 0xc58e86 : trim, enamel)
   else garage(w, g, floor, span, enamel, ['0051731', '0074012', '0134744', '0154128', '0153420'].includes(id))
   if (id === '0070420') {
     for (const s of [-1, 1]) w.ledge(ivory, g + s * span / 4, floor + 1.07, 0.067, 2.21, 0.061, 0.113)
@@ -173,7 +173,22 @@ function streetLevel(w: Wall, id: string, h: House) {
         w.ledge(0x71819b, g + (i - 1.5) * span / 4, floor + j * 0.55 + 0.28, 0.72, 0.23, 0.025, 0.114)
     }
   }
-  if (id === '0119667') return
+  if (id === '0119667') {
+    // Two timber planters run beside the stair path in view 1218069955277946.
+    for (const depth of [3.38, 6.28]) {
+      const center = 5.54 + depth * .045
+      const y = w.b.at(...point(w, center, depth))
+      w.ledge(0x644838, center, y + .17, 1.27, .46, 2.51, depth)
+      w.ledge(0x45382c, center, y + .41, 1.17, .05, 2.4, depth)
+      for (const side of [-1, 1]) {
+        w.ledge(0x85614c, center + side * .6, y + .43, .1, .09, 2.51, depth)
+        w.ledge(0x85614c, center, y + .43, 1.27, .09, .1, depth + side * 1.21)
+      }
+    }
+    shrub(w, 5.66, 2.93, 1.76)
+    shrub(w, 5.79, 4.06, .95)
+    return
+  }
   const at = panel(w, 0, w.len, -recess)
   const y = w.b.at(...point(at, u, 0))
   driveway(at, u, u, reach + recess, red ? 0xa46e61 : 0xafa89e, Math.min(1.42, width))

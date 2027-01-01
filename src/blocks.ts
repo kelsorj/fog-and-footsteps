@@ -19,6 +19,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750351024005',
+    image: 'pink41',
+    title: '41st Avenue raised planters',
+    note: 'Added timber planters beside the steps and corrected the red garage finish.',
+    walk: './#walk--8591_3121_0119667',
+    shot: '1218069955277946',
+  },
+  {
     code: '060750354003002',
     image: 'garden48',
     title: '48th Avenue apartment garden',

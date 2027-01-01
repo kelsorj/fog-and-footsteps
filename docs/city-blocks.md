@@ -83,3 +83,7 @@ The [cream house beside the red garage](https://www.mapillary.com/app/?pKey=3166
 Compared [the glass frontage](https://www.mapillary.com/app/?pKey=1707725093361183) and [the apartment building](https://www.mapillary.com/app/?pKey=2553087304886996) by marker_geo1 on September 11, 2024, Mapillary CC BY-SA 4.0. Updated 0028624 and 0008112 with window bands, garage, projecting windows, arched entrance and approximate fire escape. Garden, setbacks, side walls and stair details remain open.
 
 Follow-up for 0008112 using the September 2024 apartment view above. Added planted beds and timber rails around the central approach, with stair treads between the fire escape platforms. The planting, rail spacing and step count are estimates because parked vehicles and shadows obscure details.
+
+### 41st Avenue near Noriega
+
+The [pink house with a raised entrance](https://www.mapillary.com/app/?pKey=1218069955277946) photographed by bhousel on September 13, 2016, Mapillary CC BY-SA 4.0, has timber planters between the stair path and driveway. Added two beds and adjusted the garage finish at 0119667. The exact dimensions and current planting are uncertain.
