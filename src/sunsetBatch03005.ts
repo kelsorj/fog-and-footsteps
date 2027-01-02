@@ -44,6 +44,10 @@ const tangerine48th = '0146899'
 const sageCorner48th = '0147143'
 const plumCornerGreatHwy = '0147492'
 const periwinkleCorner48th = '0148004'
+const greigeHip48th = '0148743'
+const whiteBlueTrim48th = '0149116'
+const creamGable48th = '0149375'
+const cedarBay48th = '0149862'
 
 const lots = new Map<string, LotMeta>([
   [sageShutterBox, { anchor: -9344.68, count: 4, base: 8.71, top: 14.16 }],
@@ -81,6 +85,10 @@ const lots = new Map<string, LotMeta>([
   [sageCorner48th, { anchor: -9310.85, count: 4, base: 8.17, top: 13.74 }],
   [plumCornerGreatHwy, { anchor: -9370.05, count: 4, base: 7.65, top: 13.38 }],
   [periwinkleCorner48th, { anchor: -9339.13, count: 4, base: 7.84, top: 13.38 }],
+  [greigeHip48th, { anchor: -9335.75, count: 4, base: 9.04, top: 14.6 }],
+  [whiteBlueTrim48th, { anchor: -9327.03, count: 4, base: 8.97, top: 14.46 }],
+  [creamGable48th, { anchor: -9322.66, count: 4, base: 8.43, top: 13.95 }],
+  [cedarBay48th, { anchor: -9336.24, count: 4, base: 8.64, top: 14.2 }],
 ])
 
 export const sunsetBatch03005Site = (id: string) => lots.has(id)
@@ -1460,6 +1468,170 @@ function buildPeriwinkleCorner48th(b: Batch, lot: Building, parts: Part[], near:
   front.face('flat', darkEntry, L * 0.64, floor, 1.25, 2.08, 0.05)
 }
 
+function buildGreigeHip48th(b: Batch, lot: Building, parts: Part[], near: boolean) {
+  const p = lot.p
+  // East-facing 48th Ave front: e2 (p[2]->p[3], len 7.47)
+  // Looking west: u=0 is left (south), u=L is right (north)
+  const front = new Wall(b, ...p[2], ...p[3])
+  const floor = b.at(...point(front, front.len / 2, 0))
+  const lo = Math.min(lot.base - 0.6, floor - 0.4)
+  const eave = lot.top
+  const greige = 0x908b82
+  const shade = 0x747067
+  const roof = 0x5c4c42
+  const white = 0xe8e9e6
+  const darkEntry = 0x1c1e1e
+
+  shell(b, parts, p, lo, eave, greige, shade)
+  const L = front.len
+  front.ledge(roof, L * 0.24, eave + 0.14, L * 0.5, 0.3, 0.28, 0.14)
+  const bayH = eave - (floor + 2.45)
+  front.ledge(greige, L * 0.74, floor + 2.45 + bayH / 2, L * 0.52, bayH, 0.48, 0.24)
+  front.ledge(shade, L * 0.74, floor + 2.34, L * 0.5, 0.18, 0.44, 0.22)
+  front.ledge(roof, L * 0.74, eave + 0.22, L * 0.52, 0.44, 0.52, 0.26)
+  front.ledge(roof, L * 0.74, eave + 0.52, L * 0.34, 0.24, 0.46, 0.23)
+  lot.top = Math.max(lot.top, eave + 0.68)
+  if (!near) return
+
+  windowPane(front, L * 0.24, floor + 2.95, 1.72, 1.55, 2, 0.06, white)
+  front.face('flat', white, L * 0.06, floor, 2.55, 2.12, 0.045)
+  for (const gy of [floor + 0.48, floor + 0.96, floor + 1.44]) {
+    front.face('flat', darkEntry, L * 0.06 + 0.12, gy, 2.31, 0.06, 0.06)
+  }
+  front.face('flat', darkEntry, L * 0.06 + 0.16, floor + 1.48, 2.23, 0.26, 0.062)
+
+  // Projecting right bay with white-trimmed slider window & subtle dashed trim bars
+  windowPane(front, L * 0.74, floor + 2.95, 1.38, 1.52, 2, 0.5, white)
+  for (const qy of [floor + 3.05, floor + 3.45, floor + 3.85, floor + 4.25]) {
+    front.face('flat', shade, L * 0.74 - 1.15, qy, 0.26, 0.16, 0.495)
+    front.face('flat', shade, L * 0.74 + 0.89, qy, 0.26, 0.16, 0.495)
+  }
+  front.face('flat', darkEntry, L * 0.63, floor, 1.32, 2.08, 0.05)
+}
+
+function buildWhiteBlueTrim48th(b: Batch, lot: Building, parts: Part[], near: boolean) {
+  const p = lot.p
+  // East-facing 48th Ave front: e0 (p[0]->p[1], len 7.53)
+  // Looking west: u=0 is left (south), u=L is right (north)
+  const front = new Wall(b, ...p[0], ...p[1])
+  const floor = b.at(...point(front, front.len / 2, 0))
+  const lo = Math.min(lot.base - 0.6, floor - 0.4)
+  const eave = lot.top
+  const white = 0xdce2e6
+  const shade = 0xc0c6ca
+  const blueTrim = 0x5c8ab8
+  const tanDoor = 0xa2967e
+  const roof = 0x626668
+  const darkEntry = 0x26201c
+
+  shell(b, parts, p, lo, eave, white, shade)
+  const L = front.len
+  front.ledge(roof, L * 0.24, eave + 0.12, L * 0.5, 0.26, 0.26, 0.13)
+  const bayH = eave - (floor + 2.45)
+  front.ledge(white, L * 0.74, floor + 2.45 + bayH / 2, L * 0.52, bayH, 0.48, 0.24)
+  front.ledge(shade, L * 0.74, floor + 2.34, L * 0.5, 0.18, 0.44, 0.22)
+  // Crisp white gable peak on right bay
+  front.ledge(white, L * 0.74, eave + 0.24, L * 0.46, 0.48, 0.46, 0.23)
+  front.ledge(white, L * 0.74, eave + 0.62, L * 0.3, 0.34, 0.46, 0.23)
+  front.ledge(white, L * 0.74, eave + 0.9, L * 0.14, 0.22, 0.46, 0.23)
+  lot.top = Math.max(lot.top, eave + 1.05)
+  if (!near) return
+
+  windowPane(front, L * 0.24, floor + 2.95, 1.58, 1.52, 2, 0.06, blueTrim)
+  front.face('flat', tanDoor, L * 0.06, floor, 2.55, 2.12, 0.045)
+  for (const gy of [floor + 0.5, floor + 1.0, floor + 1.5]) {
+    front.face('flat', shade, L * 0.06 + 0.12, gy, 2.31, 0.045, 0.06)
+  }
+
+  windowPane(front, L * 0.74, floor + 2.95, 1.38, 1.52, 2, 0.5, blueTrim)
+  front.face('flat', darkEntry, L * 0.63, floor, 1.32, 2.08, 0.05)
+}
+
+function buildCreamGable48th(b: Batch, lot: Building, parts: Part[], near: boolean) {
+  const p = lot.p
+  // East-facing 48th Ave front: e2 (p[2]->p[3], len 7.58)
+  // Looking west: u=0 is left (south), u=L is right (north)
+  const front = new Wall(b, ...p[2], ...p[3])
+  const floor = b.at(...point(front, front.len / 2, 0))
+  const lo = Math.min(lot.base - 0.6, floor - 0.4)
+  const eave = lot.top
+  const cream = 0xd2cab6
+  const shade = 0xb5ac96
+  const shutter = 0xa99e84
+  const tanDoor = 0x9b8c6f
+  const roof = 0x3b3d40
+  const darkEntry = 0x1e1d1c
+
+  shell(b, parts, p, lo, eave, cream, shade)
+  const L = front.len
+  front.ledge(roof, L * 0.24, eave + 0.12, L * 0.5, 0.26, 0.26, 0.13)
+  const bayH = eave - (floor + 2.45)
+  front.ledge(cream, L * 0.74, floor + 2.45 + bayH / 2, L * 0.52, bayH, 0.48, 0.24)
+  front.ledge(shade, L * 0.74, floor + 2.34, L * 0.5, 0.18, 0.44, 0.22)
+  front.ledge(cream, L * 0.74, eave + 0.24, L * 0.46, 0.48, 0.46, 0.23)
+  front.ledge(cream, L * 0.74, eave + 0.62, L * 0.3, 0.34, 0.46, 0.23)
+  front.ledge(cream, L * 0.74, eave + 0.9, L * 0.14, 0.22, 0.46, 0.23)
+  lot.top = Math.max(lot.top, eave + 1.05)
+  if (!near) return
+
+  windowPane(front, L * 0.24, floor + 2.95, 1.65, 1.52, 2, 0.06, shade)
+  front.face('flat', shutter, L * 0.24 - 1.15, floor + 2.95, 0.32, 1.52, 0.055)
+  front.face('flat', shutter, L * 0.24 + 0.83, floor + 2.95, 0.32, 1.52, 0.055)
+  front.face('flat', tanDoor, L * 0.06, floor, 2.55, 2.12, 0.045)
+  front.face('flat', darkEntry, L * 0.06 + 0.18, floor + 1.48, 2.19, 0.26, 0.062)
+
+  windowPane(front, L * 0.74, floor + 2.95, 1.38, 1.52, 2, 0.5, shade)
+  front.face('flat', darkEntry, L * 0.63, floor, 1.32, 2.08, 0.05)
+}
+
+function buildCedarBay48th(b: Batch, lot: Building, parts: Part[], near: boolean) {
+  const p = lot.p
+  // East-facing 48th Ave front: e2 (p[2]->p[3], len 7.59)
+  // Looking west: u=0 is left (south), u=L is right (north)
+  const front = new Wall(b, ...p[2], ...p[3])
+  const floor = b.at(...point(front, front.len / 2, 0))
+  const lo = Math.min(lot.base - 0.6, floor - 0.4)
+  const eave = lot.top
+  const blueGrey = 0x9eb0be
+  const shade = 0x7f919e
+  const cedar = 0xb87638
+  const cedarShade = 0x965e28
+  const darkTrim = 0x262426
+  const garageGlass = 0x626c76
+  const roof = 0x5c5044
+
+  shell(b, parts, p, lo, eave, blueGrey, shade)
+  const L = front.len
+  front.ledge(roof, L * 0.24, eave + 0.12, L * 0.5, 0.26, 0.26, 0.13)
+  // Warm cedar horizontal-slat projecting right bay
+  const bayH = eave - (floor + 2.45)
+  front.ledge(cedar, L * 0.74, floor + 2.45 + bayH / 2, L * 0.52, bayH, 0.5, 0.25)
+  front.ledge(roof, L * 0.74, eave + 0.22, L * 0.54, 0.42, 0.52, 0.26)
+  front.ledge(roof, L * 0.74, eave + 0.52, L * 0.34, 0.22, 0.46, 0.23)
+  lot.top = Math.max(lot.top, eave + 0.68)
+  if (!near) return
+
+  windowPane(front, L * 0.24, floor + 2.95, 1.58, 1.52, 2, 0.06, darkTrim)
+  // Modern dark-framed glass garage door on left
+  front.face('flat', darkTrim, L * 0.06, floor, 2.55, 2.12, 0.045)
+  for (const gy of [floor + 0.2, floor + 0.68, floor + 1.16, floor + 1.64]) {
+    front.face('flat', garageGlass, L * 0.06 + 0.14, gy, 2.27, 0.34, 0.06)
+  }
+  for (const gx of [0.68, 1.25, 1.82]) {
+    front.face('flat', darkTrim, L * 0.06 + gx, floor + 0.12, 0.06, 1.9, 0.064)
+  }
+
+  // Horizontal wood slat lines on cedar projecting bay
+  for (let y = floor + 2.65; y < eave - 0.05; y += 0.28) {
+    front.face('flat', cedarShade, L * 0.48, y, L * 0.52, 0.03, 0.505)
+  }
+  windowPane(front, L * 0.74, floor + 2.95, 1.38, 1.52, 2, 0.52, darkTrim)
+  front.face('flat', darkTrim, L * 0.63, floor, 1.32, 2.08, 0.05)
+  // Twin matching cedar planter wing walls flanking the entry
+  front.ledge(cedar, L * 0.54, floor + 0.48, 1.22, 0.96, 0.42, 0.21)
+  front.ledge(cedar, L * 0.88, floor + 0.48, 1.22, 0.96, 0.42, 0.21)
+}
+
 export function sunsetBatch03005(b: Batch, lot: Building, near: boolean) {
   const meta = lots.get(lot.id)
   if (!meta || lot.p[0][0] !== meta.anchor || lot.p.length !== meta.count) return
@@ -1499,6 +1671,10 @@ export function sunsetBatch03005(b: Batch, lot: Building, near: boolean) {
   else if (lot.id === sageCorner48th) buildSageCorner48th(b, lot, parts, near)
   else if (lot.id === plumCornerGreatHwy) buildPlumCornerGreatHwy(b, lot, parts, near)
   else if (lot.id === periwinkleCorner48th) buildPeriwinkleCorner48th(b, lot, parts, near)
+  else if (lot.id === greigeHip48th) buildGreigeHip48th(b, lot, parts, near)
+  else if (lot.id === whiteBlueTrim48th) buildWhiteBlueTrim48th(b, lot, parts, near)
+  else if (lot.id === creamGable48th) buildCreamGable48th(b, lot, parts, near)
+  else if (lot.id === cedarBay48th) buildCedarBay48th(b, lot, parts, near)
   lot.top = Math.max(lot.top, ...parts.map(part => part.top))
   return recordProfile(lot, parts)
 }
