@@ -23,6 +23,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750354004000',
+    image: 'santiago44beds',
+    title: '44th Avenue south of Santiago',
+    note: 'Cleared the road of driveway extensions and red planting strips.',
+    walk: './#walk--8989_4146_0076705',
+    shot: '493785501672016',
+  },
+  {
     code: '060750354004005',
     image: 'taraval44checks',
     title: '44th Avenue south of Taraval',

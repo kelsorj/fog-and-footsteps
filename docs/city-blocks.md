@@ -685,3 +685,7 @@ Compared [41st Avenue](https://www.mapillary.com/app/?pKey=286425832954403) and 
 ### 44th Avenue south of Taraval
 
 [East frontage](https://www.mapillary.com/app/?pKey=2951388295104165) and [next angle](https://www.mapillary.com/app/?pKey=1403271806723628) by bhousel, September 13, 2016, Mapillary CC BY-SA 4.0. Shortened private paving by an estimated 3 m, keeping its direction. Adjusted checkerboard row count to keep the paving close to square. These two 2016 views supplement the existing block review and only cover paving. Camera offsets and individual setbacks remain open.
+
+### 44th Avenue south of Santiago
+
+[East frontage](https://www.mapillary.com/app/?pKey=493785501672016) and [next angle](https://www.mapillary.com/app/?pKey=4096245627088764) by bhousel, September 13, 2016, Mapillary CC BY-SA 4.0. Shortened private paving by an estimated 2.6 m, keeping its direction. Trimmed the red garden strips and added the two small diamond details beside the black garage. The blue house camera is offset. Its fence line and individual setbacks remain open.

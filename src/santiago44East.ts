@@ -196,17 +196,24 @@ function paired(b: Batch, lot: Building, parts: Part[], h: Home, near: boolean) 
   }
   const arch = ['lemon', 'terrace', 'ash', 'tile', 'ivory', 'sage'].includes(s)
   const red = 0x9b4942
-  const gate = pairEntry(w, h, arch ? 'round' : s === 'checks' || s === 'rose' || s === 'blue' ? 'cross' : 'bars',
+  // End private paving at the sidewalk without shifting the garage axis.
+  const reach = h.reach - 2.6
+  const paving = { ...h, reach, cut: garage + (h.cut - garage) * reach / h.reach }
+  const gate = pairEntry(w, paving, arch ? 'round' : s === 'checks' || s === 'rose' || s === 'blue' ? 'cross' : 'bars',
     s === 'blush' ? red : 0xb7ac9a)
   if (arch) garageArch(w, door, width, gate, brick ? 0x925949 : paint, s === 'terrace' ? 0.86 : 0.38)
   const lights = ['blue', 'checks', 'orange', 'rose', 'black'].includes(s) ? 0 : s === 'powder' ? 3 : 2
-  const base = pairDrive(w, h, s === 'orange' ? 0xb96244 : s === 'powder' ? paint : h.enamel, lights,
+  const base = pairDrive(w, paving, s === 'orange' ? 0xb96244 : s === 'powder' ? paint : h.enamel, lights,
     s === 'mint' ? red : 0xb4a998, s === 'checks' || s === 'powder' ? 3 : 2)
+  if (s === 'black') {
+    for (const sign of [-1, 1])
+      roundel(w, garage + sign * 1.58, base + 1.76, 0.15, 4, 0.09)
+  }
   if (s === 'sage') {
     // Two red planting beds flank the path to the gate.
     for (const [x, span] of [[0.49, 0.94], [3.33, 1.21], [7.15, 0.75]]) {
-      driveway(w, x, x, h.reach, red, span)
-      for (const d of [2.57, 4.8]) {
+      driveway(w, x, x, reach, red, span)
+      for (const d of [reach * 0.34, reach * 0.83]) {
         const ground = b.at(...point(w, x, d))
         b.solid('crown', 0x526337, ...w.pt(x, ground + 0.26, d), 0.68, 0.55, 0.72)
       }
