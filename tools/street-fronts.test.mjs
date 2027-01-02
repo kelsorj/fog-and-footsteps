@@ -129,7 +129,18 @@ test('Surveyed fronts keep their collision and roof profiles when approaching on
   for (const lot of read('-31_22').b.filter(({ id }) => ends.has(id))) {
     const batch = new Batch(terrain, {})
     const access = { walker: { box: (...args) => args }, colliders: [] }
+    const glass = [], quad = batch.quad.bind(batch)
+    batch.quad = (key, colour, ...rest) => {
+      if (colour === 0x304353) glass.push(rest.slice(0, 4))
+      quad(key, colour, ...rest)
+    }
     const parts = sylvanEnd(batch, lot, true, access)
+    // No window is buried in the walls as they are drawn.
+    assert.ok(glass.length > 1)
+    for (const pane of glass) {
+      const [x, y, z] = [0, 1, 2].map((k) => pane.reduce((sum, v) => sum + v[k], 0) / 4)
+      assert.ok(!parts.some((part) => part.base < y && part.top > y && contains(part.p, x, z)), lot.id + ' ' + [x, y, z])
+    }
     const far = sylvanEnd(new Batch(terrain, {}), lot, false)
     assert.deepEqual(far, parts)
     assert.equal(Math.max(...parts.map(({ top }) => top)), lot.base + measuredHeight(lot))

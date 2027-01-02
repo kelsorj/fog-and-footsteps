@@ -37,8 +37,8 @@ function chimney(w: Wall, x: number, z: number, y: number, color: number) {
 
 function corner(w: Wall, lot: Building, parts: Part[], top: number, near: boolean, access?: Access) {
   const ocean = lot.id === '0030944'
-  const finish = ocean ? 0xad7353 : 0xd3cabb
-  const tile = ocean ? 0x724635 : 0x797064
+  const finish = ocean ? 0x92705e : 0xd3cabb
+  const tile = ocean ? 0x5c4a42 : 0x797064
   const door = ocean ? 10.08 : 10.69
   const landing = w.b.at(...point(w, door, 0)) + (ocean ? 0.94 : 1.15)
   const lo = ocean ? 9.04 : 0, hi = ocean ? w.len : 11.83
@@ -66,16 +66,26 @@ function corner(w: Wall, lot: Building, parts: Part[], top: number, near: boolea
   stoop(entry, entry.len / 2, 1.85, landing, 1.92, near, access, 0x974c3d)
   for (const u of ocean ? [1.88, 5.08] : [16, 19.2])
     glazed(w, u, ocean ? 0xd5bfa6 : ivory, ocean ? 0x794d3c : 0xbfbeb7)
-  const side = new Wall(w.b, ...lot.p[2], ...lot.p[3])
-  for (const x of [2.04, 6.49]) windowPane(side, x, low - 2.1, 2.56, 1.63, 3)
+  // The Sylvan side of the low wing as it is drawn, north to south. The wall of the survey lies a little inside it.
+  // At each corner a boarded part has a window that turns in from the front, beside a wide one in the plain part.
+  const edge = ocean ? w.len : 0
+  const side = new Wall(w.b, ...point(w, edge, ocean ? 0 : -depth), ...point(w, edge, ocean ? -depth : 0))
+  const boards = ocean ? 0 : 5, run = ocean ? 4.4 : depth - 5
+  for (let y = ocean ? 39.6 : 37.9; y < low - 0.1; y += 0.24)
+    side.face('flat', ocean ? 0x6f5547 : 0xa9a192, boards, y, run, 0.035, 0.012)
+  windowPane(side, ocean ? 6.1 : 3.35, ocean ? 41.1 : 38.25, ocean ? 3.1 : 2.6, ocean ? 2.1 : 1.85, 3)
+  windowPane(side, ocean ? 1.0 : depth - 1.15, ocean ? 41.03 : 38.4, 1.7, ocean ? 1.91 : 1.72, 2)
   if (ocean) {
     for (const x of [1.52, 7.32]) windowPane(w, x, 42.98, 1.98, 1.68, 2)
-    w.ledge(0xd59e72, 4.5, 42.53, 8.95, 0.13, 0.21, 0.08)
+    w.ledge(0xb89880, 4.5, 42.53, 8.95, 0.13, 0.21, 0.08)
     ridge(w, 11.17, 16.52, low, low + 1.06, 3.96, tile, finish, false)
     windowPane(w, 13.84, 41.91, 3.21, 1.08, 3)
     windowPane(w, 18.77, 41.03, 2.83, 1.91, 3)
     chimney(w, 4.73, -3.95, 47.89, finish)
     chimney(w, 14.75, -3.36, 46.09, finish)
+    w.ledge(finish, w.len - 1.6, 41.3, 0.95, 5, 0.7, -depth - 0.3)
+    chimney(w, w.len - 1.6, -depth - 0.3, 44.6, finish)
+    for (const [x, h] of [[3.3, 1.3], [5, 1.7], [6.6, 1.9], [8, 1.2]]) shrub(side, x, 1.1, h)
     paving(w, 6.77, 9.12, 5.6, 0x695644)
     paving(w, 11.13, 20.46, 5.6, 0x6b5538)
     paving(w, 9.12, 11.13, 5.6, 0xab7759)
@@ -88,8 +98,12 @@ function corner(w: Wall, lot: Building, parts: Part[], top: number, near: boolea
     for (let j = 0; j < 11; j++) w.ledge(0xb6ae9f, 16.49, 39.94 + j * 0.19, 9.3, 0.036, 0.09, 0.04)
     for (const x of [13.49, 19.48]) windowPane(w, x, 39.99, 1.58, 1.64, 2, 0.105)
     w.face('flat', 0xbe967e, 0.1, lot.base - 0.68, 9.56, 1.98, 0.014)
-    for (const x of [2.61, 7.65]) windowPane(w, x, 38.55, 2.64, 0.94, 3)
-    chimney(w, 5.12, -7.68, 41.85, ivory)
+    side.face('flat', 0xbe967e, 5, lot.base - 0.68, depth - 5, 1.98, 0.014)
+    windowPane(w, 1.35, 38.4, 2.2, 1.72, 2)
+    windowPane(w, 7.65, 38.55, 2.64, 0.94, 3)
+    w.ledge(finish, 2, 38.6, 1.25, 5, 0.7, -depth - 0.3)
+    chimney(w, 2, -depth - 0.3, 41.85, finish)
+    for (const x of [2.7, 4.4, 7.2]) shrub(side, x, 1.1, x === 7.2 ? 1.5 : 1.05)
     paving(w, 0, 9.6, 3.65, 0x859556)
     paving(w, 11.7, 14.15, 3.6, 0x879359)
     for (const x of [2.5, 4.6, 6.5, 8.63, 12.47]) shrub(w, x, 1.03, x === 12.47 ? 1.38 : 0.76)

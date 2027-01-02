@@ -4,7 +4,7 @@ import { blueSiding, roseGable, yellowSiding } from './fortySixthSiding'
 import {
   countryClubFront, pairedGarageFront, pairedFronts, rowFront, rowFronts, setBacks, lakeshoreCorner, countryClubBay,
 } from './countryClub'
-import { lakeshoreRoofs, lakeshoreRows } from './lakeshoreRows'
+import { evenRoofs, lakeshoreRoofs, lakeshoreRows } from './lakeshoreRows'
 import { pierGarage, jonesGarage } from './pierGarage'
 import { aquaticSeats } from './aquaticSeats'
 import { aquaticSand, gradeAquaticBeach } from './aquaticBeach'
@@ -1962,7 +1962,7 @@ function architecture(
   const level = !persistent && clearance && !shape && !section && id !== '0000139'
     ? cityRoofs.fit(item, originalTop, Math.max(...elevations)) : undefined
   // A raised section would hang over a flat roof cut back for a low wing.
-  const fit = level?.cap && lakeshoreRoofs[id] ? undefined : level
+  const fit = level?.cap && (lakeshoreRoofs[id] || evenRoofs.has(id)) ? undefined : level
   const cap = fit?.cap
   const top = fit && !cap && !p.some((_, i) => faces[id + '-' + i]) ? fit.level : originalTop
   if (fit) {

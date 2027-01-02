@@ -1092,7 +1092,7 @@ export function shadeUnderpasses(g: CanvasRenderingContext2D, cell?: Detail) {
 
 // Center and reach of each junction, then whether two lines mark it.
 // Mapillary 478772503451663 and 544688966525327, 492017272213345,
-// 199640851805449, 1822707098139359 and 3993605204204424.
+// 199640851805449, 1822707098139359, 3993605204204424 and 151434020265212.
 const middlefieldSchool: [number, number, number, boolean?][] = [
   [-7767.6, 5632.6, 12], // Eucalyptus and Middlefield
   [-7843.8, 5617.8, 1], // Riverton at Eucalyptus
@@ -1103,6 +1103,7 @@ const middlefieldSchool: [number, number, number, boolean?][] = [
   [-7830.3, 5473.6, 13], // Riverton and Ocean
   [-7753.2, 5481.6, 13], // Middlefield and Ocean
   [-7694.7, 5632.3, 9], // Eucalyptus and Sylvan
+  [-7614, 5641, 11], // Eucalyptus and Meadowbrook
 ]
 
 export function paintCrossings(g: CanvasRenderingContext2D, cell?: Detail) {
