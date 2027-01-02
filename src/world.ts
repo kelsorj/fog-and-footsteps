@@ -1959,8 +1959,10 @@ function architecture(
     : shape?.eave ?? Math.max(Math.max(...elevations) + 2, elevations.reduce((a, b) => a + b, 0) / p.length + height)
   // Apply only to ordinary buildings after all hand-built sites. Surveyed
   // slopes, wings, split ground plans and textured wall heights take priority.
-  const fit = !persistent && clearance && !shape && !section && id !== '0000139'
+  const level = !persistent && clearance && !shape && !section && id !== '0000139'
     ? cityRoofs.fit(item, originalTop, Math.max(...elevations)) : undefined
+  // A raised section would hang over a flat roof cut back for a low wing.
+  const fit = level?.cap && lakeshoreRoofs[id] ? undefined : level
   const cap = fit?.cap
   const top = fit && !cap && !p.some((_, i) => faces[id + '-' + i]) ? fit.level : originalTop
   if (fit) {

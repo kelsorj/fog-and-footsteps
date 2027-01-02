@@ -1100,6 +1100,8 @@ const middlefieldSchool: [number, number, number, boolean?][] = [
   [-7818.2, 5754.1, 1], // Middlefield at Lake Merced
   [-7820.9, 5769.2, 1], // Lake Merced at Middlefield
   [-7826, 5740, 1, true], // Gellert at Middlefield
+  [-7830.3, 5473.6, 13], // Riverton and Ocean
+  [-7753.2, 5481.6, 13], // Middlefield and Ocean
 ]
 
 export function paintCrossings(g: CanvasRenderingContext2D, cell?: Detail) {
