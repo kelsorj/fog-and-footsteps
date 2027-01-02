@@ -20,6 +20,10 @@ const indigoMansardDeck = '0117162'
 const blueHipGarage = '0119719'
 const navyTwinGable = '0123220'
 const periwinkleOctBay = '0127388'
+const cedarModernRow = '0128692'
+const coralBoxModern = '0129056'
+const charcoalArchHip = '0131318'
+const skyBlueHipDark = '0131580'
 
 const lots = new Map<string, LotMeta>([
   [sageShutterBox, { anchor: -9344.68, count: 4, base: 8.71, top: 14.16 }],
@@ -33,6 +37,10 @@ const lots = new Map<string, LotMeta>([
   [blueHipGarage, { anchor: -9372.04, count: 12, base: 8, top: 13.75 }],
   [navyTwinGable, { anchor: -9373.55, count: 12, base: 8.02, top: 17.1 }],
   [periwinkleOctBay, { anchor: -9378.97, count: 8, base: 8.01, top: 17.46 }],
+  [cedarModernRow, { anchor: -9381.37, count: 8, base: 8.07, top: 15.2 }],
+  [coralBoxModern, { anchor: -9367.34, count: 8, base: 7.87, top: 17.81 }],
+  [charcoalArchHip, { anchor: -9369.86, count: 8, base: 7.95, top: 13.88 }],
+  [skyBlueHipDark, { anchor: -9376.33, count: 8, base: 7.96, top: 15.97 }],
 ])
 
 export const sunsetBatch03005Site = (id: string) => lots.has(id)
@@ -480,6 +488,170 @@ function buildPeriwinkleOctBay(b: Batch, lot: Building, parts: Part[], near: boo
   leftWing.ledge(peri, leftWing.len * 0.5, floor + 0.72, leftWing.len * 0.94, 1.45, 1.25, 0.62)
 }
 
+function buildCedarModernRow(b: Batch, lot: Building, parts: Part[], near: boolean) {
+  const p = lot.p
+  // West-facing Great Highway front: recessed left wing e0 (p[0]->p[1], len 2.06) + projecting main bay e2 (p[2]->p[3], len 4.67)
+  // Looking east: u=0 is left (north), u=L is right (south)
+  const leftWing = new Wall(b, ...p[0], ...p[1])
+  const front = new Wall(b, ...p[2], ...p[3])
+  const floor = b.at(...point(front, front.len / 2, 0))
+  const lo = Math.min(lot.base - 0.6, floor - 0.4)
+  const eave = lot.top
+  const cedar = 0x8d8982
+  const shade = 0x75716b
+  const warmWood = 0x9c8266
+  const darkTrim = 0x1e2024
+  const darkGarage = 0x18191b
+
+  shell(b, parts, p, lo, eave, cedar, shade)
+  const L = front.len
+  // Projecting 2nd-floor cedar box + crisp dark parapet coping at top
+  front.ledge(cedar, L / 2, floor + 3.7, L * 0.96, 2.5, 0.46, 0.23)
+  front.ledge(shade, L / 2, eave + 0.06, L + 0.12, 0.16, 0.3, 0.15)
+  leftWing.ledge(shade, leftWing.len / 2, eave + 0.04, leftWing.len + 0.12, 0.16, 0.24, 0.12)
+  lot.top = Math.max(lot.top, eave + 0.18)
+  if (!near) return
+
+  // 3rd-story recessed deck railing + tall vertical right window
+  front.face('flat', darkTrim, L * 0.08, floor + 5.72, L * 0.84, 0.055, 0.28)
+  front.face('flat', darkTrim, L * 0.08, floor + 5.05, L * 0.84, 0.055, 0.28)
+  windowPane(front, L * 0.84, floor + 5.35, 0.72, 1.48, 1, 0.06, darkTrim)
+  // Projecting 2nd-floor box: square dark-framed right window (out > 0.46)
+  windowPane(front, L * 0.66, floor + 2.95, 1.48, 1.48, 1, 0.48, darkTrim)
+  // Subtle vertical wood siding lines across projecting box
+  for (let u = 0.35; u < L * 0.9; u += 0.42) {
+    if (u > L * 0.66 - 0.82 && u < L * 0.66 + 0.82) continue
+    front.face('flat', shade, u, floor + 2.52, 0.03, 2.36, 0.47)
+  }
+  // Ground floor dark garage framed in warm cedar wood
+  front.face('flat', warmWood, L * 0.08, floor, 3.25, 2.38, 0.04)
+  front.face('flat', darkGarage, L * 0.16, floor, 2.65, 2.15, 0.055)
+
+  // Left recessed wing: tall 3rd-floor window, dark 2nd-floor entry alcove, solid weathered cedar stair wall
+  windowPane(leftWing, leftWing.len * 0.5, floor + 5.15, 1.15, 1.55, 1, 0.06, darkTrim)
+  leftWing.face('flat', darkGarage, leftWing.len * 0.18, floor + 2.65, 1.32, 1.95, 0.05)
+  leftWing.ledge(cedar, leftWing.len * 0.5, floor + 0.88, leftWing.len * 0.94, 1.76, 1.25, 0.62)
+}
+
+function buildCoralBoxModern(b: Batch, lot: Building, parts: Part[], near: boolean) {
+  const p = lot.p
+  // West-facing Great Highway front: recessed left wing e1 (p[1]->p[2], len 2.17) + projecting main bay e3 (p[3]->p[4], len 4.31)
+  // Looking east: u=0 is left (north), u=L is right (south)
+  const leftWing = new Wall(b, ...p[1], ...p[2])
+  const front = new Wall(b, ...p[3], ...p[4])
+  const floor = b.at(...point(front, front.len / 2, 0))
+  const lo = Math.min(lot.base - 0.6, floor - 0.4)
+  const eave = lot.top
+  const coral = 0xa04a4d
+  const coralShade = 0x853b3e
+  const slate = 0x5d646b
+  const slateShade = 0x4a5056
+  const tan = 0xbfb5a2
+  const white = 0xe2e4e6
+  const darkGarage = 0x181a1c
+
+  shell(b, parts, p, lo, eave, slate, slateShade)
+  const L = front.len
+  // 3rd-story warm tan setback penthouse with thin overhanging eave
+  const phH = Math.max(1.8, eave - (floor + 5.25))
+  front.ledge(tan, L / 2, floor + 5.25 + phH / 2, L * 0.96, phH, 0.16, 0.02)
+  front.ledge(slateShade, L / 2, eave + 0.08, L + 0.18, 0.18, 0.44, 0.18)
+  // Bold coral-terracotta projecting 2nd-floor box
+  front.ledge(coral, L / 2, floor + 3.8, L * 0.98, 2.7, 0.52, 0.26)
+  front.ledge(coralShade, L / 2, floor + 5.18, L + 0.04, 0.12, 0.56, 0.28)
+  leftWing.ledge(slateShade, leftWing.len / 2, eave + 0.04, leftWing.len + 0.12, 0.16, 0.26, 0.13)
+  lot.top = Math.max(lot.top, eave + 0.22)
+  if (!near) return
+
+  // 3rd-story wide horizontal window on warm tan penthouse
+  windowPane(front, L * 0.5, floor + 5.85, L * 0.72, 1.38, 2, 0.12, white)
+  // Coral projecting 2nd-floor box: wide centered white-trimmed square window (out > 0.52)
+  windowPane(front, L * 0.58, floor + 2.95, 2.15, 1.62, 2, 0.54, white)
+  // Dark garage below
+  front.face('flat', darkGarage, L * 0.16, floor, 2.75, 2.18, 0.05)
+
+  // Left recessed wing: slate-grey body with stacked square white-trimmed windows + dark lower stair recess
+  windowPane(leftWing, leftWing.len * 0.5, floor + 5.65, 1.28, 1.48, 1, 0.06, white)
+  windowPane(leftWing, leftWing.len * 0.5, floor + 2.95, 1.28, 1.48, 1, 0.06, white)
+  leftWing.face('flat', darkGarage, leftWing.len * 0.18, floor, 1.38, 2.05, 0.05)
+}
+
+function buildCharcoalArchHip(b: Batch, lot: Building, parts: Part[], near: boolean) {
+  const p = lot.p
+  // West-facing Great Highway front: recessed left wing e2 (p[2]->p[3], len 1.98) + projecting main bay e4 (p[4]->p[5], len 4.63)
+  // Looking east: u=0 is left (north), u=L is right (south)
+  const leftWing = new Wall(b, ...p[2], ...p[3])
+  const front = new Wall(b, ...p[4], ...p[5])
+  const floor = b.at(...point(front, front.len / 2, 0))
+  const lo = Math.min(lot.base - 0.6, floor - 0.4)
+  const eave = lot.top
+  const charcoal = 0x343436
+  const shade = 0x262628
+  const white = 0xdde0e2
+  const roof = 0x201f21
+
+  shell(b, parts, p, lo, eave, charcoal, shade)
+  const L = front.len
+  // Dark hipped roof cap over projecting main bay
+  front.ledge(roof, L / 2, eave + 0.26, L + 0.14, 0.54, 0.38, 0.19)
+  front.ledge(roof, L / 2, eave + 0.64, L * 0.64, 0.32, 0.34, 0.17)
+  leftWing.ledge(roof, leftWing.len / 2, eave + 0.08, leftWing.len + 0.12, 0.24, 0.26, 0.13)
+  lot.top = Math.max(lot.top, eave + 0.88)
+  if (!near) return
+
+  // Crisp white-trimmed centered arched-top window (upper rounded band hints arch)
+  windowPane(front, L * 0.52, floor + 2.95, 2.05, 1.55, 2, 0.06, white)
+  front.face('flat', white, L * 0.52 - 0.82, floor + 4.46, 1.64, 0.24, 0.055)
+  front.face('flat', shade, L * 0.52 - 0.68, floor + 4.46, 1.36, 0.16, 0.064)
+  // Dark charcoal garage door below + small white diamond plaque to its left
+  front.face('flat', shade, L * 0.28, floor, 2.75, 2.18, 0.045)
+  front.face('flat', white, L * 0.18 - 0.16, floor + 1.45, 0.32, 0.32, 0.055)
+
+  // Left recessed wing: white-trimmed upper window + dark lower stair wall
+  windowPane(leftWing, leftWing.len * 0.5, floor + 2.95, 1.25, 1.55, 1, 0.06, white)
+  leftWing.ledge(charcoal, leftWing.len * 0.5, floor + 0.72, leftWing.len * 0.94, 1.45, 1.25, 0.62)
+}
+
+function buildSkyBlueHipDark(b: Batch, lot: Building, parts: Part[], near: boolean) {
+  const p = lot.p
+  // West-facing Great Highway front: recessed left wing e2 (p[2]->p[3], len 2.07) + projecting main bay e4 (p[4]->p[5], len 4.70)
+  // Looking east: u=0 is left (north), u=L is right (south)
+  const leftWing = new Wall(b, ...p[2], ...p[3])
+  const front = new Wall(b, ...p[4], ...p[5])
+  const floor = b.at(...point(front, front.len / 2, 0))
+  const lo = Math.min(lot.base - 0.6, floor - 0.4)
+  const eave = lot.top
+  const skyBlue = 0x8eaac4
+  const shade = 0x7690a8
+  const darkChar = 0x2d2c30
+  const white = 0xdce2e8
+  const darkGarage = 0x1c1d20
+
+  shell(b, parts, p, lo, eave, skyBlue, shade)
+  const L = front.len
+  // Dark charcoal 3rd-story setback/mansard band across top
+  const topH = Math.max(1.4, eave - (floor + 5.05))
+  front.ledge(darkChar, L / 2, floor + 5.05 + topH / 2, L + 0.06, topH, 0.24, 0.06)
+  front.ledge(darkChar, L / 2, eave + 0.14, L + 0.14, 0.3, 0.34, 0.17)
+  // Pale sky-blue projecting 2nd-floor box
+  front.ledge(skyBlue, L / 2, floor + 3.7, L * 0.96, 2.5, 0.46, 0.23)
+  front.ledge(shade, L / 2, floor + 4.98, L + 0.02, 0.14, 0.5, 0.25)
+  leftWing.ledge(shade, leftWing.len / 2, eave - 0.1, leftWing.len + 0.12, 0.22, 0.26, 0.13)
+  lot.top = Math.max(lot.top, eave + 0.32)
+  if (!near) return
+
+  // 3rd-story wide white-trimmed horizontal window
+  windowPane(front, L * 0.5, floor + 5.45, L * 0.72, 1.38, 3, 0.18, white)
+  // Pale sky-blue projecting 2nd-floor box: wide centered white-trimmed square window (out > 0.46)
+  windowPane(front, L * 0.58, floor + 2.95, 2.25, 1.62, 2, 0.48, white)
+  // Dark charcoal garage door below
+  front.face('flat', darkGarage, L * 0.18, floor, 2.85, 2.18, 0.05)
+
+  // Left recessed wing: white-trimmed upper window + stepped blue-grey stair wall below
+  windowPane(leftWing, leftWing.len * 0.5, floor + 2.95, 1.28, 1.55, 1, 0.06, white)
+  leftWing.ledge(skyBlue, leftWing.len * 0.5, floor + 0.72, leftWing.len * 0.94, 1.45, 1.25, 0.62)
+}
+
 export function sunsetBatch03005(b: Batch, lot: Building, near: boolean) {
   const meta = lots.get(lot.id)
   if (!meta || lot.p[0][0] !== meta.anchor || lot.p.length !== meta.count) return
@@ -495,6 +667,10 @@ export function sunsetBatch03005(b: Batch, lot: Building, near: boolean) {
   else if (lot.id === blueHipGarage) buildBlueHipGarage(b, lot, parts, near)
   else if (lot.id === navyTwinGable) buildNavyTwinGable(b, lot, parts, near)
   else if (lot.id === periwinkleOctBay) buildPeriwinkleOctBay(b, lot, parts, near)
+  else if (lot.id === cedarModernRow) buildCedarModernRow(b, lot, parts, near)
+  else if (lot.id === coralBoxModern) buildCoralBoxModern(b, lot, parts, near)
+  else if (lot.id === charcoalArchHip) buildCharcoalArchHip(b, lot, parts, near)
+  else if (lot.id === skyBlueHipDark) buildSkyBlueHipDark(b, lot, parts, near)
   lot.top = Math.max(lot.top, ...parts.map(part => part.top))
   return recordProfile(lot, parts)
 }
