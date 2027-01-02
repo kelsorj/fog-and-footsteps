@@ -23,6 +23,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750354003005',
+    image: 'greatUlloa',
+    title: 'Great Highway south of Ulloa',
+    note: 'Modeled four garage fronts and upper windows.',
+    walk: './#walk--9398_4430_0062248',
+    shot: '503548955797817',
+  },
+  {
     code: '060750354004000',
     image: 'santiago44beds',
     title: '44th Avenue south of Santiago',

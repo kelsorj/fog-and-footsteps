@@ -1,3 +1,4 @@
+import { ulloaGreat } from './ulloaGreat'
 import { type Batch, type Building, Wall } from './geometry'
 import { arch, garage, iron, ivory, panel, point, railing, shell, shrub, volume, windowPane, type Part } from './houseDetails'
 import { block, gate, projection } from './surveyDetails'
@@ -281,6 +282,8 @@ function fence(w: Wall, parts: Part[], near: boolean, gate: boolean) {
 }
 
 export function ulloaEast(b: Batch, lot: Building, near: boolean) {
+  const beachfront = ulloaGreat(b, lot, near)
+  if (beachfront) return beachfront
   const { id, p } = lot, h = homes.get(id), parts: Part[] = []
   if (!h || h.count !== p.length || h.anchor !== p[0][0]) return
   if (h.span > 4) tall(b, lot, parts, h, near)

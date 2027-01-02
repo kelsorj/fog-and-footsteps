@@ -689,3 +689,7 @@ Compared [41st Avenue](https://www.mapillary.com/app/?pKey=286425832954403) and 
 ### 44th Avenue south of Santiago
 
 [East frontage](https://www.mapillary.com/app/?pKey=493785501672016) and [next angle](https://www.mapillary.com/app/?pKey=4096245627088764) by bhousel, September 13, 2016, Mapillary CC BY-SA 4.0. Shortened private paving by an estimated 2.6 m, keeping its direction. Trimmed the red garden strips and added the two small diamond details beside the black garage. The blue house camera is offset. Its fence line and individual setbacks remain open.
+
+### Great Highway south of Ulloa
+
+[East frontage](https://www.mapillary.com/app/?pKey=503548955797817) and [next angle](https://www.mapillary.com/app/?pKey=900175641997616) by marker_geo1, September 11, 2024, Mapillary CC BY-SA 4.0. Modeled the garage fronts, window arrangement and approximate colors of 0119719, 0062248, 0059237 and 0123220. Roof forms, stairs, side entrances and landscaping remain incomplete.
