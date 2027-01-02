@@ -4710,6 +4710,357 @@ export const lakeshoreRows: Record<string, [number, RowFront, number?][]> = {
     }, 2.75, 2)],
     [-7609.91, low(0x76a292, 12, 1.25)],
   ],
+  // Block 060750331002007, between Meadowbrook and Forest View drives. The
+  // west side of Forest View is in forestWest. Meadowbrook Drive, east side,
+  // north to south, from the panoramas of October 16, 2025, 1972064026697960
+  // to 4344696622432170, levelled with their own rotation. Twenty-two houses,
+  // 8 to 92, stand between the corner houses on Sloat and Ocean.
+  '0070731': [
+    [-7567.32, box({
+      wall: 0xd2d6da, trim: 0x4a4648, sash: 0xd0d4d6, door: 0x46362e, frame: 0x6a5f58, lights: 0x1e1a1a, fascia: 0x3e3a3a, hip: true,
+      pitch: 2.4, tile: 0x5f5b54,
+      at: 2.95, garage: 2.3, mid: [2.95, 2.95], peak: [2.7, 4.5, 0.75], rake: 0xd2d6da, balcony: [2.95, 3.3, iron],
+      hedges: [[-0.5, 0.5, 1.2, 3.7], [4.1, 5.2, 1.4, 3.8]],
+    }, 2.95, 2.15)],
+    [-7567.88, box({
+      wall: 0xcdd2d8, trim: 0xd4d6d8, door: 0xcdd2d8, garage: false, blank: 1, bare: true, courses: [0.42, 0xa4aab2],
+      cut: [1.45, 1.5, 3.8], pass: 0x807870, gate: 0xc4c8cc,
+    }, 1, 1)],
+    [-7549.17, side(0xd2d6da)],
+    [-7567.33, side(0xd2d6da)],
+  ],
+  '0067712': [
+    [-7568.74, {
+      wall: 0x4b4b57, trim: 0xb8bcc0, sash: 0xd0d6da, door: 0xaab0bc, frame: 0x9aa0aa, lights: 0x24242c, fascia: 0xa8acb0, hip: true,
+      pitch: 1.7, spread: [1.3, 0],
+      tile: 0x595c62, single: -1, at: 2.3, garage: 2.2, balcony: [1.85, 4, iron], fill: [[-1.4, 0, 1.2, 0]], mid: [0.55, 3.2],
+      windows: [[1.05, 2.1], [1.05, 2.1]],
+    }],
+    [-7565.32, box({ wall: 0x4b4b57, trim: 0x4b4b57, door: 0x4b4b57, garage: false, blank: 1, doors: [[0.36, 0x3a3236, 15]], steps: 0x5a5658 }, 1, 1)],
+    [-7549.85, side(0x4b4b57)],
+    [-7565.4, side(0x4b4b57)],
+  ],
+  '0062194': [
+    [-7569.89, {
+      wall: 0x73a68a, trim: 0xcfd6d6, sash: 0xd4d8d8, door: 0x86a698, frame: 0x8fb0a4, lights: 0x4a6660, hip: true, flush: 0, pitch: 1.7,
+      tile: 0x767a7c, single: -1,
+      at: 2.95, garage: 2.1, rail: 0, iron: white, shutters: 0x5f9478, panels: [[0.3, 5, 0xaeb8b8, -1]],
+      stacks: [[0.75, 0.85, -1, 2.4, 2.3]], mid: [1.75, 4.2],
+      windows: [[1.2, 2.2], [1.2, 2.2]], plants: [4.8, 5.4],
+    }],
+    [-7566.15, box({ wall: 0x73a68a, trim: 0x73a68a, door: 0x73a68a, garage: false, blank: 1, doors: [[0.5, 0x3e5a4e, 15]], steps: 0x6a7a74 }, 1, 1)],
+    [-7550.69, side(0x73a68a)],
+    [-7566.26, side(0x73a68a)],
+  ],
+  '0067208': [
+    [-7569.76, box({
+      wall: 0x5a6d78, trim: 0x5f717b, sash: 0x22242a, glass: 0x7c8e92, door: 0x2c3036, frame: 0x8a8c8c, lights: 0x1e2024, fascia: 0x4a5660,
+      hip: true, pitch: 2.3,
+      tile: 0x44464a, at: 2.95, garage: 2.05, mid: [2.75, 2.75], balcony: [2.75, 2.7, iron], belt: [0x66777f, 0.1],
+      joints: [[0.05, 0.65, 0.48, 0x3a4852], [5.05, 0.7, 0.48, 0x3a4852]], cut: [1.15, 2.2, 3.8], pass: 0x4a5054, gate: 0x24262a,
+    }, 2.2, 2.15)],
+    [-7551.54, side(0x5a6d78)],
+    [-7570.31, side(0x5a6d78)],
+  ],
+  '0068175': [
+    [-7570.57, {
+      wall: 0xc4cad8, lower: 0xa09c98, trim: 0xd4d8dc, sash: 0xd6dade, door: 0xa8acb0, frame: 0xc4c8cc, lights: 0x3a3e44, hip: true,
+      pitch: 1.6, tile: 0x595859,
+      single: -1, at: 3.35, garage: 2.4, belt: [0xd4d8dc, 0.18], mid: [1.79, 5.06], windows: [[1.2, 2.1], [1.2, 2.1]], plants: [0.3, 1],
+      hedges: [[6.3, 7, 0.6, 0.8]],
+    }],
+    [-7567.88, box({ wall: 0xc4cad8, trim: 0xc4cad8, door: 0xc4cad8, garage: false, blank: 1, doors: [[0.42, 0x4a3e3a, 15]], steps: 0x8a8682 }, 1, 1)],
+    [-7552.32, side(0xc4cad8)],
+    [-7567.97, side(0xc4cad8)],
+  ],
+  '0063099': [
+    [-7571.37, {
+      wall: 0xd6a086, trim: 0x6e4a3c, sash: 0xd6d8d6, door: 0x4c342a, frame: 0x6e4a3c, lights: 0x2c1e1a, fascia: 0xc9a894, hip: true,
+      pitch: 1.5, tile: 0x5c6266,
+      single: -1, bay: -1, spread: [0, -1.25], at: 1.95, garage: 2.55, balcony: [1.95, 1.4, iron], mid: [1.95, 5.55],
+      windows: [[1.05, 2.1], [1.85, 1.95]],
+      more: [[6.25, 4, 0.55, 0.8]], joints: [[0.05, 0.6, 0.5, 0xb88468], [3.25, 0.6, 0.5, 0xb88468]], doors: [[5.45, 0x3a2822]],
+      cut: [1.25, 2.3, 3.6], plants: [7.6],
+    }],
+    [-7552.99, side(0xd6a086)],
+    [-7571.67, side(0xd6a086)],
+  ],
+  '0069469': [
+    [-7571.67, box({
+      wall: 0xa8938a, lower: 0x98867c, trim: 0x8a7468, sash: 0xd2d4d4, door: 0x54423a, frame: 0x6a564c, lights: 0x2c2422, fascia: 0x9a8a82,
+      hip: true, pitch: 2.2,
+      tile: 0x585b62, at: 2.95, garage: 2.4, mid: [2.9, 2.9], balcony: [2.95, 3.1, iron], arches: [[3, 3.3, 0.5]], belt: [0x8a7468, 0.1],
+      joints: [[0.05, 0.9, 0.5, 0x84726a], [4.75, 0.85, 0.5, 0x84726a]], cut: [1.8, 1.65, 3.8], pass: 0x6a625c, gate: 0x46342e,
+      plants: [-0.1, 4.6, 7.1],
+    }, 2.7, 2.1)],
+    [-7553.87, side(0xa8938a)],
+    [-7572.9, side(0xa8938a)],
+  ],
+  '0068584': [
+    [-7572.71, box({
+      wall: 0x80776c, lower: 0x766d62, trim: 0xa09484, sash: 0x8c8276, door: 0x2e2a28, frame: 0x9a8e80, lights: 0x242222, fascia: 0x46484a,
+      hip: true, spread: [0, -1.35], pitch: 1.9,
+      tile: 0x5b6061, at: 2.98, garage: 2.25, mid: [2.95, 2.95], balcony: [2.95, 3.1, 0xa09484], arches: [[2.95, 3.2, 0.5]], rake: 0x46484a,
+      doors: [[5.35, 0x3a3432]], cut: [1.35, 2.2, 3.8], plants: [4.5, 6.2, 7.1],
+    }, 2.3, 2.1)],
+    [-7554.59, side(0x80776c)],
+    [-7573.44, side(0x80776c)],
+  ],
+  '0063156': [
+    [-7574.35, {
+      wall: 0xb09e88, lower: 0x6a6660, trim: 0xd2d4d4, sash: 0xd4d6d6, door: 0x3c3c3e, frame: 0xc8cacc, lights: 0x1e2022, hip: true,
+      flush: 0, pitch: 1.7, tile: 0x54504c,
+      single: -1, at: 3.5, garage: 2.2, rail: 0, iron: white, shutters: 0x5c2c2e, mid: [1.86, 4.88], windows: [[1.2, 2.1], [1.2, 2.1]],
+      hedges: [[-0.2, 1.4, 1, 1.9], [6.2, 7.2, 1.2, 1.9]], plants: [5.9],
+    }],
+    [-7570.84, box({ wall: 0xb09e88, trim: 0xb09e88, door: 0xb09e88, garage: false, blank: 1, doors: [[0.44, 0x3c302a, 15]], steps: 0x807870 }, 1, 1)],
+    [-7555.39, side(0xb09e88)],
+    [-7570.95, side(0xb09e88)],
+  ],
+  '0061792': [
+    [-7575.12, box({
+      wall: 0xa89281, trim: 0xd2d6d6, sash: 0xd4d8d8, door: 0xaab4be, frame: 0xa89281, lights: 0x3a3a3c, fascia: 0x9a8c7e, hip: true,
+      pitch: 2.1, spread: [1.3, 0.75],
+      tile: 0x50504c, at: 2.4, garage: 2, mid: [2.2, 2.2], belt: [0xd4d6d6, 0.22], panels: [
+        [0, 4.3, 0xd2d6d6, -1], [0.16, 0.26, 0x9c8878, -1], [0.54, 3.2, 0x9c8878, -1], [3.88, 0.26, 0x9c8878, -1],
+      ], plants: [-0.9, -0.2],
+    }, 2.9, 2.25)],
+    [-7573.6, box({ wall: 0xa89281, trim: 0xa89281, door: 0xa89281, garage: false, blank: 1, bare: true }, 1, 1)],
+    [-7574.86, box({
+      wall: 0xa89281, trim: 0x9a8272, door: 0xa89281, garage: false, blank: 1, bare: true, arched: true, cut: [1.45, 1.9, 3.6],
+      pass: 0x6a625a, gate: 0x2a2624, plants: [1.9],
+    }, 1, 1)],
+    [-7556.2, side(0xa89281)],
+    [-7575.02, side(0xa89281)],
+  ],
+  '0071200': [
+    [-7575.23, {
+      wall: 0xb89268, lower: 0x94785a, upper: 0x86383a, trim: 0x46262a, sash: 0x40282c, door: 0x3e322c, frame: 0x6a5240, lights: 0x241e1c,
+      fascia: 0x342c2c, hip: true,
+      pitch: 1.5, tile: 0x68685e, single: -1, bay: -1, at: 1.75, garage: 2.3, quoins: 0xd0bc9a, balcony: [1.73, 2, iron], gate: 0x1e1a18,
+      arched: true,
+      mid: [1.68, 5], windows: [[1.35, 2.2], [2, 1.45]], plants: [3.1, 3.7, 6.6],
+    }],
+    [-7572.4, box({ wall: 0xc8963e, trim: 0xc8963e, door: 0xc8963e, garage: false, blank: 1, doors: [[0.5, 0x5a2420, 15]], steps: 0x807870 }, 1, 1)],
+    [-7556.96, side(0xb89268)],
+    [-7572.52, side(0xb89268)],
+  ],
+  '0071712': [
+    [-7575.83, box({
+      wall: 0x7fa0cb, lower: 0x7690b8, trim: 0xa8c0e0, sash: 0xccd8e6, door: 0x64789a, frame: 0x54709c, lights: 0x2a2e3a, hip: true,
+      pitch: 1.8, spread: [0.7, 0], tile: 0x605048,
+      at: 2.75, garage: 2.25, mid: [2.45, 2.45], shutters: 0x45689c, balcony: [2.45, 3.9, 0xa8c0e0], arches: [[2.5, 2.7, 0.5]],
+      plants: [0.2],
+    }, 2.2, 2.15)],
+    [-7576.44, box({
+      wall: 0x7fa0cb, lower: 0x7690b8, trim: 0xa8c0e0, door: 0x7fa0cb, garage: false, blank: 1, bare: true, cut: [1.7, 1.45, 3.8],
+      pass: 0x7c90b0, gate: 0x8a9cb8,
+    }, 1, 1)],
+    [-7557.73, side(0x7fa0cb)],
+    [-7575.98, side(0x7fa0cb)],
+  ],
+  '0067987': [
+    [-7576.45, box({
+      wall: 0x70523f, trim: 0xd0d4d4, sash: 0xd4d8d8, door: 0xaeb4ba, frame: 0x86705f, lights: 0x3c3836, fascia: 0xc0c4c6, hip: true,
+      pitch: 1.7, spread: [0, 1.7], tile: 0x6e7274,
+      at: 3.05, garage: 2.2, mid: [2.9, 2.9], joints: [[0, 1.1, 0.5, 0x52392b]], hedges: [[-1, 1.5, 1.6, 1.15], [3.9, 6.3, 1.6, 0.95]],
+    }, 3, 2.2)],
+    [-7577.45, box({
+      wall: 0x70523f, trim: 0xd0d4d4, door: 0x70523f, garage: false, blank: 1, bare: true, joints: [[0.5, 1.1, 0.5, 0x52392b]],
+      plants: [0.4],
+    }, 1, 1)],
+    [-7574.11, box({ wall: 0x70523f, trim: 0x70523f, door: 0x70523f, garage: false, blank: 1, doors: [[0.38, 0x3a2822, 15]], steps: 0x6a5a50 }, 1, 1)],
+    [-7558.52, side(0x70523f)],
+    [-7574.18, side(0x70523f)],
+  ],
+  '0061369': [
+    [-7577.56, box({
+      wall: 0x76766c, trim: 0xd2d4d2, sash: 0xd4d6d6, door: 0xb4b4ac, frame: 0x9a9a92, lights: 0x4a4844, fascia: 0xc4c4be, hip: true,
+      pitch: 1.8, spread: [0, 0.8], tile: 0x868a8c,
+      at: 2.95, garage: 2.3, mid: [2.9, 2.9], awning: 0xccd0ce, balcony: [2.85, 3.9, iron], joints: [[0.05, 0.9, 0.5, 0x5e5e56]],
+      fences: [[1, 1.12, white, 1.2, 3.75], [1.35, 1.47, white, 1.2, 3.75], [4.25, 4.37, white, 1.2, 3.75], [4.6, 4.72, white, 1.2, 3.75]],
+    }, 2.3, 2)],
+    [-7578.52, box({
+      wall: 0x76766c, trim: 0x76766c, door: 0x76766c, garage: false, blank: 1, bare: true, joints: [[0, 0.8, 0.5, 0x5e5e56]],
+      cut: [1.5, 2.2, 3.8], pass: 0x5e5a54, gate: 0x2a2624,
+      hedges: [[1.6, 2.9, 0.8, 1.7]],
+    }, 1, 1)],
+    [-7559.33, side(0x76766c)],
+    [-7578.07, side(0x76766c)],
+  ],
+  '0075535': [
+    [-7578.3, box({
+      wall: 0xd2d6da, trim: 0xc0bcb6, sash: 0xd2d6d8, door: 0xa49488, frame: 0x8c6a58, lights: 0x3c302c, fascia: 0x8a8078, hip: true,
+      pitch: 2.1, spread: [0, 0.8], tile: 0x54565c,
+      at: 3, garage: 2.6, mid: [2.85, 2.85], balcony: [2.75, 4, 0xc4c6c6], hedges: [[-0.9, 0.5, 1, 2.1], [4.4, 5.6, 1.6, 2.2]],
+    }, 2.3, 2.25)],
+    [-7578.85, box({
+      wall: 0xd2d6da, trim: 0xd2d6da, door: 0xd2d6da, garage: false, blank: 1, bare: true, joints: [[0, 0.85, 0.5, 0xa4a8ac]],
+      cut: [1.75, 2.1, 3.8], pass: 0x6a6662,
+      gate: 0x2c2826, plants: [2.2],
+    }, 1, 1)],
+    [-7561.71, side(0xd2d6da)],
+    [-7579.02, side(0xd2d6da)],
+  ],
+  '0094562': [
+    [-7578.86, {
+      wall: 0x8c98b8, lower: 0x6e84aa, trim: 0xb8c4d6, sash: 0xd0d8de, door: 0x54688a, frame: 0x5a6e92, lights: 0xb8c0c4, fascia: 0x5c3e42,
+      single: -1, at: 3.1, garage: 2.3,
+      shutters: 0x3e4e68, plain: 1, belt: [0xb8c4d6, 0.13], mid: [1.85, 5.15], windows: [[0.9, 1.9], [1.9, 1.65]], cut: [1.1, 2.75, 3.8],
+      pass: 0x4a5468,
+      gate: 0x24262e, hedges: [[-1, 0.9, 2, 1.5], [4.6, 7.4, 2, 1.4]],
+    }],
+    [-7562.45, side(0x8c98b8)],
+    [-7579.73, side(0x8c98b8)],
+  ],
+  '0080412': [
+    [-7580.19, box({
+      wall: 0x2d4056, lower: 0xd2d6da, trim: 0x3a4656, sash: 0x46586c, door: 0x2a2c34, frame: 0x3a3e46, lights: 0x1c1e24, fascia: 0x40342e,
+      hip: true, pitch: 1.7, tile: 0x54463e,
+      at: 2, garage: 2.35, mid: [2, 2], peak: [1.95, 3.1, 0.85], rake: 0x40342e, more: [[5.1, 1.25, 0.48, 0.72]], cut: [1.1, 2.6, 3.8],
+      pass: 0x6a6662, inset: true,
+      plants: [4.1], hedges: [[5.3, 6, 0.6, 1.9]],
+    }, 2.2, 2.1)],
+    [-7563.17, side(0x2d4056)],
+    [-7580.5, side(0x2d4056)],
+  ],
+  '0087105': [
+    [-7580.59, box({
+      wall: 0x616a78, trim: 0xc8ccd2, sash: 0xd4d8dc, door: 0xb8bec8, frame: 0xc4c8ce, lights: 0x282a30, fascia: 0xc0c6ce, hip: true,
+      pitch: 2, tile: 0x47464a, at: 3, garage: 2.3,
+      mid: [2.95, 2.95], panels: [[0, 0.75, 0xb0aab0], [5.35, 0.85, 0xb0aab0]],
+      joints: [[0, 0.75, 0.52, 0x46464e], [5.35, 0.85, 0.52, 0x46464e]],
+      cut: [1.35, 2.5, 3.8], pass: 0x5a5a5e, gate: 0x1e1e22,
+    }, 2.55, 1.95)],
+    [-7564.09, side(0x616a78)],
+    [-7581.31, side(0x616a78)],
+  ],
+  '0085166': [
+    [-7581.44, box({
+      wall: 0x8492ac, trim: 0xa8b0be, sash: 0xc8ced4, glass: 0x343c4a, door: 0x9aa6b8, frame: 0xc4cad2, lights: 0x2c323c, fascia: 0xbcc0c2,
+      hip: true, pitch: 1.9, tile: 0x504e4e,
+      at: 2.95, garage: 2.35, mid: [2.97, 2.97], joints: [[0.05, 0.85, 0.52, 0x66728a], [5.4, 0.8, 0.52, 0x66728a]],
+      cut: [1.35, 1.75, 3.8], pass: 0x5a5e68, gate: 0x26262c,
+      plants: [0.1, 6],
+    }, 2.7, 2.15)],
+    [-7564.77, side(0x8492ac)],
+    [-7582.01, side(0x8492ac)],
+  ],
+  '0086876': [
+    [-7582.45, {
+      wall: 0x7e9db2, trim: 0xc8d2da, sash: 0xd4dade, door: 0xb8c0ca, frame: 0xc4ccd4, lights: 0x343a42, fascia: 0xbcc8d0, hip: true,
+      pitch: 2, tile: 0x383b42, single: -1, at: 3.15,
+      garage: 2.3, panels: [[1.93, 0.08, 0xc8d2da, -1]], joints: [[5.65, 0.7, 0.5, 0x58789a]], mid: [1.05, 3.75],
+      windows: [[0.55, 1], [2.6, 2.1]],
+      cut: [1.25, 2.5, 3.8], pass: 0x5a6670, inset: true,
+      hedges: [[-0.1, 1.9, 0.5, 0.5], [4.4, 6.3, 0.5, 0.5], [0, 1.7, 2.3, 0.65], [4.5, 6.2, 2.3, 0.65]],
+    }],
+    [-7565.52, side(0x7e9db2)],
+    [-7582.82, side(0x7e9db2)],
+  ],
+  '0074016': [
+    [-7583, box({
+      wall: 0x6c6b70, trim: 0xd0d4da, sash: 0xd2d6da, door: 0xaeb8c8, frame: 0xb8bec8, lights: 0xaeb8c8, fascia: 0x3c3a3c, hip: true,
+      pitch: 2, spread: [0, 0.75], tile: 0x50504a,
+      at: 3.15, garage: 2.45, mid: [3.1, 3.1], belt: [0xd0d4da, 0.15], panels: [[0, 0.72, 0xd0d4dc]], joints: [[0, 0.72, 0.45, 0x6c7078]],
+      plants: [0.2, 5, 5.6],
+    }, 2.8, 2.15)],
+    [-7584.03, box({
+      wall: 0x6c6b70, trim: 0x6c6b70, door: 0x6c6b70, garage: false, blank: 1, bare: true, panels: [[0, 0.72, 0xd0d4dc]],
+      joints: [[0, 0.72, 0.45, 0x6c7078]], cut: [1.35, 1.75, 3.8],
+      pass: 0x5a5658, gate: 0x242226,
+    }, 1, 1)],
+    [-7566.36, side(0x6c6b70)],
+    [-7583.62, side(0x6c6b70)],
+  ],
+  '0072892': [
+    [-7584.4, box({
+      wall: 0x84786e, trim: 0xd4d4d0, sash: 0xd4d6d6, door: 0x6c6460, frame: 0xc8c4be, lights: 0x242222, fascia: 0xd2d2ce, hip: true,
+      pitch: 2.3, spread: [1.2, 2], tile: 0x4e4443,
+      at: 2.5, garage: 2.6, mid: [2.45, 2.45], awning: 0xd6c4a8, balcony: [2.5, 4.3, iron], fill: [[-1.2, 0, 1, 0], [3.75, 6.1, 0.6, 0]],
+      panels: [[-1.2, 0.85, 0xced4dc], [5.25, 0.85, 0xced4dc]], joints: [[-1.2, 0.85, 0.42, 0x6c7078], [5.25, 0.85, 0.42, 0x6c7078]],
+      doors: [[4.75, 0xa8b4c4]],
+      plants: [-1, -0.3, 6],
+    }, 2.9, 2.1)],
+    [-7567.2, side(0x84786e)],
+    [-7584.14, side(0x84786e)],
+  ],
+  // 96 Meadowbrook Drive at the Ocean Avenue corner, from 814468901275993,
+  // 1435148607548907, 511405331850173 and 1530328401182156: low gold rooms
+  // round the corner, and a taller part behind the deck over the garage.
+  '0043572': [
+    [-7584.61, box({
+      wall: 0xd8ae66, trim: 0x6a5a58, sash: 0x6a6466, glass: 0xb8bcc0, door: 0xd8ae66, garage: false, fascia: 0x5a4642, hip: true,
+      pitch: 1.5, drop: 1.3, bare: true,
+      tile: 0x705e58, mid: [2.6, 2.6], more: [[0.9, 3.75, 0.6, 0.8]], belt: [0xa88448, 0.05], plants: [0.3, 1.8],
+    }, 3.4, 2.05)],
+    [-7582.83, box({
+      wall: 0xd8ae66, trim: 0x6a5a58, door: 0xd8ae66, garage: false, blank: 1, hip: true, pitch: 1.1, flush: 0, turn: 0, drop: 1.3,
+      bare: true, fascia: 0x5a4642, tile: 0x705e58,
+      doors: [[0.95, 0x4a3a34, 6]], steps: 0x8a6a50,
+    }, 1, 1)],
+    [-7582.32, box({
+      wall: 0xd8ae66, trim: 0x6a5a58, sash: 0x6a6466, glass: 0xb8bcc0, door: 0xd8ae66, garage: false, fascia: 0x5a4642, hip: true,
+      pitch: 1.5, drop: 1.3, bare: true,
+      tile: 0x705e58, mid: [2.75, 2.75], more: [[0.9, 3.85, 1, 0.8]], belt: [0xa88448, 0.05], fences: [[-5.5, 5.6, 0x5a3a30, 3.2, 1.1]],
+    }, 2.9, 2.05)],
+    [-7582.77, box({
+      wall: 0xd8ae66, trim: 0x6a5a58, sash: 0x6a6466, glass: 0xb8bcc0, door: 0xd8ae66, garage: false, fascia: 0x5a4642, hip: true,
+      pitch: 1, drop: 1.3, bare: true, tile: 0x705e58,
+      mid: [1.15, 1.15], more: [[5.2, 1.85, 1.3, 1.3], [8.2, 1.6, 1, 0.95]], belt: [0xa88448, 0.05],
+      fences: [[-3.2, 0.9, 0x5a3a30, 1.3, 1.1]], plants: [0.9, 2.2, 3.2, 4.4, 6.7, 7.9],
+    }, 2.05, 2.05)],
+    [-7573.67, box({
+      wall: 0xd8ae66, trim: 0x8a7a68, sash: 0xc8ccd0, door: 0x454a54, frame: 0x54545a, lights: 0x6a7078, drop: 2.45, bare: true,
+      storey: 0.05, blank: 1, double: true, garage: 4.5, at: 2.7,
+      attic: [-4.6, 5.2, 3.9, 5, 2.45], third: [[0, 0], [0, 0], [1.7, 1.95]], crest: 1.6, tile: 0x705e58, balcony: [2.7, 5.2, iron],
+      stacks: [[0, 0.95, -5.4, 0, 4.4]],
+      fences: [[5.6, 8.2, 0xa8a8b4, 0, 2]], hedges: [[8.4, 24.6, 0.3, 2.9]],
+    }, 1, 1)],
+    [-7567.42, low(0xd8ae66, 6.2, 1.3)],
+    [-7585.09, low(0xd8ae66, 2.6, 1.3)],
+    [-7583.06, low(0xd8ae66, 1, 1.3)],
+    [-7573.81, low(0xd8ae66, 1.5, 1.3)],
+    [-7568.33, low(0xd8ae66, -3.9, 2.45)],
+  ],
+  // 1225 Sloat Boulevard at Meadowbrook Drive, from 4240835439280024,
+  // 2069757943765742, 793708896744578 and 827947442956986: one storey at the
+  // corner and two over the garage to the east.
+  '0034210': [
+    [-7548.16, box({
+      wall: 0x9c9a86, trim: 0xb8b4a4, sash: 0xd0d2cc, door: 0xa8a492, frame: 0xc4c0b0, lights: 0x26282a, double: true, garage: 4.3,
+      at: 3.2, storey: 2.7, hip: true, pitch: 1.1,
+      tile: 0x54595e, mid: [1.55, 1.55], belt: [0xb8b4a4, 0.12], hedges: [[-0.6, 0.8, 0.9, 1]],
+    }, 1.8, 1.3)],
+    [-7554.99, box({
+      wall: 0x9c9a86, trim: 0xb8b4a4, door: 0x9c9a86, garage: false, blank: 1, storey: 3.7, bare: true, fascia: 0x54595e,
+      doors: [[0.6, 0x6e4438, 6]], steps: 0x6a4038,
+    }, 1, 1)],
+    [-7556.07, box({ wall: 0x9c9a86, trim: 0xb8b4a4, door: 0x9c9a86, garage: false, blank: 1, storey: 2.75, drop: 0.95, bare: true }, 1, 1)],
+    [-7558.05, box({
+      wall: 0x9c9a86, trim: 0xb8b4a4, sash: 0xd0d2cc, door: 0x9c9a86, garage: false, storey: 2.9, hip: true, pitch: 1.6, flush: -1,
+      turn: 0, spread: [4.2, 0], drop: 0.95, bare: true,
+      tile: 0x54595e, mid: [6.55, 6.55], stacks: [[3.85, 1.6, 0.5, -2.4, 1.5, 1.15]], plants: [3, 5, 6.3, 7.2],
+      hedges: [[-1.2, 0.4, 1.4, 0.8]],
+    }, 1.9, 2)],
+    [-7565.69, box({
+      wall: 0x9c9a86, trim: 0xb8b4a4, sash: 0xd0d2cc, door: 0x9c9a86, garage: false, storey: 2.9, hip: true, pitch: 1.9, spread: [0, 4.2],
+      drop: 0.95, bare: true, tile: 0x54595e,
+      mid: [1.15, 1.15], plants: [-0.3],
+    }, 2.05, 2.1)],
+    [-7567.12, box({
+      wall: 0x9c9a86, trim: 0xb8b4a4, sash: 0xd0d2cc, door: 0x9c9a86, garage: false, storey: 2.9, hip: true, pitch: 1.6, drop: 0.95,
+      bare: true, tile: 0x54595e, mid: [2.3, 2.3],
+      shutters: 0x5c6462, stacks: [[1.2, 0.75, -4.5, 1, 1.9]], plants: [0.3, 0.9],
+    }, 1.65, 2)],
+    [-7567.57, low(0x9c9a86, 10.5, 0.95)],
+    [-7556.19, low(0x9c9a86, 1.4, 0.95)],
+    [-7566.14, low(0x9c9a86, 1.3, 0.95)],
+    [-7557.53, low(0x9c9a86, 4.5, 0.95)],
+    [-7557.15, low(0x9c9a86, 1.5, 0.95)],
+    [-7547.38, side(0x9c9a86)],
+    [-7556.31, side(0x9c9a86)],
+  ],
 }
 
 // The roof survey has one level of 45.44 m for these five houses on Meadowbrook
@@ -4934,5 +5285,74 @@ export const lakeshoreRoofs: Record<string, [number, number][]> = {
   '0037331': [
     [-7602.01, 5296.14], [-7601.93, 5295.38], [-7607.42, 5294.8], [-7607.78, 5298.45],
     [-7609.25, 5298.29], [-7609.91, 5304.14], [-7602.97, 5304.82],
+  ],
+  '0070731': [
+    [-7549.96, 5318.44], [-7549.17, 5310.86], [-7566.69, 5308.88], [-7567.32, 5309.43],
+    [-7567.88, 5314.98], [-7567.86, 5315.04], [-7564.32, 5313.66], [-7563.79, 5315.01],
+  ],
+  '0067208': [
+    [-7552.32, 5341], [-7551.54, 5333.46], [-7569.05, 5331.57], [-7569.76, 5332.16],
+    [-7570.22, 5337.98], [-7566.43, 5338.28], [-7566.52, 5339.43],
+  ],
+  '0063099': [
+    [-7553.87, 5356.27], [-7552.99, 5348.67], [-7571.37, 5346.7], [-7571.62, 5353.26],
+    [-7568.02, 5353.4], [-7568.07, 5354.65],
+  ],
+  '0069469': [
+    [-7554.66, 5363.81], [-7553.87, 5356.27], [-7571.67, 5354.51], [-7572.6, 5360.13],
+    [-7568.86, 5360.76], [-7569.13, 5362.3],
+  ],
+  '0068584': [
+    [-7555.48, 5371.33], [-7554.59, 5363.82], [-7572.71, 5361.93], [-7573.31, 5368.1],
+    [-7569.53, 5368.46], [-7569.66, 5369.81],
+  ],
+  '0061792': [
+    [-7557.01, 5386.6], [-7556.2, 5378.95], [-7573.6, 5377.11], [-7574.39, 5378.22],
+    [-7575.12, 5378.14], [-7575.62, 5382.37], [-7574.86, 5382.46], [-7574.91, 5383.15],
+    [-7571.32, 5383.42], [-7571.43, 5384.87],
+  ],
+  '0071712': [
+    [-7558.6, 5401.65], [-7557.73, 5394.22], [-7575.14, 5392.28], [-7575.83, 5392.87],
+    [-7576.44, 5398.03], [-7576.42, 5398.12], [-7572.74, 5397.14], [-7572.31, 5398.78],
+  ],
+  '0061369': [
+    [-7560.19, 5417.05], [-7559.33, 5409.41], [-7577.56, 5407.23], [-7578.52, 5412.55],
+    [-7578.36, 5413.39], [-7574.63, 5412.66], [-7574.34, 5414.13],
+  ],
+  '0075535': [
+    [-7562.45, 5424.55], [-7561.71, 5416.88], [-7578.3, 5414.83], [-7579.36, 5420.06],
+    [-7578.85, 5420.12], [-7578.91, 5421.01], [-7575.12, 5421.26], [-7575.23, 5423],
+  ],
+  '0094562': [
+    [-7563.28, 5431.78], [-7562.45, 5424.55], [-7578.86, 5422.78], [-7579.6, 5429.02],
+    [-7575.83, 5429.47], [-7575.95, 5430.49],
+  ],
+  '0080412': [
+    [-7563.99, 5439.49], [-7563.17, 5431.79], [-7579.82, 5430.11], [-7580.19, 5430.59],
+    [-7580.45, 5436.64], [-7576.66, 5436.81], [-7576.7, 5437.9],
+  ],
+  '0087105': [
+    [-7564.84, 5447.04], [-7564.09, 5439.49], [-7580.59, 5437.73], [-7581.18, 5443.91],
+    [-7577.4, 5444.27], [-7577.53, 5445.61],
+  ],
+  '0085166': [
+    [-7565.57, 5454.61], [-7564.77, 5447.05], [-7581.44, 5445.23], [-7581.91, 5451.46],
+    [-7578.12, 5451.75], [-7578.22, 5453.09],
+  ],
+  '0086876': [
+    [-7565.52, 5454.68], [-7582.45, 5452.78], [-7582.76, 5459.08], [-7578.96, 5459.27],
+    [-7579.02, 5460.52], [-7566.36, 5462],
+  ],
+  '0074016': [
+    [-7567.2, 5469.94], [-7566.36, 5462], [-7583, 5460.31], [-7584.03, 5466.06],
+    [-7583.88, 5466.79], [-7580.16, 5466.04], [-7579.89, 5467.36],
+  ],
+  '0034210': [
+    [-7548.16, 5300.83], [-7553.68, 5300.16], [-7553.77, 5300.87], [-7554.79, 5300.74],
+    [-7554.99, 5302.29], [-7556, 5302.17], [-7555.96, 5305.89], [-7556.31, 5309.49],
+    [-7547.38, 5310.7], [-7546.64, 5304.59], [-7548.58, 5304.35],
+  ],
+  '0043572': [
+    [-7567.9, 5482], [-7567.42, 5477.23], [-7578.2, 5476.18], [-7578.7, 5481.1],
   ],
 }

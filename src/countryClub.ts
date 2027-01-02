@@ -368,6 +368,9 @@ export type RowFront = {
   // the house are not square to its front, how far they drift along it per
   // metre back. Its windows are `third`.
   attic?: [number, number, number, number, number, number?]
+  // Height of the ridge of a hipped roof over that third storey, which is flat
+  // without it.
+  crest?: number
 }
 
 // Fronts seen beside or behind the centre of the lead photographs.
@@ -1216,10 +1219,29 @@ export function rowFront(w: Wall, base: number, roofline: number, near: boolean,
     const up = (p: [number, number, number]): [number, number, number] => [p[0], head, p[2]]
     const ring = [front, side, ...rear]
     for (let j = 0; j < 4; j++) w.b.quad('flat', paint, ring[j], ring[(j + 1) % 4], up(ring[(j + 1) % 4]), up(ring[j]))
-    w.b.quad('flat', tile, up(front), up(side), up(rear[0]), up(rear[1]))
+    if (s.crest) {
+      // The ridge runs along the longer side, hipped at both ends.
+      const long = to - from, run = Math.min(long, deep) / 2
+      const at = (u: number, back: number, h: number) => w.pt(from + u + skew * back, h, -set - back)
+      const eaves = [at(-0.3, -0.3, head), at(long + 0.3, -0.3, head), at(long + 0.3, deep + 0.3, head), at(-0.3, deep + 0.3, head)]
+      const [l, r] = long > deep ? [at(run, run, head + s.crest), at(long - run, run, head + s.crest)]
+        : [at(run, run, head + s.crest), at(run, deep - run, head + s.crest)]
+      if (long > deep) {
+        w.b.quad('flat', tile, eaves[0], eaves[1], r, l)
+        w.b.triangle('flat', tile, eaves[1], eaves[2], r)
+        w.b.quad('flat', tile, eaves[2], eaves[3], l, r)
+        w.b.triangle('flat', tile, eaves[3], eaves[0], l)
+      } else {
+        w.b.triangle('flat', tile, eaves[0], eaves[1], l)
+        w.b.quad('flat', tile, eaves[1], eaves[2], r, l)
+        w.b.triangle('flat', tile, eaves[2], eaves[3], r)
+        w.b.quad('flat', tile, eaves[3], eaves[0], l, r)
+      }
+    } else w.b.quad('flat', tile, up(front), up(side), up(rear[0]), up(rear[1]))
     w.ledge(fascia, (from + to) / 2, head, to - from + 0.5, 0.2, 0.7, -set + 0.1)
     for (const u of [from, to]) w.b.rod(fascia, w.pt(u, head, -set), w.pt(u + drift, head, -set - deep), 0.2, 'matte', 'box')
     s.third?.forEach(([span, height], i, all) => {
+      if (!span) return
       const at = from + (to - from) * (i + 0.5) / all.length, sill = head - 0.55 - height
       w.face('flat', sash, at - span / 2, sill, span, height, -set + 0.03)
       w.face('flat', glass, at - span / 2 + 0.09, sill + 0.09, span - 0.18, height - 0.18, -set + 0.05)

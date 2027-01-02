@@ -128,9 +128,18 @@ test('Forest View west has two clear approaches per row house and consistent roo
         const wall = new Wall(b, ...p[7], ...p[0])
         assert.ok(solid(point(wall, 5.2, 6.63)), id)
         assert.ok(measuredRoof(lot, ...point(wall, 4.2, -3.83)) > 52)
+        // On Sloat Boulevard the steps rise into the wall beside the garage, and the room to the west is one storey high.
+        const sloat = new Wall(b, ...p[0], ...p[1]), low = [-7533, 5309]
+        assert.ok(solid(point(sloat, 11.2, -0.5)) && solid(point(sloat, 4.4, -0.5)), id)
+        assert.ok(parts.every(part => part.top < 47.7 || part.base > 49.9 || !contains(part.p, ...point(sloat, 6.7, -2.4))), id)
+        assert.ok(contains(p, ...low) && measuredRoof(lot, ...low) < 48, id)
       } else if (id === '0057922') {
         const wall = new Wall(b, ...p[7], ...p[8])
         assert.ok(measuredRoof(lot, ...point(wall, 0, -2.67)) > 49.7)
+        // The entry is a covered recess at the head of the steps, and a taller wing stands over the garage.
+        const side = new Wall(b, ...p[5], ...p[6]), porch = point(side, 7.3, -0.9)
+        assert.ok(parts.every(part => part.top < 45.2 || part.base > 47.5 || !contains(part.p, ...porch)), id)
+        assert.ok(Math.max(...parts.filter(part => contains(part.p, -7535, 5482.5)).map(part => part.top)) > 48.8, id)
       } else {
         const [x, z, garage, entry] = approaches.get(id)
         const wall = new Wall(b, x, z, x + 0.107, z - Math.sqrt(1 - 0.107 ** 2))
