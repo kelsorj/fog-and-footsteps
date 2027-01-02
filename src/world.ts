@@ -367,6 +367,7 @@ import { taravalBatch03004e, taravalBatch03004eSite } from './taravalBatch03004e
 import { taravalBatch03004f, taravalBatch03004fSite } from './taravalBatch03004f'
 import { taravalBatch03004g, taravalBatch03004gSite } from './taravalBatch03004g'
 import { taravalBatch03004h, taravalBatch03004hSite } from './taravalBatch03004h'
+import { taravalBatch03004i, taravalBatch03004iSite } from './taravalBatch03004i'
 import { taraval43East, taraval43EastSite } from './taraval43East'
 import { vicente43East, vicente43EastSite } from './vicente43East'
 import { vicente43West, vicente43WestSite } from './vicente43West'
@@ -1691,6 +1692,7 @@ function architecture(
     (taravalBatch03004fSite(id) ? taravalBatch03004f(batch, item, near) : undefined) ??
     (taravalBatch03004gSite(id) ? taravalBatch03004g(batch, item, near) : undefined) ??
     (taravalBatch03004hSite(id) ? taravalBatch03004h(batch, item, near) : undefined) ??
+    (taravalBatch03004iSite(id) ? taravalBatch03004i(batch, item, near) : undefined) ??
         (taraval43EastSite(id) ? taraval43East(batch, item, near) : undefined) ??
         (vicente43EastSite(id) ? vicente43East(batch, item, near) : undefined) ??
         (vicente43WestSite(id) ? vicente43West(batch, item, near) : undefined) ??
@@ -2011,8 +2013,8 @@ function architecture(
   const farColor = sample ? wallTone(sample, false) : color
   const trim = choose([0xfff5df, 0xeae6d9, 0x485864, 0xeee5d4], r)
   // A supported upper-floor outline gets a separate lower collider. Keep
-  // photographed walls and previously surveyed entries in preference.
-  const projected = near && projection && !persistent && clearance &&
+  // photographed walls, modelled rows and previously surveyed entries in preference.
+  const projected = near && projection && !(id in lakeshoreRows) && !persistent && clearance &&
     !driveway && !foundation && !frontage && !retail
     ? bayEntrance(batch, p, projection, top, stories, i => {
         const key = id + '-' + i
