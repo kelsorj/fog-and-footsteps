@@ -207,6 +207,13 @@ export type RowFront = {
   // A window this wide and high where the half without a garage was made
   // into a room, over a low wall in the third colour where one is given.
   room?: [number, number, number?]
+  // A boarded apron in this colour under each window, from the floor line
+  // up to the sill.
+  apron?: number
+  // The taller block behind the eave where it differs from the wall.
+  block?: number
+  // Gable edges where they differ from the trim.
+  rake?: number
 }
 
 // Fronts seen beside or behind the centre of the lead photographs.
@@ -996,8 +1003,8 @@ export function rowFront(w: Wall, base: number, roofline: number, near: boolean,
     w.b.quad('flat', tile, bl, l, peak, back)
     w.b.quad('flat', tile, r, br, back, peak)
     w.b.triangle('flat', tile, br, bl, back)
-    for (const eave of [l, r]) w.b.rod(s.trim, eave, peak, 0.13)
-    w.ledge(s.trim, mid, top, width + 0.28, 0.12, out + 0.34, out / 2 + 0.15)
+    for (const eave of [l, r]) w.b.rod(s.rake ?? s.trim, eave, peak, 0.13)
+    w.ledge(s.rake ?? s.trim, mid, top, width + 0.28, 0.12, out + 0.34, out / 2 + 0.15)
   }
   // Posts carry the roof over a balcony the width of the house.
   const gallery = (deck: number, head: number, braced: boolean) => {
@@ -1030,7 +1037,7 @@ export function rowFront(w: Wall, base: number, roofline: number, near: boolean,
   })
   if (s.drop && !s.hip) {
     // The taller block stands behind the eave in the photographs.
-    w.face('flat', s.wall, 0, top, w.len, roofline - top)
+    w.face('flat', s.block ?? s.wall, 0, top, w.len, roofline - top)
     if (s.third) upperWindows(0, false)
     else {
       w.face('flat', s.trim, w.len * 0.3 - 0.9, top + 0.3, 1.8, 0.85, 0.03)
@@ -1124,6 +1131,8 @@ export function rowFront(w: Wall, base: number, roofline: number, near: boolean,
     if (lit && s.shutters !== undefined && s.plain !== side) for (const dx of [-1, 1])
       w.face('flat', s.shutters, u + dx * (span / 2 + 0.22) - 0.18, sill, 0.36, height, o)
     if (lit && s.shelf === side) w.ledge(s.trim, u, sill - 0.42, span + 0.2, 0.1, 0.3, out + 0.15)
+    if (lit && s.apron !== undefined)
+      w.ledge(s.apron, u, (floor + sill) / 2, half - 0.16, sill - floor - 0.16, 0.1, out + 0.05)
     if (lit && (s.rail === side || (s.twin && s.rail))) {
       const paint = s.iron ?? 0xf1efe8, deck = sill - 0.45, width = span + 0.4, reach = out + 0.66
       w.ledge(s.trim, u, deck - 0.05, width + 0.1, 0.1, 0.7, out + 0.35)

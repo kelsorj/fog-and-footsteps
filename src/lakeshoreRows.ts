@@ -1790,4 +1790,173 @@ export const lakeshoreRows: Record<string, [number, RowFront, number?][]> = {
       tile: 0x6a6462, rail: 1,
     }, 1.3, 1.4)],
   ],
+  // Block 060750331004016 between Ocean Avenue and Eucalyptus Drive, from
+  // the left camera of the 2016 drive, which went south on Springfield
+  // Drive and north on Riverton Drive. The address points number the rows
+  // 110 to 174 Springfield and 111 to 175 Riverton. 150, 166 and 174 are
+  // painted on the Springfield kerb, 127 and 135 stand on two Riverton
+  // wings and the plate on the pale sage house reads 167. From 126
+  // Springfield and 127 Riverton south each footprint is stepped: the garage
+  // part stands back on the north and a wing stands forward on the south.
+  // The Riverton frames from 0074503 south are filed one house south of the
+  // house at their centre.
+  // Springfield Drive, east side, north to south. 2642834452685960,
+  // 2899573446974300, 175704457758035, 289477296000706, 1399307533768686,
+  // 556297615339284, 344012130390469 and 258044399386449.
+  '0095525': [[-7899.46, {
+    wall: 0xa9ad96, lower: 0x8e5650, trim: white, door: 0xbab8a4, frame: white, bay: -1, hip: true, tile: 0x3c3836,
+    rail: -1, twin: true, iron: 0x1c1c1e, windows: [[2.9, 1.6], [2.1, 1.6]],
+  }]],
+  '0088332': [[-7900.8, {
+    wall: 0xb5aba6, trim: white, door: 0xaaa19c, frame: white, bay: -1, hip: true, tile: 0x3a3236,
+    windows: [[2.9, 1.5], [2.6, 1.4]],
+  }]],
+  '0066892': [
+    [-7898.89, box({
+      wall: 0x8a8882, trim: white, door: 0xe4e6e4, frame: white, hip: true, tile: 0x4f4f53, rail: 1,
+    }, 1.1, 1.9)],
+    [-7901.43, box({
+      wall: 0xd9dedd, lower: 0x8a8882, trim: white, door: 0xd9dedd, garage: false, hip: true, drop: 1.2,
+      tile: 0x4f4f53,
+    }, 1.8, 1.5)],
+  ],
+  '0069474': [
+    [-7900.01, box({
+      wall: 0xbfb29c, trim: white, door: 0xb4aa98, frame: white, lights: 0x2a2c34, shelf: 1,
+    }, 1.6, 1.5)],
+    [-7902.37, box({
+      wall: 0xbab09a, trim: white, door: 0xbab09a, garage: false, drop: 0.6, third: [], shelf: 1,
+    }, 2.3, 1.7)],
+  ],
+  '0092656': [
+    [-7899.95, box({
+      wall: 0xdedfd0, trim: 0x7a8492, rake: white, door: 0xd6d6c8, frame: 0xeeeee8, lights: 0x2a2c34, gable: 1,
+      end: 0xdedfd0, tile: 0x42454e,
+    }, 1.3, 1.3)],
+    [-7903.53, box({
+      wall: 0xdedfd0, lower: 0x8e5650, trim: 0x7a8492, door: 0xdedfd0, garage: false, hip: true, drop: 1.5,
+      tile: 0x42454e, fascia: white,
+    }, 2.4, 1.65)],
+  ],
+  '0085559': [
+    [-7900.93, box({
+      wall: 0x8e927c, trim: 0xe6e4da, door: 0x6e725a, frame: 0x6e725a, gable: 1, end: 0x8e927c, tile: 0x6c6858,
+    }, 1.1, 1.5)],
+    [-7904.54, box({
+      wall: 0x6c7256, lower: 0x989c8a, trim: 0xe6e4da, door: 0x6c7256, garage: false, hip: true, drop: 1.7,
+      tile: 0x6c6858,
+    }, 2.1, 1.45)],
+  ],
+  '0108948': [
+    [-7902.13, box({
+      wall: 0xa9a59c, trim: white, door: 0xeef0f0, frame: white, lights: 0x30323a, hip: true, steep: true,
+      tile: 0x3c3e46,
+    }, 1.3, 1.4)],
+    [-7905.43, box({
+      wall: 0xa9a59c, trim: white, door: 0xa9a59c, garage: false, hip: true, steep: true, tile: 0x3c3e46,
+    }, 1.6, 1.6)],
+  ],
+  '0084674': [
+    [-7903.39, box({
+      wall: 0xa3a19c, trim: white, door: 0xf0f0ee, frame: white, hip: true, tile: 0x55565a,
+    }, 1.3, 1.3)],
+    [-7906.19, box({
+      wall: 0xa3a19c, trim: white, door: 0xa3a19c, garage: false, gable: 1, end: 0xa3a19c, tile: 0x55565a, shelf: 1,
+    }, 2.3, 1.6)],
+  ],
+  '0093463': [
+    [-7904.06, box({
+      wall: 0xa9b2c0, trim: 0x232838, rake: white, door: 0xc6cad0, frame: white, gable: 1, end: 0xa9b2c0,
+      tile: 0x4c5056, rail: 1, iron: 0x1c1c20,
+    }, 1.1, 1.5)],
+    [-7907.61, box({
+      wall: 0xa9b2c0, trim: 0x232838, rake: white, door: 0xa9b2c0, garage: false, gable: 1, end: 0xa9b2c0,
+      tile: 0x4c5056,
+    }, 2, 1.6)],
+  ],
+  // Riverton Drive, west side, north to south. 1949311295523865,
+  // 530009421329404, 526358368523723, 4386697361358032, 1177312329379476,
+  // 297293245433957, 294120122211400 and 1172638066491272. The first two
+  // houses step by 1 m at mid-width and have a garage under each part.
+  '0045606': [
+    [-7844.19, box({
+      wall: 0xe0d6c0, trim: white, door: 0xeeeeec, frame: white, lights: 0x30323a, bay: 1, apron: 0xd6c8ac,
+      hip: true, tile: 0x464444,
+    }, 3.2, 1.5)],
+    [-7845.16, box({
+      wall: 0xe0d6c0, trim: white, door: 0xeeeeec, frame: white, lights: 0x30323a, bay: 1, apron: 0xd6c8ac,
+      hip: true, tile: 0x464444,
+    }, 2.8, 1.4)],
+  ],
+  '0040552': [
+    [-7844.93, box({
+      wall: 0xe6dfd4, trim: 0x8e5a46, door: 0xe2dbd0, frame: 0x8e5a46, fascia: 0x7c5446, apron: 0x8e5a46,
+    }, 2.7, 1.4)],
+    [-7845.92, box({
+      wall: 0xe6dfd4, trim: 0x8e5a46, door: 0xe2dbd0, frame: 0x8e5a46, fascia: 0x7c5446,
+    }, 2.7, 1.4)],
+  ],
+  '0071045': [
+    [-7849.61, box({
+      wall: 0x9a8e82, trim: white, door: 0xeeeeea, frame: white, lights: 0x1e2026, gable: 1, end: 0x9a8e82,
+      hip: true, drop: 1.1, tile: 0x3f3f47,
+    }, 1.1, 1.5)],
+    [-7846.95, box({
+      wall: 0xe2e0dc, lower: 0x9a8e82, trim: white, door: 0xe2e0dc, garage: false, hip: true, drop: 2.3,
+      tile: 0x3f3f47,
+    }, 2.4, 1.6)],
+  ],
+  '0071369': [
+    [-7849.61, box({
+      wall: 0x6a645c, trim: white, door: 0xdcdcd4, frame: 0xdcdcd4, lights: 0x1e2026, fascia: 0xd8d4c8,
+    }, 1.5, 1.2)],
+    [-7848.05, box({
+      wall: 0xd9d6cc, lower: 0x6a645c, trim: white, door: 0xd9d6cc, garage: false, fascia: 0xd8d4c8, drop: 1,
+      third: [], block: 0x6a645c,
+    }, 2.1, 1.7)],
+  ],
+  '0074503': [
+    [-7850.66, box({
+      wall: 0xa39c96, lower: 0xb5b2ac, trim: white, door: 0xb9b4aa, frame: 0xe4e2dc, fascia: 0xbab6ae,
+    }, 1.8, 0.8)],
+    [-7849.03, box({
+      wall: 0xa39c96, trim: white, door: 0xa39c96, garage: false, fascia: 0xbab6ae, drop: 1, third: [],
+    }, 2, 2)],
+  ],
+  '0087407': [
+    [-7852.51, box({
+      wall: 0xc6b49c, trim: white, door: 0xeeeeea, frame: white, hip: true, tile: 0x6a4c48, shelf: 1,
+    }, 1.4, 1.3)],
+    [-7850.52, box({
+      wall: 0xc6b49c, trim: white, door: 0xc6b49c, garage: false, gable: 1, end: 0xc6b49c, hip: true, drop: 1.5,
+      tile: 0x6a4c48, shelf: 1,
+    }, 2.4, 1.6)],
+  ],
+  '0084416': [
+    [-7853.66, box({
+      wall: 0xe4dab0, trim: white, door: 0xe6e6e2, frame: white, gable: 1, end: 0xe4dab0, tile: 0x3e4048, shelf: 1,
+    }, 1.4, 1.4)],
+    [-7851.12, box({
+      wall: 0xe4dab0, lower: 0x8e5650, trim: white, door: 0xe4dab0, garage: false, hip: true, drop: 1.5,
+      tile: 0x3e4048,
+    }, 2.2, 1.8)],
+  ],
+  '0086776': [
+    [-7854.5, box({
+      wall: 0xb4c0b4, trim: 0x34363c, door: 0xe6e9e4, frame: 0xe6e9e4, hip: true, tile: 0x5b5e5e, fascia: white,
+      rail: 1, iron: 0x1c1c20,
+    }, 1.5, 1.7)],
+    [-7852.51, box({
+      wall: 0xb4c0b4, trim: 0x34363c, rake: white, door: 0xb4c0b4, garage: false, gable: 1, end: 0xb4c0b4,
+      hip: true, drop: 1.3, tile: 0x5b5e5e, fascia: white,
+    }, 2.2, 1.6)],
+  ],
+  '0037137': [
+    [-7855.43, box({
+      wall: 0xaaa49e, trim: white, door: 0xaaa49e, frame: white, hip: true, tile: 0x4c4a46, rail: 1, iron: white,
+    }, 1.2, 1.7)],
+    [-7853.19, box({
+      wall: 0xa49c92, trim: white, door: 0xa49c92, garage: false, hip: true, drop: 1.3, tile: 0x4c4a46,
+    }, 2.2, 1.5)],
+  ],
 }
