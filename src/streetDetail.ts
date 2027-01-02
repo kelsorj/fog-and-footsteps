@@ -1111,6 +1111,7 @@ const middlefieldSchool: [number, number, number, boolean?][] = [
   [-6933.3, 5567, 14], // Ocean and 21st, 1750762609944440 and 464188824804844
   [-6871.6, 5750.7, 15], // Eucalyptus and 20th, 960239991386173 and 246244673918637
   [-6949.9, 5728.4, 1], // 21st at Eucalyptus, 2614600235504169
+  [-6779.5, 5767.3, 17], // Eucalyptus and 19th, 870178591172663, 2531449027028832 and 1486984065207738
 ]
 
 export function paintCrossings(g: CanvasRenderingContext2D, cell?: Detail) {
