@@ -2250,6 +2250,8 @@ On the south block, all ten houses have new geometry. First returns in the 2023 
 
 View offsets and obstructions remain in some pairs. Finishes, masonry, door depths, glazing, stair arrangements, vegetation and lawn limits are estimates. Most side and rear walls still lack detail. These follow-ups add no new buildings to the inspection total.
 
+The ten houses on the south block were redrawn on January 2, 2027 in the [review of block 060750331001011](city-blocks.md). Measured against the 2016 frames, the models described above had several gables, windows, chimneys, door heights and stairs wrong.
+
 Mapillary references under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), interpreted as geometry with estimated colors
 
 - 0022512 · [marker_geo1 · 2024-09-11](https://www.mapillary.com/app/?pKey=825373936434807), [marker_geo1 · 2024-09-11](https://www.mapillary.com/app/?pKey=1754836245284433), [marker_geo1 · 2024-09-11](https://www.mapillary.com/app/?pKey=3326661217630221), [marker_geo1 · 2024-09-11](https://www.mapillary.com/app/?pKey=377290915436548)

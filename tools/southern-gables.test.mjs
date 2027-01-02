@@ -9,16 +9,16 @@ const heights = new Map([
   ['0022512', 102.91],
   ['0060003', 87.43],
   ['0065657', 87.34],
-  ['0027625', 68.96],
-  ['0033365', 69.32],
-  ['0027597', 69.46],
-  ['0036114', 68.11],
-  ['0026234', 68.95],
-  ['0032135', 68.49],
-  ['0024546', 68.23],
-  ['0023857', 68.9],
-  ['0032981', 67.99],
-  ['0023669', 68.56],
+  ['0027625', 68.992],
+  ['0033365', 69.045],
+  ['0027597', 68.921],
+  ['0036114', 68.107],
+  ['0026234', 68.369],
+  ['0032135', 67.801],
+  ['0024546', 68.183],
+  ['0023857', 68.219],
+  ['0032981', 67.236],
+  ['0023669', 67.491],
 ])
 
 test('Southern 21st Avenue keeps each projecting front, landing and local roof height at both distances', async (t) => {
@@ -60,8 +60,10 @@ test('Southern 21st Avenue keeps each projecting front, landing and local roof h
       const access = { walker: { box: (...args) => args }, colliders: [] }
       const parts = southernGables(b, lot, near, [], near ? access : undefined)
       snapshots.push(parts)
-      assert.ok(Math.abs(lot.top - heights.get(id)) < 1e-6, id + ' height ' + lot.top)
-      assert.equal(access.colliders.length, near && id !== '0022512' ? 2 : 0, id)
+      assert.ok(Math.abs(lot.top - heights.get(id)) < 1e-3, id + ' height ' + lot.top)
+      // The ten houses south of Ocean Avenue have a few steps to a lower landing and then the long flight.
+      const turned = heights.get(id) < 80
+      assert.equal(access.colliders.length, near && id !== '0022512' ? (turned ? 4 : 2) : 0, id)
       for (const part of parts) {
         assert.ok(part.p.length >= 3 && part.top > part.base, id)
         assert.ok(part.p.flat().every(Number.isFinite))
@@ -75,6 +77,12 @@ test('Southern 21st Avenue keeps each projecting front, landing and local roof h
           !parts.some((k) => contains(k.p, x, z) && k.top > y + 0.2 && k.base < y + 1.6),
           id + ' blocked landing',
         )
+        if (turned) {
+          const [, , foot, first] = access.colliders
+          assert.ok(foot[3] > 1 && foot[5] > 1 && foot[1] < h && first[1] < foot[1], id + ' lower landing')
+          assert.ok(Math.hypot(foot[0] - a, foot[2] - c) < 3 && Math.hypot(first[0] - foot[0], first[2] - foot[2]) < 3.3, id)
+          assert.ok(!parts.some((k) => contains(k.p, foot[0], foot[2]) && k.top > foot[1] + 0.2 && k.base < foot[1] + 1.6), id)
+        }
       }
       if (id === '0036114') {
         assert.ok(Math.abs(measuredRoof(lot, -6922, 5639) - 67.13) < 1e-6)

@@ -432,6 +432,10 @@ export type RowFront = {
   // Raking posts and timbers: one end and its depth below the roof line, the
   // other end and its depth, how far out, colour and thickness.
   struts?: [number, number, number, number, number, number, number][]
+  // Round stair turrets under a cone of tiles: centre along the wall and out
+  // from it, radius, drop from the roof line to the eave, rise of the cone,
+  // wall, and half width, sill and spring of an arched doorway.
+  turrets?: [number, number, number, number, number, number, [number, number, number]?][]
   // The upper floor is the face of a barn roof: centre, half its width at the
   // floor and at the break, height of the break above the floor, and of the
   // ridge above the roof line.
@@ -1994,6 +1998,23 @@ export function rowFront(w: Wall, base: number, roofline: number, near: boolean,
       w.b.triangle('flat', paint, w.pt(at, top + up, out), edge(j), edge(j + 1))
       if (near && rim !== undefined) w.b.rod(rim, edge(j), edge(j + 1), 0.07)
     }
+  }
+  for (const [at, out, radius, fall, rise, paint, door] of s.turrets ?? []) {
+    const eave = top - fall
+    const ring = (r: number, t: number, h: number) => w.pt(at + r * Math.sin(t), h, out + r * Math.cos(t))
+    for (let j = 0; j < 16; j++) {
+      const a = (j / 8 - 1) * Math.PI, b = a + Math.PI / 8
+      w.b.quad('flat', paint, ring(radius, a, ground - 0.5), ring(radius, b, ground - 0.5), ring(radius, b, eave), ring(radius, a, eave))
+      w.b.triangle('flat', tile, ring(radius + 0.16, a, eave), ring(radius + 0.16, b, eave), w.pt(at, eave + rise, out))
+      w.b.rod(tile, ring(radius + 0.16, a, eave), ring(radius + 0.16, b, eave), 0.16)
+    }
+    if (!door) continue
+    const [half, low, high] = door, sill = top - low, spring = top - high
+    const edge = (j: number) => half * Math.cos(Math.PI * (1 - j / 12)) / radius
+    const head = (j: number) => spring + half * Math.sin(Math.PI * j / 12)
+    for (let j = 0; j < 12; j++)
+      w.b.quad('flat', 0x35302e, ring(radius + 0.03, edge(j), sill), ring(radius + 0.03, edge(j + 1), sill),
+        ring(radius + 0.03, edge(j + 1), head(j + 1)), ring(radius + 0.03, edge(j), head(j)))
   }
   for (const [from, low, to, high, out, paint, thick] of s.struts ?? [])
     w.b.rod(paint, w.pt(from, top - low, out), w.pt(to, top - high, out), thick, 'matte', 'box')

@@ -6,7 +6,7 @@ import { createServer } from 'vite'
 // Footprints between Sloat Boulevard and Ocean Avenue.
 function lots(whole = false) {
   const found = new Map()
-  for (let x = -36; x <= -30; x++) for (let z = 20; z <= 22; z++) {
+  for (let x = -36; x <= -28; x++) for (let z = 20; z <= 22; z++) {
     const path = `public/world/${x}_${z}.json`
     if (!existsSync(path)) continue
     for (const lot of JSON.parse(readFileSync(path)).b) if (!found.has(lot.id)) found.set(lot.id, whole ? lot : lot.p)
@@ -249,6 +249,12 @@ const invernessSouth = { '0087934': 'WNS', '0092836': 'WNS', '0057603': 'WNS', '
 // Avenue.
 const oceanEucalyptus = { '0038850': 'WSESWSNENWE', '0032601': 'NWNNENWNWWSE', '0027963': 'NWNWNWEES' }
 const avenue26South = { '0031452': 'ENS', '0031934': 'EENS', '0021757': 'WSWSSESESENN' }
+// Block 060750331001011 between 21st and 20th Avenues, the same way: 3007 to 3085 20th Avenue.
+const avenue20West = { '0041991': 'ESNNS', '0043444': 'ENS', '0044586': 'ENS', '0031525': 'ESNESNS',
+  '0034394': 'ENSNS', '0041995': 'ENSS', '0038013': 'ESNSNS', '0028788': 'ESNN', '0027533': 'ESNN',
+  '0040404': 'EEESNS', '0033318': 'EENSS', '0036138': 'EEENSS' }
+// Its corner houses, 2845 Ocean Avenue, 3090 21st Avenue, 2801 Ocean Avenue and 300 Eucalyptus Drive.
+const oceanAvenue21 = { '0031117': 'NNNWWWSSES', '0026046': 'WWSSNN', '0049198': 'NNEEWWSSS', '0025331': 'EEWWNNSS' }
 // A plain side wall where a low room meets the taller part of its house.
 const plainSide = (spec) => !!spec.cut && spec.blank === 1
 
@@ -264,7 +270,8 @@ test('every Lakeshore row front names one street wall of its own footprint', asy
       sylvanEast[id] || meadowbrookWest[id] || sloatCorners[id] || meadowbrookEven[id] || meadowbrookEnds[id] ||
       invernessOdd[id] || invernessEnds[id] || countryBend[id] || lakeshoreBend[id] || oceanBend[id] ||
       innerLakeshore[id] || innerCountry[id] || berkshire[id] || countryInner[id] || huntington[id] || invernessEven[id] ||
-      oceanSloat[id] || avenue26[id] || invernessSouth[id] || oceanEucalyptus[id] || avenue26South[id] || id === '0168834') continue
+      oceanSloat[id] || avenue26[id] || invernessSouth[id] || oceanEucalyptus[id] || avenue26South[id] ||
+      avenue20West[id] || oceanAvenue21[id] || id === '0168834') continue
     const side = (i) => !!(sideFronts[id] ?? lakeSides[id])?.includes(i) || plainSide(fronts[i][1])
     // The house at 1401 Eucalyptus steps back twice from the street.
     assert.ok((id === '0019922' ? [3] : [1, 2]).includes(fronts.filter((_, i) => !side(i)).length), id)
@@ -2030,7 +2037,7 @@ test('between Middlefield and Sylvan each front keeps the doors, rooms and deck 
       meadowbrookEven, meadowbrookEnds, invernessOdd, invernessEnds,
       countryBend, lakeshoreBend, oceanBend, innerLakeshore, innerCountry, berkshire,
       countryInner, huntington, invernessEven, oceanSloat, avenue26,
-      invernessSouth, oceanEucalyptus, avenue26South, { '0168834': 'N' }].some((row) => row[id]) ? [[id, i]] : [])))
+      invernessSouth, oceanEucalyptus, avenue26South, avenue20West, oceanAvenue21, { '0168834': 'N' }].some((row) => row[id]) ? [[id, i]] : [])))
   assert.deepEqual(sides.map(([id]) => id).sort(),
     ['0019671', '0021231', '0021231', '0024226', '0025039', '0032479', '0068207', '0068207'])
   for (const [id, i] of sides) {
@@ -2247,7 +2254,8 @@ test('between Meadowbrook and Forest View each front keeps the stairs, gate and 
     assert.ok(doors.length === 1 && Math.sign(doors[0].u + doors[0].w / 2 - length / 2) === south, id)
   }
   // The survey puts the roof of 160 Meadowbrook 1.6 m over both its neighbours. In the photographs the eaves run on.
-  assert.deepEqual(Object.keys(lakeshoreHeights).sort(), ['0027963', '0028436', '0034725', '0064177', '0067041', '0074310'])
+  assert.deepEqual(Object.keys(lakeshoreHeights).sort(), ['0025331', '0027963', '0028436', '0033318', '0034725', '0036138',
+    '0038013', '0040404', '0049198', '0064177', '0067041', '0074310'])
   for (const id of ['0076642', '0077218']) {
     const survey = (id) => found.get(id).top - found.get(id).base
     assert.ok(survey('0067041') - survey(id) > 1.5 && near(height('0067041'), survey(id), 0.2), id)
@@ -3120,7 +3128,7 @@ test('the quiet streets of Lakeshore keep the bare pavement of the photographs',
   const { unlined, unlinedStreet } = await import('../src/lakeshoreStreets.ts')
   // Every listed stretch is one the painter would otherwise line: broad enough, simple and long.
   const roads = new Map()
-  for (let x = -36; x <= -29; x++) for (let z = 20; z <= 23; z++) {
+  for (let x = -36; x <= -28; x++) for (let z = 20; z <= 23; z++) {
     const file = 'public/world/' + x + '_' + z + '.json'
     if (existsSync(file)) for (const [name, width, path, lanes] of JSON.parse(readFileSync(file)).r)
       roads.set(name + ',' + path[0], { name, width, path, lanes })
@@ -3216,6 +3224,81 @@ test('between Ocean Avenue and Eucalyptus Drive the Inverness Drive fronts and t
   assert.deepEqual(Object.keys(all).filter((id) => lakeshoreRoofs[id]), ['0038850', '0032601', '0031452', '0031934', '0021757'])
 })
 
+test('between 21st and 20th Avenues each front and corner keeps the windows, stairs and low rooms the photographs show', async (t) => {
+  const { lakeshoreRows, lakeshoreRoofs, lakeshoreHeights, evenRoofs } = await load(t)
+  const found = lots(true)
+  const wall = (id, i) => {
+    const p = found.get(id).p, [x, s] = lakeshoreRows[id][i]
+    const starts = p.flatMap((v, j) => (v[0] === x ? [j] : []))
+    assert.equal(starts.length, 1, id + ' ' + x)
+    const at = starts[0], a = p[at], b = p[(at + 1) % p.length], dx = b[0] - a[0], dz = b[1] - a[1]
+    return { s, p, at, a, b, length: Math.hypot(dx, dz), facing: Math.abs(dx) > Math.abs(dz) ? (dx < 0 ? 'N' : 'S') : dz > 0 ? 'W' : 'E' }
+  }
+  const height = (id) => lakeshoreHeights[id] ?? found.get(id).top - found.get(id).base
+  const all = { ...avenue20West, ...oceanAvenue21 }, row = Object.keys(avenue20West)
+  const walls = Object.keys(all).flatMap((id) => lakeshoreRows[id].map((_, i) => ({ id, i, ...wall(id, i) })))
+  // Every modelled wall is where it is listed, and no pane on it runs past its ends or over another.
+  for (const [id, sides] of Object.entries(all))
+    assert.equal(walls.filter((w) => w.id === id).map((w) => w.facing).join(''), sides, id)
+  const glass = [0x5d6872, 0x8d949a, 0x6d767e, 0x6d8096, 0x4e5862, 0xb4b9bd]
+  for (const { id, i, s, length } of walls) {
+    const panes = (s.slabs ?? []).filter(([from, to, , high, , paint]) => glass.includes(paint) && to - from > 0.3 && high > 0.3)
+    const least = Math.min(0, ...(s.fill ?? []).map((q) => q[0])), most = Math.max(length, ...(s.jut ? [s.jut[1]] : []))
+    for (const [j, [from, to, foot, high]] of panes.entries()) {
+      assert.ok(from > least && to < most + 0.01 && foot < height(id), id + ' ' + i + ' ' + from)
+      for (const [f, l, g, h] of panes.slice(j + 1)) assert.ok(from > l - 0.01 || f > to - 0.01 || foot - high > g - 0.01 || g - h > foot - 0.01, id + ' ' + i + ' ' + from)
+    }
+  }
+  // Twelve houses stand side by side from 3007 to 3085 20th Avenue, counted from the legible 3029.
+  const middle = (id) => {
+    const z = found.get(id).p.map((v) => v[1])
+    return (Math.min(...z) + Math.max(...z)) / 2
+  }
+  assert.equal(row.length, 12)
+  row.slice(1).forEach((id, i) => { const step = middle(id) - middle(row[i]); assert.ok(step > 9.8 && step < 12.2, id + ' ' + step.toFixed(1)) })
+  // Nine of them have their stair in the notch on the north side, up to a door at the height of the main floor. Each
+  // starts at the end of its front and its landing fits before the house widens again.
+  const climbs = walls.filter((w) => w.s.alley)
+  assert.deepEqual(climbs.map((w) => w.id), row.slice(0, 9))
+  const bytes = new Uint8Array(readFileSync('public/world/relief.bin')), relief = new Int16Array(bytes.buffer)
+  const [ox, oz, wide, , res] = JSON.parse(readFileSync('public/world/index.json')).grid
+  const ground = ([x, z]) => {
+    const u = (x - ox) / res, v = (z - oz) / res, k = Math.floor(u) + Math.floor(v) * wide, f = u % 1, g = v % 1
+    return ((relief[k] * (1 - f) + relief[k + 1] * f) * (1 - g) + (relief[k + wide] * (1 - f) + relief[k + wide + 1] * f) * g) / 100
+  }
+  for (const { id, s, p, at, a, b, length } of climbs) {
+    const [from, to, , set = 0.4] = s.alley, mid = (from + to) / 2 / length
+    assert.ok(from > length - 0.1 && from < length + 0.15 && to - from > 1 && to - from < 1.5, id)
+    const roof = p.reduce((sum, v) => sum + ground(v), 0) / p.length + height(id)
+    const rise = roof - (s.drop ?? 0) - s.storey - ground([a[0] + (b[0] - a[0]) * mid, a[1] + (b[1] - a[1]) * mid])
+    assert.ok(rise > 0.85 && rise < 2.2, id + ' ' + rise.toFixed(2))
+    const back = ([x, z]) => Math.abs((x - a[0]) * (b[1] - a[1]) - (z - a[1]) * (b[0] - a[0])) / length
+    const notch = back(p[(at + 2) % p.length]), door = set + Math.max(6, Math.round(rise / 0.19)) * 0.27 + 0.97
+    assert.ok(notch > 3.7 && door < notch - 0.05, id + ' ' + (door - notch).toFixed(2))
+  }
+  // The three at the south end have a single low room in front and the storey over it set back more than two metres.
+  for (const id of row.slice(9)) {
+    const { s, length } = wall(id, 0)
+    assert.ok(s.drop > 0.7 && s.drop < 1.6 && !s.alley && length < 6.8, id)
+    assert.ok(found.get(id).top - found.get(id).base - height(id) > 0.7, id)
+  }
+  // The round stair towers of 2845 Ocean Avenue and 3090 21st Avenue each have an open arch under a cone of tiles.
+  const towers = walls.filter((w) => w.s.turrets)
+  assert.deepEqual(towers.map((w) => w.id), ['0031117', '0026046'])
+  for (const { id, s } of towers) {
+    const [[, out, radius, fall, cone, , [half, sill, spring]]] = s.turrets
+    assert.ok(radius > 1 && radius < 1.4 && out < radius && cone > 0.7 && half < radius / 2 + 0.01 && sill > spring && spring > fall, id)
+  }
+  // 300 Eucalyptus Drive is one storey under one roof, with nothing raised on it.
+  assert.ok(height('0025331') < 4.2 && evenRoofs.has('0025331') && !lakeshoreRoofs['0025331'])
+  // The ten houses between the two corners on 21st Avenue are drawn by src/southernGables.ts.
+  for (const id of ['0027625', '0033365', '0027597', '0036114', '0026234', '0032135', '0024546', '0023857', '0032981', '0023669']) {
+    assert.ok(found.has(id) && !lakeshoreRows[id], id)
+  }
+  // Only the houses whose front and back roofs are level keep the outline of the footprint.
+  assert.deepEqual(Object.keys(all).filter((id) => !lakeshoreRoofs[id]), ['0043444', '0044586', '0041995', '0025331'])
+})
+
 test('the flat roof of a corner house stops short of its low wing', async (t) => {
   const { lakeshoreRoofs, lakeshoreRows } = await load(t)
   const found = lots()
@@ -3235,7 +3318,9 @@ test('the flat roof of a corner house stops short of its low wing', async (t) =>
     '0054251', '0088406', '0075661', '0050767', '0058829', '0079716', '0097727',
     '0041997', '0028436', '0034725',
     '0042351', '0036270', '0020978', '0032820', '0034568',
-    '0038850', '0032601', '0031452', '0031934', '0021757']
+    '0038850', '0032601', '0031452', '0031934', '0021757',
+    '0031117', '0026046', '0049198', '0041991', '0031525', '0034394', '0038013', '0028788', '0027533', '0040404',
+    '0033318', '0036138']
   assert.deepEqual(Object.keys(lakeshoreRoofs).sort(), [...Object.keys(sideFronts), ...Object.keys(schoolCorners),
     ...Object.keys(sylvanCorners), '0068207', ...Object.keys(meadowbrookCorners), '0072139', '0091273',
     ...Object.keys(forestCorners), '0044468', '0017626', '0039564',
@@ -3289,7 +3374,10 @@ test('the flat roof of a corner house stops short of its low wing', async (t) =>
       // front at 400 Gellert stands 2 m behind its wing.
       // At 96 Inverness Drive the taller rooms stand 1.6 m behind the long low side, and at 3089 26th Avenue 2.4 m
       // behind the window bay by the door.
-      const least = id === '0042351' ? 1.55 : id === '0021757' ? 2.3 : spec.drop ? 3.35 : 1.95
+      // Between 21st and 20th Avenues the step is closed by a wall 2.2 to 4 m behind the low front, and at 2845 Ocean
+      // Avenue and 3090 21st Avenue it lies under the tiles 1.7 m behind the eave.
+      const least = id === '0042351' ? 1.55 : id === '0021757' ? 2.3 : avenue20West[id] ? 2.15 : oceanAvenue21[id] ? 1.65
+        : spec.drop ? 3.35 : 1.95
       // The two side walls of 1400 and 1300 Eucalyptus and of 3801 Ocean Avenue are 0.6 to 0.9 m out of line, and
       // the roof steps with them.
       const step = ['0024226', '0025039'].includes(id) && spec.flush === -1 ? 0.3 : -0.1

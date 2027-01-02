@@ -15,6 +15,12 @@ export const unlined = new Set([
   // 26th Avenue from Ocean Avenue to Eucalyptus Drive. 1596580031235804 of 2024
   // shows it bare from the stop line at Ocean past the first two houses.
   '26Th,-7365.92,5522.35',
+  // 21st Avenue from Ocean Avenue to Eucalyptus Drive, bare along its length in
+  // Mapillary 464188824804844, 920796058683716 and 514301869575862 of 2016.
+  '21St,-6933.27,5566.96',
+  // 20th Avenue over the same two streets, bare in front of both rows of houses
+  // in 301252131438552, 192140979391598, 169953901695734 and 277660570675382.
+  '20Th,-6853.63,5575.16',
 ])
 
 export const unlinedStreet = (name: string, x: number, z: number) => unlined.has(name + ',' + x + ',' + z)
