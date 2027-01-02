@@ -2031,7 +2031,8 @@ function architecture(
   if (id === '0000139') return marketFront(batch, { ...item, base, top })
   if (!persistent) {
     const tone = roofTone(tones, id, choose([0xaba69d, 0xd5d0c7, 0x918c84], r))
-    const pieces = !shape && section && roofSections(p, section)
+    // A cut back outline replaces the two toned roof over the whole plan.
+    const pieces = !shape && section && !(id in lakeshoreRoofs) && roofSections(p, section)
     if (id === '0135171' || id === '0142526') {
       const east = id === '0135171'
       const edge = east ? 2 : 7
