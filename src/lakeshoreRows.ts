@@ -1959,4 +1959,211 @@ export const lakeshoreRows: Record<string, [number, RowFront, number?][]> = {
       wall: 0xa49c92, trim: white, door: 0xa49c92, garage: false, hip: true, drop: 1.3, tile: 0x4c4a46,
     }, 2.2, 1.5)],
   ],
+  // Block 060750331004017 north of Ocean Avenue, between Springfield Drive
+  // and Riverton Drive, from the left camera of the same 2016 drive. The
+  // address points number the rows 38 to 88 Springfield and 35 to 87
+  // Riverton. Springfield was counted south from the five detached houses
+  // of the Sloat block to the pale blue corner house at Ocean Avenue.
+  // Riverton was counted south from the footway Emerald Lane and number 31,
+  // and 43, 47 and 59 stand beside their doors.
+  // Springfield Drive, east side, north to south. 206244647746207,
+  // 298189895170398, 522672302439084, 530586221433201, 1846438712179852,
+  // 130460529109271, 207554444253023, 811567016437230, 2680231942267252
+  // and 732425297453184. Every footprint is stepped: the garage part
+  // stands back on the north and a wing stands forward on the south.
+  '0047126': [
+    [-7880.41, box({
+      wall: 0xa6a892, trim: white, rake: 0x5a4038, door: 0xcfccb8, frame: white, gable: 1, end: 0x7a4e48,
+      tile: 0x6e4a46, shutters: 0x7a4e48, shelf: 1,
+    }, 1.1, 1.4)],
+    [-7883.61, box({
+      wall: 0xa6a892, trim: white, rake: 0x5a4038, door: 0xa6a892, garage: false, gable: 1, end: 0x7a4e48,
+      tile: 0x6e4a46, plants: [1.2, 3.4],
+    }, 2.8, 2)],
+  ],
+  '0033134': [
+    [-7882.02, box({
+      wall: 0xe9e9e6, trim: white, door: 0xeeeeec, hip: true, tile: 0x8c7a74, shutters: 0xdcdcd8,
+    }, 0.9, 1.5)],
+    [-7885.17, box({
+      wall: 0xe9e9e6, trim: white, door: 0xe9e9e6, garage: false, hip: true, tile: 0x8c7a74, shelf: 1,
+      plants: [1, 4],
+    }, 2.8, 1.8)],
+  ],
+  '0080382': [
+    [-7883.05, box({ wall: 0xe0dacc, trim: 0x8a9a8a, door: 0xd6c2a0, lights: 0x2c2e34, shelf: 1 }, 2, 1.4)],
+    [-7886.24, box({
+      wall: 0xd2c0a4, lower: 0xdcd6c8, trim: 0x8a9a8a, door: 0xd2c0a4, garage: false,
+    }, 2.6, 1.8)],
+  ],
+  '0073519': [
+    [-7884.82, box({
+      wall: 0xb4a682, trim: white, door: 0xeeeeea, hip: true, tile: 0x4a4a52, shutters: 0x1c1c22, shelf: 1,
+    }, 1, 1.4)],
+    [-7887.26, box({
+      wall: 0xb4a682, trim: white, door: 0xb4a682, garage: false, hip: true, tile: 0x4a4a52, shutters: 0x1c1c22,
+      plants: [0.8, 2.4, 4],
+    }, 2, 1.7)],
+  ],
+  '0082371': [
+    [-7884.91, box({
+      wall: 0x8e9084, trim: white, door: 0xdcd9ce, frame: white, lights: 0x25272c, gable: 1, end: 0xdedcd4,
+      tile: 0x5a5a5c,
+    }, 0.9, 1.2)],
+    [-7888.03, box({
+      wall: 0xdcdcd0, lower: 0x8e9084, trim: white, door: 0xdcdcd0, garage: false, gable: 1, end: 0xdedcd4,
+      tile: 0x5a5a5c, plants: [0.6, 4.3],
+    }, 2.6, 1.7)],
+  ],
+  '0035907': [
+    [-7886.21, box({
+      wall: 0xa8968a, trim: white, door: 0xa8968a, frame: white, lights: 0x2a2c32, hip: true, tile: 0x444448,
+      shelf: 1,
+    }, 1, 1.4)],
+    [-7889.31, box({
+      wall: 0xa8968a, trim: white, door: 0xa8968a, garage: false, hip: true, tile: 0x444448, plants: [1.6],
+    }, 2.7, 1.9)],
+  ],
+  '0080960': [
+    [-7886.99, box({
+      wall: 0xa4b49a, trim: 0xe9e9e7, door: 0xa8b8a0, frame: 0xe9e9e7, lights: 0x2a2c32, shelf: 1,
+    }, 2, 1.4)],
+    [-7890.26, box({ wall: 0xa4b49a, trim: 0xe9e9e7, door: 0xa4b49a, garage: false, plants: [1.5] }, 2.6, 1.8)],
+  ],
+  // The wing of the pink house carries a canted bay window.
+  '0034070': [
+    [-7888.1, box({
+      wall: 0xdcb8ae, trim: 0xe9dcd8, door: 0xdcb8ae, hip: true, tile: 0x7e7e78, shutters: 0xcfa8a0, shelf: 1,
+    }, 0.8, 1.3)],
+    [-7891.26, box({
+      wall: 0xdcb8ae, trim: 0xe9dcd8, door: 0xdcb8ae, garage: false, bay: 1, hip: true, tile: 0x7e7e78, shelf: 1,
+    }, 2.2, 1.6)],
+  ],
+  // From here south the wing is lower than the garage part.
+  '0036848': [
+    [-7889.78, box({ wall: 0xb25c4c, trim: white, door: 0xb25c4c, frame: white, hip: true, tile: 0x43454a }, 1.1, 1.4)],
+    [-7892.2, box({
+      wall: 0xb25c4c, trim: white, door: 0xb25c4c, garage: false, hip: true, drop: 0.6, tile: 0x43454a, shelf: 1,
+      plants: [1, 3.8],
+    }, 2.3, 1.7)],
+  ],
+  '0074805': [
+    [-7890.75, box({
+      wall: 0x6a5e56, lower: 0x948c82, trim: 0x3a302a, door: 0x948c82, frame: 0x8a7d70, lights: 0x2e2a28,
+      fascia: 0xbcb8ac,
+    }, 2.1, 0.8)],
+    [-7893.33, box({
+      wall: 0x6a5e56, lower: 0x948c82, trim: 0x3a302a, door: 0x6a5e56, garage: false, fascia: 0xbcb8ac, drop: 0.6,
+      third: [],
+    }, 2, 1.75)],
+  ],
+  '0072907': [
+    [-7891.52, box({
+      wall: 0xbcaeaa, trim: white, door: 0xb8aaa6, frame: white, lights: 0x1e2026, gable: 1, end: 0x96989c,
+      tile: 0x5a5c60,
+    }, 0.9, 1.3)],
+    [-7893.99, box({
+      wall: 0xbcaeaa, trim: white, door: 0xbcaeaa, garage: false, gable: 1, end: 0x96989c, hip: true, drop: 1,
+      tile: 0x5a5c60, plants: [1, 2.4, 3.8],
+    }, 1.8, 1.6)],
+  ],
+  // Riverton Drive, west side, north to south. 305964231060922,
+  // 866579180591734, 3896071860448033, 788138185424597, 174452487896733,
+  // 469671211007648, 480726996528878 and 4130569640340393. From 35 to 67
+  // the entry half stands forward on the north and the garage half stands
+  // back under a balcony or a plain window; 47 is one wall.
+  '0079852': [
+    [-7828.79, tunnel(0xe6e6e4, white, iron, 1.4, 1.65, { hip: true, tile: 0x5a4c4a, plants: [1.2, 2.8] })],
+    [-7829.76, box({ wall: 0xe6e6e4, trim: white, door: 0xdcdcd6, hip: true, tile: 0x5a4c4a, rail: 1 }, 2.4, 1.6)],
+  ],
+  '0081769': [
+    [-7829.54, tunnel(0xa48c7a, white, 0x1c1c1e, 1.8, 1.8, { hip: true, tile: 0x4e4e52, fascia: 0x7e6152 })],
+    [-7830.51, box({
+      wall: 0xa48c7a, trim: white, door: 0xa8968a, frame: 0x9a8472, lights: 0x2a2a2e, hip: true, tile: 0x4e4e52,
+      fascia: 0x7e6152, rail: 1, iron: 0x1c1c1e,
+    }, 2.3, 1.55)],
+  ],
+  // A panelled white door stands in the entry of 43.
+  '0081709': [
+    [-7830.29, box({
+      wall: 0xd4d6d0, trim: white, door: 0xd4d6d0, garage: false, entry: 0xe9e9e6, hip: true, tile: 0x5a5c60,
+    }, 1.7, 1.55)],
+    [-7831.28, box({
+      wall: 0xd4d6d0, trim: white, door: 0xe9e9e7, lights: 0x3a3c44, hip: true, tile: 0x5a5c60, rail: 1,
+      iron: 0x8a8e98,
+    }, 2.3, 1.6)],
+  ],
+  '0083281': [[-7832.03, {
+    wall: 0xe0c8b2, trim: white, door: 0xdcc4ae, frame: white, bay: 1, gable: 1, end: 0xe0c8b2, hip: true,
+    tile: 0x66605e, fascia: 0x4a3430, single: -1, entry: 0x8a5a2e, windows: [[2.3, 1.9], [1.6, 1.6]],
+  }]],
+  '0084853': [
+    [-7831.89, tunnel(0xa8aea6, white, 0x1e1e20, 1.7, 1.7, { hip: true, tile: 0x6a6c70, fascia: 0x4a3c38 })],
+    [-7832.85, box({
+      wall: 0xa8aea6, trim: white, door: 0xeceef0, hip: true, tile: 0x6a6c70, fascia: 0x4a3c38,
+    }, 2.1, 1.8)],
+  ],
+  '0083193': [
+    [-7832.67, tunnel(0x7c90b0, white, iron, 1.3, 1.6, {
+      gable: 1, end: 0x7c90b0, tile: 0x66686e, plants: [1.4, 2.8],
+    })],
+    [-7833.65, box({ wall: 0x7c90b0, trim: white, door: 0x8096b6, frame: white, hip: true, tile: 0x66686e }, 2, 2)],
+  ],
+  '0073165': [
+    [-7833.35, tunnel(0xe0c4ba, 0xf0e8e0, iron, 1.6, 1.55, { hip: true, tile: 0x6e5a50 })],
+    [-7834.48, box({
+      wall: 0xe0c4ba, trim: 0xf0e8e0, door: 0xdcbcb4, frame: 0xf0e8e0, hip: true, tile: 0x6e5a50,
+    }, 1.9, 1.8)],
+  ],
+  '0092300': [
+    [-7834.16, tunnel(0xbcb6aa, 0x2c2c30, iron, 1.4, 1.5, { hip: true, tile: 0x7a4c42, fascia: 0xc4beb2 })],
+    [-7835.05, box({
+      wall: 0xbcb6aa, trim: 0x2c2c30, door: 0xdcdcd8, frame: 0xdcdcd8, lights: 0x4a3c36, hip: true, tile: 0x7a4c42,
+      fascia: 0xc4beb2, rail: 1, iron: 0xe4e0d6,
+    }, 2.5, 1.8)],
+  ],
+  '0075711': [
+    [-7834.97, tunnel(0xe2d4b8, 0xf0ece0, 0x2a2a2e, 1.8, 1.75, { hip: true, tile: 0x444448 })],
+    [-7836.02, box({
+      wall: 0xe2d4b8, trim: 0xf0ece0, door: 0xdcd2bc, lights: 0x3a2e2a, hip: true, tile: 0x444448, rail: 1,
+      iron: 0xb4b4b6,
+    }, 2.1, 1.8)],
+  ],
+  // At 71, 75 and 87 the garage half stands forward on the south instead,
+  // its upper floor over the door.
+  '0101539': [
+    [-7836.5, tunnel(0xa8b4c4, 0x1e2233, 0x1c1c20, 1.6, 1.6, {
+      hip: true, tile: 0x505260, fascia: white, shelf: 1,
+    })],
+    [-7836.39, box({
+      wall: 0xa0bccc, trim: 0x1e2233, door: 0xa8c0cc, frame: 0xa0bccc, bay: 1, hip: true, tile: 0x505260,
+      fascia: white,
+    }, 2.6, 1.8)],
+  ],
+  '0100609': [
+    [-7837.29, tunnel(0xe9ebe8, 0x26283a, 0x1c1c20, 1.5, 1.5, { hip: true, tile: 0x535459, fascia: 0x7fa848 })],
+    [-7837.21, box({
+      wall: 0xe9ebe8, trim: 0x26283a, door: 0xeaeaea, frame: 0xe9ebe8, lights: 0x26283a, bay: 1, hip: true,
+      tile: 0x535459, fascia: 0x7fa848, rail: 1, iron: 0xb0b2b4,
+    }, 2.4, 2)],
+  ],
+  // 79 and 83 are one wall each, with the balcony of the north half set
+  // behind posts.
+  '0095291': [[-7838.01, {
+    wall: 0xa2b8a2, trim: white, door: 0xe9ecee, frame: 0x20243a, lights: 0x20243a, bay: -1, hip: true,
+    tile: 0x4a4e5c, single: -1, gate: 0x1c1c20, windows: [[2.2, 1.8], [1.3, 1.6]], rail: 1, plants: [4.2, 7.2],
+  }]],
+  '0093924': [[-7838.72, {
+    wall: 0xe2dccc, trim: white, door: 0xd9d4c4, frame: 0xe2dccc, bay: -1, hip: true, tile: 0x6e6468, single: -1,
+    gate: 0x8a8c90, windows: [[2, 1.6], [1.2, 1.5]], rail: 1, plants: [4.1, 6.6],
+  }]],
+  // The frame cuts off the south end of 87. The panorama 956085746532923
+  // shows the whole front from across Ocean Avenue.
+  '0096159': [
+    [-7839.51, tunnel(0xe4e0c8, 0x4c4e54, 0xb4b6ba, 1.7, 1.7, { hip: true, tile: 0x5e5050, fascia: 0xe9e6dc })],
+    [-7839.45, box({
+      wall: 0xe4e0c8, trim: 0x4c4e54, door: 0xcfcfcb, frame: 0xe4e0c8, bay: 1, hip: true, tile: 0x5e5050,
+      fascia: 0xe9e6dc,
+    }, 2.4, 1.7)],
+  ],
 }
