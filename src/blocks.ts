@@ -23,6 +23,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750353006006',
+    image: 'santiago42guards',
+    title: '42nd Avenue south of Santiago',
+    note: 'Restored the white house’s chimney, bay supports and window grille.',
+    walk: './#walk--8795_4119_0067546',
+    shot: '325265719116223',
+  },
+  {
     code: '060750354003005',
     image: 'greatUlloa',
     title: 'Great Highway south of Ulloa',

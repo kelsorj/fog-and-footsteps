@@ -145,6 +145,14 @@ function rooms(w: Wall, main: Wall, other: Wall, id: string, h: PairHouse) {
       eave - 1.41, 0.018, 2.84, 0.045, 0.023)
   windowPane(main, center, y, width, id === mint || id === sage ? 1.61 : 1.85, width > 1.8 ? 3 : 2, 0.111, trim)
   windowPane(other, x, y, span, id === yellow ? 1.65 : 1.93, span > 2.51 || id === powder ? 4 : 3, 0.083, trim)
+  if (id === stone || id === sage) {
+    const face = id === stone ? other : main
+    const bars = id === stone ? 13 : 9
+    const size = id === stone ? span : width
+    const height = id === stone ? 1.93 : 1.61
+    for (let i = 1; i <= bars; i++)
+      face.ledge(trim, face.len / 2 + size * (i / (bars + 1) - 0.5), y + height / 2, 0.031, height, 0.045, 0.21)
+  }
   if (id === blush || id === butter || id === ivoryHouse || id === green || id === lavender || id === yellow)
     shutters(main, y, width, id === blush ? 0xb8887d : id === butter ? 0xeee079 : ivory, id === blush || id === green)
   if (id === yellow || id === santiago) shutters(other, y, span, ivory, true)
@@ -155,10 +163,10 @@ function rooms(w: Wall, main: Wall, other: Wall, id: string, h: PairHouse) {
     for (let j = 1; j < 6; j++) face.ledge(ivory, x, y + j * 0.31, span, 0.024, 0.04, 0.208)
     for (let j = 1; j < 8; j++) face.ledge(ivory, x + (j - 4) * span / 8, y + 0.92, 0.024, 1.82, 0.04, 0.21)
   }
-  if ([lime, ivoryHouse, butter, mint, lavender, cream, blush, green].includes(id)) {
+  if ([lime, ivoryHouse, butter, mint, lavender, cream, blush, green, stone].includes(id)) {
     for (const sign of [-1, 1]) main.ledge(h.paint, center + sign * 1.23, eave - 3.01, 0.25, 0.27, 0.42, -0.14)
   }
-  if ([lime, cobalt, powder, butter, ivoryHouse, green, blush, mint, fan, lattice, cream, lavender].includes(id)) {
+  if ([lime, cobalt, powder, butter, ivoryHouse, green, blush, mint, fan, lattice, cream, lavender, stone].includes(id)) {
     const top = h.peak + 0.38
     const color = id === butter ? 0xeade84 : h.paint
     w.ledge(color, w.len / 2, top - 1.03, 0.71, 2.06, 0.86, -1.59)

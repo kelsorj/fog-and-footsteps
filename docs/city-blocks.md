@@ -693,3 +693,7 @@ Compared [41st Avenue](https://www.mapillary.com/app/?pKey=286425832954403) and 
 ### Great Highway south of Ulloa
 
 [East frontage](https://www.mapillary.com/app/?pKey=503548955797817) and [next angle](https://www.mapillary.com/app/?pKey=900175641997616) by marker_geo1, September 11, 2024, Mapillary CC BY-SA 4.0. Modeled the garage fronts, window arrangement and approximate colors of 0119719, 0062248, 0059237 and 0123220. Roof forms, stairs, side entrances and landscaping remain incomplete.
+
+### 42nd Avenue south of Santiago
+
+[West frontage](https://www.mapillary.com/app/?pKey=325265719116223) and [next angle](https://www.mapillary.com/app/?pKey=369607371070229) by bhousel, September 13, 2016, Mapillary CC BY-SA 4.0. Added the center chimney and bay supports on the white house and window bars on the white and sage houses. Bar spacing and chimney height are estimates. Entry gates, landscaping and camera offsets remain open.
