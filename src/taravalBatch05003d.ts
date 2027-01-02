@@ -81,10 +81,10 @@ function buildOliveSageFlat(b: Batch, lot: Building, parts: Part[], near: boolea
   const floor = b.at(...point(wall, wall.len / 2, 0))
   const lo = Math.min(lot.base - 0.6, floor - 0.4)
   const eave = lot.top
-  const sage = 0xaba899
-  const darkSage = 0x7e7b6e
-  const garageTan = 0xb5956b
-  const trim = 0xe8e8e4
+  const sage = 0x7c8a99
+  const darkSage = 0x556270
+  const garageTan = 0xa0a6ad
+  const trim = 0xeff2f4
 
   shell(b, parts, p, lo, eave, sage, darkSage)
   const L = wall.len

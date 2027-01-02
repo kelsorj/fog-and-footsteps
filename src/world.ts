@@ -384,6 +384,7 @@ import { taravalBatch05003b, taravalBatch05003bSite } from './taravalBatch05003b
 import { taravalBatch05003c, taravalBatch05003cSite } from './taravalBatch05003c'
 import { taravalBatch05003d, taravalBatch05003dSite } from './taravalBatch05003d'
 import { taravalBatch05003e, taravalBatch05003eSite } from './taravalBatch05003e'
+import { taravalBatch05003f, taravalBatch05003fSite } from './taravalBatch05003f'
 import { taraval43East, taraval43EastSite } from './taraval43East'
 import { vicente43East, vicente43EastSite } from './vicente43East'
 import { vicente43West, vicente43WestSite } from './vicente43West'
@@ -1725,6 +1726,7 @@ function architecture(
 (taravalBatch05003cSite(id) ? taravalBatch05003c(batch, item, near) : undefined) ??
 (taravalBatch05003dSite(id) ? taravalBatch05003d(batch, item, near) : undefined) ??
     (taravalBatch05003eSite(id) ? taravalBatch05003e(batch, item, near) : undefined) ??
+    (taravalBatch05003fSite(id) ? taravalBatch05003f(batch, item, near) : undefined) ??
         (taraval43EastSite(id) ? taraval43East(batch, item, near) : undefined) ??
         (vicente43EastSite(id) ? vicente43East(batch, item, near) : undefined) ??
         (vicente43WestSite(id) ? vicente43West(batch, item, near) : undefined) ??
