@@ -205,7 +205,7 @@ export function taravalBatch05003(b: Batch, lot: Building, near: boolean) {
   const parts: Part[] = []
   if (lot.id === creamSkyBlueTrim) buildCreamSkyBlueTrim(b, lot, parts, near)
   else if (lot.id === slateTealFlat) buildSlateTealFlat(b, lot, parts, near)
-  else if (lot.id === sandBeigeStair) buildSandBeigeStair(b, lot, parts, near)
+  else if (lot.id === sandBeigeStair) buildSlateTealFlat(b, lot, parts, near)
   else if (lot.id === steelBlueBellGable) buildSteelBlueBellGable(b, lot, parts, near)
   lot.top = Math.max(...parts.map(part => part.top))
   return recordProfile(lot, parts)
