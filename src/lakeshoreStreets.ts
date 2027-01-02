@@ -9,6 +9,12 @@ export const unlined = new Set([
   // 26th Avenue from Sloat Boulevard to Ocean Avenue, from its two ends in
   // 345334470286090 of 2020 and 1596580031235804 of 2024.
   '26Th,-7343.16,5302.67',
+  // Inverness Drive from Ocean Avenue to Eucalyptus Drive, up its whole length
+  // in Mapillary 1074761019679086 of 2016.
+  'Inverness,-7442.82,5514.39',
+  // 26th Avenue from Ocean Avenue to Eucalyptus Drive. 1596580031235804 of 2024
+  // shows it bare from the stop line at Ocean past the first two houses.
+  '26Th,-7365.92,5522.35',
 ])
 
 export const unlinedStreet = (name: string, x: number, z: number) => unlined.has(name + ',' + x + ',' + z)
