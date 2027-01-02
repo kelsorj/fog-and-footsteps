@@ -988,7 +988,7 @@ const changes = [
     title: 'Sloat Boulevard side of the pink corner house 1201',
     note: 'Replaced a blank wall with three windows by what stands there: two windows, steps into a recessed entry, a front gable over a two-car garage with a red drive, a window bay, a low room on the west, and a picket fence. A street tree hides part of the wall over the steps.',
     walk: './#walk--7524_5288_0031214',
-    shot: '117304973742112',
+    shot: '4240835439280024',
   },
   {
     code: '060750331002007',
