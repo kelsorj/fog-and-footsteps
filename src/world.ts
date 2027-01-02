@@ -2045,7 +2045,9 @@ function architecture(
   const level = !persistent && clearance && !shape && !section && id !== '0000139'
     ? cityRoofs.fit(item, originalTop, Math.max(...elevations)) : undefined
   // A raised section would hang over a flat roof cut back for a low wing.
-  const fit = level?.cap && (lakeshoreRoofs[id] || evenRoofs.has(id)) ? undefined : level
+  // A single level also gives way where the height itself was read from photographs.
+  const own = level?.cap ? lakeshoreRoofs[id] || evenRoofs.has(id) : lakeshoreHeights[id] && evenRoofs.has(id)
+  const fit = own ? undefined : level
   const cap = fit?.cap
   const top = fit && !cap && !p.some((_, i) => faces[id + '-' + i]) ? fit.level : originalTop
   if (fit) {
