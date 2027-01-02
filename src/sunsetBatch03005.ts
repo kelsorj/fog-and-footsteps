@@ -28,6 +28,10 @@ const limeHipRow = '0132306'
 const terracottaGableRow = '0133449'
 const sageBoxModern = '0133709'
 const iceGlassModern = '0134734'
+const skyBlueGableRow = '0135017'
+const mustardModernRow = '0135394'
+const creamHipRow = '0136497'
+const powderBlueHipRow = '0136701'
 
 const lots = new Map<string, LotMeta>([
   [sageShutterBox, { anchor: -9344.68, count: 4, base: 8.71, top: 14.16 }],
@@ -49,6 +53,10 @@ const lots = new Map<string, LotMeta>([
   [terracottaGableRow, { anchor: -9376.85, count: 8, base: 7.94, top: 17.73 }],
   [sageBoxModern, { anchor: -9386.05, count: 8, base: 8.04, top: 17.11 }],
   [iceGlassModern, { anchor: -9380.65, count: 8, base: 7.96, top: 17.54 }],
+  [skyBlueGableRow, { anchor: -9322.82, count: 8, base: 9.42, top: 14.88 }],
+  [mustardModernRow, { anchor: -9368.33, count: 8, base: 7.92, top: 17.79 }],
+  [creamHipRow, { anchor: -9357.28, count: 8, base: 8.1, top: 14.3 }],
+  [powderBlueHipRow, { anchor: -9349.82, count: 8, base: 8.3, top: 14.2 }],
 ])
 
 export const sunsetBatch03005Site = (id: string) => lots.has(id)
@@ -833,6 +841,149 @@ function buildIceGlassModern(b: Batch, lot: Building, parts: Part[], near: boole
   leftWing.ledge(ice, leftWing.len * 0.5, floor + 0.88, leftWing.len * 0.96, 1.76, 1.25, 0.62)
 }
 
+function buildSkyBlueGableRow(b: Batch, lot: Building, parts: Part[], near: boolean) {
+  const p = lot.p
+  // East-facing 48th Ave front: e0 (p[0]->p[1], len 7.60)
+  // Looking west: u=0 is left (south), u=L is right (north)
+  const front = new Wall(b, ...p[0], ...p[1])
+  const floor = b.at(...point(front, front.len / 2, 0))
+  const lo = Math.min(lot.base - 0.6, floor - 0.4)
+  const eave = lot.top
+  const skyBlue = 0x6f9ed6
+  const shade = 0x5580b5
+  const white = 0xe8edf2
+  const darkDoor = 0x162544
+  const roof = 0x5a5856
+
+  shell(b, parts, p, lo, eave, skyBlue, shade)
+  const L = front.len
+  front.ledge(roof, L * 0.24, eave + 0.12, L * 0.5, 0.28, 0.26, 0.13)
+  const bayH = eave - (floor + 2.45)
+  front.ledge(skyBlue, L * 0.74, floor + 2.45 + bayH / 2, L * 0.52, bayH, 0.48, 0.24)
+  front.ledge(shade, L * 0.74, floor + 2.34, L * 0.5, 0.18, 0.44, 0.22)
+  front.ledge(skyBlue, L * 0.74, eave + 0.24, L * 0.46, 0.48, 0.46, 0.23)
+  front.ledge(skyBlue, L * 0.74, eave + 0.62, L * 0.3, 0.34, 0.46, 0.23)
+  front.ledge(skyBlue, L * 0.74, eave + 0.9, L * 0.14, 0.22, 0.46, 0.23)
+  lot.top = Math.max(lot.top, eave + 1.05)
+  if (!near) return
+
+  for (let y = floor + 2.5; y < eave - 0.1; y += 0.32) {
+    front.face('flat', shade, 0, y, L * 0.48, 0.03, 0.025)
+  }
+  windowPane(front, L * 0.24, floor + 2.95, 1.85, 1.55, 3, 0.06, white)
+  front.face('flat', shade, L * 0.06, floor, 2.65, 2.15, 0.045)
+  front.face('flat', white, L * 0.06, floor + 2.1, 2.65, 0.08, 0.062)
+  for (const gy of [floor + 0.45, floor + 0.9, floor + 1.35, floor + 1.8]) {
+    front.face('flat', skyBlue, L * 0.06 + 0.1, gy, 2.45, 0.06, 0.06)
+  }
+
+  windowPane(front, L * 0.74, floor + 2.95, 1.38, 1.52, 2, 0.5, white)
+  front.face('flat', shade, L * 0.74 - 1.04, floor + 2.95, 0.3, 1.52, 0.495)
+  front.face('flat', shade, L * 0.74 + 0.74, floor + 2.95, 0.3, 1.52, 0.495)
+  front.face('flat', darkDoor, L * 0.63, floor, 1.32, 2.08, 0.05)
+}
+
+function buildMustardModernRow(b: Batch, lot: Building, parts: Part[], near: boolean) {
+  const p = lot.p
+  // South-facing Moraga St front: projecting left (west) bay e7 (p[7]->p[0], len 4.28) + recessed right (east) wing e1 (p[1]->p[2], len 2.03)
+  // Looking north: u=0 is left (west), u=L is right (east)
+  const front = new Wall(b, ...p[7], ...p[0])
+  const rightWing = new Wall(b, ...p[1], ...p[2])
+  const floor = b.at(...point(front, front.len / 2, 0))
+  const lo = Math.min(lot.base - 0.6, floor - 0.4)
+  const eave = lot.top
+  const mustard = 0xc8a462
+  const shade = 0xa6854a
+  const panelGrey = 0xb8bcc0
+  const darkTrim = 0x222528
+  const garageGrey = 0x4d5052
+
+  shell(b, parts, p, lo, eave, mustard, shade)
+  const L = front.len
+  front.ledge(panelGrey, L / 2, eave + 0.06, L + 0.16, 0.16, 0.42, 0.18)
+  front.ledge(mustard, L / 2, floor + 4.05, L * 0.98, 3.2, 0.48, 0.24)
+  rightWing.ledge(panelGrey, rightWing.len / 2, eave - 0.1, rightWing.len + 0.12, 0.18, 0.26, 0.13)
+  lot.top = Math.max(lot.top, eave + 0.2)
+  if (!near) return
+
+  windowPane(front, L * 0.5, floor + 5.85, L * 0.86, 1.38, 3, 0.06, darkTrim)
+  windowPane(front, L * 0.42, floor + 3.05, 1.62, 1.52, 1, 0.5, darkTrim)
+  front.face('flat', garageGrey, L * 0.16, floor, 2.55, 2.12, 0.05)
+  for (const gy of [floor + 0.5, floor + 1.0, floor + 1.5]) {
+    front.face('flat', darkTrim, L * 0.16 + 0.1, gy, 2.35, 0.04, 0.062)
+  }
+
+  rightWing.face('flat', panelGrey, 0, floor + 2.45, rightWing.len, eave - (floor + 2.45), 0.03)
+  windowPane(rightWing, rightWing.len * 0.5, floor + 3.05, 1.25, 1.55, 1, 0.06, darkTrim)
+  rightWing.face('flat', panelGrey, rightWing.len * 0.22, floor, 1.12, 2.08, 0.045)
+  rightWing.face('flat', darkTrim, rightWing.len * 0.28, floor + 0.1, 0.88, 1.88, 0.06)
+}
+
+function buildCreamHipRow(b: Batch, lot: Building, parts: Part[], near: boolean) {
+  const p = lot.p
+  // South-facing Moraga St front: projecting left (west) bay e4 (p[4]->p[5], len 4.27) + recessed right (east) wing e6 (p[6]->p[7], len 2.02)
+  // Looking north: u=0 is left (west), u=L is right (east)
+  const front = new Wall(b, ...p[4], ...p[5])
+  const rightWing = new Wall(b, ...p[6], ...p[7])
+  const floor = b.at(...point(front, front.len / 2, 0))
+  const lo = Math.min(lot.base - 0.6, floor - 0.4)
+  const eave = lot.top
+  const cream = 0xdccba8
+  const shade = 0xbfa982
+  const roof = 0x2a312e
+  const white = 0xe6e8e8
+  const garageGrey = 0x4e5252
+
+  shell(b, parts, p, lo, eave, cream, shade)
+  const L = front.len
+  front.ledge(roof, L / 2, eave + 0.24, L + 0.12, 0.5, 0.36, 0.18)
+  front.ledge(roof, L / 2, eave + 0.58, L * 0.62, 0.3, 0.32, 0.16)
+  rightWing.ledge(roof, rightWing.len / 2, eave + 0.08, rightWing.len + 0.12, 0.24, 0.26, 0.13)
+  lot.top = Math.max(lot.top, eave + 0.82)
+  if (!near) return
+
+  windowPane(front, L * 0.32, floor + 2.95, 1.58, 1.58, 2, 0.06, white)
+  front.face('flat', shade, L * 0.78 - 0.18, floor + 3.35, 0.36, 0.78, 0.045)
+  front.face('flat', garageGrey, L * 0.18, floor, 2.55, 2.12, 0.05)
+  for (const gy of [floor + 0.48, floor + 0.96, floor + 1.44]) {
+    front.face('flat', roof, L * 0.18 + 0.1, gy, 2.35, 0.04, 0.062)
+  }
+
+  windowPane(rightWing, rightWing.len * 0.5, floor + 2.85, 1.38, 1.65, 2, 0.06, white)
+  rightWing.ledge(cream, rightWing.len * 0.5, floor + 0.9, rightWing.len * 0.94, 1.8, 1.25, 0.62)
+}
+
+function buildPowderBlueHipRow(b: Batch, lot: Building, parts: Part[], near: boolean) {
+  const p = lot.p
+  // South-facing Moraga St front: projecting left (west) bay e4 (p[4]->p[5], len 4.36) + recessed right (east) wing e6 (p[6]->p[7], len 2.08)
+  // Looking north: u=0 is left (west), u=L is right (east)
+  const front = new Wall(b, ...p[4], ...p[5])
+  const rightWing = new Wall(b, ...p[6], ...p[7])
+  const floor = b.at(...point(front, front.len / 2, 0))
+  const lo = Math.min(lot.base - 0.6, floor - 0.4)
+  const eave = lot.top
+  const powderBlue = 0x92a4b4
+  const shade = 0x768796
+  const roof = 0x6b5244
+  const darkTrim = 0x2c3c4c
+  const brightBlue = 0x2a88c0
+
+  shell(b, parts, p, lo, eave, powderBlue, shade)
+  const L = front.len
+  front.ledge(roof, L / 2, eave + 0.24, L + 0.12, 0.5, 0.36, 0.18)
+  front.ledge(roof, L / 2, eave + 0.58, L * 0.62, 0.3, 0.32, 0.16)
+  rightWing.ledge(roof, rightWing.len / 2, eave + 0.08, rightWing.len + 0.12, 0.24, 0.26, 0.13)
+  lot.top = Math.max(lot.top, eave + 0.82)
+  if (!near) return
+
+  windowPane(front, L * 0.32, floor + 3.05, 1.72, 1.38, 1, 0.06, darkTrim)
+  front.face('flat', brightBlue, L * 0.2, floor, 2.55, 2.08, 0.05)
+  front.face('flat', darkTrim, L * 0.2 + 0.14, floor + 1.56, 2.27, 0.34, 0.062)
+
+  windowPane(rightWing, rightWing.len * 0.5, floor + 3.05, 1.38, 1.48, 1, 0.06, darkTrim)
+  rightWing.ledge(powderBlue, rightWing.len * 0.5, floor + 0.78, rightWing.len * 0.94, 1.56, 1.25, 0.62)
+}
+
 export function sunsetBatch03005(b: Batch, lot: Building, near: boolean) {
   const meta = lots.get(lot.id)
   if (!meta || lot.p[0][0] !== meta.anchor || lot.p.length !== meta.count) return
@@ -856,6 +1007,10 @@ export function sunsetBatch03005(b: Batch, lot: Building, near: boolean) {
   else if (lot.id === terracottaGableRow) buildTerracottaGableRow(b, lot, parts, near)
   else if (lot.id === sageBoxModern) buildSageBoxModern(b, lot, parts, near)
   else if (lot.id === iceGlassModern) buildIceGlassModern(b, lot, parts, near)
+  else if (lot.id === skyBlueGableRow) buildSkyBlueGableRow(b, lot, parts, near)
+  else if (lot.id === mustardModernRow) buildMustardModernRow(b, lot, parts, near)
+  else if (lot.id === creamHipRow) buildCreamHipRow(b, lot, parts, near)
+  else if (lot.id === powderBlueHipRow) buildPowderBlueHipRow(b, lot, parts, near)
   lot.top = Math.max(lot.top, ...parts.map(part => part.top))
   return recordProfile(lot, parts)
 }
