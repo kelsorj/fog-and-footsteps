@@ -887,3 +887,7 @@ Compared [41st Avenue](https://www.mapillary.com/app/?pKey=286425832954403) and 
 ### 21st Avenue south of Noriega
 
 [East frontage](https://www.mapillary.com/app/?pKey=2862283980752551) by bhousel, September 14, 2016, Mapillary CC BY-SA 4.0. Replaced the generic facade with a three-part window over the garage, projecting cornice and hip roof. Heights and driveway length are estimates. Verify side entry, landscaping and adjacent homes.
+
+### 21st Avenue north of Noriega
+
+[East frontage](https://www.mapillary.com/app/?pKey=469103194165587) by bhousel, September 14, 2016, Mapillary CC BY-SA 4.0. Added the small tiled caps at both ends of the red parapet and raised the blue scalloped parapet. Cap dimensions and pale window shades are estimates. Check street trees and driveway alignment.

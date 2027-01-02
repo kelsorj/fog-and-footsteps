@@ -23,6 +23,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750326023001',
+    image: 'moraga21caps',
+    title: '21st Avenue north of Noriega',
+    note: 'Added tile caps on the red house and raised the blue parapet next door.',
+    walk: './#walk--6675_2932_0049569',
+    shot: '469103194165587',
+  },
+  {
     code: '060750328022001',
     image: 'noriega21bay',
     title: '21st Avenue south of Noriega',

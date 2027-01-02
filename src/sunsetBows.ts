@@ -151,6 +151,11 @@ function bow(s: Site, h: House, y: number) {
     windowPane(f, u, base, f.len - 0.18, height, 1, 0.02, h.trim)
     if (cap)
       arch(f, u, base + height + 0.015, u - 0.083, 0.05, 0.21, 0.012, h.paint, red ? 0x922535 : 0xd5ccae)
+    if (near && blue && j >= 4) {
+      const glass = f.len - 0.36
+      for (let row = 0; row < 11; row++)
+        f.face('flat', 0xbab9c3, u - glass / 2, base + 0.1 + row * 0.108, glass, 0.094, 0.069)
+    }
     if (near && (blue || red || id === '0071313')) {
       const center = base + height * 0.82
       for (const side of [-1, 1]) {
@@ -160,6 +165,17 @@ function bow(s: Site, h: House, y: number) {
     }
     if (near && !cap)
       for (const x of [0.15, 0.5, 0.85]) f.ledge(h.trim, f.len * x, eave - 0.132, 0.085, 0.19, 0.193, 0.087)
+  }
+  if (near && red) {
+    // Small tile caps sit outside the raised center of the parapet.
+    for (const edge of [start, end - 1.07]) {
+      const ledge = panel(w, edge, edge + 1.07, 1.23)
+      ledge.ledge(ivory, 0.535, eave + 0.46, 1.11, 0.085, 0.52, 0)
+      hip(ledge, 1.07, 1.1, eave + 0.50, 0.26, 0x79655a)
+      for (let j = 0; j < 7; j++)
+        w.b.rod(0xb38c75, ledge.pt(0.055 + j * 0.16, eave + 0.51, 0.22),
+          ledge.pt(0.50 + j * 0.012, eave + 0.77, -0.396), 0.055)
+    }
   }
   if (cap) {
     for (const [n, f] of faces.entries()) {
@@ -191,7 +207,7 @@ function bow(s: Site, h: House, y: number) {
     for (let n = 0; n < 24; n++) {
       const t = (n + 0.5) / 24,
         x = left + t * span
-      const z = h.roof + 0.15 + 0.64 * Math.sin(Math.PI * t) - 0.17 * Math.exp(-Math.pow((t - 0.5) * 13, 2))
+      const z = h.roof + 0.15 + 1.06 * Math.sin(Math.PI * t) - 0.17 * Math.exp(-Math.pow((t - 0.5) * 13, 2))
       w.ledge(h.paint, x, (h.roof + z) / 2, span / 24 + 0.006, z - h.roof, 0.31, 0.54)
       w.ledge(0x2a3073, x, z, span / 24 + 0.017, 0.087, 0.37, 0.54)
       parts.push(volume(w, x, 0.54, span / 24, 0.31, h.roof, z))
