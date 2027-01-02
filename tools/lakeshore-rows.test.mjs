@@ -106,6 +106,17 @@ const springfieldNorth = ['0047126', '0033134', '0080382', '0073519', '0082371',
   '0036848', '0074805', '0072907', '0023807']
 const rivertonNorth = ['0079852', '0081769', '0081709', '0083281', '0084853', '0083193', '0073165', '0092300',
   '0075711', '0101539', '0100609', '0095291', '0093924', '0096159', '0023013']
+// Block 060750331004018, between Eucalyptus and Gellert Drives from Clearfield Drive to Everglade Drive, fixed by
+// house number: 1701 to 1795 on the south side of Eucalyptus from east to west, 400 to 488 on the north side of
+// Gellert and the corner house 241 Everglade from west to east, 162 to 180 Clearfield and 211 to 221 Everglade.
+const eucalyptusSouth = ['0024630', '0064339', '0067464', '0032726', '0028252', '0053162', '0090635', '0107007',
+  '0086121', '0081195', '0064502', '0063263', '0062573', '0059133', '0063700', '0024251']
+const gellertNorth = ['0017081', '0048407', '0043270', '0025957', '0022336', '0045097', '0056023', '0052609',
+  '0045575', '0044056', '0037700', '0051483', '0050841', '0031816', '0027431']
+const clearfieldEast = ['0104408', '0089013', '0065955', '0054487']
+const evergladeWest = ['0044349', '0059354']
+// Three corner houses of that block have fronts on two streets. Those on the side street, by their place in the list:
+const sideFronts = { '0024630': [1], '0024251': [1], '0017081': [2, 3] }
 
 test('every Lakeshore row front names one street wall of its own footprint', async (t) => {
   const { lakeshoreRows } = await load(t)
@@ -113,8 +124,9 @@ test('every Lakeshore row front names one street wall of its own footprint', asy
   for (const [id, fronts] of Object.entries(lakeshoreRows)) {
     const p = found.get(id)
     assert.ok(p, 'missing footprint ' + id)
-    assert.ok(fronts.length === 1 || fronts.length === 2, id)
-    const walls = fronts.map(([x, spec, z]) => {
+    const side = (i) => !!sideFronts[id]?.includes(i)
+    assert.ok([1, 2].includes(fronts.filter((_, i) => !side(i)).length), id)
+    const walls = fronts.map(([x, spec, z], i) => {
       const starts = p.flatMap((v, i) => (v[0] === x && (z ?? v[1]) === v[1] ? [i] : []))
       assert.equal(starts.length, 1, id + ' has ' + starts.length + ' walls starting at ' + x)
       const a = p[starts[0]], b = p[(starts[0] + 1) % p.length]
@@ -146,7 +158,15 @@ test('every Lakeshore row front names one street wall of its own footprint', asy
       const river = springfieldEast.includes(id) || rivertonOcean.includes(id)
       // North of Ocean Avenue the same two rows have whole fronts 7.5 to 7.7 m wide and parts 3 to 5.1 m.
       const north = springfieldNorth.includes(id) || rivertonNorth.includes(id)
-      const [least, most] = north ? (spec.solo ? [3, 5.2] : [7.4, 7.8])
+      // Along Eucalyptus and Gellert Drives a whole front is 7.9 to 10.6 m wide and a part of a stepped house 3.6
+      // to 6.4 m. The mansard house on Clearfield has 5.5 m in front of its stair, and the corner house 10.4 m.
+      const bend = eucalyptusSouth.includes(id) || gellertNorth.includes(id) || clearfieldEast.includes(id) ||
+        evergladeWest.includes(id)
+      // The long walls of the two corner houses on Eucalyptus are 21 m, and the side walls of the three 8 to 10 m.
+      const [least, most] = bend ? (side(i) ? [8, 10] : sideFronts[id]?.length === 1 ? [20.8, 21.1]
+        : id === '0027431' ? [10.3, 10.5] : spec.solo ? [3.5, 6.5]
+        : id === '0104408' ? [5.5, 5.6] : [7.8, 10.7])
+        : north ? (spec.solo ? [3, 5.2] : [7.4, 7.8])
         : river ? (spec.solo ? [3.1, 5.1] : [7.8, 8.4])
         : field ? (spec.solo ? [3.5, 4.9] : [7.9, 8.8])
         : glade ? (spec.solo ? [3.8, 6] : [7.8, 8.4])
@@ -162,17 +182,28 @@ test('every Lakeshore row front names one street wall of its own footprint', asy
       if (spec.double) assert.ok(length / (spec.solo ? 1 : 2) > 5.1 || (!spec.solo && spec.single && length > 5.6),
         id + ' has room for a two-car door')
       for (const [span] of spec.windows) assert.ok(span < length / (spec.solo ? 1 : 2) - 0.3, id + ' window fits')
-      if (spec.room) assert.ok(!spec.solo && spec.single !== undefined && spec.room[0] < length / 2 - 0.3, id + ' room fits')
+      if (spec.room) assert.ok(spec.garage === false ? spec.room[0] < length / (spec.solo ? 1 : 2) - 0.3
+        : !spec.solo && spec.single !== undefined && spec.room[0] < length / 2 - 0.3, id + ' room fits')
       return { a, b, spec }
     })
     assert.notEqual(walls[0].a, walls[1]?.a)
+    // A row along Eucalyptus faces north and runs east to west, and one along Gellert the other way.
+    if (eucalyptusSouth.includes(id) || gellertNorth.includes(id)) {
+      for (const [i, { a, b }] of walls.entries()) {
+        // The side street is Everglade, to the east, at 1701 and Clearfield, to the west, at the other two.
+        const faces = side(i) ? (id === '0024630' ? b[1] < a[1] : b[1] > a[1])
+          : eucalyptusSouth.includes(id) ? b[0] < a[0] : b[0] > a[0]
+        assert.ok(faces, id + ' faces its street')
+      }
+      continue
+    }
     // Each row faces its own street: the west row of a block runs north to south, the east row south to north.
     const west = [middlefield, riverton, springfield, everglade, evergladeSouth, gellert, morningsideEast,
       gellertSouth, morningsideOcean, westmoorlandEast, havensideEast, evergladeEast, springfieldEast,
-      springfieldNorth].some((row) => row.includes(id))
+      springfieldNorth, clearfieldEast].some((row) => row.includes(id))
     assert.ok(west || [sylvan, middlefieldWest, rivertonWest, springfieldWest, springfieldSouth, morningsideWest,
       clearfield, morningsideSouth, clearfieldSouth, westmoorland, havenside, evergladeOcean, springfieldOcean,
-      rivertonOcean, rivertonNorth].some((row) => row.includes(id)), id)
+      rivertonOcean, rivertonNorth, evergladeWest].some((row) => row.includes(id)), id)
     for (const { a, b } of walls) assert.ok(west ? b[1] > a[1] : b[1] < a[1], id + ' faces its street')
   }
 })
@@ -188,8 +219,11 @@ test('both rows keep the street order counted from Sloat Boulevard', async (t) =
   for (const row of [rivertonWest, springfield, springfieldWest, everglade, evergladeSouth, springfieldSouth,
     morningsideWest, gellert, morningsideEast, clearfield, morningsideSouth, gellertSouth, morningsideOcean,
     clearfieldSouth, westmoorland, westmoorlandEast, havenside, havensideEast, evergladeOcean, evergladeEast,
-    springfieldOcean, springfieldEast, rivertonOcean, springfieldNorth, rivertonNorth])
+    springfieldOcean, springfieldEast, rivertonOcean, springfieldNorth, rivertonNorth, clearfieldEast, evergladeWest])
     for (let i = 1; i < row.length; i++) assert.ok(mid(row[i]) > mid(row[i - 1]), row[i] + ' is south of ' + row[i - 1])
+  const across = (id) => found.get(id).reduce((sum, v) => sum + v[0], 0) / found.get(id).length
+  for (const row of [[...eucalyptusSouth].reverse(), gellertNorth])
+    for (let i = 1; i < row.length; i++) assert.ok(across(row[i]) > across(row[i - 1]), row[i] + ' is east of ' + row[i - 1])
   // The corner houses, the house seen only at a frame edge and the one never photographed stay as they were.
   const plain = [...middlefield, ...sylvan].filter((id) => !lakeshoreRows[id])
   assert.deepEqual(plain, ['0044943', '0087756', '0044309', '0122287', '0030994'])
@@ -1084,7 +1118,7 @@ test('between Everglade and Springfield each front keeps the doors, bay and wing
   }
   // 140 Everglade and 111 Springfield have one garage, under the bay, and a window where the other was made
   // into a room: at door height, and at 140 over a low brick wall.
-  assert.deepEqual(Object.keys(lakeshoreRows).filter((id) => lakeshoreRows[id].some(([, s]) => s.room)),
+  assert.deepEqual([...evergladeEast, ...springfieldOcean].filter((id) => lakeshoreRows[id]?.some(([, s]) => s.room)),
     ['0088990', '0094654'])
   for (const [id, len] of [['0088990', 8.6], ['0094654', 8.2]]) {
     const s = spec(id), { faces, boxes } = draw(s, len), [span, height, wall] = s.room
@@ -1211,10 +1245,10 @@ test('between Springfield and Riverton each front keeps the doors, wing and step
     }
     assert.ok(north.z < south.z && north.x - south.x > 0.8 && north.x - south.x < 1.2, id + ' steps by 1 m')
   }
-  // Only these two houses have a boarded apron under a window: both parts of 111, whose upper floor overhangs
+  // Only these two houses of the block have a boarded apron under a window: both parts of 111, whose upper floor overhangs
   // the garages under a hipped roof, and the north part of 119 under its flat roof with a rust edge.
-  assert.deepEqual(Object.keys(lakeshoreRows).filter((id) => lakeshoreRows[id].some(([, s]) => s.apron !== undefined)),
-    paired)
+  assert.deepEqual([...springfieldEast, ...rivertonOcean].filter((id) =>
+    lakeshoreRows[id]?.some(([, s]) => s.apron !== undefined)), paired)
   {
     const [north, south] = [wall('0045606', 0), wall('0045606', 1)]
     for (const { spec: s, len } of [north, south]) {
@@ -1443,6 +1477,154 @@ test('north of Ocean Avenue between Springfield and Riverton each front keeps th
   {
     const f = part('0100609', 0).fascia
     assert.ok(((f >> 8) & 255) > (f >> 16) + 20 && ((f >> 8) & 255) > (f & 255) + 40)
+  }
+})
+
+test('between Eucalyptus and Gellert each front keeps the doors, storeys and roof the photographs show', async (t) => {
+  const { rowFront, lakeshoreRows } = await load(t)
+  const found = lots()
+  const block = [...eucalyptusSouth, ...gellertNorth, ...clearfieldEast, ...evergladeWest]
+  assert.equal(new Set(block).size, 37)
+  assert.ok(block.every((id) => lakeshoreRows[id]))
+  const height = new Map()
+  for (const lot of JSON.parse(readFileSync('public/world/-33_22.json')).b) height.set(lot.id, lot.top - lot.base)
+  // Along Gellert the houses drawn with a third storey are the eleven tallest footprints, but for the corner house
+  // whose ground floor is a planted wall.
+  const storeys = gellertNorth.filter((id) => lakeshoreRows[id].some(([, spec]) => spec.third))
+  assert.equal(storeys.length, 11)
+  const tall = storeys.filter((id) => id !== '0027431')
+  const low = gellertNorth.filter((id) => !storeys.includes(id))
+  assert.ok(Math.min(...tall.map((id) => height.get(id))) > Math.max(...low.map((id) => height.get(id))) + 1)
+  // Every front has two garage doors side by side but these: a wing on one half, or a part on a wall of its own.
+  const paired = block.filter((id) => lakeshoreRows[id]?.length === 1 && !lakeshoreRows[id][0][1].solo &&
+    lakeshoreRows[id][0][1].single === undefined)
+  assert.deepEqual(block.filter((id) => !paired.includes(id)),
+    ['0024630', '0032726', '0028252', '0107007', '0086121', '0081195', '0024251', '0017081', '0025957', '0022336', '0027431'])
+  for (const [id, single, wing] of [['0024630', 1, -1], ['0024251', -1, 1], ['0032726', 1, -1], ['0028252', 1, 1], ['0025957', 1, -1], ['0022336', -1, 1]]) {
+    const spec = lakeshoreRows[id][0][1]
+    assert.ok(spec.single === single && spec.wing === wing, id)
+  }
+  // At the four stepped houses the first wall stands forward without a garage and the second has one.
+  for (const id of ['0107007', '0086121', '0081195', '0017081']) {
+    const p = found.get(id), at = ([x]) => p.findIndex((v) => v[0] === x)
+    const [front, back] = lakeshoreRows[id]
+    assert.ok(front[1].garage === false && back[1].garage !== false && back[1].wing === undefined, id)
+    assert.equal(front[1].wing, id === '0107007' ? undefined : -1, id)
+    const a = p[at(front)], b = p[(at(front) + 1) % p.length], c = p[at(back)], length = Math.hypot(b[0] - a[0], b[1] - a[1])
+    const step = ((c[0] - a[0]) * (b[1] - a[1]) - (c[1] - a[1]) * (b[0] - a[0])) / length
+    assert.ok(Math.abs(step) > 1.9 && Math.abs(step) < 3.3, id + ' ' + step.toFixed(2))
+  }
+  const draw = (spec, len, top) => {
+    const faces = [], quads = [], ledges = [], triangles = []
+    const batch = { at: () => 0, quad: (key, colour, ...pts) => quads.push({ colour, pts }),
+      triangle: (key, colour, ...pts) => triangles.push({ colour, pts }), rod() {}, box() {}, solid() {} }
+    rowFront({
+      b: batch, len, pt: (u, y, out = 0) => [u, y, out],
+      ledge: (colour, u, y, w, h, d, out) => ledges.push({ colour, u, y, w, h, d, out }),
+      face: (key, colour, u, y, w, h, out = 0) => faces.push({ colour, u, y, w, h, out }),
+    }, 0, top, true, spec)
+    return { faces, quads, ledges, triangles }
+  }
+  const spec = (id, i = 0) => lakeshoreRows[id][i][1]
+  const panes = (drawn, s, from, to) => drawn.faces.filter((f) => f.colour === (s.glass ?? 0x5d6872) && f.u >= from &&
+    f.u + f.w <= to).map((f) => f.y).sort((l, r) => l - r)
+  // The peach house: two storeys of windows over a blank wall on the east half, one over the garage on the west.
+  const peach = spec('0028252'), bay = draw(peach, 8.2, 7.1)
+  assert.equal(panes(bay, peach, 0, 4.1).length, 2)
+  assert.equal(panes(bay, peach, 4.1, 8.2).length, 1)
+  const [second, third] = panes(bay, peach, 0, 4.1), [beside] = panes(bay, peach, 4.1, 8.2)
+  assert.ok(third - second > 1.9 && Math.abs(beside - second) < 0.1)
+  const garage = bay.faces.filter((f) => f.colour === peach.door && f.w === 2.9 && f.h > 1)
+  assert.ok(garage.length === 1 && garage[0].u > 4.1 && garage[0].h > 1.8 && garage[0].h < 2.3)
+  // The grey-green house: gables one above the other on the west half, a posted balcony on the east half alone.
+  const green = spec('0043270'), stack = draw(green, 9.3, 8.7)
+  const peaks = stack.triangles.filter((q) => q.colour === green.end).map((q) => q.pts[2])
+  assert.equal(peaks.length, 2)
+  for (const [u] of peaks) assert.ok(Math.abs(u - 9.3 / 4) < 0.01)
+  assert.ok(Math.abs(Math.abs(peaks[0][1] - peaks[1][1]) - 2.45) < 0.01)
+  const posts = (drawn, s, tall) => drawn.ledges.filter((q) => q.colour === s.iron && q.w === 0.1 && q.h > tall)
+  assert.equal(posts(stack, green, 2.5).length, 5)
+  for (const q of posts(stack, green, 2.5)) assert.ok(q.u > 4.6)
+  // An open deck keeps its rail and loses the posts up to the roof.
+  const pink = spec('0044056')
+  assert.equal(posts(draw(pink, 9.5, 8.7), pink, 1).length, 0)
+  assert.equal(posts(draw(pink, 9.5, 8.7), pink, 0.8).length, 5)
+  assert.equal(posts(draw({ ...pink, open: undefined }, 9.5, 8.7), pink, 2.5).length, 5)
+  // The mansard of the pale yellow house stops halfway up the block behind it.
+  for (const i of [0, 1]) {
+    const pale = spec('0107007', i), mansard = draw(pale, 4, 8.3)
+    const crest = Math.max(...mansard.quads.filter((q) => q.colour === pale.tile).flatMap((q) => q.pts.map((v) => v[1])))
+    assert.ok(Math.abs(crest - (8.3 - 2.5 + 1.2)) < 0.01)
+    assert.ok(mansard.faces.some((f) => f.colour === pale.wall && Math.abs(f.y + f.h - 8.3) < 0.01))
+  }
+  // The barn gable rises past the steep roof and carries the one top window.
+  const barn = spec('0052609'), gable = draw(barn, 9.5, 7.9)
+  const [top] = gable.triangles.filter((q) => q.colour === barn.wall)
+  assert.ok(Math.abs(top.pts[2][1] - (7.9 - 2.5 + 3.1)) < 0.01 && Math.abs(top.pts[2][0] - 4.75) < 0.01)
+  const box = (id, colour) => draw(spec(id), 10, 6).ledges.filter((q) => q.colour === colour && q.h === 0.9)
+  // A brick wall runs under the wing of the yellow house and along the corner house, and nowhere by the garage.
+  assert.ok(box('0022336', spec('0022336').planter).every((q) => q.u > 5) && box('0022336', spec('0022336').planter).length === 1)
+  assert.equal(box('0027431', spec('0027431').planter).length, 1)
+  // The hipped roof of the yellow house covers its garage half alone.
+  const hip = draw(spec('0022336'), 10.6, 5.7).quads.filter((q) => q.colour === spec('0022336').tile)
+  assert.ok(hip.some((q) => Math.abs(Math.max(...q.pts.map((v) => v[0])) - 5.3) < 0.01))
+  // The grey garage storey of the white house stops at its wing.
+  const white = spec('0025957'), grey = draw(white, 9.5, 6.3).faces.filter((f) => f.colour === white.lower && f.w > 4)
+  assert.ok(grey.length === 1 && grey[0].u > 4.7)
+  // Two doors under the narrow mansard front do not touch. Every wider half keeps its 2.9 m door.
+  const doors = (id, len) => draw(spec(id), len, 5.7).faces.filter((f) => f.colour === spec(id).door && f.h > 1)
+  const [left, right] = doors('0104408', 5.55)
+  assert.ok(right.u - left.u - left.w > 0.3 && left.w > 2.3)
+  for (const f of doors('0089013', 6.2)) assert.equal(f.w, 2.9)
+  // The wing of a corner house is as low on one street as on the other, and has no garage around the corner.
+  for (const [id, sides] of Object.entries(sideFronts)) {
+    const main = lakeshoreRows[id].map(([, s]) => s).find((s) => s.wing), low = spec(id, sides.at(-1))
+    assert.ok(main.eave === low.drop && low.hip === true && low.garage === false && low.wall === main.wall, id)
+  }
+  // Beside the taller block at 400 Gellert the low roof ends square with a piece of wall above it.
+  const beside400 = spec('0017081', 3), square = draw(beside400, 8.1, 6)
+  assert.equal(beside400.flush, -1)
+  const shut = square.quads.filter((q) => q.colour === beside400.wall)
+  assert.ok(shut.length === 1 && shut[0].pts.every((v) => v[0] === 0))
+  assert.deepEqual([...new Set(shut[0].pts.map((v) => v[1]))].sort(), [4.9, 6])
+  assert.equal(draw({ ...beside400, flush: undefined }, 8.1, 6).quads.filter((q) => q.colour === beside400.wall).length, 0)
+})
+
+test('the flat roof of a corner house stops short of its low wing', async (t) => {
+  const { lakeshoreRoofs, lakeshoreRows } = await load(t)
+  const found = lots()
+  assert.deepEqual(Object.keys(lakeshoreRoofs).sort(), Object.keys(sideFronts).sort())
+  const area = (p) => Math.abs(p.reduce((sum, v, i) => {
+    const w = p[(i + 1) % p.length]
+    return sum + v[0] * w[1] - w[0] * v[1]
+  }, 0)) / 2
+  const line = (a, b, v) => ((v[0] - a[0]) * (b[1] - a[1]) - (v[1] - a[1]) * (b[0] - a[0])) / Math.hypot(b[0] - a[0], b[1] - a[1])
+  for (const [id, roof] of Object.entries(lakeshoreRoofs)) {
+    const p = found.get(id)
+    const share = area(roof) / area(p)
+    assert.ok(share > 0.5 && share < 0.9, id + ' ' + share.toFixed(2))
+    const turn = Math.sign(p.reduce((sum, v, i) => {
+      const w = p[(i + 1) % p.length]
+      return sum + v[0] * w[1] - w[0] * v[1]
+    }, 0))
+    const walls = lakeshoreRows[id].map(([x, spec]) => {
+      const i = p.findIndex((v) => v[0] === x)
+      return { a: p[i], b: p[(i + 1) % p.length], spec }
+    })
+    for (const { a, b, spec } of walls) {
+      const into = (v) => -turn * line(a, b, v)
+      const along = (v) => ((v[0] - a[0]) * (b[0] - a[0]) + (v[1] - a[1]) * (b[1] - a[1])) / Math.hypot(b[0] - a[0], b[1] - a[1])
+      const length = Math.hypot(b[0] - a[0], b[1] - a[1])
+      const from = spec.wing === 1 && !spec.solo ? length / 2 : 0, to = spec.wing === -1 && !spec.solo ? length / 2 : length
+      if (!spec.wing && !spec.drop) continue
+      // Along a low eave it keeps back to the ridge: 3.4 m behind a hip and 2.2 to 2.7 m behind a wing. The garage
+      // front at 400 Gellert stands 2 m behind its wing.
+      const least = spec.drop ? 3.35 : 1.95
+      // The taller block's own corner stands on the wall, at the end of the eave.
+      for (const v of roof) if (along(v) > from - 0.1 && along(v) < to + 0.1 && into(v) < 6 &&
+        !(into(v) < 0.02 && (along(v) < from + 0.02 || along(v) > to - 0.02)))
+        assert.ok(into(v) > least, id + ' ' + v + ' ' + into(v).toFixed(2))
+    }
   }
 })
 
