@@ -681,3 +681,7 @@ Compared [41st Avenue](https://www.mapillary.com/app/?pKey=286425832954403) and 
 ### 21st Avenue north of Vicente
 
 [East frontage](https://www.mapillary.com/app/?pKey=204122894629940) by bhousel, September 14, 2016, Mapillary CC BY-SA 4.0. Replaced generic windows and doors on 0090617 and 0019909 using two crops of one panorama, with estimated angled bay geometry, contrasting trim and garage panels. Entry recesses and roof forms remain incomplete. Camera offsets and individual setbacks remain open.
+
+### 44th Avenue south of Taraval
+
+[East frontage](https://www.mapillary.com/app/?pKey=2951388295104165) and [next angle](https://www.mapillary.com/app/?pKey=1403271806723628) by bhousel, September 13, 2016, Mapillary CC BY-SA 4.0. Shortened private paving by an estimated 3 m, keeping its direction. Adjusted checkerboard row count to keep the paving close to square. These two 2016 views supplement the existing block review and only cover paving. Camera offsets and individual setbacks remain open.

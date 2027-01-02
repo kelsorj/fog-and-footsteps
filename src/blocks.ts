@@ -23,6 +23,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750354004005',
+    image: 'taraval44checks',
+    title: '44th Avenue south of Taraval',
+    note: 'Stopped the checkerboard driveway and red walk at the sidewalk.',
+    walk: './#walk--8997_4248_0050464',
+    shot: '2951388295104165',
+  },
+  {
     code: '060750330022001',
     image: 'ulloa21bays',
     title: '21st Avenue north of Vicente',
