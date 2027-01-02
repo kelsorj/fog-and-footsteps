@@ -40,6 +40,9 @@ const paleSageRedDoor = '0136907'
 const salmonMansard = '0137125'
 const sageTudorGable = '0137386'
 const beigeXBalcony = '0137983'
+const sagePolyBay = '0139934'
+const seafoamShutterBay = '0141601'
+const charcoalModernRow = '0145128'
 
 const lots = new Map<string, LotMeta>([
   [yellowPorthole, { anchor: -9341.45, count: 12, base: 7.34, top: 17.6 }],
@@ -73,6 +76,9 @@ const lots = new Map<string, LotMeta>([
   [salmonMansard, { anchor: -9365.56, count: 8, base: 7.47, top: 13.97 }],
   [sageTudorGable, { anchor: -9307.15, count: 6, base: 8.31, top: 14.15 }],
   [beigeXBalcony, { anchor: -9308.78, count: 4, base: 9.23, top: 15.41 }],
+  [sagePolyBay, { anchor: -9321.59, count: 4, base: 8.37, top: 17.45 }],
+  [seafoamShutterBay, { anchor: -9353.01, count: 4, base: 7.47, top: 13.47 }],
+  [charcoalModernRow, { anchor: -9351.29, count: 4, base: 7.55, top: 13.29 }],
 ])
 
 export const sunsetBatch03002Site = (id: string) => lots.has(id)
@@ -1327,6 +1333,117 @@ function buildBeigeXBalcony(b: Batch, lot: Building, parts: Part[], near: boolea
   front.face('flat', darkEntry, L * 0.62, floor, 1.62, 2.18, 0.05)
 }
 
+function buildSagePolyBay(b: Batch, lot: Building, parts: Part[], near: boolean) {
+  const p = lot.p
+  // East-facing 48th Ave front: e2 (p[2]->p[3], len 7.37)
+  // Looking west: u=0 is left (south), u=L is right (north, touching 0121210 grey diamond)
+  const front = new Wall(b, ...p[2], ...p[3])
+  const floor = b.at(...point(front, front.len / 2, 0))
+  const lo = Math.min(lot.base - 0.6, floor - 0.4)
+  const eave = Math.min(lot.top, floor + 5.95)
+  const sage = 0x768d6f
+  const shade = 0x5f7359
+  const white = 0xeceee8
+  const darkRecess = 0x20261e
+
+  shell(b, parts, p, lo, eave, sage, shade)
+  const L = front.len
+  // Right half projecting bay rising slightly above eave
+  const bayH = eave + 0.34 - (floor + 2.45)
+  front.ledge(sage, L * 0.69, floor + 2.45 + bayH / 2, L * 0.54, bayH, 0.56, 0.28)
+  front.ledge(shade, L * 0.69, eave + 0.38, L * 0.56, 0.14, 0.62, 0.31)
+  front.ledge(shade, L * 0.21, eave + 0.04, L * 0.42, 0.14, 0.24, 0.12)
+  lot.top = Math.max(lot.top, eave + 0.48)
+  if (!near) return
+
+  // Left half: square white-trimmed upper window + dark lower hedge/garage opening
+  windowPane(front, L * 0.21, floor + 3.05, 1.48, 1.45, 2, 0.06, white)
+  front.face('flat', darkRecess, L * 0.05, floor, 2.35, 2.18, 0.05)
+
+  // Right projecting bay: 3 tall white-trimmed upper windows (out > 0.56) + recessed lower entry
+  windowPane(front, L * 0.69, floor + 2.95, 2.95, 1.75, 3, 0.58, white)
+  front.face('flat', white, L * 0.54, floor, 2.15, 2.18, 0.045)
+  front.face('flat', darkRecess, L * 0.58, floor, 1.42, 2.08, 0.06)
+}
+
+function buildSeafoamShutterBay(b: Batch, lot: Building, parts: Part[], near: boolean) {
+  const p = lot.p
+  // West-facing Great Highway front: e2 (p[2]->p[3], len 7.30)
+  // Looking east: u=0 is left (north, touching 0087571 slate-crimson), u=L is right (south)
+  const front = new Wall(b, ...p[2], ...p[3])
+  const floor = b.at(...point(front, front.len / 2, 0))
+  const lo = Math.min(lot.base - 0.6, floor - 0.4)
+  const eave = lot.top
+  const seafoam = 0x8ea4a3
+  const shade = 0x748888
+  const white = 0xebeef0
+  const glass = 0x1b2429
+
+  shell(b, parts, p, lo, eave, seafoam, shade)
+  const L = front.len
+  // Right half projecting box bay + stepped chimney-like pilaster on left shoulder
+  const bayH = eave + 0.08 - (floor + 2.45)
+  front.ledge(seafoam, L * 0.73, floor + 2.45 + bayH / 2, L * 0.54, bayH, 0.52, 0.26)
+  front.ledge(shade, L * 0.73, eave + 0.14, L * 0.56, 0.16, 0.58, 0.29)
+  front.ledge(seafoam, L * 0.46, eave + 0.26, 0.68, 0.64, 0.44, 0.22)
+  front.ledge(shade, L * 0.23, eave + 0.06, L * 0.46, 0.16, 0.28, 0.14)
+  lot.top = Math.max(lot.top, eave + 0.58)
+  if (!near) return
+
+  // Left half: wide white-trimmed 2-pane upper window + white horizontal-pane garage door with dark top glass slots
+  windowPane(front, L * 0.23, floor + 2.95, 2.25, 1.55, 2, 0.06, white)
+  front.face('flat', white, L * 0.06, floor, 2.75, 2.2, 0.045)
+  for (let i = 0; i < 4; i++) {
+    front.face('flat', glass, L * 0.06 + 0.2 + i * 0.62, floor + 1.62, 0.48, 0.36, 0.062)
+  }
+
+  // Right projecting bay: centered 2-pane window flanked by twin white shutters (out > 0.52)
+  windowPane(front, L * 0.73, floor + 2.95, 1.62, 1.55, 2, 0.54, white)
+  front.face('flat', white, L * 0.73 - 1.18, floor + 2.95, 0.32, 1.55, 0.54)
+  front.face('flat', white, L * 0.73 + 0.86, floor + 2.95, 0.32, 1.55, 0.54)
+  // Dark recessed entry alcove below
+  front.face('flat', glass, L * 0.62, floor, 1.85, 2.2, 0.05)
+}
+
+function buildCharcoalModernRow(b: Batch, lot: Building, parts: Part[], near: boolean) {
+  const p = lot.p
+  // West-facing Great Highway front: e2 (p[2]->p[3], len 7.31)
+  // Looking east: u=0 is left (north, touching 0128826), u=L is right (south, touching 0087571)
+  const front = new Wall(b, ...p[2], ...p[3])
+  const floor = b.at(...point(front, front.len / 2, 0))
+  const lo = Math.min(lot.base - 0.6, floor - 0.4)
+  const eave = lot.top
+  const charcoal = 0x3e4145
+  const shade = 0x2f3135
+  const white = 0xe8eaec
+  const darkTrim = 0x161719
+
+  shell(b, parts, p, lo, eave, charcoal, shade)
+  const L = front.len
+  // Right half projecting upper box bay with thin dark eave brow
+  const bayH = eave + 0.12 - (floor + 2.45)
+  front.ledge(charcoal, L * 0.73, floor + 2.45 + bayH / 2, L * 0.54, bayH, 0.48, 0.24)
+  front.ledge(darkTrim, L * 0.73, eave + 0.18, L * 0.56, 0.14, 0.58, 0.29)
+  // Thin dark brow overhang above left upper window
+  front.ledge(darkTrim, L * 0.23, eave + 0.06, L * 0.46, 0.14, 0.36, 0.18)
+  lot.top = Math.max(lot.top, eave + 0.28)
+  if (!near) return
+
+  // Left half: white-trimmed 2-pane upper window + dark charcoal garage door below
+  windowPane(front, L * 0.23, floor + 2.95, 2.15, 1.55, 2, 0.06, white)
+  front.face('flat', darkTrim, L * 0.06, floor, 2.75, 2.2, 0.05)
+
+  // Right projecting bay: wide 2-pane white-trimmed sliding window behind dark slatted balconet railing
+  windowPane(front, L * 0.73, floor + 2.75, 2.45, 1.85, 2, 0.5, white)
+  front.face('flat', darkTrim, L * 0.73 - 1.32, floor + 3.45, 2.64, 0.055, 0.62)
+  front.face('flat', darkTrim, L * 0.73 - 1.32, floor + 2.68, 2.64, 0.055, 0.62)
+  for (let i = 0; i <= 7; i++) {
+    front.face('flat', darkTrim, L * 0.73 - 1.3 + i * 0.37, floor + 2.68, 0.045, 0.82, 0.62)
+  }
+  // Dark recessed entry door below
+  front.face('flat', darkTrim, L * 0.64, floor, 1.65, 2.18, 0.05)
+}
+
 export function sunsetBatch03002(b: Batch, lot: Building, near: boolean) {
   const meta = lots.get(lot.id)
   if (!meta || lot.p[0][0] !== meta.anchor || lot.p.length !== meta.count) return
@@ -1362,6 +1479,9 @@ export function sunsetBatch03002(b: Batch, lot: Building, near: boolean) {
   else if (lot.id === salmonMansard) buildSalmonMansard(b, lot, parts, near)
   else if (lot.id === sageTudorGable) buildSageTudorGable(b, lot, parts, near)
   else if (lot.id === beigeXBalcony) buildBeigeXBalcony(b, lot, parts, near)
+  else if (lot.id === sagePolyBay) buildSagePolyBay(b, lot, parts, near)
+  else if (lot.id === seafoamShutterBay) buildSeafoamShutterBay(b, lot, parts, near)
+  else if (lot.id === charcoalModernRow) buildCharcoalModernRow(b, lot, parts, near)
   lot.top = Math.max(lot.top, ...parts.map(part => part.top))
   return recordProfile(lot, parts)
 }
