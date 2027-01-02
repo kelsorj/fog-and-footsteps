@@ -4,7 +4,7 @@ import { blueSiding, roseGable, yellowSiding } from './fortySixthSiding'
 import {
   countryClubFront, pairedGarageFront, pairedFronts, rowFront, rowFronts, setBacks, lakeshoreCorner, countryClubBay,
 } from './countryClub'
-import { lakeshoreRows } from './lakeshoreRows'
+import { lakeshoreRoofs, lakeshoreRows } from './lakeshoreRows'
 import { pierGarage, jonesGarage } from './pierGarage'
 import { aquaticSeats } from './aquaticSeats'
 import { aquaticSand, gradeAquaticBeach } from './aquaticBeach'
@@ -354,6 +354,7 @@ import { taravalRow, taravalRowSite } from './taravalRow'
 import { taravalApts, taravalAptsSite } from './taravalApts'
 import { taravalWestRow, taravalWestRowSite } from './taravalWestRow'
 import { taravalPair, taravalPairSite } from './taravalPair'
+import { taravalTrio, taravalTrioSite } from './taravalTrio'
 import { taraval43East, taraval43EastSite } from './taraval43East'
 import { vicente43East, vicente43EastSite } from './vicente43East'
 import { vicente43West, vicente43WestSite } from './vicente43West'
@@ -1665,6 +1666,7 @@ function architecture(
         (taravalAptsSite(id) ? taravalApts(batch, item, near) : undefined) ??
         (taravalWestRowSite(id) ? taravalWestRow(batch, item, near) : undefined) ??
         (taravalPairSite(id) ? taravalPair(batch, item, near) : undefined) ??
+        (taravalTrioSite(id) ? taravalTrio(batch, item, near) : undefined) ??
         (taraval43EastSite(id) ? taraval43East(batch, item, near) : undefined) ??
         (vicente43EastSite(id) ? vicente43East(batch, item, near) : undefined) ??
         (vicente43WestSite(id) ? vicente43West(batch, item, near) : undefined) ??
@@ -2019,7 +2021,7 @@ function architecture(
     } else if (shape) pitchedRoof(batch, shape, tone, plaster, trim)
     else if (pieces) {
       for (const piece of pieces) roof(batch, piece.ring, top, piece.tone, 'roof')
-    } else roof(batch, p, top, tone, 'roof')
+    } else roof(batch, lakeshoreRoofs[id] ?? p, top, tone, 'roof')
     if (cap) raisedRoof(batch, cap, tone)
   }
   for (let i = 0; i < p.length; i++) {
