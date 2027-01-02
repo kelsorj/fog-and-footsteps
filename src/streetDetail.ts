@@ -1108,6 +1108,7 @@ const middlefieldSchool: [number, number, number, boolean?][] = [
   [-7458, 5649, 12], // Eucalyptus and Inverness
   [-7384, 5658, 15], // Eucalyptus and 26th, 386723125765974 and 1535480416655525
   [-7521.5, 5505, 13], // Ocean and Forest View
+  [-7016.4, 5557.8, 14], // Ocean and 22nd, 1963014788014204 and 1867584310773713
   [-6933.3, 5567, 14], // Ocean and 21st, 1750762609944440 and 464188824804844
   [-6871.6, 5750.7, 15], // Eucalyptus and 20th, 960239991386173 and 246244673918637
   [-6949.9, 5728.4, 1], // 21st at Eucalyptus, 2614600235504169

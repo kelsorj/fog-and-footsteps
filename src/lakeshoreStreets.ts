@@ -27,6 +27,9 @@ export const unlined = new Set([
   // 21st Avenue over the same two streets, bare in front of its houses in
   // Mapillary 503561154000919, 2758109424452084 and 1205735966532366 of 2016.
   '21St,-6910.45,5349.64',
+  // 22nd Avenue from Sloat Boulevard to Ocean Avenue, bare from the crossing at
+  // Ocean past the parked cars in Mapillary 1963014788014204 of 2026.
+  '22Nd,-6990.35,5348.72',
 ])
 
 export const unlinedStreet = (name: string, x: number, z: number) => unlined.has(name + ',' + x + ',' + z)
