@@ -16,6 +16,10 @@ const oliveStair = '0046711'
 const taupeTwin = '0053288'
 const creamMansard = '0063197'
 const tealNavy = '0079293'
+const slateCrimson = '0087571'
+const peachGable = '0093041'
+const blueDuplex = '0098753'
+const tanCorner = '0098932'
 
 const lots = new Map<string, LotMeta>([
   [yellowPorthole, { anchor: -9341.45, count: 12, base: 7.34, top: 17.6 }],
@@ -25,14 +29,16 @@ const lots = new Map<string, LotMeta>([
   [taupeTwin, { anchor: -9329.24, count: 12, base: 8.59, top: 14.5 }],
   [creamMansard, { anchor: -9314.06, count: 12, base: 7.78, top: 13.55 }],
   [tealNavy, { anchor: -9328.58, count: 4, base: 7.84, top: 13.87 }],
+  [slateCrimson, { anchor: -9363.79, count: 6, base: 7.51, top: 13.43 }],
+  [peachGable, { anchor: -9300.57, count: 7, base: 7.8, top: 13.88 }],
+  [blueDuplex, { anchor: -9363.22, count: 4, base: 7.5, top: 16.09 }],
+  [tanCorner, { anchor: -9378.58, count: 4, base: 7.46, top: 16 }],
 ])
 
 export const sunsetBatch03002Site = (id: string) => lots.has(id)
 
 function buildYellowPorthole(b: Batch, lot: Building, parts: Part[], near: boolean) {
   const p = lot.p
-  // North-facing facade: e8 (p[8]->p[9], len 11.22)
-  // Looking south: u=0 is east/left, u=L is west/right
   const front = new Wall(b, ...p[8], ...p[9])
   const floor = b.at(...point(front, front.len / 2, 0))
   const lo = Math.min(lot.base - 0.6, floor - 0.4)
@@ -60,10 +66,8 @@ function buildYellowPorthole(b: Batch, lot: Building, parts: Part[], near: boole
     front.face('flat', glass, px - 0.26, py - 0.26, 0.52, 0.52, 0.245)
   }
   windowPane(front, L * 0.36, py - 0.55, 0.68, 1.1, 1, 0.23, white)
-
   windowPane(front, L * 0.34, floor + 2.85, 1.48, 1.45, 2, 0.06, white)
   windowPane(front, L * 0.64, floor + 2.85, 1.48, 1.45, 2, 0.06, white)
-
   front.face('flat', white, L * 0.12, floor, 2.85, 2.22, 0.05)
   for (let i = 0; i < 4; i++) {
     front.face('flat', glass, L * 0.12 + 0.22 + i * 0.64, floor + 1.62, 0.52, 0.42, 0.065)
@@ -73,8 +77,6 @@ function buildYellowPorthole(b: Batch, lot: Building, parts: Part[], near: boole
 
 function buildSkyOchreBay(b: Batch, lot: Building, parts: Part[], near: boolean) {
   const p = lot.p
-  // West-facing facade chord spanning the stepped front e1..e11: p[1] -> p[12]
-  // Looking east: u=0 is north/left, u=L is south/right
   const front = new Wall(b, ...p[1], ...p[12])
   const floor = b.at(...point(front, front.len / 2, 0))
   const lo = Math.min(lot.base - 0.6, floor - 0.4)
@@ -106,8 +108,6 @@ function buildSkyOchreBay(b: Batch, lot: Building, parts: Part[], near: boolean)
 
 function buildPinkBrick(b: Batch, lot: Building, parts: Part[], near: boolean) {
   const p = lot.p
-  // East-facing street front (48th Ave): e2 (p[2]->p[3], len 6.24)
-  // Looking west: u=0 is south/left, u=L is north/right
   const front = new Wall(b, ...p[2], ...p[3])
   const floor = b.at(...point(front, front.len / 2, 0))
   const lo = Math.min(lot.base - 0.6, floor - 0.4)
@@ -146,7 +146,6 @@ function buildPinkBrick(b: Batch, lot: Building, parts: Part[], near: boolean) {
 
 function buildOliveStair(b: Batch, lot: Building, parts: Part[], near: boolean) {
   const p = lot.p
-  // East-facing street front (48th Ave): e0 (south/left, protruding) & e2 (north/right, recessed)
   const left = new Wall(b, ...p[0], ...p[1])
   const right = new Wall(b, ...p[2], ...p[3])
   const floor = b.at(...point(left, left.len / 2, 0))
@@ -164,14 +163,12 @@ function buildOliveStair(b: Batch, lot: Building, parts: Part[], near: boolean) 
   lot.top = Math.max(lot.top, eave + 0.3)
   if (!near) return
 
-  // Left (south) bay: wide white-trimmed 3-pane upper window + tan horizontal-glass garage door
   windowPane(left, left.len * 0.5, floor + 2.95, 2.15, 1.55, 3, 0.06, white)
   left.face('flat', garageTan, left.len * 0.14, floor, 2.45, 2.18, 0.05)
   for (let i = 0; i < 4; i++) {
     left.face('flat', darkRecess, left.len * 0.14 + 0.18 + i * 0.55, floor + 1.48, 0.45, 0.28, 0.064)
   }
 
-  // Right (north) bay: dark barred entry recess + wide right sliding window + stair wing wall
   right.face('flat', darkRecess, right.len * 0.06, floor + 2.85, 0.96, 1.75, 0.05)
   windowPane(right, right.len * 0.58, floor + 2.75, 1.95, 1.52, 2, 0.06, white)
   right.ledge(olive, right.len * 0.88, floor + 0.9, 0.34, 1.9, 1.45, 0.72)
@@ -183,8 +180,6 @@ function buildOliveStair(b: Batch, lot: Building, parts: Part[], near: boolean) 
 
 function buildTaupeTwin(b: Batch, lot: Building, parts: Part[], near: boolean) {
   const p = lot.p
-  // North-facing facade: e10 (p[10]->p[11], len 7.60)
-  // Looking south: u=0 is east/left, u=L is west/right
   const front = new Wall(b, ...p[10], ...p[11])
   const floor = b.at(...point(front, front.len / 2, 0))
   const lo = Math.min(lot.base - 0.6, floor - 0.4)
@@ -200,12 +195,10 @@ function buildTaupeTwin(b: Batch, lot: Building, parts: Part[], near: boolean) {
   lot.top = Math.max(lot.top, eave + 0.15)
   if (!near) return
 
-  // Left half: wide white-trimmed 3-part upper window with box sill + white garage door below
   windowPane(front, L * 0.28, floor + 2.95, 2.55, 1.82, 3, 0.06, white)
   front.ledge(white, L * 0.28, floor + 2.86, 2.68, 0.18, 0.28, 0.14)
   front.face('flat', white, L * 0.08, floor, 2.85, 2.22, 0.05)
 
-  // Right half: white-trimmed 2-pane upper window with sill shelf + dark recessed entry below
   windowPane(front, L * 0.74, floor + 3.05, 1.65, 1.5, 2, 0.06, white)
   front.ledge(white, L * 0.74, floor + 2.96, 1.78, 0.18, 0.28, 0.14)
   front.face('flat', white, L * 0.59, floor, 1.82, 2.28, 0.04)
@@ -214,8 +207,6 @@ function buildTaupeTwin(b: Batch, lot: Building, parts: Part[], near: boolean) {
 
 function buildCreamMansard(b: Batch, lot: Building, parts: Part[], near: boolean) {
   const p = lot.p
-  // East-facing street front (48th Ave): e8 (p[8]->p[9], len 7.34)
-  // Looking west: u=0 is south/left, u=L is north/right
   const front = new Wall(b, ...p[8], ...p[9])
   const floor = b.at(...point(front, front.len / 2, 0))
   const lo = Math.min(lot.base - 0.6, floor - 0.4)
@@ -229,14 +220,12 @@ function buildCreamMansard(b: Batch, lot: Building, parts: Part[], near: boolean
 
   shell(b, parts, p, lo, eave, cream, shade)
   const L = front.len
-  // Shingle mansard parapet band across left/main section + lower right band
   front.ledge(mansard, L * 0.29, eave + 0.34, L * 0.58, 0.92, 0.34, 0.17)
   front.ledge(mansard, L * 0.79, eave + 0.08, L * 0.42, 0.5, 0.3, 0.15)
   front.ledge(bandGrey, L / 2, eave - 0.16, L + 0.1, 0.16, 0.2, 0.1)
   lot.top = Math.max(lot.top, eave + 0.8)
   if (!near) return
 
-  // Left half: louvered tall window with slim dark wrought-iron balconet + cream horizontal-glass garage
   windowPane(front, L * 0.29, floor + 2.75, 1.95, 1.85, 2, 0.06, 0x3f4348)
   front.face('flat', 0x35373a, L * 0.14, floor + 3.25, 2.25, 0.06, 0.22)
   front.face('flat', 0x35373a, L * 0.14, floor + 2.68, 2.25, 0.06, 0.22)
@@ -246,7 +235,6 @@ function buildCreamMansard(b: Batch, lot: Building, parts: Part[], near: boolean
   front.face('flat', white, L * 0.1, floor, 2.55, 2.18, 0.045)
   front.face('flat', 0x2f3338, L * 0.14, floor + 1.56, 2.32, 0.32, 0.062)
 
-  // Right half: white-trimmed louvered 2-pane window + low hedge at sidewalk
   windowPane(front, L * 0.78, floor + 2.95, 1.55, 1.48, 2, 0.06, 0x3f4348)
   for (const [u, y, r] of [
     [L * 0.64, floor + 0.7, 1.25],
@@ -259,8 +247,6 @@ function buildCreamMansard(b: Batch, lot: Building, parts: Part[], near: boolean
 
 function buildTealNavy(b: Batch, lot: Building, parts: Part[], near: boolean) {
   const p = lot.p
-  // North-facing facade: e0 (p[0]->p[1], len 15.20)
-  // Looking south: u=0 is east/left, u=L is west/right
   const front = new Wall(b, ...p[0], ...p[1])
   const floor = b.at(...point(front, front.len / 2, 0))
   const lo = Math.min(lot.base - 0.6, floor - 0.4)
@@ -274,19 +260,16 @@ function buildTealNavy(b: Batch, lot: Building, parts: Part[], near: boolean) {
 
   shell(b, parts, p, lo, eave, teal, tealShade)
   const L = front.len
-  // Dark shingle roof edge across full width + full-height teal chimney tower at far right (west) edge
   front.ledge(roofChar, L * 0.46, eave + 0.25, L * 0.94, 0.75, 0.42, 0.14)
   front.ledge(teal, L * 0.96, lo + (eave + 1.05 - lo) / 2, 1.05, eave + 1.05 - lo, 0.68, 0.34)
   front.ledge(white, L * 0.96, eave + 1.1, 1.16, 0.14, 0.74, 0.37)
   lot.top = Math.max(lot.top, eave + 1.17)
   if (!near) return
 
-  // Left/east 2/3: dark navy upper siding band with 2 white-trimmed square windows
   front.face('flat', navy, 0, floor + 2.55, L * 0.6, eave - (floor + 2.55), 0.03)
   windowPane(front, L * 0.14, floor + 2.95, 1.48, 1.55, 2, 0.06, white)
   windowPane(front, L * 0.42, floor + 2.95, 1.48, 1.55, 2, 0.06, white)
 
-  // Two matching white horizontal-glass garage doors on lower left teal wall
   for (const frac of [0.06, 0.33]) {
     front.face('flat', white, L * frac, floor, 2.75, 2.18, 0.045)
     for (const gy of [floor + 0.42, floor + 0.88, floor + 1.34, floor + 1.78]) {
@@ -294,7 +277,6 @@ function buildTealNavy(b: Batch, lot: Building, parts: Part[], near: boolean) {
     }
   }
 
-  // Right/west 1/3: wide white-trimmed 3-part upper window + horizontal 3-pane lower window behind hedge
   windowPane(front, L * 0.76, floor + 2.95, 2.55, 1.65, 3, 0.06, white)
   windowPane(front, L * 0.8, floor + 1.15, 2.75, 0.85, 3, 0.06, white)
   for (const [u, r] of [
@@ -304,6 +286,164 @@ function buildTealNavy(b: Batch, lot: Building, parts: Part[], near: boolean) {
   ] as [number, number][]) {
     b.solid('crown', darkLeaf, ...front.pt(u, floor + 0.45, 0.35), r * 1.4, r * 0.75, r * 0.7)
   }
+}
+
+function buildSlateCrimson(b: Batch, lot: Building, parts: Part[], near: boolean) {
+  const p = lot.p
+  // West-facing Great Highway front: e0 (p[0]->p[1], len 7.83)
+  // Looking east: u=0 is north/left, u=L is south/right
+  const front = new Wall(b, ...p[0], ...p[1])
+  const floor = b.at(...point(front, front.len / 2, 0))
+  const lo = Math.min(lot.base - 0.6, floor - 0.4)
+  const eave = lot.top
+  const slate = 0x5c6d82
+  const slateShade = 0x465566
+  const crimson = 0x7c2d30
+  const roofChar = 0x3b3536
+  const white = 0xf0f2f4
+  const darkRecess = 0x181c20
+
+  shell(b, parts, p, lo, eave, slate, slateShade)
+  const L = front.len
+  // Dark shingle roof edge + tall crimson chimney stack at center + projecting crimson upper box bay on right
+  front.ledge(roofChar, L / 2, eave + 0.32, L + 0.14, 0.72, 0.48, 0.14)
+  front.ledge(crimson, L * 0.46, eave + 0.62, 1.15, 1.45, 0.68, 0.34)
+  const bayH = eave - (floor + 2.45)
+  front.ledge(crimson, L * 0.73, floor + 2.45 + bayH / 2, L * 0.46, bayH, 0.62, 0.31)
+  lot.top = Math.max(lot.top, eave + 1.35)
+  if (!near) return
+
+  // Left half: wide white-trimmed 3-part upper window over dark garage opening
+  windowPane(front, L * 0.25, floor + 2.85, 2.15, 1.65, 3, 0.06, white)
+  front.face('flat', darkRecess, L * 0.07, floor, 2.85, 2.18, 0.05)
+
+  // Right half: white-trimmed 3-pane upper window on projecting crimson bay + dark recessed entry below
+  windowPane(front, L * 0.73, floor + 3.05, 2.35, 1.35, 3, 0.64, white)
+  front.face('flat', darkRecess, L * 0.6, floor, 1.55, 2.25, 0.05)
+}
+
+function buildPeachGable(b: Batch, lot: Building, parts: Part[], near: boolean) {
+  const p = lot.p
+  // East-facing street front (48th Ave): e0 (p[0]->p[1], len 4.69)
+  // Looking west: u=0 is south/left, u=L is north/right
+  const front = new Wall(b, ...p[0], ...p[1])
+  const floor = b.at(...point(front, front.len / 2, 0))
+  const lo = Math.min(lot.base - 0.6, floor - 0.4)
+  const eave = lot.top
+  const peach = 0xcdb9ad
+  const shade = 0xb39f93
+  const white = 0xf0eee9
+  const darkEntry = 0x2a2320
+
+  shell(b, parts, p, lo, eave, peach, shade)
+  const L = front.len
+  // Projecting front gable over left/center garage + chimney stack on right shoulder
+  const bayH = eave - (floor + 2.45)
+  front.ledge(peach, L * 0.5, floor + 2.45 + bayH / 2, L + 0.12, bayH, 0.62, 0.31)
+  front.ledge(peach, L * 0.5, eave + 0.3, L * 0.92, 0.6, 0.62, 0.31)
+  front.ledge(peach, L * 0.5, eave + 0.76, L * 0.58, 0.42, 0.62, 0.31)
+  front.ledge(peach, L * 0.5, eave + 1.1, L * 0.24, 0.3, 0.62, 0.31)
+  front.ledge(peach, L * 0.88, eave + 0.65, 0.95, 1.45, 0.58, 0.24)
+  lot.top = Math.max(lot.top, eave + 1.38)
+  if (!near) return
+
+  // Triple white-trimmed upper window + cream horizontal-glass garage door
+  windowPane(front, L * 0.48, floor + 2.9, 2.25, 1.65, 3, 0.64, white)
+  front.face('flat', white, L * 0.16, floor, 2.65, 2.18, 0.045)
+  for (const gy of [floor + 0.46, floor + 0.94, floor + 1.42, floor + 1.88]) {
+    front.face('flat', shade, L * 0.16 + 0.14, gy, 2.37, 0.06, 0.06)
+  }
+  // Right recessed dark arched entry accent
+  front.face('flat', darkEntry, L * 0.82, floor + 1.1, 0.68, 1.35, 0.05)
+}
+
+function buildBlueDuplex(b: Batch, lot: Building, parts: Part[], near: boolean) {
+  const p = lot.p
+  // West-facing Great Highway 3-story duplex: e2 (p[2]->p[3], len 7.47)
+  // Looking east: u=0 is north/left, u=L is south/right
+  const front = new Wall(b, ...p[2], ...p[3])
+  const floor = b.at(...point(front, front.len / 2, 0))
+  const lo = Math.min(lot.base - 0.6, floor - 0.4)
+  const eave = lot.top
+  const blue = 0x5c738a
+  const shade = 0x465b70
+  const balcony = 0x3a1c1e
+  const white = 0xebeff2
+  const darkGarage = 0x2b1517
+
+  shell(b, parts, p, lo, eave, blue, shade)
+  const L = front.len
+  // Slightly-projecting left corner tower
+  front.ledge(blue, L * 0.21, lo + (eave + 0.2 - lo) / 2, L * 0.42, eave + 0.2 - lo, 0.42, 0.21)
+  lot.top = Math.max(lot.top, eave + 0.25)
+  if (!near) return
+
+  // Left tower: 2 stacked square white-trimmed windows
+  windowPane(front, L * 0.21, floor + 2.95, 1.38, 1.35, 2, 0.43, white)
+  windowPane(front, L * 0.21, floor + 5.65, 1.38, 1.35, 2, 0.43, white)
+
+  // Right bay: 2 stacked slatted dark balconies & wide sliding doors
+  for (const by of [floor + 2.85, floor + 5.55]) {
+    windowPane(front, L * 0.72, by + 0.12, 2.35, 1.85, 2, 0.06, white)
+    front.ledge(balcony, L * 0.72, by, 2.75, 0.18, 0.85, 0.42)
+    front.ledge(balcony, L * 0.72, by + 0.92, 2.75, 0.08, 0.08, 0.82)
+    for (let i = 0; i <= 6; i++) {
+      front.face('flat', balcony, L * 0.72 - 1.32 + i * 0.44, by + 0.08, 0.06, 0.84, 0.82)
+    }
+  }
+
+  // Ground floor: twin dark maroon garage doors + narrow dark entry
+  front.face('flat', darkGarage, L * 0.06, floor, 2.25, 2.15, 0.43)
+  front.face('flat', darkGarage, L * 0.44, floor, 2.25, 2.15, 0.05)
+  front.face('flat', 0x161c24, L * 0.8, floor, 0.92, 2.15, 0.05)
+}
+
+function buildTanCorner(b: Batch, lot: Building, parts: Part[], near: boolean) {
+  const p = lot.p
+  // West-facing front: e0 (p[0]->p[1], len 7.68) + South-facing side wall: e1 (p[1]->p[2], len 16.06)
+  const front = new Wall(b, ...p[0], ...p[1])
+  const side = new Wall(b, ...p[1], ...p[2])
+  const floor = b.at(...point(front, front.len / 2, 0))
+  const lo = Math.min(lot.base - 0.6, floor - 0.4)
+  const eave = lot.top
+  const tan = 0x9e8c78
+  const tanLower = 0xc2a88a
+  const shade = 0x7d6d5c
+  const balcony = 0x4b3526
+  const white = 0xf2f0eb
+
+  shell(b, parts, p, lo, eave, tan, shade)
+  const L = front.len
+  // Right (south) projecting corner tower
+  front.ledge(tan, L * 0.78, lo + (eave + 0.32 - lo) / 2, L * 0.44, eave + 0.32 - lo, 0.42, 0.21)
+  lot.top = Math.max(lot.top, eave + 0.35)
+  if (!near) return
+
+  // Front lower warm beige band + twin white garage doors (clear of right projecting tower starting at 0.56)
+  front.face('flat', tanLower, 0, lo, L, floor - lo + 2.45, 0.03)
+  front.face('flat', white, L * 0.03, floor, 1.88, 2.18, 0.05)
+  front.face('flat', white, L * 0.3, floor, 1.88, 2.18, 0.05)
+
+  // Front left upper: 2 stacked brown wood-slat balconies & wide sliding windows
+  for (const by of [floor + 2.85, floor + 5.55]) {
+    windowPane(front, L * 0.28, by + 0.12, 2.35, 1.85, 2, 0.06, white)
+    front.ledge(balcony, L * 0.28, by, 2.75, 0.18, 0.85, 0.42)
+    front.ledge(balcony, L * 0.28, by + 0.92, 2.75, 0.08, 0.08, 0.82)
+    for (let i = 0; i <= 6; i++) {
+      front.face('flat', balcony, L * 0.28 - 1.32 + i * 0.44, by + 0.08, 0.06, 0.84, 0.82)
+    }
+  }
+  // Front right projecting corner tower: 2 stacked white-trimmed square windows
+  windowPane(front, L * 0.78, floor + 2.95, 1.65, 1.55, 2, 0.43, white)
+  windowPane(front, L * 0.78, floor + 5.65, 1.65, 1.55, 2, 0.43, white)
+
+  // South side wall (e1): warm beige stucco with small stacked windows & side entry door
+  side.face('flat', tanLower, 0, lo, side.len, eave - lo, 0.03)
+  for (const frac of [0.16, 0.44, 0.72]) {
+    windowPane(side, side.len * frac, floor + 5.55, 0.92, 1.15, 1, 0.06, white)
+    windowPane(side, side.len * frac, floor + 3.05, 0.92, 1.15, 1, 0.06, white)
+  }
+  side.face('flat', white, side.len * 0.34, floor, 1.15, 2.18, 0.05)
 }
 
 export function sunsetBatch03002(b: Batch, lot: Building, near: boolean) {
@@ -317,6 +457,10 @@ export function sunsetBatch03002(b: Batch, lot: Building, near: boolean) {
   else if (lot.id === taupeTwin) buildTaupeTwin(b, lot, parts, near)
   else if (lot.id === creamMansard) buildCreamMansard(b, lot, parts, near)
   else if (lot.id === tealNavy) buildTealNavy(b, lot, parts, near)
+  else if (lot.id === slateCrimson) buildSlateCrimson(b, lot, parts, near)
+  else if (lot.id === peachGable) buildPeachGable(b, lot, parts, near)
+  else if (lot.id === blueDuplex) buildBlueDuplex(b, lot, parts, near)
+  else if (lot.id === tanCorner) buildTanCorner(b, lot, parts, near)
   lot.top = Math.max(lot.top, ...parts.map(part => part.top))
   return recordProfile(lot, parts)
 }
