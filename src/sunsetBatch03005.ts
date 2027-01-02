@@ -48,6 +48,9 @@ const greigeHip48th = '0148743'
 const whiteBlueTrim48th = '0149116'
 const creamGable48th = '0149375'
 const cedarBay48th = '0149862'
+const taupeGable48th = '0150008'
+const sageQuoin48th = '0150092'
+const blueBayGreatHwy = '0157526'
 
 const lots = new Map<string, LotMeta>([
   [sageShutterBox, { anchor: -9344.68, count: 4, base: 8.71, top: 14.16 }],
@@ -89,6 +92,9 @@ const lots = new Map<string, LotMeta>([
   [whiteBlueTrim48th, { anchor: -9327.03, count: 4, base: 8.97, top: 14.46 }],
   [creamGable48th, { anchor: -9322.66, count: 4, base: 8.43, top: 13.95 }],
   [cedarBay48th, { anchor: -9336.24, count: 4, base: 8.64, top: 14.2 }],
+  [taupeGable48th, { anchor: -9313.82, count: 4, base: 8.63, top: 14.19 }],
+  [sageQuoin48th, { anchor: -9321.9, count: 5, base: 8.35, top: 13.83 }],
+  [blueBayGreatHwy, { anchor: -9385.87, count: 8, base: 7.74, top: 15.8 }],
 ])
 
 export const sunsetBatch03005Site = (id: string) => lots.has(id)
@@ -1632,6 +1638,123 @@ function buildCedarBay48th(b: Batch, lot: Building, parts: Part[], near: boolean
   front.ledge(cedar, L * 0.88, floor + 0.48, 1.22, 0.96, 0.42, 0.21)
 }
 
+function buildTaupeGable48th(b: Batch, lot: Building, parts: Part[], near: boolean) {
+  const p = lot.p
+  // East-facing 48th Ave front: e0 (p[0]->p[1], len 7.59)
+  // Looking west: u=0 is left (south), u=L is right (north)
+  const front = new Wall(b, ...p[0], ...p[1])
+  const floor = b.at(...point(front, front.len / 2, 0))
+  const lo = Math.min(lot.base - 0.6, floor - 0.4)
+  const eave = lot.top
+  const taupe = 0x8e7c62
+  const shade = 0x72624c
+  const white = 0xe8eae6
+  const roof = 0x3b3836
+  const darkEntry = 0x1a1816
+
+  shell(b, parts, p, lo, eave, taupe, shade)
+  const L = front.len
+  front.ledge(roof, L * 0.24, eave + 0.12, L * 0.5, 0.26, 0.26, 0.13)
+  const bayH = eave - (floor + 2.45)
+  front.ledge(taupe, L * 0.74, floor + 2.45 + bayH / 2, L * 0.52, bayH, 0.48, 0.24)
+  front.ledge(shade, L * 0.74, floor + 2.34, L * 0.5, 0.18, 0.44, 0.22)
+  // Crisp white cornice bar below gable peak
+  front.ledge(white, L * 0.74, eave + 0.04, L * 0.54, 0.12, 0.54, 0.27)
+  front.ledge(taupe, L * 0.74, eave + 0.28, L * 0.46, 0.48, 0.46, 0.23)
+  front.ledge(taupe, L * 0.74, eave + 0.66, L * 0.3, 0.34, 0.46, 0.23)
+  front.ledge(taupe, L * 0.74, eave + 0.94, L * 0.14, 0.22, 0.46, 0.23)
+  lot.top = Math.max(lot.top, eave + 1.08)
+  if (!near) return
+
+  windowPane(front, L * 0.24, floor + 2.95, 1.65, 1.52, 2, 0.06, white)
+  front.face('flat', taupe, L * 0.06, floor, 2.55, 2.12, 0.045)
+  for (const gy of [floor + 0.48, floor + 0.96, floor + 1.44, floor + 1.9]) {
+    front.face('flat', white, L * 0.06 + 0.08, gy, 2.39, 0.055, 0.06)
+  }
+  front.face('flat', darkEntry, L * 0.06 + 0.16, floor + 1.48, 2.23, 0.26, 0.062)
+
+  windowPane(front, L * 0.74, floor + 2.95, 1.38, 1.52, 2, 0.5, white)
+  front.face('flat', darkEntry, L * 0.63, floor, 1.32, 2.08, 0.05)
+}
+
+function buildSageQuoin48th(b: Batch, lot: Building, parts: Part[], near: boolean) {
+  const p = lot.p
+  // East-facing 48th Ave front: e3 (p[3]->p[4], len 6.97)
+  // Looking west: u=0 is left (south), u=L is right (north)
+  const front = new Wall(b, ...p[3], ...p[4])
+  const floor = b.at(...point(front, front.len / 2, 0))
+  const lo = Math.min(lot.base - 0.6, floor - 0.4)
+  const eave = lot.top
+  const sage = 0x898b78
+  const shade = 0x6e705f
+  const white = 0xe8eae6
+  const roof = 0x565a56
+  const darkEntry = 0x1a1c1a
+
+  shell(b, parts, p, lo, eave, sage, shade)
+  const L = front.len
+  front.ledge(roof, L * 0.24, eave + 0.12, L * 0.5, 0.26, 0.26, 0.13)
+  const bayH = eave - (floor + 2.45)
+  front.ledge(sage, L * 0.74, floor + 2.45 + bayH / 2, L * 0.52, bayH, 0.48, 0.24)
+  front.ledge(white, L * 0.74, floor + 2.34, L * 0.52, 0.16, 0.48, 0.24)
+  front.ledge(roof, L * 0.74, eave + 0.2, L * 0.52, 0.4, 0.5, 0.25)
+  front.ledge(roof, L * 0.74, eave + 0.5, L * 0.34, 0.22, 0.46, 0.23)
+  lot.top = Math.max(lot.top, eave + 0.65)
+  if (!near) return
+
+  windowPane(front, L * 0.24, floor + 2.95, 1.58, 1.52, 2, 0.06, white)
+  front.face('flat', sage, L * 0.05, floor, 2.45, 2.12, 0.045)
+  for (const gy of [floor + 0.48, floor + 0.96, floor + 1.44, floor + 1.9]) {
+    front.face('flat', white, L * 0.05 + 0.08, gy, 2.29, 0.05, 0.06)
+  }
+  front.face('flat', darkEntry, L * 0.05 + 0.16, floor + 1.48, 2.13, 0.26, 0.062)
+
+  // Projecting right bay with bold white corner quoin blocks
+  windowPane(front, L * 0.74, floor + 2.95, 1.32, 1.52, 2, 0.5, white)
+  for (const qy of [floor + 2.65, floor + 3.25, floor + 3.85, floor + 4.45]) {
+    front.face('flat', white, L * 0.74 - 1.12, qy, 0.34, 0.26, 0.495)
+    front.face('flat', white, L * 0.74 + 0.78, qy, 0.34, 0.26, 0.495)
+  }
+  front.face('flat', darkEntry, L * 0.63, floor, 1.32, 2.08, 0.05)
+}
+
+function buildBlueBayGreatHwy(b: Batch, lot: Building, parts: Part[], near: boolean) {
+  const p = lot.p
+  // West-facing Great Highway front: recessed left wing e2 (p[2]->p[3], len 2.24) + projecting main bay e4 (p[4]->p[5], len 4.37)
+  // Looking east: u=0 is left (north), u=L is right (south)
+  const leftWing = new Wall(b, ...p[2], ...p[3])
+  const front = new Wall(b, ...p[4], ...p[5])
+  const floor = b.at(...point(front, front.len / 2, 0))
+  const lo = Math.min(lot.base - 0.6, floor - 0.4)
+  const eave = lot.top
+  const sky = 0x8eaac2
+  const shade = 0x6f889e
+  const brick = 0x4b2f2e
+  const roof = 0x26262a
+  const darkTrim = 0x202226
+
+  shell(b, parts, p, lo, eave, sky, shade)
+  const L = front.len
+  // Dark mansard hip cap over projecting 2nd-floor pale-blue bay
+  front.ledge(sky, L / 2, floor + 3.75, L * 0.96, 2.55, 0.48, 0.24)
+  front.ledge(roof, L / 2, floor + 5.1, L + 0.06, 0.46, 0.54, 0.27)
+  front.ledge(roof, L / 2, eave + 0.06, L + 0.12, 0.18, 0.3, 0.15)
+  leftWing.ledge(brick, leftWing.len / 2, eave - 0.1, leftWing.len + 0.12, 0.22, 0.26, 0.13)
+  lot.top = Math.max(lot.top, eave + 0.2)
+  if (!near) return
+
+  // Setback 3rd-story wide windows + projecting 2nd-floor bay
+  windowPane(front, L * 0.5, floor + 6.05, L * 0.78, 1.32, 2, 0.06, darkTrim)
+  windowPane(front, L * 0.64, floor + 2.95, 1.95, 1.55, 1, 0.5, darkTrim)
+  windowPane(front, L * 0.2, floor + 3.35, 0.48, 0.86, 1, 0.5, darkTrim)
+  front.face('flat', darkTrim, L * 0.16, floor, 2.65, 2.15, 0.05)
+
+  // Left recessed dark-brick wing
+  leftWing.face('flat', brick, 0, floor, leftWing.len, floor + 5.3 - floor, 0.03)
+  windowPane(leftWing, leftWing.len * 0.5, floor + 2.95, 1.32, 1.48, 1, 0.06, darkTrim)
+  leftWing.ledge(brick, leftWing.len * 0.5, floor + 0.72, leftWing.len * 0.94, 1.45, 1.25, 0.62)
+}
+
 export function sunsetBatch03005(b: Batch, lot: Building, near: boolean) {
   const meta = lots.get(lot.id)
   if (!meta || lot.p[0][0] !== meta.anchor || lot.p.length !== meta.count) return
@@ -1675,6 +1798,9 @@ export function sunsetBatch03005(b: Batch, lot: Building, near: boolean) {
   else if (lot.id === whiteBlueTrim48th) buildWhiteBlueTrim48th(b, lot, parts, near)
   else if (lot.id === creamGable48th) buildCreamGable48th(b, lot, parts, near)
   else if (lot.id === cedarBay48th) buildCedarBay48th(b, lot, parts, near)
+  else if (lot.id === taupeGable48th) buildTaupeGable48th(b, lot, parts, near)
+  else if (lot.id === sageQuoin48th) buildSageQuoin48th(b, lot, parts, near)
+  else if (lot.id === blueBayGreatHwy) buildBlueBayGreatHwy(b, lot, parts, near)
   lot.top = Math.max(lot.top, ...parts.map(part => part.top))
   return recordProfile(lot, parts)
 }
