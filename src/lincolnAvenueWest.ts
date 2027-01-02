@@ -1,6 +1,6 @@
 import { type Batch, type Building, Wall } from './geometry'
 import { arch, bay, garage, iron, ivory, panel, point, roundel, shell, shrub, windowPane, type Part } from './houseDetails'
-import { block, projection, stoop } from './surveyDetails'
+import { block, gate, projection, stoop } from './surveyDetails'
 import { driveway } from './forestView'
 import { avenueSteps, balcony, garageArch, crossGate as bars, paneledDrive as drive, roomRoof, shortHip, type AvenueHouse as House } from './rowHouse'
 import { recordProfile } from './surveyLevels'
@@ -103,6 +103,23 @@ function paired(w: Wall, h: House, parts: Part[], id: string, near: boolean) {
   }
   if (!near) return
   if (brick) w.face('brick', ochre ? 0x735143 : 0x99533d, 0, y - 4.36, w.len, 4.36, 0.011)
+  if (id === '0053010') {
+    gate(w, h.door, h.width ?? 1.42, 0x75747b, true)
+    const floor = w.b.at(...point(w, h.garage, 0))
+    driveway(w, h.garage, h.cut, h.reach, 0xbab3a7, h.span + 0.23)
+    const left = h.garage - h.span / 2
+    w.face('flat', trim, left, floor - 0.35, h.span, 2.76, 0.04)
+    const width = h.span / 4
+    for (let i = 0; i < 4; i++) {
+      const x = left + i * width + 0.045
+      for (let row = 0; row < 3; row++)
+        w.face('flat', h.enamel, x, floor + row * 0.45, width - 0.09, 0.37, 0.07)
+      w.face('flat', 0x514e48, x, floor + 1.35, width - 0.09, 0.44, 0.07)
+    }
+    w.face('flat', h.enamel, left, floor + 1.87, h.span, 0.51, 0.07)
+    garageArch(w, h.garage, h.span, floor, 0x99533d, 0.49)
+    return
+  }
   bars(w, h, ochre || red || green)
   if (red) {
     garage(w, h.garage, w.b.at(...point(w, h.garage, 0)), h.span, h.enamel, false)

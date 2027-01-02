@@ -23,6 +23,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750351011005',
+    image: 'irving41garage',
+    title: '41st Avenue north of Irving',
+    note: 'Restored four garage sections, dark framing and a vertical gate.',
+    walk: './#walk--8471_1909_0053010',
+    shot: '792692074703581',
+  },
+  {
     code: '060750352011001',
     image: 'noriega44gate',
     title: '44th Avenue south of Noriega',

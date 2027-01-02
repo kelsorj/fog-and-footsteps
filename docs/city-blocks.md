@@ -731,3 +731,7 @@ Compared [41st Avenue](https://www.mapillary.com/app/?pKey=286425832954403) and 
 ### 44th Avenue south of Noriega
 
 [West frontage](https://www.mapillary.com/app/?pKey=228649635685854) by bhousel, September 13, 2016, Mapillary CC BY-SA 4.0. Replaced arched fanlights with rectangular glazing and modeled the four white cross braces. Ornamental ironwork is simplified. Check lower garage panels behind the parked vehicle.
+
+### 41st Avenue north of Irving
+
+[West frontage](https://www.mapillary.com/app/?pKey=792692074703581) by bhousel, September 13, 2016, Mapillary CC BY-SA 4.0. Matched the four dark-framed garage sections and vertical entry grille. Brick hue and grille spacing are approximate. Bay windows and pavement remain open.
