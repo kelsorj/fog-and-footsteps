@@ -1608,8 +1608,9 @@ function eucalyptusCorner(w: Wall, id: string, edge: number, base: number, top: 
       windows(w, 6.58, top - 2.21, 3.4, 1.62, 0.14)
     } else if (edge === 5) {
       doors(3.55, true, 2.45)
+      w.face('flat', 0x9c9a80, 3.23, y + 3.02, w.len - 3.23, top - y - 3.02, 0.02)
       for (let h = y + 3.12; h < top; h += 0.22)
-        w.face('flat', 0x837665, 3.23, h, w.len - 3.23, 0.017, 0.031)
+        w.face('flat', 0x74725c, 3.23, h, w.len - 3.23, 0.017, 0.031)
       w.ledge(0x524940, 8.01, top - 0.07, 10.28, 0.19, 0.87, 0.38)
       for (const u of [4.72, 10.22]) for (const d of [-1, 1])
         w.ledge(ivory, u + d * 1.01, top - 1.35, 0.23, 1.45, 0.11, 0.08)

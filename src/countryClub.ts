@@ -199,8 +199,9 @@ export type RowFront = {
   // half. An open one has a rail alone, with no posts up to the roof.
   deck?: true | Side
   open?: true
-  // The third storey has a gable of its own over this half.
-  crown?: Side
+  // The third storey has a gable of its own over this half, or with zero a
+  // narrower one over the middle.
+  crown?: Side | 0
   // How far a steep roof climbs where the taller block shows above it.
   slope?: number
   // Under a steep roof, a gable this wide and high whose sides break as those
@@ -216,8 +217,15 @@ export type RowFront = {
   gables?: true
   // An iron gate closes the entry tunnel on the half without a garage.
   gate?: number
-  // No window over this half.
-  blank?: Side
+  // No window over this half, or with zero over either.
+  blank?: Side | 0
+  // How far the upper floor lies below the eave: 2.96 m unless given. A house
+  // of one storey has only the depth of its door heads here.
+  storey?: number
+  // Window frames where they differ from the trim.
+  sash?: number
+  // Blocks of this colour up both edges of the upper wall.
+  quoins?: number
   // A boarded balcony front in this colour across the house under the
   // upper windows, with slim posts up to the eave.
   band?: number
@@ -229,6 +237,8 @@ export type RowFront = {
   apron?: number
   // The taller block behind the eave where it differs from the wall.
   block?: number
+  // Rise of a gable over one half: 1.25 m unless given.
+  rise?: number
   // Gable edges where they differ from the trim.
   rake?: number
 }
@@ -1006,11 +1016,12 @@ export function rowFront(w: Wall, base: number, roofline: number, near: boolean,
   const top = roofline - (s.drop ?? 0)
   const count = s.solo ? 1 : 2
   const half = w.len / count
-  const floor = top - (s.tower ? s.eave ?? 0.86 : 0) - 2.96
+  const floor = top - (s.tower ? s.eave ?? 0.86 : 0) - (s.storey ?? 2.96)
   const frame = s.frame ?? s.trim
   const fascia = s.fascia ?? s.trim
   const tile = s.tile ?? 0x5f5a56
   const glass = s.glass ?? 0x5d6872
+  const sash = s.sash ?? s.trim
   const depth = (side: Side) => (s.bay === side || s.bay === 0 ? 0.48 : 0)
   const gable = (start: number, width: number, out: number, rise: number, top: number) => {
     const o = out + 0.3, mid = start + width / 2
@@ -1044,13 +1055,13 @@ export function rowFront(w: Wall, base: number, roofline: number, near: boolean,
       w.ledge(s.trim, u, sill + height / 2, span + 0.24, height + 0.24, 1.1, out - 0.55)
       w.ledge(tile, u, sill + height + 0.17, span + 0.5, 0.1, 1.3, out - 0.55)
     } else {
-      w.face('flat', s.trim, u - span / 2, sill, span, height, out + 0.03)
+      w.face('flat', sash, u - span / 2, sill, span, height, out + 0.03)
       if (s.shutters !== undefined) for (const dx of [-1, 1])
         w.face('flat', s.shutters, u + dx * (span / 2 + 0.22) - 0.18, sill, 0.36, height, out + 0.03)
     }
     w.face('flat', glass, u - span / 2 + 0.09, sill + 0.09, span - 0.18, height - 0.18, out + 0.05)
     if (near) for (const t of [0.25, 0.75])
-      w.face('flat', s.trim, u + span * (t - 0.5) - 0.025, sill, 0.05, height, out + 0.07)
+      w.face('flat', sash, u + span * (t - 0.5) - 0.025, sill, 0.05, height, out + 0.07)
   })
   if (s.drop && (!s.hip || s.slope)) {
     // The taller block stands behind the eave in the photographs.
@@ -1066,7 +1077,8 @@ export function rowFront(w: Wall, base: number, roofline: number, near: boolean,
       w.ledge(fascia, start + width / 2, roofline + 0.02, width + 0.3, 0.16, 1.5, 0.55)
     }
     if (s.deck !== true) w.ledge(fascia, w.len / 2, roofline + 0.02, w.len + 0.3, 0.16, 0.5, 0.1)
-    if (s.crown) gable(s.crown < 0 ? 0 : half, half, 0, 1, roofline)
+    if (s.crown === 0) gable(w.len * 0.27, w.len * 0.46, 0, 1, roofline)
+    else if (s.crown) gable(s.crown < 0 ? 0 : half, half, 0, 1, roofline)
   }
   if (s.gable === 0) gable(0, w.len, s.bay === undefined ? 0 : 0.48, 1.7, top)
   if (s.hip) {
@@ -1109,6 +1121,8 @@ export function rowFront(w: Wall, base: number, roofline: number, near: boolean,
       else w.b.quad('flat', s.wall, w.pt(w.len, top, back), w.pt(w.len, top, 0), w.pt(w.len, top + rise, 0), w.pt(w.len, top + rise, back))
     }
     w.ledge(fascia, (l + r) / 2, top, r - l, 0.12, 0.16, o)
+    // The underside of the eave, or the sky shows between it and the wall.
+    w.ledge(fascia, (l + r) / 2, top - 0.03, r - l, 0.05, o, o / 2)
   }
   if (s.rail === 0) gallery(floor, top, true)
   if (s.band !== undefined) {
@@ -1136,7 +1150,7 @@ export function rowFront(w: Wall, base: number, roofline: number, near: boolean,
       w.ledge(s.upper ?? s.wall, u, (floor + top) / 2, half, top - floor, out, out / 2)
       w.ledge(s.trim, u, floor - 0.05, half + 0.08, 0.1, out + 0.08, out / 2)
     }
-    if (s.gable === side || s.gables) gable(start, half, out, 1.25, top)
+    if (s.gable === side || s.gables) gable(start, half, out, s.rise ?? 1.25, top)
     else if (low) {
       // The slope hides the step between the low eave and the roof behind.
       const edge = lean < 0 ? start - 0.14 : start + half + 0.14
@@ -1157,12 +1171,14 @@ export function rowFront(w: Wall, base: number, roofline: number, near: boolean,
       }
       w.ledge(s.trim, u, head, half + 0.2, 0.1, 0.16, 0.36)
     } else if (s.gable !== 0 && !s.hip) w.ledge(fascia, u, top + 0.02, half + 0.26, 0.2, 0.86 + out, 0.3 + out / 2)
+    if (near && s.quoins !== undefined) for (const du of [-1, 1]) for (let h = floor + 0.3; h < head - 0.3; h += 0.5)
+      w.ledge(s.quoins, u + du * (half / 2 - 0.2), h, 0.32, 0.2, 0.06, out + 0.03)
     const [span, height] = s.windows[i]
     const sill = head - 0.5 - height
     const o = out + 0.03
-    const lit = s.blank !== side
+    const lit = s.blank !== side && s.blank !== 0
     if (lit) {
-      w.face('flat', s.trim, u - span / 2, sill, span, height, o)
+      w.face('flat', sash, u - span / 2, sill, span, height, o)
       w.face('flat', glass, u - span / 2 + 0.09, sill + 0.09, span - 0.18, height - 0.18, o + 0.02)
     }
     if (lit && s.shutters !== undefined && s.plain !== side) for (const dx of [-1, 1])
@@ -1186,7 +1202,7 @@ export function rowFront(w: Wall, base: number, roofline: number, near: boolean,
       }
     }
     if (near && lit) {
-      for (const t of [0.25, 0.75]) w.face('flat', s.trim, u + span * (t - 0.5) - 0.025, sill, 0.05, height, o + 0.04)
+      for (const t of [0.25, 0.75]) w.face('flat', sash, u + span * (t - 0.5) - 0.025, sill, 0.05, height, o + 0.04)
       w.ledge(s.trim, u, sill - 0.05, span + 0.14, 0.1, 0.2, o + 0.08)
     }
     if (s.tower && !low) {
@@ -1215,10 +1231,10 @@ export function rowFront(w: Wall, base: number, roofline: number, near: boolean,
         w.face('flat', s.entry, u - 0.47, grade, 0.94, 2.06, 0.06)
       } else if (s.room !== undefined) {
         const [span, height, wall] = s.room, sill = floor - 0.3 - height
-        w.face('flat', s.trim, u - span / 2, sill, span, height, 0.03)
+        w.face('flat', sash, u - span / 2, sill, span, height, 0.03)
         w.face('flat', glass, u - span / 2 + 0.09, sill + 0.09, span - 0.18, height - 0.18, 0.05)
         if (near) for (const t of span < 2.2 ? [0.5] : [1 / 3, 2 / 3])
-          w.face('flat', s.trim, u + span * (t - 0.5) - 0.025, sill, 0.05, height, 0.07)
+          w.face('flat', sash, u + span * (t - 0.5) - 0.025, sill, 0.05, height, 0.07)
         if (wall !== undefined) w.ledge(wall, u, grade + 0.45, half - 0.12, 0.9, 0.12, 0.06)
       } else if (s.garage === false && s.brick !== undefined)
         // A planter stands where the other houses have a garage.

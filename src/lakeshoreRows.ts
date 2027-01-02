@@ -2394,6 +2394,191 @@ export const lakeshoreRows: Record<string, [number, RowFront, number?][]> = {
     wall: 0xb6ae94, trim: 0xefece0, door: 0xc9c2aa, lights: 0x4a4a48, bay: 1, gable: 1, end: 0xb0a88e,
     tile: 0x4c4a48, shelf: -1, brick: 0xa0625a, windows: [[1.8, 1.7], [2.7, 1.7]], plants: [4.3],
   }]],
+  // Block 060750331004019. Gellert Drive, north side, west to east, from the
+  // 2024 panoramas on Lake Merced Boulevard. Eighteen houses stand on eighteen
+  // footprints, and the three-storey ones are the tall footprints.
+  // 831210042550102, 881710346846092, 3745600405651799, 496084709900238,
+  // 1481499902569896, 1744293153056891, 1174190903680180, 538692501905812,
+  // 1697599350781184, 1095717258553166 and 1822707098139359.
+  // The corner house has a gable over one wide window here. Around the corner
+  // stands a bay over its garage, then the porch and a small window.
+  '0023440': [
+    [-8005.66, box({
+      wall: 0xd9cfb4, trim: white, door: 0xd9cfb4, garage: false, gable: 0, end: 0xcfc4a8, tile: 0x77706a,
+      plants: [0.4, 4.7, 6.1, 9.6],
+    }, 6, 1.9)],
+    [-7999.69, box({
+      wall: 0xd9cfb4, trim: white, door: 0xe2dccb, bay: 0, tile: 0x77706a,
+    }, 2.4, 1.5)],
+    [-8001.8, box({
+      wall: 0xd9cfb4, trim: 0xe6ddc6, door: 0xd9cfb4, garage: false, entry: 0x7a5a48, blank: 0, fascia: 0x77706a,
+    }, 1, 1)],
+    [-8001.78, {
+      wall: 0xd9cfb4, trim: white, door: 0xd9cfb4, garage: false, blank: 1, fascia: 0x77706a,
+      windows: [[1.1, 1.5], [1, 1]], plants: [7.6],
+    }],
+  ],
+  '0050884': [[-7995.34, {
+    wall: 0x98a4a2, trim: white, door: 0xf0f2f2, lights: 0x3c444a, bay: 1, gable: 1, rise: 0.7, end: 0x98a4a2, rake: 0x565e62,
+    fascia: 0x565e62, tile: 0x5c6266, drop: 2.5, third: [[3.8, 1.5]], windows: [[3, 1.8], [2.7, 1.7]],
+    plants: [8.9],
+  }]],
+  '0036703': [[-7984.02, {
+    wall: 0xdc9c7c, trim: 0xdccfc4, door: 0xac6450, frame: 0xa45c4a, bay: 1, fascia: 0x96503c, drop: 2.9,
+    third: [[3.6, 1.8], [3.6, 1.8]], windows: [[3, 1.9], [3.2, 1.9]],
+  }]],
+  // Gables over the east half and over the middle of the top storey.
+  '0065201': [[-7972.83, {
+    wall: 0x5e5652, lower: 0x9cc6cc, trim: white, door: 0xf2f3f2, lights: 0x58686e, bay: 1, gable: 1, rise: 0.7, end: 0x5e5652,
+    crown: 0, tile: 0x6c645e, drop: 2.4, third: [[3, 1.5]], windows: [[2.7, 1.8], [2.7, 1.8]], plants: [0.4, 8.9],
+  }]],
+  '0041105': [[-7962.8, {
+    wall: 0xa0a4a6, trim: 0xe4e4e0, door: 0xc8ced2, frame: white, lights: 0x50565c, bay: 0, drop: 2.4,
+    third: [[1.8, 1.4], [1.8, 1.4]], windows: [[2.9, 1.6], [3, 1.6]], plants: [9.9],
+  }]],
+  '0065195': [[-7951.56, {
+    wall: 0x6a84ac, trim: 0xe6eaee, door: 0x8494ac, frame: white, lights: 0x4a5870, bay: 1, drop: 2.5,
+    fascia: 0x5a6a84, third: [[2.7, 1.5], [2.7, 1.5]], windows: [[3.1, 2], [2.8, 1.8]], plants: [8.6],
+  }]],
+  // A low lime-green wing on brick, and the garage in the white half.
+  '0025537': [
+    [-7941.23, box({
+      wall: 0x94bc5c, lower: 0xb08c78, trim: white, door: 0x94bc5c, garage: false, drop: 1.3, third: [[1.7, 0.7]],
+      fascia: 0x3c464e,
+    }, 2.8, 1.8)],
+    [-7935.34, box({
+      wall: 0xe9ebec, trim: white, sash: 0x46566a, door: 0xe4e6e8, frame: 0x46566a, lights: 0x46566a,
+      fascia: 0x3c464e,
+    }, 2.4, 1.5)],
+  ],
+  '0047978': [[-7930.69, {
+    wall: 0x98a2a6, trim: white, door: 0xc4ced4, frame: white, lights: 0xb0bcc4, bay: 1, drop: 2.5,
+    third: [[2.6, 1.6], [2.4, 1.6]], windows: [[3.8, 1.9], [3.6, 1.9]], plants: [0.5, 5, 9.6],
+  }]],
+  '0067787': [[-7919.19, {
+    wall: 0xa29c8a, trim: 0xe9e4d8, door: 0x5c4640, frame: 0xc8bca8, bay: 1, gable: 1, rise: 0.7, end: 0xa29c8a, crown: 0,
+    fascia: 0x6a6056, tile: 0x6a6056, drop: 2.4, third: [[2.8, 1.5]], windows: [[2.6, 1.7], [2.7, 1.7]],
+    plants: [0.4, 8.8],
+  }]],
+  // Two dormer windows in a mansard over white boards.
+  '0060274': [[-7908.71, {
+    wall: 0xe9eae8, lower: 0xa47c68, trim: white, door: 0xf0f0ee, frame: 0xe4dcd0, bay: 1, hip: true, steep: true,
+    drop: 2.5, tile: 0x5c5456, fascia: 0xdcdad4, third: [[2.4, 1.5], [2.4, 1.5]], windows: [[2.6, 1.6], [2.3, 1.6]],
+    plants: [0.6, 9.1],
+  }]],
+  '0042057': [[-7898.39, {
+    wall: 0xcfccc0, trim: 0xe2dfd4, sash: 0x8a8c84, door: 0x9a9e98, frame: 0x787a74, bay: 1, fascia: 0x8a8a82,
+    drop: 2.6, third: [[2.5, 1.5]], windows: [[2.4, 1.9], [2.5, 1.9]], shutters: 0x7e8486, plants: [9.5],
+  }]],
+  '0032252': [[-7888.01, {
+    wall: 0x8098b8, trim: white, door: 0xf1f2f2, bay: 1, drop: 2.1, third: [[4.8, 1.3]],
+    windows: [[3.5, 2], [2.9, 1.8]], plants: [9.6],
+  }]],
+  '0057528': [[-7876.98, {
+    wall: 0x767a72, trim: white, door: 0x4a3a36, frame: 0xe4e2da, bay: 1, gable: 1, rise: 0.6, end: 0x767a72, tile: 0x6c6a62,
+    drop: 2.3, third: [[4.2, 1.5]], windows: [[2.9, 1.8], [3, 1.8]], plants: [0.3, 9.2],
+  }]],
+  '0018653': [[-7865.37, {
+    wall: 0xa6acb0, trim: white, door: 0x4c5258, frame: 0x6a7076, lights: 0x343a40, single: 1, wing: -1, eave: 1.2,
+    bay: 1, gable: 1, end: 0xa6acb0, tile: 0x5a5e66, windows: [[3.1, 1.7], [2.8, 1.5]],
+  }]],
+  '0024253': [[-7854.91, {
+    wall: 0xdcb8a0, trim: white, door: 0xded6c8, lights: 0x5a4c44, single: 1, wing: -1, eave: 0.9, bay: 1,
+    tile: 0xd6d2c8, windows: [[2.8, 1.8], [2.4, 1.5]], plants: [0.7, 2.3, 4.2],
+  }]],
+  // A steep slate roof over the garage half and a slate slope over the wing.
+  '0057913': [[-7844.49, {
+    wall: 0xe6e5de, trim: white, door: 0xeeeeea, single: -1, wing: 1, eave: 1.5, hip: -1, steep: true, tile: 0x4a4e5a,
+    windows: [[1.9, 1.7], [2.3, 1.7]], rail: -1, iron: white, plants: [3.8, 5.6, 7.4],
+  }]],
+  '0032026': [[-7835.9, {
+    wall: 0xdfd8c6, trim: white, sash: 0x58698a, door: 0xcfcabe, frame: 0xdfd8c6, single: -1, wing: 1, eave: 1,
+    bay: -1, gable: -1, end: white, tile: 0x5c6068, windows: [[2.5, 1.7], [2.2, 1.7]], plants: [0.3, 5.4, 7.4],
+  }]],
+  // One storey over brick at the corner of Middlefield Drive.
+  '0025230': [[-7826.96, {
+    wall: 0x9cacb8, trim: white, door: 0x9cacb8, garage: false, planter: 0xb07464, hip: true, tile: 0x666a72,
+    windows: [[2.9, 1.6], [2.5, 1.6]], plants: [0.9, 2.4, 3.9],
+  }]],
+  // Eucalyptus Drive, south side, west to east, from the 2016 drive. Each has
+  // two walls, the east one standing forward but at 1415.
+  // 952212122217450, 475913870186683, 1688227381386378, 1359208421139201,
+  // 370201644317731 and 2945057829063436.
+  '0069593': [
+    [-7838.81, box({
+      wall: 0xd6bf9e, trim: 0xf0ead8, door: 0xcdb692, frame: 0x9a987c, apron: 0x9a987c, fascia: white,
+    }, 2.3, 1.5)],
+    [-7842.87, box({
+      wall: 0x9a987c, lower: 0xd6bf9e, trim: 0xf0ead8, door: 0xcdb692, frame: 0x9a987c, hip: true, tile: 0x6a5a50,
+      fascia: 0x564640, quoins: 0xf0ead8, plants: [3.6],
+    }, 2.6, 1.6)],
+  ],
+  '0071480': [
+    [-7827.92, box({
+      wall: 0xd4cac0, lower: 0xe2e2da, trim: white, sash: 0x3c3a3e, door: 0xcec8c0, frame: white, lights: 0x34343a,
+      hip: true, tile: 0x72726e, shelf: 1, plants: [4.3],
+    }, 2.7, 1.5)],
+    [-7832.06, box({
+      wall: 0xe2e2da, trim: white, sash: 0x3c3a3e, door: 0xcec8c0, frame: white, lights: 0x34343a, hip: true,
+      tile: 0x72726e,
+    }, 2.7, 1.5)],
+  ],
+  '0028012': [
+    [-7816.43, box({
+      wall: 0xdfdbd0, trim: white, sash: 0x34343a, door: 0xe8deb8, lights: 0x3c3c44, apron: 0xecebe4,
+      fascia: 0xe6e2d8, plants: [0.4, 4.6],
+    }, 2.5, 1.6)],
+    [-7820.96, box({
+      wall: 0xdfdbd0, trim: white, sash: 0x34343a, door: 0xe8deb8, lights: 0x3c3c44, fascia: 0xe6e2d8,
+      plants: [3.6],
+    }, 2.6, 1.6)],
+  ],
+  '0030922': [
+    [-7804.58, box({
+      wall: 0xdad3c0, lower: 0xb05a50, trim: 0xe6e0d0, sash: white, door: 0xe2dfd2, lights: 0x3c3c48,
+    }, 1.9, 1.8)],
+    [-7807.2, box({
+      wall: 0xdad3c0, lower: 0xb05a50, trim: 0xe6e0d0, sash: white, door: 0xe2dfd2, lights: 0x3c3c48, bay: 1,
+      plants: [0.3, 5.6],
+    }, 3.3, 2.1)],
+  ],
+  // One storey: a two-car garage at the west end, the porch beside it, and
+  // two rooms stepping back behind the trees at the corner.
+  '0019922': [
+    [-7784.85, {
+      wall: 0xcfae86, trim: 0xcfae86, door: 0xcca982, frame: 0xa88a68, storey: 0.8, blank: 0, single: 1, double: true,
+      entry: 0x6a6a64, hip: true, tile: 0x4a4a4e, fascia: 0x3e3a3a, windows: [[1, 1], [1, 1]],
+    }],
+    [-7782.06, box({
+      wall: 0x9a9a92, trim: white, door: 0x9a9a92, storey: 0.8, blank: 0, garage: false, room: [2, 1.5],
+      fascia: 0x3e3a3a,
+    }, 1, 1)],
+    [-7780.22, box({
+      wall: 0xcfae86, trim: white, door: 0xcfae86, storey: 0.8, blank: 0, garage: false, room: [1.1, 1.4],
+      fascia: 0x3e3a3a,
+    }, 1, 1)],
+    [-7783.35, box({
+      wall: 0xcfae86, trim: white, door: 0xcfae86, storey: 0.8, blank: 0, garage: false, room: [1.9, 1.6],
+      fascia: 0x3e3a3a, plants: [1.2, 4.2],
+    }, 1, 1)],
+  ],
+  // Everglade Drive, east side, north to south. 519650349201050, and the plate
+  // 220 beside its garage.
+  '0093614': [[-7988.47, {
+    wall: 0xb6b4b0, lower: 0x8c8a86, trim: 0xe2dcd4, door: 0x98948e, frame: 0x48444a, bay: -1, gables: true,
+    end: 0x84807c, rake: 0x96928e, tile: 0x5c5856, windows: [[2.3, 1.5], [2.9, 1.6]], plants: [4.2, 7.9],
+  }]],
+  '0092425': [[-7991.61, {
+    wall: 0xbcb098, lower: 0xe2e0d6, trim: 0xa89a84, sash: 0x86525a, door: 0xb8a690, frame: 0x86525a, bay: -1,
+    hip: true, tile: 0x746458, fascia: 0x6e4648, rail: 1, iron: 0xa89a84, windows: [[2.9, 1.6], [2.2, 1.7]],
+    plants: [4.3, 8],
+  }]],
+  // Middlefield Drive, west side. Only the north half of 221 is clear, in
+  // 290384789240647 from the Eucalyptus Drive crossing.
+  '0064572': [[-7789.03, {
+    wall: 0xc2c6ac, trim: white, door: white, bay: 1, hip: true, tile: 0x8a888a, apron: 0xe6e8da,
+    windows: [[2, 1.5], [3.1, 1.6]], plants: [8],
+  }]],
 }
 
 // Corner houses with a low wing around two walls. Their flat roof ends at the

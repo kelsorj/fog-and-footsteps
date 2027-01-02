@@ -1090,6 +1090,18 @@ export function shadeUnderpasses(g: CanvasRenderingContext2D, cell?: Detail) {
   g.restore()
 }
 
+// Center and reach of each junction, then whether two lines mark it.
+// Mapillary 478772503451663 and 544688966525327, 492017272213345,
+// 199640851805449, 1822707098139359 and 3993605204204424.
+const middlefieldSchool: [number, number, number, boolean?][] = [
+  [-7767.6, 5632.6, 12], // Eucalyptus and Middlefield
+  [-7843.8, 5617.8, 1], // Riverton at Eucalyptus
+  [-7919.5, 5589.4, 1], // Springfield at Eucalyptus
+  [-7818.2, 5754.1, 1], // Middlefield at Lake Merced
+  [-7820.9, 5769.2, 1], // Lake Merced at Middlefield
+  [-7826, 5740, 1, true], // Gellert at Middlefield
+]
+
 export function paintCrossings(g: CanvasRenderingContext2D, cell?: Detail) {
   if (!cell) return
   g.save()
@@ -1134,6 +1146,19 @@ export function paintCrossings(g: CanvasRenderingContext2D, cell?: Detail) {
       g.fillStyle = '#eabb56'
       const bars = Math.max(2, Math.round(length / 1.85))
       for (let i=0; i<bars; i++) g.fillRect(0.75+i*(length-2.14)/(bars-1), -1.5, 0.64, 3)
+      g.restore()
+      continue
+    }
+    // Yellow crossings by the school on Middlefield. Two lines cross Gellert
+    // and broad bars every other arm.
+    const school = middlefieldSchool.find(([a, b, r]) => Math.hypot(centerX - a, centerZ - b) < r)
+    if (school) {
+      g.fillStyle = '#eabb56'
+      if (school[3]) for (const y of [-1.5, 1.3]) g.fillRect(0.14, y, length - 0.28, 0.2)
+      else {
+        const bars = Math.round(length / 1.2)
+        for (let i = 0; i < bars; i++) g.fillRect((i + 0.5) * length / bars - 0.3, -1.5, 0.6, 3)
+      }
       g.restore()
       continue
     }
