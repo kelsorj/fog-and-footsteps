@@ -18,6 +18,8 @@ const butterQuoin = '0082576'
 const creamModerne = '0090292'
 const greenHipBoug = '0094661'
 const tealBeach = '0104829'
+const caramelArch = '0107745'
+const slateGable = '0131081'
 
 const lots = new Map<string, LotMeta>([
   [beachBeige, { anchor: -9328, count: 17, base: 7.88, top: 14.04 }],
@@ -29,6 +31,8 @@ const lots = new Map<string, LotMeta>([
   [creamModerne, { anchor: -9299.34, count: 4, base: 10.93, top: 16.89 }],
   [greenHipBoug, { anchor: -9298.57, count: 4, base: 11.04, top: 16.86 }],
   [tealBeach, { anchor: -9353.56, count: 10, base: 7.74, top: 13.64 }],
+  [caramelArch, { anchor: -9290.55, count: 4, base: 11.17, top: 17.29 }],
+  [slateGable, { anchor: -9270.38, count: 10, base: 10.48, top: 16.41 }],
 ])
 
 export const sunsetBatch03001Site = (id: string) => lots.has(id)
@@ -370,6 +374,81 @@ function buildTealBeach(b: Batch, lot: Building, parts: Part[], near: boolean) {
   rightBay.face('flat', white, rightBay.len * 0.14, floor, 2.65, 2.18, 0.05)
 }
 
+
+function buildCaramelArch(b: Batch, lot: Building, parts: Part[], near: boolean) {
+  const p = lot.p
+  // East-facing street front (48th Ave): e2 (p[2]->p[3], len 7.71), looking west: u=0 south/left, u=L north/right
+  const front = new Wall(b, ...p[2], ...p[3])
+  const floor = b.at(...point(front, front.len / 2, 0))
+  const lo = Math.min(lot.base - 0.6, floor - 0.4)
+  const eave = lot.top
+  const caramel = 0xbe9069
+  const shade = 0x9c7250
+  const darkWood = 0x4f3524
+  const darkRecess = 0x1e1916
+
+  shell(b, parts, p, lo, eave, caramel, shade)
+  const L = front.len
+  // Twin tall side pilaster/chimney towers flanking the central front gable
+  front.ledge(caramel, L * 0.1, eave + 0.45, 1.05, 1.15, 0.56, 0.28)
+  front.ledge(shade, L * 0.1, eave + 1.06, 1.12, 0.12, 0.62, 0.31)
+  front.ledge(caramel, L * 0.9, eave + 0.45, 1.05, 1.15, 0.56, 0.28)
+  front.ledge(shade, L * 0.9, eave + 1.06, 1.12, 0.12, 0.62, 0.31)
+  // Central projecting upper front gable
+  const gH = eave - (floor + 2.45)
+  front.ledge(caramel, L * 0.5, floor + 2.45 + gH / 2, L * 0.68, gH, 0.52, 0.26)
+  front.ledge(caramel, L * 0.5, eave + 0.35, L * 0.68, 0.7, 0.52, 0.26)
+  front.ledge(caramel, L * 0.5, eave + 0.85, L * 0.44, 0.46, 0.52, 0.26)
+  front.ledge(caramel, L * 0.5, eave + 1.2, L * 0.2, 0.3, 0.52, 0.26)
+  lot.top = Math.max(lot.top, eave + 1.35)
+  if (!near) return
+
+  // Large central 3-part brown-trimmed arched upper window
+  windowPane(front, L * 0.5, floor + 2.95, 2.75, 1.95, 3, 0.53, darkWood)
+  // Lower dark recessed garage opening + small left arched side window
+  front.face('flat', darkRecess, L * 0.28, floor, 3.05, 2.18, 0.05)
+  windowPane(front, L * 0.18, floor + 1.05, 0.62, 0.92, 1, 0.06, darkWood)
+}
+
+function buildSlateGable(b: Batch, lot: Building, parts: Part[], near: boolean) {
+  const p = lot.p
+  // East-facing street front (48th Ave): e0 (p[0]->p[1], len 5.39), looking west: u=0 south/left, u=L north/right
+  const front = new Wall(b, ...p[0], ...p[1])
+  const floor = b.at(...point(front, front.len / 2, 0))
+  const lo = Math.min(lot.base - 0.6, floor - 0.4)
+  const eave = lot.top
+  const slate = 0x6b7b8f
+  const shade = 0x526174
+  const white = 0xf0f2f4
+  const roofBrown = 0x685042
+  const darkRecess = 0x1a1e24
+
+  shell(b, parts, p, lo, eave, slate, shade)
+  const L = front.len
+  // Left projecting front gable with white trim & louvered attic vent
+  front.ledge(slate, L * 0.32, eave + 0.3, L * 0.56, 0.6, 0.36, 0.18)
+  front.ledge(slate, L * 0.32, eave + 0.78, L * 0.36, 0.42, 0.36, 0.18)
+  front.ledge(slate, L * 0.32, eave + 1.12, L * 0.16, 0.28, 0.36, 0.18)
+  front.ledge(white, L * 0.32, eave + 0.04, L * 0.6, 0.1, 0.4, 0.2)
+  // Right bay brown shingle roof slope
+  front.ledge(roofBrown, L * 0.78, eave + 0.32, L * 0.44, 0.66, 0.56, 0.1)
+  lot.top = Math.max(lot.top, eave + 1.26)
+  if (!near) return
+
+  // Attic louvered vent
+  front.face('flat', white, L * 0.28, eave + 0.4, 0.36, 0.48, 0.37)
+  // Left upper tall white-trimmed window & dark recessed arched entry below
+  windowPane(front, L * 0.32, floor + 2.85, 1.55, 1.82, 1, 0.06, white)
+  front.face('flat', darkRecess, L * 0.16, floor, 1.45, 2.22, 0.05)
+
+  // Right upper white-trimmed 2-pane window & white-striped slate garage door below
+  windowPane(front, L * 0.78, floor + 3.0, 1.35, 1.42, 2, 0.06, white)
+  front.face('flat', white, L * 0.56, floor, 2.15, 2.15, 0.045)
+  for (const gy of [floor + 0.48, floor + 0.96, floor + 1.44, floor + 1.88]) {
+    front.face('flat', slate, L * 0.56 + 0.1, gy, 1.95, 0.22, 0.06)
+  }
+}
+
 export function sunsetBatch03001(b: Batch, lot: Building, near: boolean) {
   const meta = lots.get(lot.id)
   if (!meta || lot.p[0][0] !== meta.anchor || lot.p.length !== meta.count) return
@@ -383,6 +462,8 @@ export function sunsetBatch03001(b: Batch, lot: Building, near: boolean) {
   else if (lot.id === creamModerne) buildCreamModerne(b, lot, parts, near)
   else if (lot.id === greenHipBoug) buildGreenHipBoug(b, lot, parts, near)
   else if (lot.id === tealBeach) buildTealBeach(b, lot, parts, near)
+  else if (lot.id === caramelArch) buildCaramelArch(b, lot, parts, near)
+  else if (lot.id === slateGable) buildSlateGable(b, lot, parts, near)
   lot.top = Math.max(lot.top, ...parts.map(part => part.top))
   return recordProfile(lot, parts)
 }
