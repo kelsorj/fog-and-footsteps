@@ -20,6 +20,9 @@ const greenHipBoug = '0094661'
 const tealBeach = '0104829'
 const caramelArch = '0107745'
 const slateGable = '0131081'
+const creamHip = '0142756'
+const redShutters = '0144210'
+const peachDeco = '0148553'
 
 const lots = new Map<string, LotMeta>([
   [beachBeige, { anchor: -9328, count: 17, base: 7.88, top: 14.04 }],
@@ -33,6 +36,9 @@ const lots = new Map<string, LotMeta>([
   [tealBeach, { anchor: -9353.56, count: 10, base: 7.74, top: 13.64 }],
   [caramelArch, { anchor: -9290.55, count: 4, base: 11.17, top: 17.29 }],
   [slateGable, { anchor: -9270.38, count: 10, base: 10.48, top: 16.41 }],
+  [creamHip, { anchor: -9280.98, count: 8, base: 10.57, top: 16.26 }],
+  [redShutters, { anchor: -9295.03, count: 4, base: 10.8, top: 16.73 }],
+  [peachDeco, { anchor: -9292.36, count: 6, base: 11.41, top: 17.31 }],
 ])
 
 export const sunsetBatch03001Site = (id: string) => lots.has(id)
@@ -449,6 +455,111 @@ function buildSlateGable(b: Batch, lot: Building, parts: Part[], near: boolean) 
   }
 }
 
+
+function buildCreamHip(b: Batch, lot: Building, parts: Part[], near: boolean) {
+  const p = lot.p
+  // East-facing street front (48th Ave): e6 (p[6]->p[7], len 7.54), looking west: u=0 south/left, u=L north/right
+  const front = new Wall(b, ...p[6], ...p[7])
+  const floor = b.at(...point(front, front.len / 2, 0))
+  const lo = Math.min(lot.base - 0.6, floor - 0.4)
+  const eave = lot.top
+  const cream = 0xe3e1cf
+  const shade = 0xc5c3b1
+  const roofChar = 0x4b514a
+  const slateGarage = 0x4a5763
+  const white = 0xf2f1eb
+  const darkEntry = 0x1f2224
+
+  shell(b, parts, p, lo, eave, cream, shade)
+  const L = front.len
+  // Shingle hip roof cap
+  front.ledge(roofChar, L / 2, eave + 0.36, L - 0.1, 0.72, 0.75, 0.1)
+  front.ledge(roofChar, L / 2, eave + 0.92, L * 0.62, 0.42, 0.6, 0.1)
+  lot.top = Math.max(lot.top, eave + 1.13)
+  if (!near) return
+
+  // Left upper tall white-trimmed window & dark recessed entry
+  windowPane(front, L * 0.25, floor + 2.9, 1.5, 1.72, 2, 0.06, white)
+  front.face('flat', darkEntry, L * 0.14, floor, 1.45, 2.22, 0.05)
+
+  // Right upper 2-pane window & slate-grey paneled garage door
+  windowPane(front, L * 0.74, floor + 3.0, 1.65, 1.42, 2, 0.06, white)
+  front.face('flat', slateGarage, L * 0.54, floor, 2.75, 2.18, 0.05)
+  for (const gy of [floor + 0.54, floor + 1.08, floor + 1.62]) {
+    front.face('flat', 0x3b4752, L * 0.58, gy, 2.55, 0.05, 0.062)
+  }
+}
+
+function buildRedShutters(b: Batch, lot: Building, parts: Part[], near: boolean) {
+  const p = lot.p
+  // East-facing street front (48th Ave): e2 (p[2]->p[3], len 7.47), looking west: u=0 south/left, u=L north/right
+  const front = new Wall(b, ...p[2], ...p[3])
+  const floor = b.at(...point(front, front.len / 2, 0))
+  const lo = Math.min(lot.base - 0.6, floor - 0.4)
+  const eave = lot.top
+  const cream = 0xe3dec1
+  const shade = 0xc5c0a4
+  const red = 0xa63030
+  const garageCream = 0xcfc9ac
+
+  shell(b, parts, p, lo, eave, cream, shade)
+  const L = front.len
+  front.ledge(shade, L / 2, eave + 0.08, L + 0.14, 0.2, 0.26, 0.13)
+  // Left projecting horizontal-clapboard upper bay
+  const bayH = eave - (floor + 2.45) + 0.16
+  front.ledge(cream, L * 0.26, floor + 2.45 + bayH / 2, L * 0.5, bayH, 0.48, 0.24)
+  lot.top = Math.max(lot.top, eave + 0.18)
+  if (!near) return
+
+  // Horizontal siding lines on left projecting upper bay
+  for (let y = floor + 2.65; y < eave - 0.1; y += 0.34) {
+    front.face('flat', shade, L * 0.02, y, L * 0.48, 0.035, 0.49)
+  }
+  windowPane(front, L * 0.26, floor + 2.95, 2.05, 1.58, 2, 0.49, 0x6e2424)
+  front.face('flat', shade, L * 0.08, floor, 2.75, 2.18, 0.045)
+  front.face('flat', garageCream, L * 0.08 + 0.1, floor + 0.04, 2.55, 2.08, 0.058)
+
+  // Right upper window flanked by crimson-red shutters & dark gated lower window
+  windowPane(front, L * 0.74, floor + 3.05, 1.65, 1.48, 2, 0.06, 0x6e2424)
+  front.face('flat', red, L * 0.56, floor + 3.02, 0.46, 1.54, 0.07)
+  front.face('flat', red, L * 0.85, floor + 3.02, 0.46, 1.54, 0.07)
+  front.face('flat', 0x2a2e33, L * 0.56, floor + 0.4, 2.35, 1.65, 0.05)
+}
+
+function buildPeachDeco(b: Batch, lot: Building, parts: Part[], near: boolean) {
+  const p = lot.p
+  // East-facing street front (48th Ave): e2 (p[2]->p[3], len 5.73), looking west: u=0 south/left, u=L north/right
+  const front = new Wall(b, ...p[2], ...p[3])
+  const floor = b.at(...point(front, front.len / 2, 0))
+  const lo = Math.min(lot.base - 0.6, floor - 0.4)
+  const eave = lot.top
+  const peach = 0xd2b59e
+  const shade = 0xb3967f
+  const navy = 0x28323e
+  const white = 0xf2f0eb
+  const garageBrown = 0x9e634c
+  const darkEntry = 0x1e2024
+
+  shell(b, parts, p, lo, eave, peach, shade)
+  const L = front.len
+  front.ledge(shade, L / 2, eave + 0.08, L + 0.14, 0.18, 0.24, 0.12)
+  lot.top = Math.max(lot.top, eave + 0.17)
+  if (!near) return
+
+  // Left: navy brow hood, wide white-trimmed 3-pane window, terracotta horizontal-glass garage
+  front.ledge(navy, L * 0.28, floor + 4.72, 2.35, 0.16, 0.28, 0.14)
+  windowPane(front, L * 0.28, floor + 2.88, 2.05, 1.68, 3, 0.06, white)
+  front.face('flat', garageBrown, L * 0.06, floor, 2.55, 2.18, 0.05)
+  for (const gy of [floor + 0.56, floor + 1.12, floor + 1.66]) {
+    front.face('flat', 0x2c2e32, L * 0.1, gy, 2.35, 0.2, 0.064)
+  }
+
+  // Right: navy brow hood, white-trimmed 2-pane window, dark recessed entry
+  front.ledge(navy, L * 0.78, floor + 4.72, 1.85, 0.16, 0.28, 0.14)
+  windowPane(front, L * 0.78, floor + 3.05, 1.55, 1.42, 2, 0.06, white)
+  front.face('flat', darkEntry, L * 0.64, floor, 1.42, 2.2, 0.05)
+}
+
 export function sunsetBatch03001(b: Batch, lot: Building, near: boolean) {
   const meta = lots.get(lot.id)
   if (!meta || lot.p[0][0] !== meta.anchor || lot.p.length !== meta.count) return
@@ -464,6 +575,9 @@ export function sunsetBatch03001(b: Batch, lot: Building, near: boolean) {
   else if (lot.id === tealBeach) buildTealBeach(b, lot, parts, near)
   else if (lot.id === caramelArch) buildCaramelArch(b, lot, parts, near)
   else if (lot.id === slateGable) buildSlateGable(b, lot, parts, near)
+  else if (lot.id === creamHip) buildCreamHip(b, lot, parts, near)
+  else if (lot.id === redShutters) buildRedShutters(b, lot, parts, near)
+  else if (lot.id === peachDeco) buildPeachDeco(b, lot, parts, near)
   lot.top = Math.max(lot.top, ...parts.map(part => part.top))
   return recordProfile(lot, parts)
 }
