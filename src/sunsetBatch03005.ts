@@ -32,6 +32,10 @@ const skyBlueGableRow = '0135017'
 const mustardModernRow = '0135394'
 const creamHipRow = '0136497'
 const powderBlueHipRow = '0136701'
+const greigeShutter48th = '0136818'
+const oliveMaroon48th = '0136857'
+const lavenderShutter48th = '0136949'
+const warmTaupeHip48th = '0138311'
 
 const lots = new Map<string, LotMeta>([
   [sageShutterBox, { anchor: -9344.68, count: 4, base: 8.71, top: 14.16 }],
@@ -57,6 +61,10 @@ const lots = new Map<string, LotMeta>([
   [mustardModernRow, { anchor: -9368.33, count: 8, base: 7.92, top: 17.79 }],
   [creamHipRow, { anchor: -9357.28, count: 8, base: 8.1, top: 14.3 }],
   [powderBlueHipRow, { anchor: -9349.82, count: 8, base: 8.3, top: 14.2 }],
+  [greigeShutter48th, { anchor: -9331.26, count: 8, base: 9.5, top: 15.01 }],
+  [oliveMaroon48th, { anchor: -9320.6, count: 8, base: 9.41, top: 14.98 }],
+  [lavenderShutter48th, { anchor: -9329.14, count: 8, base: 9.34, top: 14.89 }],
+  [warmTaupeHip48th, { anchor: -9332.93, count: 8, base: 9.26, top: 14.77 }],
 ])
 
 export const sunsetBatch03005Site = (id: string) => lots.has(id)
@@ -984,6 +992,156 @@ function buildPowderBlueHipRow(b: Batch, lot: Building, parts: Part[], near: boo
   rightWing.ledge(powderBlue, rightWing.len * 0.5, floor + 0.78, rightWing.len * 0.94, 1.56, 1.25, 0.62)
 }
 
+function buildGreigeShutter48th(b: Batch, lot: Building, parts: Part[], near: boolean) {
+  const p = lot.p
+  // East-facing 48th Ave front: e6 (p[6]->p[7], len 7.47)
+  // Looking west: u=0 is left (south), u=L is right (north)
+  const front = new Wall(b, ...p[6], ...p[7])
+  const floor = b.at(...point(front, front.len / 2, 0))
+  const lo = Math.min(lot.base - 0.6, floor - 0.4)
+  const eave = lot.top
+  const greige = 0xb2aea5
+  const shade = 0x949087
+  const white = 0xe8e8e4
+  const roof = 0x5e5b55
+  const darkEntry = 0x222222
+
+  shell(b, parts, p, lo, eave, greige, shade)
+  const L = front.len
+  front.ledge(roof, L * 0.24, eave + 0.12, L * 0.5, 0.26, 0.26, 0.13)
+  const bayH = eave - (floor + 2.45)
+  front.ledge(greige, L * 0.74, floor + 2.45 + bayH / 2, L * 0.52, bayH, 0.48, 0.24)
+  front.ledge(shade, L * 0.74, floor + 2.34, L * 0.5, 0.18, 0.44, 0.22)
+  front.ledge(roof, L * 0.74, eave + 0.2, L * 0.52, 0.4, 0.5, 0.25)
+  front.ledge(roof, L * 0.74, eave + 0.5, L * 0.34, 0.24, 0.46, 0.23)
+  lot.top = Math.max(lot.top, eave + 0.65)
+  if (!near) return
+
+  for (let y = floor + 2.5; y < eave - 0.1; y += 0.32) {
+    front.face('flat', shade, 0, y, L * 0.48, 0.03, 0.025)
+  }
+  windowPane(front, L * 0.24, floor + 2.95, 1.55, 1.52, 2, 0.06, white)
+  front.face('flat', shade, L * 0.06, floor, 2.55, 2.12, 0.045)
+  for (const gy of [floor + 0.5, floor + 1.0, floor + 1.5]) {
+    front.face('flat', greige, L * 0.06 + 0.12, gy, 2.31, 0.05, 0.06)
+  }
+
+  windowPane(front, L * 0.74, floor + 2.95, 1.38, 1.52, 2, 0.5, white)
+  front.face('flat', shade, L * 0.74 - 1.04, floor + 2.95, 0.3, 1.52, 0.495)
+  front.face('flat', shade, L * 0.74 + 0.74, floor + 2.95, 0.3, 1.52, 0.495)
+  front.face('flat', darkEntry, L * 0.63, floor, 1.32, 2.08, 0.05)
+}
+
+function buildOliveMaroon48th(b: Batch, lot: Building, parts: Part[], near: boolean) {
+  const p = lot.p
+  // East-facing 48th Ave front: e0 (p[0]->p[1], len 7.35)
+  // Looking west: u=0 is left (south), u=L is right (north)
+  const front = new Wall(b, ...p[0], ...p[1])
+  const floor = b.at(...point(front, front.len / 2, 0))
+  const lo = Math.min(lot.base - 0.6, floor - 0.4)
+  const eave = lot.top
+  const olive = 0x465249
+  const shade = 0x343d36
+  const white = 0xe2e4e4
+  const maroon = 0x6c4246
+  const roof = 0x524640
+  const darkEntry = 0x161816
+
+  shell(b, parts, p, lo, eave, olive, shade)
+  const L = front.len
+  front.ledge(roof, L * 0.24, eave + 0.12, L * 0.5, 0.26, 0.26, 0.13)
+  const bayH = eave - (floor + 2.45)
+  front.ledge(olive, L * 0.74, floor + 2.45 + bayH / 2, L * 0.52, bayH, 0.48, 0.24)
+  front.ledge(shade, L * 0.74, floor + 2.34, L * 0.5, 0.18, 0.44, 0.22)
+  front.ledge(roof, L * 0.74, eave + 0.2, L * 0.52, 0.4, 0.5, 0.25)
+  front.ledge(roof, L * 0.74, eave + 0.5, L * 0.34, 0.24, 0.46, 0.23)
+  lot.top = Math.max(lot.top, eave + 0.65)
+  if (!near) return
+
+  windowPane(front, L * 0.24, floor + 2.95, 1.55, 1.52, 2, 0.06, white)
+  front.face('flat', maroon, L * 0.06, floor, 2.55, 2.12, 0.05)
+  front.face('flat', shade, L * 0.06 + 1.25, floor + 0.04, 0.05, 2.04, 0.062)
+
+  windowPane(front, L * 0.74, floor + 2.95, 1.38, 1.52, 2, 0.5, white)
+  front.face('flat', darkEntry, L * 0.63, floor, 1.32, 2.08, 0.05)
+}
+
+function buildLavenderShutter48th(b: Batch, lot: Building, parts: Part[], near: boolean) {
+  const p = lot.p
+  // East-facing 48th Ave front: e6 (p[6]->p[7], len 7.47)
+  // Looking west: u=0 is left (south), u=L is right (north)
+  const front = new Wall(b, ...p[6], ...p[7])
+  const floor = b.at(...point(front, front.len / 2, 0))
+  const lo = Math.min(lot.base - 0.6, floor - 0.4)
+  const eave = lot.top
+  const lav = 0xb2bac8
+  const shade = 0x9099a8
+  const shutter = 0x6a7688
+  const white = 0xe4e8ec
+  const roof = 0x564e48
+  const darkEntry = 0x1a1e24
+
+  shell(b, parts, p, lo, eave, lav, shade)
+  const L = front.len
+  front.ledge(roof, L * 0.24, eave + 0.12, L * 0.5, 0.26, 0.26, 0.13)
+  const bayH = eave - (floor + 2.45)
+  front.ledge(lav, L * 0.74, floor + 2.45 + bayH / 2, L * 0.52, bayH, 0.48, 0.24)
+  front.ledge(shade, L * 0.74, floor + 2.34, L * 0.5, 0.18, 0.44, 0.22)
+  front.ledge(lav, L * 0.74, eave + 0.24, L * 0.46, 0.48, 0.46, 0.23)
+  front.ledge(lav, L * 0.74, eave + 0.62, L * 0.3, 0.34, 0.46, 0.23)
+  front.ledge(lav, L * 0.74, eave + 0.9, L * 0.14, 0.22, 0.46, 0.23)
+  lot.top = Math.max(lot.top, eave + 1.05)
+  if (!near) return
+
+  windowPane(front, L * 0.24, floor + 2.95, 1.72, 1.52, 3, 0.06, white)
+  front.face('flat', shutter, L * 0.24 - 1.18, floor + 2.95, 0.3, 1.52, 0.055)
+  front.face('flat', shutter, L * 0.24 + 0.88, floor + 2.95, 0.3, 1.52, 0.055)
+  front.face('flat', shutter, L * 0.06, floor, 2.55, 2.12, 0.045)
+  for (const gy of [floor + 0.48, floor + 0.96, floor + 1.44, floor + 1.9]) {
+    front.face('flat', white, L * 0.06 + 0.1, gy, 2.35, 0.045, 0.062)
+  }
+
+  windowPane(front, L * 0.74, floor + 2.95, 1.38, 1.52, 2, 0.5, white)
+  front.face('flat', shutter, L * 0.74 - 1.04, floor + 2.95, 0.3, 1.52, 0.495)
+  front.face('flat', shutter, L * 0.74 + 0.74, floor + 2.95, 0.3, 1.52, 0.495)
+  front.face('flat', darkEntry, L * 0.63, floor, 1.32, 2.08, 0.05)
+}
+
+function buildWarmTaupeHip48th(b: Batch, lot: Building, parts: Part[], near: boolean) {
+  const p = lot.p
+  // East-facing 48th Ave front: e6 (p[6]->p[7], len 7.47)
+  // Looking west: u=0 is left (south), u=L is right (north)
+  const front = new Wall(b, ...p[6], ...p[7])
+  const floor = b.at(...point(front, front.len / 2, 0))
+  const lo = Math.min(lot.base - 0.6, floor - 0.4)
+  const eave = lot.top
+  const taupe = 0x9e9a92
+  const shade = 0x827e76
+  const white = 0xe6e6e2
+  const roof = 0x554c46
+  const darkGarage = 0x323438
+
+  shell(b, parts, p, lo, eave, taupe, shade)
+  const L = front.len
+  front.ledge(roof, L * 0.24, eave + 0.12, L * 0.5, 0.26, 0.26, 0.13)
+  const bayH = eave - (floor + 2.45)
+  front.ledge(taupe, L * 0.74, floor + 2.45 + bayH / 2, L * 0.52, bayH, 0.48, 0.24)
+  front.ledge(shade, L * 0.74, floor + 2.34, L * 0.5, 0.18, 0.44, 0.22)
+  front.ledge(roof, L * 0.74, eave + 0.2, L * 0.52, 0.4, 0.5, 0.25)
+  front.ledge(roof, L * 0.74, eave + 0.5, L * 0.34, 0.24, 0.46, 0.23)
+  lot.top = Math.max(lot.top, eave + 0.65)
+  if (!near) return
+
+  windowPane(front, L * 0.24, floor + 2.95, 1.55, 1.52, 2, 0.06, white)
+  front.face('flat', darkGarage, L * 0.06, floor, 2.55, 2.12, 0.045)
+  for (const gy of [floor + 0.48, floor + 0.96, floor + 1.44, floor + 1.9]) {
+    front.face('flat', white, L * 0.06 + 0.1, gy, 2.35, 0.045, 0.062)
+  }
+
+  windowPane(front, L * 0.74, floor + 2.95, 1.38, 1.52, 2, 0.5, white)
+  front.face('flat', darkGarage, L * 0.63, floor, 1.32, 2.08, 0.05)
+}
+
 export function sunsetBatch03005(b: Batch, lot: Building, near: boolean) {
   const meta = lots.get(lot.id)
   if (!meta || lot.p[0][0] !== meta.anchor || lot.p.length !== meta.count) return
@@ -1011,6 +1169,10 @@ export function sunsetBatch03005(b: Batch, lot: Building, near: boolean) {
   else if (lot.id === mustardModernRow) buildMustardModernRow(b, lot, parts, near)
   else if (lot.id === creamHipRow) buildCreamHipRow(b, lot, parts, near)
   else if (lot.id === powderBlueHipRow) buildPowderBlueHipRow(b, lot, parts, near)
+  else if (lot.id === greigeShutter48th) buildGreigeShutter48th(b, lot, parts, near)
+  else if (lot.id === oliveMaroon48th) buildOliveMaroon48th(b, lot, parts, near)
+  else if (lot.id === lavenderShutter48th) buildLavenderShutter48th(b, lot, parts, near)
+  else if (lot.id === warmTaupeHip48th) buildWarmTaupeHip48th(b, lot, parts, near)
   lot.top = Math.max(lot.top, ...parts.map(part => part.top))
   return recordProfile(lot, parts)
 }
