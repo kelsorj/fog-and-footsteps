@@ -280,7 +280,7 @@ export type RowFront = {
   storey?: number
   // Window frames where they differ from the trim.
   sash?: number
-  // Blocks of this colour up both edges of the upper wall, or of its bay alone.
+  // Blocks of this colour up both edges of the upper wall, or of its bay or jut alone.
   quoins?: number
   // A boarded balcony front in this colour across the house under the
   // upper windows, with slim posts up to the eave.
@@ -337,8 +337,9 @@ export type RowFront = {
   pitch?: number
   // A drawn blind in this colour behind the upper windows.
   blind?: number
-  // The side of this taller part over a low roof past its first corner: how
-  // deep it is and how far down it shows.
+  // The side of this taller part over a low roof past its first corner, or
+  // with a negative depth past its last: how deep it is and how far down it
+  // shows.
   flank?: [number, number]
   // A gabled roof from one point along the wall to another, this deep and
   // high, its eave so far below the roof line. The ridge runs back from the
@@ -385,6 +386,20 @@ export type RowFront = {
   // height, how far the face stands out, colour, and how deep the piece is
   // where it does not reach back to the wall.
   slabs?: [number, number, number, number, number, number, number?][]
+  // Roofs that slope on all four sides to a flat top: start, end, the eave
+  // below the roof line, the rise, how far the slopes lean in, and how far the
+  // eave stands before and behind the wall. The side named last, -1 or 1, is
+  // upright against a taller part.
+  mansards?: [number, number, number, number, number, number, number, Side?][]
+  // Round and oval ornaments: centre, its height over the roof line, half the
+  // width, half the height, how far out, colour and the colour of the rim.
+  discs?: [number, number, number, number, number, number, number?][]
+  // Grooves between upright boards: start, end, spacing, colour, foot below the
+  // roof line, height and how far out.
+  battens?: [number, number, number, number, number, number, number][]
+  // Raking posts and timbers: one end and its depth below the roof line, the
+  // other end and its depth, how far out, colour and thickness.
+  struts?: [number, number, number, number, number, number, number][]
   // The upper floor is the face of a barn roof: centre, half its width at the
   // floor and at the break, height of the break above the floor, and of the
   // ridge above the roof line.
@@ -1191,6 +1206,9 @@ export function rowFront(w: Wall, base: number, roofline: number, near: boolean,
   // How far the upper wall stands out at one place.
   const outAt = (u: number) => (s.jut && u > s.jut[0] && u < s.jut[1]) || (s.gambrel && Math.abs(u - s.gambrel[0]) < s.gambrel[1])
     ? 0.35 : depth(sideOf(u))
+  // The eave stands lower over a low part of the wall.
+  const eaveAt = (u: number) =>
+    top - (s.cut && !s.inset && (s.cut[0] < 0 ? u < -s.cut[0] : u > w.len - s.cut[0]) ? s.cut[1] : 0)
   const gable = (start: number, width: number, out: number, rise: number, top: number) => {
     const o = out + 0.3, mid = start + width / 2
     const l = w.pt(start - 0.14, top, o), r = w.pt(start + width + 0.14, top, o), peak = w.pt(mid, top + rise, o)
@@ -1308,8 +1326,13 @@ export function rowFront(w: Wall, base: number, roofline: number, near: boolean,
     if (s.bay) w.face('flat', s.belt[0], s.bay < 0 || s.solo ? 0 : half, floor - 0.02, half, s.belt[1], depth(s.bay) + 0.012)
   }
   if (near) for (const [from, length, step, paint] of s.joints ?? [])
-    for (let h = top - step; h > base; h -= step)
+    for (let h = top - step; h > base; h -= step) {
+      // Under the roof of a low room the boards end at its eave.
+      if ((s.slope || (s.cut && Math.abs(s.cut[0]) > w.len)) && h > eaveAt(from + length / 2)) continue
       w.face('flat', paint, from, h, length, 0.035, 0.02 + (s.jut && h > floor ? outAt(from + length / 2) : 0))
+    }
+  if (near) for (const [from, to, step, paint, foot, high, out] of s.battens ?? [])
+    for (let u = from + step / 2; u < to; u += step) w.face('flat', paint, u - 0.02, top - foot, 0.04, high, out)
   if (near) for (const [from, to, out, height] of s.hedges ?? []) {
     const count = Math.max(1, Math.round((to - from) / 1.2)), width = (to - from) / count
     for (let j = 0; j < count; j++) {
@@ -1372,9 +1395,6 @@ export function rowFront(w: Wall, base: number, roofline: number, near: boolean,
     w.ledge(fascia, (l + r) / 2, top - 0.03, r - l, 0.05, o, o / 2)
   }
   for (const at of s.brows ?? []) gable(at - 0.65, 1.3, 0.14, 0.48, top + 0.06)
-  // The eave stands lower over a low part of the wall.
-  const eaveAt = (u: number) =>
-    top - (s.cut && !s.inset && (s.cut[0] < 0 ? u < -s.cut[0] : u > w.len - s.cut[0]) ? s.cut[1] : 0)
   if (s.peak) gable(s.peak[0] - s.peak[1] / 2, s.peak[1], outAt(s.peak[0]), s.peak[2], eaveAt(s.peak[0]))
   if (s.saddle) {
     const [from, to, deep, rise, fall, along = false] = s.saddle
@@ -1382,7 +1402,23 @@ export function rowFront(w: Wall, base: number, roofline: number, near: boolean,
     if (!along) for (const u of [from - 0.08, to + 0.08])
       w.b.rod(s.rake ?? s.trim, w.pt(u, top - fall, 0.32), w.pt((from + to) / 2, top - fall + rise, 0.32), 0.14)
   }
-  if (s.flank) w.b.quad('flat', s.wall, w.pt(0, top - s.flank[1], -s.flank[0]), w.pt(0, top - s.flank[1], 0), w.pt(0, top, 0), w.pt(0, top, -s.flank[0]))
+  if (s.flank) {
+    const [deep, fell] = s.flank
+    if (deep > 0) w.b.quad('flat', s.wall, w.pt(0, top - fell, -deep), w.pt(0, top - fell, 0), w.pt(0, top, 0), w.pt(0, top, -deep))
+    else w.b.quad('flat', s.wall, w.pt(w.len, top - fell, 0), w.pt(w.len, top - fell, deep), w.pt(w.len, top, deep), w.pt(w.len, top, 0))
+  }
+  for (const [from, to, fall, rise, lean, out, deep, square] of s.mansards ?? []) {
+    const lo = top - fall, hi = lo + rise, x = Math.min(lean, (to - from) / 2), z = Math.min(lean, (out + deep) / 2)
+    const [l, r] = [square === -1 ? from : from + x, square === 1 ? to : to - x]
+    const eave = [w.pt(from, lo, out), w.pt(to, lo, out), w.pt(to, lo, -deep), w.pt(from, lo, -deep)]
+    const head = [w.pt(l, hi, out - z), w.pt(r, hi, out - z), w.pt(r, hi, z - deep), w.pt(l, hi, z - deep)]
+    for (let j = 0; j < 4; j++) w.b.quad('flat', tile, eave[j], eave[(j + 1) % 4], head[(j + 1) % 4], head[j])
+    w.b.quad('flat', tile, head[0], head[1], head[2], head[3])
+    w.b.quad('flat', fascia, eave[3], eave[2], eave[1], eave[0])
+    w.ledge(fascia, (from + to) / 2, lo, to - from + 0.06, 0.14, 0.12, out)
+    for (const [u, side] of [[from, -1], [to, 1]]) if (square !== side)
+      w.b.rod(fascia, w.pt(u, lo, out), w.pt(u, lo, -deep), 0.14, 'matte', 'box')
+  }
   for (const [at, width, rise] of s.arches ?? []) {
     // A round head belongs to a dormer, a shallow one to a low wall.
     const round = rise > width * 0.3, out = outAt(at) + 0.24, back = round ? -2.2 : out - 0.4, top = eaveAt(at)
@@ -1664,11 +1700,19 @@ export function rowFront(w: Wall, base: number, roofline: number, near: boolean,
       for (let h = floor + s.courses[0]; h < head - 0.1; h += s.courses[0]) {
         const l = s.solo && !cut ? begin : cut < 0 ? start + long : start
         const width = s.solo && !cut ? finish - begin : half - (cut && !s.inset ? long : 0)
-        if (width > 0.2) w.face('flat', s.courses[1], l, h, width, 0.022, out + 0.012)
+        // Where the wall juts out the boards are on its face.
+        const [a, b] = s.jut ? [Math.max(l, s.jut[0]), Math.min(l + width, s.jut[1])] : [l, l]
+        if (b - a > 0.2) {
+          w.face('flat', s.courses[1], a, h, b - a, 0.022, 0.362)
+          if (a - l > 0.2) w.face('flat', s.courses[1], l, h, a - l, 0.022, 0.012)
+          if (l + width - b > 0.2) w.face('flat', s.courses[1], b, h, l + width - b, 0.022, 0.012)
+        } else if (width > 0.2) w.face('flat', s.courses[1], l, h, width, 0.022, out + 0.012)
       }
     if (near && s.quoins !== undefined && s.blocks && !i) for (const at of s.blocks)
       for (let h = floor + 0.3; h < head - 0.3; h += 0.5) w.ledge(s.quoins, at, h, 0.32, 0.2, 0.06, 0.03)
-    if (near && s.quoins !== undefined && !s.blocks && (!s.bay || s.bay === side)) for (const du of [-1, 1])
+    if (near && s.quoins !== undefined && !s.blocks && s.jut && !i) for (const at of [s.jut[0] + 0.22, s.jut[1] - 0.22])
+      for (let h = floor + 0.3; h < top - 0.3; h += 0.5) w.ledge(s.quoins, at, h, 0.4, 0.34, 0.06, 0.37)
+    if (near && s.quoins !== undefined && !s.blocks && !s.jut && (!s.bay || s.bay === side)) for (const du of [-1, 1])
       for (let h = floor + 0.3; h < head - 0.3; h += 0.5) w.ledge(s.quoins, u + du * (half / 2 - 0.2), h, 0.32, 0.2, 0.06, out + 0.03)
     const lit = s.blank !== side && s.blank !== 0
     const [span, height] = s.windows[i]
@@ -1846,6 +1890,15 @@ export function rowFront(w: Wall, base: number, roofline: number, near: boolean,
   }
   for (const [from, to, below, height, out, paint, deep = out] of s.slabs ?? [])
     w.ledge(paint, (from + to) / 2, top - below + height / 2, to - from, height, deep, out - deep / 2)
+  for (const [at, up, wide, tall, out, paint, rim] of s.discs ?? []) {
+    const edge = (j: number) => w.pt(at + wide * Math.cos(j * Math.PI / 10), top + up + tall * Math.sin(j * Math.PI / 10), out)
+    for (let j = 0; j < 20; j++) {
+      w.b.triangle('flat', paint, w.pt(at, top + up, out), edge(j), edge(j + 1))
+      if (near && rim !== undefined) w.b.rod(rim, edge(j), edge(j + 1), 0.07)
+    }
+  }
+  for (const [from, low, to, high, out, paint, thick] of s.struts ?? [])
+    w.b.rod(paint, w.pt(from, top - low, out), w.pt(to, top - high, out), thick, 'matte', 'box')
   if (near) for (const [at, above, paint] of s.swags ?? []) {
     const o = outAt(at) + (above > 0 ? 0.34 : 0.05), y = top + above
     w.b.solid('ball', paint, ...w.pt(at, y, o), 0.26, 0.4, 0.12)
