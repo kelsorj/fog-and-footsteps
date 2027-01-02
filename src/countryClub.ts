@@ -142,6 +142,9 @@ export type RowFront = {
   frame?: number
   // Colour of the glazed row across each garage door.
   lights?: number
+  // Bars that divide each garage door: columns, rows, the row that is glazed
+  // where it is not the top one, and the colour of the bars.
+  grid?: [number, number, number?, number?]
   // A lone garage door under one half.
   single?: Side
   // Each garage door is a two-car door, or with 2 a pair of doors side by side.
@@ -158,6 +161,7 @@ export type RowFront = {
   // Depth of the hip at the outer end of the wing's roof where another wall
   // takes the roof on: that wall's own slope round a corner, zero in a line.
   // The roof of a low part that slopes is hipped this far in at its free ends.
+  // Zero beside a taller half closes the free end with a gable wall.
   turn?: number
   // A hipped roof across the whole front, or over one half beside a wing.
   hip?: true | Side
@@ -393,6 +397,13 @@ export type RowFront = {
   // Height of the ridge of a hipped roof over that third storey, which is flat
   // without it.
   crest?: number
+  // Rise of a gable toward the street over that third storey, in place of a hip.
+  loft?: number
+  // Steps that climb back beside the house to a front door in the wall across
+  // their head: start and end along the wall, colour, and how far behind the
+  // front the foot of the flight is, 0.4 m unless given. A fifth number is the
+  // paint of the side of the house where the front has another.
+  alley?: [number, number, number, number?, number?]
 }
 
 // Fronts seen beside or behind the centre of the lead photographs.
@@ -1246,7 +1257,16 @@ export function rowFront(w: Wall, base: number, roofline: number, near: boolean,
     const up = (p: [number, number, number]): [number, number, number] => [p[0], head, p[2]]
     const ring = [front, side, ...rear]
     for (let j = 0; j < 4; j++) w.b.quad('flat', paint, ring[j], ring[(j + 1) % 4], up(ring[(j + 1) % 4]), up(ring[j]))
-    if (s.crest) {
+    if (s.loft) {
+      const mid = (from + to) / 2, at = (u: number, back: number, h: number) => w.pt(u + skew * back, h, -set - back)
+      const [l, r, peak] = [at(from - 0.3, -0.3, head), at(to + 0.3, -0.3, head), at(mid, -0.3, head + s.loft)]
+      const [bl, br, back] = [at(from - 0.3, deep, head), at(to + 0.3, deep, head), at(mid, deep, head + s.loft)]
+      w.b.triangle('flat', s.end ?? paint, l, r, peak)
+      w.b.quad('flat', tile, bl, l, peak, back)
+      w.b.quad('flat', tile, r, br, back, peak)
+      w.b.triangle('flat', paint, br, bl, back)
+      for (const eave of [l, r]) w.b.rod(s.rake ?? s.trim, eave, peak, 0.14)
+    } else if (s.crest) {
       // The ridge runs along the longer side, hipped at both ends.
       const long = to - from, run = Math.min(long, deep) / 2
       const at = (u: number, back: number, h: number) => w.pt(from + u + skew * back, h, -set - back)
@@ -1460,6 +1480,28 @@ export function rowFront(w: Wall, base: number, roofline: number, near: boolean,
       if (near && s.gate !== undefined) bars(mid, wide, foot, head, s.gate)
     }
   }
+  if (s.alley) {
+    const [from, to, paint, set = 0.4, flank = s.wall] = s.alley, mid = (from + to) / 2, wide = to - from, tread = 0.27
+    const [x, , z] = w.pt(mid, 0, -set), foot = w.b.at(x, z), count = Math.max(6, Math.round((floor - foot) / 0.19))
+    const step = (floor - foot) / count, end = set + count * tread, outer = Math.abs(from) > Math.abs(to) && from < 0 ? from : to
+    for (let j = 0; j < count; j++) {
+      const h = foot + (j + 1) * step
+      w.ledge(paint, mid, (base + h) / 2, wide, h - base, tread, -set - (j + 0.5) * tread)
+      if (near) w.ledge(0x4a4846, mid, h - step + 0.03, wide - 0.04, 0.05, 0.02, -set - j * tread)
+    }
+    // A landing a metre deep, and the wall with the door behind it.
+    const head = top - 0.45
+    w.ledge(paint, mid, (base + floor) / 2, wide, floor - base, 1, -end - 0.5)
+    w.ledge(flank, mid, (base + head) / 2, wide, head - base, 5, -end - 3.5)
+    w.face('flat', 0x37322f, mid - wide / 2 + 0.12, floor, wide - 0.24, 2.15, -end - 0.97)
+    // The outer side of the flight is a low plastered wall.
+    for (const out of [outer - 0.06, outer + 0.06]) for (const flip of [0, 1]) {
+      const a = w.pt(out, foot + 0.75, -set), b = w.pt(out, floor + 0.95, -end), c = w.pt(out, base, -end), d = w.pt(out, base, -set)
+      if (flip) w.b.quad('flat', flank, a, b, c, d)
+      else w.b.quad('flat', flank, d, c, b, a)
+    }
+    w.b.rod(s.trim, w.pt(outer, foot + 0.75, -set), w.pt(outer, floor + 0.95, -end), 0.16, 'matte', 'box')
+  }
   for (const [at, paint, climb = 0] of s.doors ?? []) {
     const [x, , z] = w.pt(at, 0), grade = w.b.at(x, z), foot = grade + climb * 0.17
     // A whole storey of steps is steeper than a stoop.
@@ -1538,6 +1580,11 @@ export function rowFront(w: Wall, base: number, roofline: number, near: boolean,
         if (s.slope && alone) for (const u of [l, r]) for (const flip of [0, 1])
           w.b.triangle('flat', hipped ? tile : s.wall, w.pt(u, h, flip ? -deep : hipped && lip), w.pt(u, h, flip ? hipped && lip : -deep),
             w.pt(u === l ? u + hipped : u - hipped, up, -deep))
+        if (s.slope && s.turn === 0 && !alone) {
+          const u = cut < 0 ? from : r, feet = [w.pt(u, h, 0), w.pt(u, h, -deep)] as const, peak = w.pt(u, up, -deep)
+          w.b.triangle('flat', s.wall, feet[0], feet[1], peak)
+          w.b.triangle('flat', s.wall, feet[1], feet[0], peak)
+        }
         if (cut < 0 && !alone) w.b.quad('flat', s.wall, w.pt(join, h, -deep), w.pt(join, h, 0), w.pt(join, head, 0), w.pt(join, head, -deep))
         else if (!alone) w.b.quad('flat', s.wall, w.pt(join, h, 0), w.pt(join, h, -deep), w.pt(join, head, -deep), w.pt(join, head, 0))
         // A part as deep as the house has nothing behind it.
@@ -1550,7 +1597,7 @@ export function rowFront(w: Wall, base: number, roofline: number, near: boolean,
       w.face('flat', s.wall, start, floor, half, head - floor)
     }
     if (i === 0) for (const [a, length, paint, storey] of s.panels ?? []) {
-      const low = s.cut && a >= w.len - s.cut[0] - 0.05 && s.cut[0] > 0 ? s.cut[1] : 0
+      const low = s.cut && (s.cut[0] > 0 ? a >= w.len - s.cut[0] - 0.05 : a + length <= 0.05 - s.cut[0]) ? s.cut[1] : 0
       const foot = storey === -1 ? floor : base
       w.face('flat', paint, a, foot, length, (storey === 1 ? floor : head - low) - foot, 0.012 + (storey === -1 && s.jut ? outAt(a + length / 2) : 0))
     }
@@ -1751,7 +1798,12 @@ export function rowFront(w: Wall, base: number, roofline: number, near: boolean,
     for (const at of s.double === 2 ? [g - door / 4 - 0.08, g + door / 4 + 0.08] : [g]) {
       w.face('flat', frame, at - wide / 2 - 0.09, base, wide + 0.18, floor - base - 0.12, 0.03)
       w.face('flat', s.door, at - wide / 2, base, wide, floor - base - 0.22, 0.05)
-      if (near) for (let j = 0; j < lites; j++) {
+      if (near && s.grid) {
+        const [columns, rows, lit = 0, paint = frame] = s.grid, sill = Math.max(base, grade), tall = floor - 0.22 - sill, pane = tall / rows
+        if (s.lights !== undefined) w.face('flat', s.lights, at - wide / 2, sill + (rows - 1 - lit) * pane, wide, pane, 0.06)
+        for (let j = 0; j <= columns; j++) w.face('flat', paint, at - wide / 2 + j * (wide - 0.08) / columns, sill, 0.08, tall, 0.07)
+        for (let j = 0; j <= rows; j++) w.face('flat', paint, at - wide / 2, sill + j * (tall - 0.08) / rows, wide, 0.08, 0.075)
+      } else if (near) for (let j = 0; j < lites; j++) {
         if (j < 4) w.face('flat', frame, at - wide / 2, floor - 0.72 - j * 0.49, wide, 0.025, 0.07)
         if (s.lights !== undefined)
           w.face('flat', s.lights, at - wide / 2 + 0.11 + j * wide / lites, floor - 0.63, wide / lites - 0.22,
