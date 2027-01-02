@@ -16,7 +16,7 @@ type Front = PairHouse & {
 const fronts = new Map<string, Front>([
   ['0007311', { anchor: -8799.08, count: 4, edge: 2, outline: 'plain', style: 'shingles', trim: 0xefe6d3,
     paint: 0xd7c6ae, roof: 'flat', eave: 29.72, peak: 30.13, door: 0.81, garage: 9.03, cut: 9.03, reach: 9.0,
-    enamel: 0xa08569, span: 3.13, width: 1.34, recess: 0 }],
+    enamel: 0x855a40, span: 3.13, width: 1.34, recess: 0 }],
   ['0139675', { anchor: -8792.89, count: 4, edge: 2, outline: 'plain', style: 'white', trim: 0x574c42,
     paint: 0xeee9e2, roof: 'hip', eave: 29.61, peak: 30.58, door: 6.05, garage: 1.47, cut: 2.11, reach: 9.3,
     enamel: 0xe8ded1, span: 2.38, width: 1.34, recess: 0.41 }],
@@ -70,8 +70,21 @@ function shingles(w: Wall, parts: Part[], h: Front, near: boolean) {
   if (!near) return
   w.face('flat', brick, 0, 19.63, w.len, floor - 19.63, 0.02)
   for (const face of bays) {
-    for (let j = 0; j < 29; j++) face.ledge(0x9f754f, 1.645, floor + 0.14 + j * 0.23, 3.29, 0.018, 0.03, 0.021)
-    for (const y of [24.02, 27.17]) windowPane(face, 1.645, y, 2.78, 1.81, 3, 0.05, h.trim)
+    const cedar = [0xcfab7a, 0xb49061, 0xc59e6f, 0xd0ae81, 0xbd9665]
+    for (let j = 0; j < 29; j++) {
+      const base = floor + j * 0.23
+      const besideGlass = (base + 0.23 > 24.02 && base < 25.83) || (base + 0.23 > 27.17 && base < 28.98)
+      const count = besideGlass ? 2 : 10 + j % 2
+      const width = besideGlass ? 0.255 : 3.29 / count
+      for (let i = 0; i < count; i++) {
+        const x = besideGlass ? i * (3.29 - width) : i * width
+        face.face('flat', cedar[(i * 3 + j * 2 + i * j % 7) % cedar.length], x, base, width - 0.012, 0.21, 0.023)
+      }
+    }
+    for (const y of [24.02, 27.17]) {
+      windowPane(face, 1.645, y, 2.78, 1.81, 3, 0.05, h.trim)
+      face.face('flat', 0xbcc3be, 0.345, y + 0.09, 2.6, 1.12, 0.093)
+    }
   }
   for (const x of [5.49, 9.03, 12.56]) pairDrive(w, { ...h, garage: x, cut: x }, 0xcab499, 0)
   for (const x of [0.81, 17.59]) service(w, x, dark)

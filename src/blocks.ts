@@ -23,6 +23,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750352021001',
+    image: 'irving44shingles',
+    title: 'Irving Street near 44th Avenue',
+    note: 'Replaced horizontal siding with staggered shingles on four bays and darkened the garage trim.',
+    walk: './#walk--8806_1926_0007311',
+    shot: '2992695940958931',
+  },
+  {
     code: '060750353006006',
     image: 'santiago42guards',
     title: '42nd Avenue south of Santiago',
