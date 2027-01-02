@@ -30,6 +30,15 @@ export const unlined = new Set([
   // 22nd Avenue from Sloat Boulevard to Ocean Avenue, bare from the crossing at
   // Ocean past the parked cars in Mapillary 1963014788014204 of 2026.
   '22Nd,-6990.35,5348.72',
+  // 25th Avenue from Ocean Avenue to Eucalyptus Drive, up its whole length in
+  // Mapillary 794358091516302 of 2016.
+  '25Th,-7288.51,5530.36',
+  // 24th and 23rd Avenues and Melba Avenue over the same two streets, bare
+  // behind their crossings at Eucalyptus Drive in 468192167583678,
+  // 1363454624025654 and 143931897712712 of 2016. Their middles are not seen.
+  '24Th,-7211.06,5538.38',
+  '23Rd,-7133.78,5546.33',
+  'Melba,-7056.51,5554.28',
 ])
 
 export const unlinedStreet = (name: string, x: number, z: number) => unlined.has(name + ',' + x + ',' + z)
