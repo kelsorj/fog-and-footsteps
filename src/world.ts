@@ -357,6 +357,7 @@ import { taravalPair, taravalPairSite } from './taravalPair'
 import { taravalTrio, taravalTrioSite } from './taravalTrio'
 import { taravalQuartet, taravalQuartetSite } from './taravalQuartet'
 import { taravalFinalTrio, taravalFinalTrioSite } from './taravalFinalTrio'
+import { sunsetPair03002, sunsetPair03002Site } from './sunsetPair03002'
 import { taraval43East, taraval43EastSite } from './taraval43East'
 import { vicente43East, vicente43EastSite } from './vicente43East'
 import { vicente43West, vicente43WestSite } from './vicente43West'
@@ -1671,6 +1672,7 @@ function architecture(
         (taravalTrioSite(id) ? taravalTrio(batch, item, near) : undefined) ??
         (taravalQuartetSite(id) ? taravalQuartet(batch, item, near) : undefined) ??
         (taravalFinalTrioSite(id) ? taravalFinalTrio(batch, item, near) : undefined) ??
+        (sunsetPair03002Site(id) ? sunsetPair03002(batch, item, near) : undefined) ??
         (taraval43EastSite(id) ? taraval43East(batch, item, near) : undefined) ??
         (vicente43EastSite(id) ? vicente43East(batch, item, near) : undefined) ??
         (vicente43WestSite(id) ? vicente43West(batch, item, near) : undefined) ??
