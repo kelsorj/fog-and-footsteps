@@ -24,6 +24,10 @@ const blushQuoin = '0115466'
 const greyDiamond = '0121210'
 const yellowPortholeNorth = '0123932'
 const greigeBay = '0125234'
+const tanRedBelt = '0126265'
+const charcoalGable = '0127299'
+const terracottaGable = '0128599'
+const whiteMansardPenthouse = '0128826'
 
 const lots = new Map<string, LotMeta>([
   [yellowPorthole, { anchor: -9341.45, count: 12, base: 7.34, top: 17.6 }],
@@ -41,6 +45,10 @@ const lots = new Map<string, LotMeta>([
   [greyDiamond, { anchor: -9309.8, count: 10, base: 8.34, top: 14.28 }],
   [yellowPortholeNorth, { anchor: -9348.87, count: 4, base: 7.48, top: 17 }],
   [greigeBay, { anchor: -9349.75, count: 4, base: 7.48, top: 13.43 }],
+  [tanRedBelt, { anchor: -9289.09, count: 4, base: 10.41, top: 16.54 }],
+  [charcoalGable, { anchor: -9359.23, count: 4, base: 7.44, top: 16 }],
+  [terracottaGable, { anchor: -9360.62, count: 8, base: 7.45, top: 16.08 }],
+  [whiteMansardPenthouse, { anchor: -9362.78, count: 4, base: 7.51, top: 16.48 }],
 ])
 
 export const sunsetBatch03002Site = (id: string) => lots.has(id)
@@ -650,6 +658,173 @@ function buildGreigeBay(b: Batch, lot: Building, parts: Part[], near: boolean) {
   front.face('flat', darkGarage, L * 0.54, floor, 2.75, 2.15, 0.05)
 }
 
+function buildTanRedBelt(b: Batch, lot: Building, parts: Part[], near: boolean) {
+  const p = lot.p
+  // East-facing corner front e0 (p[0]->p[1], len 7.76) + North-facing side wall e1 (p[1]->p[2], len 12.86)
+  // Looking west on e0: u=0 is left (south), u=L is right (north corner)
+  const front = new Wall(b, ...p[0], ...p[1])
+  const side = new Wall(b, ...p[1], ...p[2])
+  const floor = b.at(...point(front, front.len / 2, 0))
+  const lo = Math.min(lot.base - 0.6, floor - 0.4)
+  const eave = lot.top
+  const tan = 0xa0917e
+  const shade = 0x877968
+  const redBelt = 0x7c463e
+  const roofDark = 0x45403c
+  const white = 0xebebe6
+  const darkRecess = 0x1e1a18
+
+  shell(b, parts, p, lo, eave, tan, shade)
+  const L = front.len
+  // Dark roof overhang + chimney stack + projecting upper left bay
+  front.ledge(roofDark, L / 2, eave + 0.14, L + 0.18, 0.34, 0.4, 0.18)
+  front.ledge(tan, L * 0.46, eave + 0.52, 0.95, 1.05, 0.55, 0.25)
+  const bayH = eave - (floor + 2.45)
+  front.ledge(tan, L * 0.24, floor + 2.45 + bayH / 2, L * 0.42, bayH, 0.52, 0.26)
+  // Reddish-brown horizontal belt course wrapping front & north side wall
+  front.ledge(redBelt, L / 2, floor + 2.45, L + 0.14, 0.28, 0.22, 0.11)
+  side.ledge(roofDark, side.len / 2, eave + 0.14, side.len + 0.16, 0.34, 0.36, 0.16)
+  side.ledge(redBelt, side.len / 2, floor + 2.45, side.len + 0.12, 0.28, 0.22, 0.11)
+  lot.top = Math.max(lot.top, eave + 1.05)
+  if (!near) return
+
+  // Front left upper 2-pane window (out > 0.52) + dark recessed garage below
+  windowPane(front, L * 0.24, floor + 2.95, 1.55, 1.6, 2, 0.54, white)
+  front.face('flat', darkRecess, L * 0.08, floor, 2.35, 2.15, 0.05)
+  // Front right wide 3-part upper window + horizontal lower window
+  windowPane(front, L * 0.72, floor + 2.9, 2.45, 1.65, 3, 0.06, white)
+  windowPane(front, L * 0.72, floor + 1.15, 1.55, 0.85, 2, 0.06, white)
+
+  // North side wall small stacked windows
+  for (const frac of [0.22, 0.58]) {
+    windowPane(side, side.len * frac, floor + 3.15, 1.05, 1.25, 1, 0.06, white)
+  }
+}
+
+function buildCharcoalGable(b: Batch, lot: Building, parts: Part[], near: boolean) {
+  const p = lot.p
+  // West-facing Great Highway front: e2 (p[2]->p[3], len 7.82)
+  // Looking east: u=0 is left (north), u=L is right (south)
+  const front = new Wall(b, ...p[2], ...p[3])
+  const floor = b.at(...point(front, front.len / 2, 0))
+  const lo = Math.min(lot.base - 0.6, floor - 0.4)
+  const eave = lot.top
+  const charcoal = 0x202226
+  const shade = 0x16181c
+  const white = 0xdfe3e6
+  const garageLight = 0x9aa3ab
+  const darkEntry = 0x111214
+
+  shell(b, parts, p, lo, eave, charcoal, shade)
+  const L = front.len
+  // Right peaked gable steps above eave
+  front.ledge(charcoal, L * 0.76, eave + 0.34, L * 0.46, 0.68, 0.34, 0.17)
+  front.ledge(charcoal, L * 0.76, eave + 0.82, L * 0.3, 0.44, 0.34, 0.17)
+  front.ledge(charcoal, L * 0.76, eave + 1.18, L * 0.14, 0.32, 0.34, 0.17)
+  front.ledge(white, L * 0.26, floor + 2.45, L * 0.48, 0.12, 0.2, 0.1)
+  lot.top = Math.max(lot.top, eave + 1.38)
+  if (!near) return
+
+  // Left half: two stacked square white-trimmed windows + wide light-grey garage door with white surround
+  windowPane(front, L * 0.26, floor + 5.75, 1.48, 1.35, 2, 0.06, white)
+  windowPane(front, L * 0.26, floor + 3.05, 1.48, 1.35, 2, 0.06, white)
+  front.face('flat', white, L * 0.05, floor, 3.25, 2.25, 0.04)
+  front.face('flat', garageLight, L * 0.05 + 0.12, floor, 3.01, 2.13, 0.055)
+
+  // Right half: two stacked tall white-trimmed 2-pane windows + white-framed dark entry below
+  windowPane(front, L * 0.74, floor + 5.65, 1.95, 1.85, 2, 0.06, white)
+  windowPane(front, L * 0.74, floor + 2.85, 1.95, 1.85, 2, 0.06, white)
+  front.face('flat', white, L * 0.59, floor, 1.68, 2.25, 0.04)
+  front.face('flat', darkEntry, L * 0.59 + 0.12, floor, 1.44, 2.13, 0.055)
+}
+
+function buildTerracottaGable(b: Batch, lot: Building, parts: Part[], near: boolean) {
+  const p = lot.p
+  // West-facing Great Highway front: e6 (p[6]->p[7], len 8.07)
+  // Looking east: u=0 is left (north), u=L is right (south)
+  const front = new Wall(b, ...p[6], ...p[7])
+  const floor = b.at(...point(front, front.len / 2, 0))
+  const lo = Math.min(lot.base - 0.6, floor - 0.4)
+  const eave = lot.top
+  const terra = 0x5c3631
+  const shade = 0x472824
+  const white = 0xdce0e2
+  const roofDark = 0x262628
+  const darkRecess = 0x161414
+
+  shell(b, parts, p, lo, eave, terra, shade)
+  const L = front.len
+  // Left lower dark awning/roof trim; right taller peaked gable wing
+  front.ledge(roofDark, L * 0.24, floor + 2.45, L * 0.46, 0.22, 0.48, 0.24)
+  front.ledge(terra, L * 0.75, eave + 0.34, L * 0.48, 0.68, 0.34, 0.17)
+  front.ledge(terra, L * 0.75, eave + 0.84, L * 0.32, 0.46, 0.34, 0.17)
+  front.ledge(terra, L * 0.75, eave + 1.2, L * 0.14, 0.32, 0.34, 0.17)
+  lot.top = Math.max(lot.top, eave + 1.4)
+  if (!near) return
+
+  // Left half: two stacked square white-trimmed windows, white entry door, wide dark horizontal window
+  windowPane(front, L * 0.24, floor + 5.75, 1.48, 1.38, 2, 0.06, white)
+  windowPane(front, L * 0.24, floor + 3.05, 1.48, 1.38, 2, 0.06, white)
+  front.face('flat', white, L * 0.05, floor, 0.96, 2.15, 0.05)
+  windowPane(front, L * 0.33, floor + 0.88, 1.95, 1.15, 2, 0.06, white)
+
+  // Vertical white divider trim + right gable stacked tall 2-pane windows + white-framed dark entry
+  front.face('flat', white, L * 0.5, floor, 0.09, eave - floor, 0.04)
+  windowPane(front, L * 0.75, floor + 5.65, 1.95, 1.85, 2, 0.06, white)
+  windowPane(front, L * 0.75, floor + 2.85, 1.95, 1.85, 2, 0.06, white)
+  front.face('flat', white, L * 0.62, floor, 1.68, 2.25, 0.04)
+  front.face('flat', darkRecess, L * 0.62 + 0.12, floor, 1.44, 2.13, 0.055)
+}
+
+function buildWhiteMansardPenthouse(b: Batch, lot: Building, parts: Part[], near: boolean) {
+  const p = lot.p
+  // West-facing Great Highway front: e0 (p[0]->p[1], len 7.64)
+  // Looking east: u=0 is left (north, next to greige house), u=L is right (south)
+  const front = new Wall(b, ...p[0], ...p[1])
+  const floor = b.at(...point(front, front.len / 2, 0))
+  const lo = Math.min(lot.base - 0.6, floor - 0.4)
+  const eave = lot.top
+  const white = 0xeaeae6
+  const shade = 0xd2d2cd
+  const mansard = 0x26282b
+  const iron = 0x222528
+  const darkGarage = 0x1a1a1c
+  const woodDoor = 0x5c341f
+
+  shell(b, parts, p, lo, eave, white, shade)
+  const L = front.len
+  const f2Top = floor + 5.85
+  // Dark shingle mansard band across top of 2nd floor + white coping cap on 3rd-story penthouse
+  front.ledge(mansard, L / 2, f2Top + 0.55, L + 0.14, 1.15, 0.36, 0.18)
+  front.ledge(mansard, L / 2, eave + 0.06, L + 0.14, 0.24, 0.3, 0.15)
+  // Floor 2 belt ledge & twin vertical white column piers dividing the two balcony bays
+  front.ledge(white, L / 2, floor + 2.48, L + 0.12, 0.22, 0.36, 0.18)
+  for (const fx of [0.05, 0.48, 0.95]) {
+    front.ledge(white, L * fx, floor + 4.15, 0.48, 3.25, 0.28, 0.14)
+  }
+  lot.top = Math.max(lot.top, eave + 0.22)
+  if (!near) return
+
+  // Penthouse 3rd-floor twin horizontal dark-framed windows (below eave)
+  windowPane(front, L * 0.28, f2Top + 1.42, 1.65, 1.12, 2, 0.06, iron)
+  windowPane(front, L * 0.72, f2Top + 1.42, 1.65, 1.12, 2, 0.06, iron)
+
+  // Floor 2 twin sliding doors with wrought-iron balconet railings
+  for (const cx of [L * 0.26, L * 0.72]) {
+    windowPane(front, cx, floor + 2.62, 1.98, 2.35, 2, 0.06, iron)
+    front.face('flat', iron, cx - 1.12, floor + 3.45, 2.24, 0.055, 0.26)
+    front.face('flat', iron, cx - 1.12, floor + 2.62, 2.24, 0.055, 0.26)
+    for (let i = 0; i <= 6; i++) {
+      front.face('flat', iron, cx - 1.1 + i * 0.365, floor + 2.62, 0.045, 0.88, 0.26)
+    }
+  }
+
+  // Ground floor: dark charcoal garage on left + warm wood entry door with dark sidelights on right
+  front.face('flat', darkGarage, L * 0.08, floor, 2.75, 2.18, 0.05)
+  front.face('flat', iron, L * 0.58, floor, 2.45, 2.22, 0.04)
+  front.face('flat', woodDoor, L * 0.65, floor, 1.25, 2.15, 0.058)
+}
+
 export function sunsetBatch03002(b: Batch, lot: Building, near: boolean) {
   const meta = lots.get(lot.id)
   if (!meta || lot.p[0][0] !== meta.anchor || lot.p.length !== meta.count) return
@@ -669,6 +844,10 @@ export function sunsetBatch03002(b: Batch, lot: Building, near: boolean) {
   else if (lot.id === greyDiamond) buildGreyDiamond(b, lot, parts, near)
   else if (lot.id === yellowPortholeNorth) buildYellowPortholeNorth(b, lot, parts, near)
   else if (lot.id === greigeBay) buildGreigeBay(b, lot, parts, near)
+  else if (lot.id === tanRedBelt) buildTanRedBelt(b, lot, parts, near)
+  else if (lot.id === charcoalGable) buildCharcoalGable(b, lot, parts, near)
+  else if (lot.id === terracottaGable) buildTerracottaGable(b, lot, parts, near)
+  else if (lot.id === whiteMansardPenthouse) buildWhiteMansardPenthouse(b, lot, parts, near)
   lot.top = Math.max(lot.top, ...parts.map(part => part.top))
   return recordProfile(lot, parts)
 }
