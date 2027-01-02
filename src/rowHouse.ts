@@ -245,7 +245,7 @@ export function transverseFlight(w: Wall, h: Pick<Front, 'door' | 'paint' | 'wid
 // The first flight climbs away from the sidewalk. The second runs
 // parallel to the facade. Reverse its normal for a left-hand approach.
 export function turningSteps(w: Wall, h: AvenueHouse, parts: Part[], y: number, fromRight: boolean,
-  color: number, near: boolean, access?: Access, barred = false, depth = 1.84, upperRise = 1.13, radius = 0.67) {
+  color: number, near: boolean, access?: Access, barred = false, depth = 1.84, upperRise = 1.13, radius = 0.67, smooth = false) {
   const { door, paint, eave } = h
   const sign = fromRight ? 1 : -1
   const turn = fromRight ? w.len - 0.77 : 0.77, lower = y - upperRise
@@ -263,11 +263,41 @@ export function turningSteps(w: Wall, h: AvenueHouse, parts: Part[], y: number, 
   block(w, parts, (door + turn) / 2, run, depth, depth, bottom - 0.6, lower - 0.06, paint)
   if (!near) return
   const span = Math.abs(turn - door) + 2 * radius
-  for (let i = 0; i < 26; i++) {
-    const x = door + sign * ((i + 0.5) * span / 26 - radius)
-    const level = y - Math.min(1, Math.max(0, sign * (x - base) / run)) * (y - lower)
-    w.ledge(paint, x, (bottom + level) / 2 + 0.29, 0.18, level - bottom + 1.17, 0.13, depth)
-    if (barred) w.ledge(iron, x, (eave + level + 0.84) / 2, 0.029, eave - level - 0.84, 0.029, depth)
+  if (smooth) {
+    const startU = door - sign * radius
+    const endU = turn + sign * radius
+    const parapet = 0.88
+    const wallAt = (u: number) => {
+      const t = Math.min(1, Math.max(0, sign * (u - base) / run))
+      return y - t * (y - lower) + parapet
+    }
+    const segs = 16
+    const capH = 0.06
+    const zOut = depth + 0.065
+    const zIn = depth - 0.065
+    for (let i = 0; i < segs; i++) {
+      const u0 = startU + (endU - startU) * (i / segs)
+      const u1 = startU + (endU - startU) * ((i + 1) / segs)
+      const y0 = wallAt(u0)
+      const y1 = wallAt(u1)
+      // Outer and inner continuous faces
+      w.b.quad('flat', paint, w.pt(u0, bottom, zOut), w.pt(u1, bottom, zOut), w.pt(u1, y1, zOut), w.pt(u0, y0, zOut))
+      w.b.quad('flat', paint, w.pt(u1, bottom, zIn), w.pt(u0, bottom, zIn), w.pt(u0, y0, zIn), w.pt(u1, y1, zIn))
+      // Smooth top cap
+      w.b.quad('flat', ivory, w.pt(u0, y0 + capH, zOut + 0.02), w.pt(u1, y1 + capH, zOut + 0.02), w.pt(u1, y1 + capH, zIn - 0.02), w.pt(u0, y0 + capH, zIn - 0.02))
+      w.b.quad('flat', ivory, w.pt(u0, y0, zOut + 0.02), w.pt(u1, y1, zOut + 0.02), w.pt(u1, y1 + capH, zOut + 0.02), w.pt(u0, y0 + capH, zOut + 0.02))
+    }
+    // Close vertical end cheeks
+    const yStart = wallAt(startU), yEnd = wallAt(endU)
+    w.b.quad('flat', paint, w.pt(startU, bottom, zIn), w.pt(startU, bottom, zOut), w.pt(startU, yStart, zOut), w.pt(startU, yStart, zIn))
+    w.b.quad('flat', paint, w.pt(endU, bottom, zOut), w.pt(endU, bottom, zIn), w.pt(endU, yEnd, zIn), w.pt(endU, yEnd, zOut))
+  } else {
+    for (let i = 0; i < 26; i++) {
+      const x = door + sign * ((i + 0.5) * span / 26 - radius)
+      const level = y - Math.min(1, Math.max(0, sign * (x - base) / run)) * (y - lower)
+      w.ledge(paint, x, (bottom + level) / 2 + 0.29, 0.18, level - bottom + 1.17, 0.13, depth)
+      if (barred) w.ledge(iron, x, (eave + level + 0.84) / 2, 0.029, eave - level - 0.84, 0.029, depth)
+    }
   }
   if (barred) w.ledge(iron, (door + turn) / 2, eave - 0.05, span, 0.07, 0.08, depth)
   driveway(w, turn, turn, h.reach, 0xb4aea4, 1.42)

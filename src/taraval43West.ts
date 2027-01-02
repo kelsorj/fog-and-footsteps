@@ -50,8 +50,8 @@ const houses = new Map<string, PairHouse>([
     paint: 0xece6ce, roof: 'flat', eave: 32.48, peak: 33.52, door: 2.03, garage: 5.94, cut: 6.65, reach: 7.57,
     enamel: 0x862e3e, span: 2.64, width: 1.55, recess: 0.28 }],
   ['0142312', { anchor: -8913.11, count: 8, edge: 0, outline: 'plain', project: 'right', trim: 0x8c5347,
-    paint: 0xb6a8a1, roof: 'slope', eave: 30.89, peak: 32.17, door: 5.65, garage: 1.84, cut: 2.11, reach: 3.21,
-    enamel: 0xa09a96, span: 2.35, width: 1.5, recess: 0.22 }],
+    paint: 0x7ec2ba, roof: 'slope', eave: 30.89, peak: 32.17, door: 5.65, garage: 1.84, cut: 2.11, reach: 3.21,
+    enamel: 0xdadbd5, span: 2.35, width: 1.5, recess: 0.22 }],
 ])
 
 const corner = '0142312', mint = '0153465', peach = '0154617', penthouse = '0097196'
@@ -70,7 +70,7 @@ function paneledStone(w: Wall, y: number, top: number) {
 
 function pair(b: Batch, lot: Building, parts: Part[], h: PairHouse, near: boolean) {
   const { id, p } = lot, { eave, peak, paint, trim, door, garage, enamel, width } = h
-  const tile = id === corner ? 0x753a37 : id === blue || id === sand || id === blush ? 0x7b5648 : 0x504d4a
+  const tile = id === corner ? 0x3b4144 : id === blue || id === sand || id === blush ? 0x7b5648 : 0x504d4a
   const { w, l, r } = h.roof === 'hip' ? pairedCap(b, lot, parts, h, tile)
     : pairedRooms(b, lot, parts, { ...h, gambrel: id === mint }, tile, paint, 'hip')
   const x = w.len / 4, y = eave - 2.42
@@ -151,6 +151,17 @@ function pair(b: Batch, lot: Building, parts: Part[], h: PairHouse, near: boolea
   if (id === blush || id === blue) {
     if (id === blue)
       b.triangle('flat', 0x97a892, l.pt(0.04, eave, 0.11), l.pt(l.len - 0.04, eave, 0.11), l.pt(x, peak - 0.05, 0.11))
+    else {
+      const gable = 0xf2f0ea
+      b.triangle('flat', gable, l.pt(0.04, eave, 0.11), l.pt(l.len - 0.04, eave, 0.11), l.pt(x, peak - 0.05, 0.11))
+      for (let v = eave + 0.16; v < peak - 0.14; v += 0.16) {
+        const span = (l.len - 0.18) * (1 - (v - eave) / (peak - eave))
+        if (span > 0.2) l.ledge(0xdad8cf, x, v, span, 0.024, 0.032, 0.118)
+      }
+      l.ledge(gable, x, eave + 0.015, l.len + 0.14, 0.065, 0.11, 0.115)
+      for (const u of [-0.08, l.len + 0.08])
+        b.rod(gable, l.pt(u, eave, 0.125), l.pt(x, peak, 0.125), 0.175)
+    }
     roundel(l, x, eave + 0.61, 0.175, 12, 0.147)
   }
   if (id === mint) for (let k = 0; k < 5; k++) r.ledge(iron, x, eave + 0.26 + 0.081 * k, 0.26, 0.046, 0.059, 0.134)
@@ -278,7 +289,7 @@ function cottage(b: Batch, lot: Building, parts: Part[], h: Cottage, near: boole
   driveway(porch, door, door, reach, id === cherry ? 0xbf7864 : 0xb8ae9d, span)
   if (id === sage || id === seafoam || id === ochre || id === yellow || id === cherry || id === sky) {
     const depth = reach + p[h.entryWall][0] - p[h.bayWall][0] - (id === seafoam ? 0.61 : 0.26)
-    const bed = id === sage || id === seafoam ? 0x995043 : id === cherry ? 0x8d8757 : 0x888060
+    const bed = id === seafoam ? 0x9a9285 : id === sage ? 0x995043 : id === cherry ? 0x8d8757 : 0x888060
     driveway(room, window, window, depth, bed, width + 0.28)
     if (id === ochre || id === yellow || id === sky || id === cherry)
       for (const u of [-0.58, 0.49]) shrub(room, window + u, depth * (u > 0 ? 0.6 : 0.77), id === ochre ? 1.07 : 0.48)

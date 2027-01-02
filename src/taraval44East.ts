@@ -61,7 +61,7 @@ const homes = new Map<string, Home>([
     paint: 0xebedea, roof: 'flat', eave: 26.08, peak: 26.49, door: 3.56, garage: 6.21, cut: 6.13, reach: 6.68,
     enamel: 0xf6f6f2, span: 2.59, width: 1.34, recess: 0.69 }],
   ['0109719', { anchor: -8978.37, count: 8, edge: 6, outline: 'plain', style: 'porch', trim: 0x302a34,
-    paint: 0x5d696b, roof: 'hip', eave: 26.01, peak: 26.69, door: 3.64, garage: 1.5, cut: 1.52, reach: 6.5,
+    paint: 0x5d696b, roof: 'hip', eave: 26.01, peak: 27.38, door: 3.64, garage: 1.5, cut: 1.52, reach: 6.5,
     enamel: 0x444e57, span: 2.62, width: 1.34, recess: 0.42 }],
   ['0112027', { anchor: -8987.84, count: 10, edge: 6, end: 9, outline: 'plain', style: 'red', trim: 0x802828,
     paint: 0x65616a, roof: 'gable', eave: 25.9, peak: 26.69, door: 3.75, garage: 5.99, cut: 5.94, reach: 6.6,
@@ -230,17 +230,22 @@ function pair(b: Batch, lot: Building, parts: Part[], h: Home, near: boolean) {
       w.face('brick', 0xa76b54, start, lot.base - 0.31, end - start, 0.78, 0.017)
   }
   const drive = checker || s === 'blocks' ? paint : h.enamel
-  const base = pairDrive(w, h, drive, s === 'crosses' ? 3 : s === 'brick' || s === 'frost' ? 2 : 0,
+  // The surveyed reach extends across the sidewalk. Trim both strips on
+  // the same line and retain the original driveway angle.
+  const reach = h.reach - 3
+  const paving = { ...h, reach, cut: garage + (h.cut - garage) * reach / h.reach }
+  const base = pairDrive(w, paving, drive, s === 'crosses' ? 3 : s === 'brick' || s === 'frost' ? 2 : 0,
     checker ? 0xc44940 : 0xb6ac9e, s === 'crosses' ? 3 : 2)
   if (checker) {
     garageArch(w, garage, span, base, paint, 0.23)
     // Alternate concrete flags with the red drive panels, following the grade.
+    const rows = Math.max(1, Math.round(reach / 0.49))
     const flag = (col: number, row: number) => {
-      const pt = w.pt(garage + (h.cut - garage) * row / 10 + col * 0.49, 0, row * h.reach / 10)
+      const pt = w.pt(garage + (paving.cut - garage) * row / rows + col * 0.49, 0, row * reach / rows)
       pt[1] = b.at(pt[0], pt[2]) + 0.089
       return pt
     }
-    for (let j = 0; j < 10; j++) for (let i = 0; i < 5; i++) {
+    for (let j = 0; j < rows; j++) for (let i = 0; i < 5; i++) {
       if ((i + j) % 2 === 0) continue
       const a = i - 2.5
       b.quad('flat', 0xc8b9a3, flag(a, j), flag(a, j + 1), flag(a + 1, j + 1), flag(a + 1, j))
@@ -254,8 +259,8 @@ function pair(b: Batch, lot: Building, parts: Part[], h: Home, near: boolean) {
       windowPane(w, garage + d * 0.59, base + 1.46, 0.43, 0.43, 1, 0.216, ivory)
     }
   }
-  pairEntry(w, h, s === 'frost' || s === 'brick' ? 'bars' : s === 'open' || crest ? 'round' : 'cross',
-    checker || s === 'brick' ? 0xa83a35 : 0xb8ad9d)
+  pairEntry(w, paving, s === 'frost' || s === 'brick' ? 'bars' : s === 'open' || crest ? 'round' : 'cross',
+    checker ? 0xa83a35 : 0xb8ad9d)
   if (!flat) garageArch(w, door, h.width, base, paint, 0.23)
   const light = s === 'crosses' || s === 'doors' || s === 'brick' || crest
   for (const f of [l, r]) {
@@ -293,17 +298,26 @@ function turning(b: Batch, lot: Building, parts: Part[], h: Home, near: boolean,
   const corner = h.style === 'ulloa', y = eave - 2.91
   const w = streetShell(b, lot, parts, h, 0)
   roomRoof(w, parts, h, h.roof, 0x565351)
-  turningSteps(w, h, parts, y, true, 0x938b7e, near, access, false, 1.82, corner ? 0.79 : 1.43)
+  const reach = h.reach - 3
+  const paving = { ...h, reach, cut: h.garage + (h.cut - h.garage) * reach / h.reach }
+  turningSteps(w, paving, parts, y, true, 0x938b7e, near, access, false, 1.82, corner ? 0.79 : 1.43, undefined, corner)
   if (corner) {
-    const run = h.reach - 0.23
+    const run = Math.min(h.reach - 0.23, 3.6)
     meshFence(panel(w, 3.16, w.len - 1.66, run), parts, near, 0x756960)
     w.ledge(iron, w.len - 0.08, lot.base + 0.52, 0.06, 1.14, 0.06, run)
     meshFence(new Wall(b, ...point(w, w.len, run), ...point(w, w.len, 0)), parts, near, 0x756960)
   }
   if (!near) return
-  pairDrive(w, h, h.enamel, corner ? 3 : 0)
+  pairDrive(w, paving, h.enamel, corner ? 3 : 0)
   w.ledge(corner ? ivory : trim, door, y + 1.09, 1.02, 2.18, 0.064, 0.064)
   w.ledge(ivory, door, y + 1.09, 0.89, 2.07, 0.039, 0.114)
+  if (corner) {
+    for (const dy of [0.5, 1.38]) {
+      for (const dx of [-0.21, 0.21])
+        w.face('flat', 0xd6cebe, door + dx - 0.14, y + dy - 0.28, 0.28, 0.56, 0.136)
+    }
+    w.ledge(0x6e6254, door + 0.34, y + 0.96, 0.05, 0.09, 0.05, 0.145)
+  }
   w.ledge(paint, door, y + 2.56, 1.83, 0.17, 1.21, 0.58)
   if (!corner) {
     const from = w.len - 0.77
@@ -335,7 +349,7 @@ function cottage(b: Batch, lot: Building, parts: Part[], h: Home, near: boolean,
   const x = left ? 1.42 : w.len - 1.47
   const back = panel(w, 0, w.len, -recess)
   const brick = s === 'columns', gable = h.roof === 'gable', flat = h.roof === 'flat'
-  const tile = s === 'red' ? 0x723e34 : s === 'awning' ? 0xb9523b : 0x555351
+  const tile = s === 'red' ? 0x723e34 : s === 'awning' ? 0xb9523b : s === 'porch' ? 0x3f4346 : 0x555351
   if (flat || gable) {
     const mainLeft = flat ? left : s === 'red' || s === 'sage'
     const offset = mainLeft ? 0.81 : -0.81
@@ -355,14 +369,19 @@ function cottage(b: Batch, lot: Building, parts: Part[], h: Home, near: boolean,
   stoop(back, door, h.width, y, 2.24, near, access, brick ? 0x834837 : 0x9d948a)
   if (s === 'picket' || s === 'sage' || s === 'lemon') {
     const start = left ? 0.06 : door + 0.91, end = left ? door - 0.91 : w.len - 0.06
-    pickets(panel(w, start, end, h.reach - 0.26), parts, near, s === 'sage' ? 0xa87a54 : ivory)
+    const fenceAt = Math.min(h.reach - 0.26, 3.6)
+    pickets(panel(w, start, end, fenceAt), parts, near, s === 'sage' ? 0xa87a54 : ivory)
     if (s === 'picket' || s === 'lemon')
-      pickets(new Wall(b, ...point(w, end, h.reach - 0.26), ...point(w, end, 1.57)), parts, near)
+      pickets(new Wall(b, ...point(w, end, fenceAt), ...point(w, end, 1.57)), parts, near)
   }
   if (!near) return
-  driveway(back, door, door, h.reach + recess, 0xb7ab9d, h.width)
+  // The surveyed reach extends across the sidewalk. Trim both strips on
+  // the same line and retain the original driveway angle.
+  const reach = h.reach - 3
+  const paving = { ...h, reach, cut: garage + (h.cut - garage) * reach / h.reach }
+  driveway(back, door, door, reach + recess, 0xb7ab9d, h.width)
   const same = s === 'red' || s === 'lemon' || s === 'picket' || s === 'porch'
-  pairDrive(w, h, brick ? paint : h.enamel, s === 'planters' || s === 'red' || s === 'awning' ? 3 : 0, 0xb8afa0, s === 'red' ? 3 : 2)
+  pairDrive(w, paving, brick ? paint : h.enamel, s === 'planters' || s === 'red' || s === 'awning' ? 3 : 0, 0xb8afa0, s === 'red' ? 3 : 2)
   const frame = s === 'red' ? 0x762623 : ivory
   const width = s === 'awning' ? 1.88 : 2.35
   windowPane(w, x, y + 0.36, width, 1.97, s === 'picket' ? 2 : 3, 0.064, frame)
