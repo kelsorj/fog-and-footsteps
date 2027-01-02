@@ -23,6 +23,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750328022001',
+    image: 'noriega21bay',
+    title: '21st Avenue south of Noriega',
+    note: 'Modeled the projecting bay, hip roof, chimney and central garage.',
+    walk: './#walk--6691_3100_0077586',
+    shot: '2862283980752551',
+  },
+  {
     code: '060750351022006',
     image: 'lawton42peach',
     title: '42nd Avenue south of Lawton',

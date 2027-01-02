@@ -883,3 +883,7 @@ Compared [41st Avenue](https://www.mapillary.com/app/?pKey=286425832954403) and 
 ### 42nd Avenue south of Lawton
 
 [West frontage](https://www.mapillary.com/app/?pKey=518378559544695) by bhousel, September 13, 2016, Mapillary CC BY-SA 4.0. Matched peach stucco, pale corner blocks and balcony rails. Added dark glazing to both garages and yellow trim below the gable. Parked vehicles obscure lower panels. Recheck driveway beds and gates.
+
+### 21st Avenue south of Noriega
+
+[East frontage](https://www.mapillary.com/app/?pKey=2862283980752551) by bhousel, September 14, 2016, Mapillary CC BY-SA 4.0. Replaced the generic facade with a three-part window over the garage, projecting cornice and hip roof. Heights and driveway length are estimates. Verify side entry, landscaping and adjacent homes.
