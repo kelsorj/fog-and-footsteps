@@ -33,10 +33,10 @@ const fronts = new Map<string, Front>([
     paint: 0xc58c6d, roof: 'flat', eave: 31.14, peak: 31.62, door: 0, garage: 0, cut: 0, reach: 8.54,
     enamel: 0xaf866b, span: 0, width: 1.34, recess: 0 }],
   ['0018134', { anchor: -8782.84, count: 10, edge: 8, outline: 'plain', style: 'glass', trim: 0x963735,
-    paint: 0xabb18a, roof: 'slope', eave: 28.37, peak: 29.51, door: 0.94, garage: 0, cut: 0, reach: 8.72,
+    paint: 0xb8a380, roof: 'slope', eave: 28.37, peak: 29.51, door: 0.94, garage: 0, cut: 0, reach: 8.72,
     enamel: 0x983939, span: 0, width: 1.34, recess: 0 }],
   ['0073029', { anchor: -8782.59, count: 4, edge: 1, outline: 'plain', style: 'rail', trim: 0xf3efe0,
-    paint: 0xe5d8bb, roof: 'flat', eave: 30.31, peak: 30.8, door: 6.23, garage: 0, cut: 0, reach: 8.72,
+    paint: 0xb5b3c5, roof: 'slope', eave: 30.31, peak: 30.8, door: 6.23, garage: 0, cut: 0, reach: 8.72,
     enamel: 0x3f3b38, span: 0, width: 1.34, recess: 0.38 }],
   ['0078640', { anchor: -8788.3, count: 8, edge: 0, outline: 'plain', style: 'transom', trim: 0x80443c,
     paint: 0xc3b6aa, roof: 'flat', eave: 30.28, peak: 30.66, door: 6.36, garage: 0, cut: 0, reach: 8.29,
@@ -172,6 +172,9 @@ function glassShop(w: Wall, parts: Part[], h: Front, near: boolean, owned: MeshL
   const room = projection(w, parts, (cut + w.len) / 2, w.len - cut, bottom, eave - 0.15, paint)
   roomRoof(shop, parts, h, 'slope', 0x8d543c, h.peak, 2.63)
   roomRoof(room, parts, { ...h, eave: eave - 0.15 }, 'slope', 0x8d543c, h.peak - 0.21, 2.64)
+  // Stepped stucco chimney just behind the lower tile ridge.
+  block(room, parts, 0.81, 1.04, -0.81, 0.76, eave, h.peak + 0.23, paint)
+  block(room, parts, 0.64, 0.7, -0.81, 0.76, h.peak + 0.23, h.peak + 0.75, paint)
   if (!near) return
   for (const tile of [shop, room]) {
     const height = tile === shop ? eave : eave - 0.15
@@ -217,8 +220,10 @@ function south(w: Wall, parts: Part[], h: Front, near: boolean, access?: Access)
   }
   const first = eave - 5.97
   block(w, parts, door, 1.59, 0.04, (h.recess ?? 0) + 0.11, first, eave, paint)
-  roomRoof(w, parts, h, 'flat')
+  if (rail) roomRoof(w, parts, h, 'slope', 0x884335, h.peak, 2.65)
+  else roomRoof(w, parts, h, 'flat')
   const over = projection(w, parts, w.len * 0.252, w.len / 2, first, eave, paint)
+  if (rail) roomRoof(over, parts, h, 'slope', 0x884335, h.peak + 0.38, 2.65)
   if (style === 'transom') {
     const faces = bay(w, [[4.1, -0.07], [4.1, 0.51], [6.49, 0.51], [7.31, -0.17]], first, eave, paint, parts)
     if (near) for (const wall of faces.slice(1)) for (const y of [first + 1.14, first + 4.04])
@@ -237,6 +242,10 @@ function south(w: Wall, parts: Part[], h: Front, near: boolean, access?: Access)
   for (const y of [first + 0.89, first + 3.89]) {
     windowPane(over, over.len / 2, y, 1.72, 1.69, 2, 0.048, trim)
     if (style !== 'transom') windowPane(w, w.len * 0.755, y, 1.97, 1.82, 2, 0.05, trim)
+    if (rail) {
+      over.ledge(trim, over.len / 2, y - 0.04, 1.92, 0.11, 0.26, 0.12)
+      w.ledge(trim, w.len * 0.755, y - 0.14, 2.4, 0.12, 0.44, 0.21)
+    }
     if (rail || (stone && y < first + 2)) railing(w, w.len * 0.755, y - 0.13, 2.25, 0.31, rail ? ivory : 0x8b684d)
   }
   if (style === 'gray') {

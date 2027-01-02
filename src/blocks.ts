@@ -23,6 +23,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750352022001',
+    image: 'irving44chimney',
+    title: 'Irving Street at 44th Avenue',
+    note: 'Restored the Sunset Glass chimney and the lavender facade next door.',
+    walk: './#walk--8772_1926_0018134',
+    shot: '494126353590389',
+  },
+  {
     code: '060750354005000',
     image: 'vicente44sun',
     title: '44th Avenue south of Vicente',
