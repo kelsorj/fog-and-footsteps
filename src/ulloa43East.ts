@@ -147,10 +147,19 @@ function pair(b: Batch, lot: Building, parts: Part[], h: PairHouse, near: boolea
   if (id === seafoam) for (const s of [-1, 1])
     r.ledge(paint, x + s * 0.95, y + 0.92, 0.22, 3.29, 0.19, 0.09)
   const border = id === blue ? 0xfaeee2 : enamel
-  const light = [lattice, gray, russet, green, yellow, fluted, stepped, redShutters, seafoam].includes(id) ? 0 : 3
+  const light = [mint, lattice, gray, russet, green, yellow, fluted, stepped, redShutters, seafoam].includes(id) ? 0 : 3
   const floor = pairDrive(w, { ...h, enamel: border },
     id === blue ? 0x8c303b : [lattice, gray, stepped].includes(id) ? 0xbfb4a6
-      : id === redShutters ? 0xc2ae9b : id === seafoam ? 0x605c54 : id === yellow || id === green ? paint : id === russet ? 0x6a302d : enamel, light)
+      : id === redShutters ? 0xc2ae9b : id === seafoam ? 0x605c54 : id === yellow || id === green ? paint : id === russet ? 0x6a302d : enamel, light, 0xb9af9e, id === mint ? 3 : 2)
+  if (id === mint) {
+    const width = span / 3
+    for (let column = -1; column <= 1; column++) {
+      const center = garage + column * width
+      w.face('flat', 0x273439, center - width / 2 + 0.06, floor + 1.69, width - 0.12, 0.29, 0.14)
+      for (const offset of [0.27, 0.82, 1.37])
+        w.ledge(0x9eb29b, center, floor + offset, width - 0.19, 0.31, 0.022, 0.133)
+    }
+  }
   if (id === green || id === stepped) for (const s of [-1, 1]) {
     const u = garage + s * 0.69
     windowPane(w, u, floor + 1.73, id === green ? 0.93 : 0.53, 0.33, 1, 0.146)
@@ -186,7 +195,11 @@ function pair(b: Batch, lot: Building, parts: Part[], h: PairHouse, near: boolea
   windowPane(l, x, y, 2.02, 1.92, [cream, gray, blue, yellow, green].includes(id) ? 3 : 2, 0.072, frame)
   windowPane(r, x, y + 0.26, 1.42, 1.66, 2, 0.072, frame)
   if (id === mint || id === yellow) {
-    shutters(r, y + 0.18, 1.42, trim, true)
+    if (id === yellow) shutters(r, y + 0.18, 1.42, trim, true)
+    else {
+      for (let row = 0; row < 10; row++)
+        r.face('flat', 0x727985, x - 0.61, y + 0.36 + row * 0.145, 1.22, 0.119, 0.121)
+    }
     shutters(l, y, 2.02, trim, true)
   }
   if (id === gray || id === mint || id === green || id === blue || id === redShutters)

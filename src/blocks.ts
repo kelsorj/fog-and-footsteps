@@ -23,6 +23,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750353005002',
+    image: 'ulloa43mint',
+    title: '43rd Avenue south of Ulloa',
+    note: 'Corrected the mint garage panels and removed extra shutters.',
+    walk: './#walk--8922_4474_0062397',
+    shot: '286137243170061',
+  },
+  {
     code: '060750352015000',
     image: 'moraga44cobalt',
     title: '44th Avenue south of Moraga',

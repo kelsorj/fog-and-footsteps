@@ -751,3 +751,7 @@ Compared [41st Avenue](https://www.mapillary.com/app/?pKey=286425832954403) and 
 ### 44th Avenue south of Moraga
 
 [East frontage](https://www.mapillary.com/app/?pKey=1178360895957922) by bhousel, September 13, 2016, Mapillary CC BY-SA 4.0. Added the burgundy band below the upper story, corrected the garage grid and tightened the entry chevrons. A parked car hides the lower gate. Check the chimney and landscaping.
+
+### 43rd Avenue south of Ulloa
+
+[East frontage](https://www.mapillary.com/app/?pKey=286137243170061) by bhousel, September 13, 2016, Mapillary CC BY-SA 4.0. Compared two crops of the same frame. The white house is shifted one frontage in the camera match. Removed spurious right shutters and corrected the three-column garage door. Window screen tone and panel spacing are approximate. Check camera alignment and driveway planting.
