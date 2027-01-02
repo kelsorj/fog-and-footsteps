@@ -14,6 +14,10 @@ const creamRib = '0059215'
 const sageGable = '0061651'
 const taupeBay = '0063978'
 const spanishBalcony = '0072148'
+const butterQuoin = '0082576'
+const creamModerne = '0090292'
+const greenHipBoug = '0094661'
+const tealBeach = '0104829'
 
 const lots = new Map<string, LotMeta>([
   [beachBeige, { anchor: -9328, count: 17, base: 7.88, top: 14.04 }],
@@ -21,6 +25,10 @@ const lots = new Map<string, LotMeta>([
   [sageGable, { anchor: -9293.37, count: 12, base: 10.43, top: 16.71 }],
   [taupeBay, { anchor: -9295.04, count: 4, base: 10.87, top: 17.1 }],
   [spanishBalcony, { anchor: -9289.88, count: 9, base: 10.84, top: 17.04 }],
+  [butterQuoin, { anchor: -9283.14, count: 4, base: 11.02, top: 16.81 }],
+  [creamModerne, { anchor: -9299.34, count: 4, base: 10.93, top: 16.89 }],
+  [greenHipBoug, { anchor: -9298.57, count: 4, base: 11.04, top: 16.86 }],
+  [tealBeach, { anchor: -9353.56, count: 10, base: 7.74, top: 13.64 }],
 ])
 
 export const sunsetBatch03001Site = (id: string) => lots.has(id)
@@ -213,6 +221,155 @@ function buildSpanishBalcony(b: Batch, lot: Building, parts: Part[], near: boole
   windowPane(front, L * 0.82, floor + 1.1, 0.68, 0.85, 1, 0.06, teal)
 }
 
+
+function buildButterQuoin(b: Batch, lot: Building, parts: Part[], near: boolean) {
+  const p = lot.p
+  // East-facing street front (48th Ave): e0 (p[0]->p[1], len 7.60), looking west: u=0 south/left, u=L north/right
+  const front = new Wall(b, ...p[0], ...p[1])
+  const floor = b.at(...point(front, front.len / 2, 0))
+  const lo = Math.min(lot.base - 0.6, floor - 0.4)
+  const eave = lot.top
+  const yellow = 0xe2d59a
+  const shade = 0xc5b87f
+  const white = 0xf2f0eb
+  const roofChar = 0x4b4c4e
+  const darkRecess = 0x1e2022
+
+  shell(b, parts, p, lo, eave, yellow, shade)
+  const L = front.len
+  // Left charcoal hip roof cap
+  front.ledge(roofChar, L * 0.25, eave + 0.35, L * 0.5, 0.72, 0.65, 0.1)
+  // Right projecting gable with white quoin corners
+  const gH = eave - (floor + 2.45)
+  front.ledge(yellow, L * 0.74, floor + 2.45 + gH / 2, L * 0.52, gH, 0.48, 0.24)
+  front.ledge(yellow, L * 0.74, eave + 0.32, L * 0.52, 0.64, 0.48, 0.24)
+  front.ledge(yellow, L * 0.74, eave + 0.85, L * 0.34, 0.48, 0.48, 0.24)
+  front.ledge(yellow, L * 0.74, eave + 1.25, L * 0.16, 0.34, 0.48, 0.24)
+  front.ledge(white, L * 0.74, eave + 0.04, L * 0.56, 0.12, 0.54, 0.27)
+  lot.top = Math.max(lot.top, eave + 1.42)
+  if (!near) return
+
+  // White quoin blocks flanking the right projecting upper bay
+  for (let y = floor + 2.75; y < eave - 0.15; y += 0.62) {
+    front.face('flat', white, L * 0.49, y, 0.38, 0.42, 0.49)
+    front.face('flat', white, L * 0.94, y, 0.38, 0.42, 0.49)
+  }
+  windowPane(front, L * 0.74, floor + 2.95, 1.45, 1.5, 2, 0.49, 0x35373a)
+  front.face('flat', darkRecess, L * 0.6, floor, 1.75, 2.15, 0.05)
+
+  // Left wide picture window & white paneled garage door
+  windowPane(front, L * 0.25, floor + 2.9, 2.25, 1.68, 2, 0.06, white)
+  front.face('flat', white, L * 0.08, floor, 2.55, 2.18, 0.05)
+}
+
+function buildCreamModerne(b: Batch, lot: Building, parts: Part[], near: boolean) {
+  const p = lot.p
+  // East-facing street front (48th Ave): e2 (p[2]->p[3], len 7.36), looking west: u=0 south/left, u=L north/right
+  const front = new Wall(b, ...p[2], ...p[3])
+  const floor = b.at(...point(front, front.len / 2, 0))
+  const lo = Math.min(lot.base - 0.6, floor - 0.4)
+  const eave = lot.top
+  const cream = 0xe1dfd3
+  const shade = 0xc5c3b6
+  const darkTrim = 0x2a2e33
+  const garageCream = 0xcfc9b8
+
+  shell(b, parts, p, lo, eave, cream, shade)
+  const L = front.len
+  front.ledge(shade, L / 2, eave + 0.08, L + 0.14, 0.2, 0.28, 0.14)
+  // Left projecting upper bay + rooftop stair bump
+  const bayH = eave - (floor + 2.45) + 0.2
+  front.ledge(cream, L * 0.26, floor + 2.45 + bayH / 2, L * 0.52, bayH, 0.46, 0.23)
+  front.ledge(cream, L * 0.42, eave + 0.55, 1.35, 0.72, 0.52, 0.24)
+  lot.top = Math.max(lot.top, eave + 0.91)
+  if (!near) return
+
+  // Left upper multi-lite window & cream paneled garage door
+  windowPane(front, L * 0.24, floor + 2.9, 2.05, 1.72, 3, 0.47, darkTrim)
+  front.face('flat', shade, L * 0.06, floor, 2.85, 2.18, 0.045)
+  front.face('flat', garageCream, L * 0.06 + 0.1, floor + 0.04, 2.65, 2.08, 0.058)
+  for (const gy of [floor + 0.55, floor + 1.05, floor + 1.55]) {
+    front.face('flat', shade, L * 0.06 + 0.14, gy, 2.57, 0.05, 0.066)
+  }
+
+  // Right upper paired 4-pane window & shelf cornice
+  windowPane(front, L * 0.74, floor + 3.05, 1.75, 1.48, 2, 0.06, darkTrim)
+  front.ledge(shade, L * 0.74, floor + 2.65, 2.15, 0.12, 0.28, 0.14)
+  front.face('flat', 0x2c3034, L * 0.58, floor + 0.4, 2.25, 1.65, 0.05)
+}
+
+function buildGreenHipBoug(b: Batch, lot: Building, parts: Part[], near: boolean) {
+  const p = lot.p
+  // East-facing street front (48th Ave): e2 (p[2]->p[3], len 7.55), looking west: u=0 south/left, u=L north/right
+  const front = new Wall(b, ...p[2], ...p[3])
+  const floor = b.at(...point(front, front.len / 2, 0))
+  const lo = Math.min(lot.base - 0.6, floor - 0.4)
+  const eave = lot.top
+  const cream = 0xd6d2c5
+  const shade = 0xbcb8aa
+  const greenRoof = 0x3f5a47
+  const boug = 0x992a68
+  const leaf = 0x2e452a
+
+  shell(b, parts, p, lo, eave, cream, shade)
+  const L = front.len
+  // Dark green hip roof crown
+  front.ledge(greenRoof, L * 0.36, eave + 0.42, L * 0.68, 0.85, 0.9, 0.12)
+  front.ledge(greenRoof, L * 0.36, eave + 1.05, L * 0.42, 0.48, 0.8, 0.1)
+  lot.top = Math.max(lot.top, eave + 1.29)
+  if (!near) return
+
+  windowPane(front, L * 0.36, floor + 2.95, 2.25, 1.55, 2, 0.06, 0x454f48)
+  // Lush overlapping dark-green bougainvillea mound & magenta blossoms grounded at sidewalk
+  for (const [u, y, r, c] of [
+    [L * 0.36, floor + 0.65, 1.65, leaf],
+    [L * 0.52, floor + 0.85, 1.85, leaf],
+    [L * 0.68, floor + 0.75, 1.75, leaf],
+    [L * 0.82, floor + 0.7, 1.45, leaf],
+    [L * 0.44, floor + 1.55, 1.45, leaf],
+    [L * 0.62, floor + 1.7, 1.55, leaf],
+    [L * 0.76, floor + 1.5, 1.35, leaf],
+    [L * 0.52, floor + 2.15, 1.15, boug],
+    [L * 0.66, floor + 2.05, 1.1, boug],
+    [L * 0.78, floor + 1.85, 0.95, boug],
+    [L * 0.42, floor + 1.9, 0.88, boug],
+  ] as [number, number, number, number][]) {
+    b.solid('crown', c, ...front.pt(u, y, 0.35), r * 1.18, r * 0.95, r * 0.75)
+  }
+}
+
+function buildTealBeach(b: Batch, lot: Building, parts: Part[], near: boolean) {
+  const p = lot.p
+  // West-facing Great Highway oceanfront: e0 (north/left), e2 (south/right)
+  const leftBay = new Wall(b, ...p[0], ...p[1])
+  const rightBay = new Wall(b, ...p[2], ...p[3])
+  const floor = b.at(...point(leftBay, leftBay.len / 2, 0))
+  const lo = Math.min(lot.base - 0.6, floor - 0.4)
+  const eave = lot.top
+  const teal = 0x2b8b87
+  const tealShade = 0x1f6b68
+  const darkUpper = 0x203235
+  const white = 0xf0f3f2
+  const woodDoor = 0x8f502b
+  const roofChar = 0x4a5054
+
+  shell(b, parts, p, lo, eave, teal, tealShade)
+  leftBay.ledge(roofChar, leftBay.len / 2, eave + 0.32, leftBay.len + 0.14, 0.65, 0.5, 0.12)
+  rightBay.ledge(roofChar, rightBay.len / 2, eave + 0.32, rightBay.len + 0.14, 0.65, 0.5, 0.12)
+  lot.top = Math.max(lot.top, eave + 0.65)
+  if (!near) return
+
+  // Left bay: dark upper siding w/ white window, warm wood door flanked by white pilasters below
+  leftBay.face('flat', darkUpper, 0, floor + 2.45, leftBay.len, eave - (floor + 2.45), 0.04)
+  windowPane(leftBay, leftBay.len * 0.5, floor + 2.88, 1.85, 1.52, 2, 0.06, white)
+  leftBay.face('flat', white, leftBay.len * 0.24, floor, 1.75, 2.22, 0.045)
+  leftBay.face('flat', woodDoor, leftBay.len * 0.33, floor, 0.96, 2.1, 0.06)
+
+  // Right bay: turquoise front with white-trimmed 3-pane bay window & white garage door below
+  windowPane(rightBay, rightBay.len * 0.5, floor + 2.88, 2.25, 1.58, 3, 0.06, white)
+  rightBay.face('flat', white, rightBay.len * 0.14, floor, 2.65, 2.18, 0.05)
+}
+
 export function sunsetBatch03001(b: Batch, lot: Building, near: boolean) {
   const meta = lots.get(lot.id)
   if (!meta || lot.p[0][0] !== meta.anchor || lot.p.length !== meta.count) return
@@ -222,6 +379,10 @@ export function sunsetBatch03001(b: Batch, lot: Building, near: boolean) {
   else if (lot.id === taupeBay) buildTaupeBay(b, lot, parts, near)
   else if (lot.id === sageGable) buildSageGable(b, lot, parts, near)
   else if (lot.id === spanishBalcony) buildSpanishBalcony(b, lot, parts, near)
+  else if (lot.id === butterQuoin) buildButterQuoin(b, lot, parts, near)
+  else if (lot.id === creamModerne) buildCreamModerne(b, lot, parts, near)
+  else if (lot.id === greenHipBoug) buildGreenHipBoug(b, lot, parts, near)
+  else if (lot.id === tealBeach) buildTealBeach(b, lot, parts, near)
   lot.top = Math.max(lot.top, ...parts.map(part => part.top))
   return recordProfile(lot, parts)
 }
