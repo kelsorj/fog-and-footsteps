@@ -3191,12 +3191,417 @@ export const lakeshoreRows: Record<string, [number, RowFront, number?][]> = {
     }, 1, 1)],
     [-7623.57, low(0xa9adb0, -8.9, 1.3)],
   ],
+  // Block 060750331002010, between Meadowbrook and Forest View drives. Forest
+  // View Drive, west side, south to north, from the side camera of the 2016
+  // drive: 302501071468946, 526542678722674, 161844535767319, 1570291423178506,
+  // 366842131394779, 263916295431343, 295535678910360, 946996922784360 and
+  // 480565169926353. The plates 177, 171, 165, 159, 153 and 141 fix the count.
+  // Stairs to the front doors climb in passages south of 183, 177 and 171 and
+  // north of 159, 153 and 147. The others have a gate under the north bay.
+  '0083782': [
+    [-7546.54, {
+      wall: 0x74766c, trim: 0x3c3840, sash: 0x2c2c34, door: 0x3c3438, frame: 0x34303a, lights: 0x1c1c22, hip: true, pitch: 1.9,
+      fascia: 0x3e383c, tile: 0x48524a, rake: 0x3e383c, single: 1, bay: 1, shelf: 1, at: 5.9, blank: -1,
+      windows: [[1, 1], [1.4, 1.6]], more: [[3, 1.9, 2.1, 1.55]], arches: [[5.85, 2.9, 1]],
+      cut: [-1.6, 2, 3], pass: 0x5c5c58, plants: [2.6, 3.4, 4.4, 7.3],
+    }],
+    [-7563.07, low(0x74766c, 3, 2)],
+    [-7545.66, side(0x74766c)],
+  ],
+  '0081341': [
+    [-7545.66, box({
+      wall: 0xd0cec4, trim: 0xd6d4ca, sash: 0x3c1c28, door: 0xcfcab4, frame: 0x8e6c58, hip: true, pitch: 1.9, tile: 0x5c564e,
+      shutters: 0x9c8068, panels: [[1.42, 0.55, 0x98806e], [6.43, 0.55, 0x98806e]], balcony: [4.15, 4.4, iron], at: 4.15, mid: [4.15, 4.15],
+      cut: [-1.4, 1.9, 3], pass: 0x6c4844, gate: 0x2c2422, spread: [0, 0.6], plants: [2, 6.2],
+    }, 2.5, 2.2)],
+    [-7562.29, side(0xd0cec4)],
+    [-7544.99, side(0xd0cec4)],
+  ],
+  '0078477': [
+    [-7544.99, box({
+      wall: 0xc2c5c8, trim: 0xc2c5c8, door: 0xc2c5c8, garage: false, blank: 1, cut: [-1.5, 1.9, 3], pass: 0x6c4844,
+      arched: true, doors: [[2.85, 0xdadee4]], stacks: [[1.95, 0.9, 0.5, 0.6, 1.7]], plants: [2.1],
+    }, 1, 1)],
+    [-7543.98, box({
+      wall: 0xc2c5c8, trim: 0xb4aea2, sash: 0xb4aea2, door: 0xd4cfbe, frame: 0xaca490, tile: 0xa05c4c, rake: 0xa05c4c,
+      at: 1.8, mid: [1.8, 1.8], peak: [1.65, 5.3, 1.25], balcony: [1.8, 2.9, white], plants: [3.7],
+    }, 2.4, 2.1)],
+    [-7561.45, side(0xc2c5c8)],
+    [-7543.92, side(0xc2c5c8)],
+  ],
+  '0070006': [
+    [-7544.35, box({
+      wall: 0x8d918e, trim: 0xb6bab6, sash: white, door: 0x7f8482, frame: 0x989c98, lights: 0x22242a, hip: true, pitch: 1.7,
+      tile: 0x4c4c4e, arches: [[2.1, 2.6, 0.5]], at: 2.05, mid: [2.1, 2.1], balcony: [2.1, 3.2, 0x8c9090], plants: [0.4, 3.7],
+    }, 2.4, 2)],
+    [-7543.24, tunnel(0x8d918e, 0x8d918e, 0x1c1c1e, 1.35, 1.5, {
+      sash: white, hip: true, pitch: 1.7, flush: -1, turn: 0, spread: [0.9, 0], fascia: 0xb6bab6, tile: 0x4c4c4e,
+    })],
+    [-7562.13, side(0x8d918e)],
+    [-7542.86, side(0x8d918e)],
+  ],
+  '0082736': [
+    [-7542.42, box({
+      wall: 0xb6bbc1, lower: 0xc9ccce, trim: 0xd0d5da, sash: white, door: 0xa4a7ae, frame: 0x8f949c, lights: 0x1e2026,
+      fascia: 0xc6cbd0, lattice: [2.05, 4, 0xe0e3e6], plants: [0.1, 3.9],
+    }, 2.2, 2.1)],
+    [-7543.12, box({
+      wall: 0xb6bbc1, lower: 0xc9ccce, trim: 0xc6cbd0, door: 0xb6bbc1, garage: false, blank: 1,
+      stacks: [[0.7, 0.85, -1.2, 2.4, 1.6]],
+    }, 1, 1)],
+    [-7542.63, box({
+      wall: 0xb6bbc1, lower: 0xc9ccce, trim: 0xc6cbd0, door: 0xb6bbc1, garage: false, blank: 1, cut: [1.4, 0, 3.8],
+      pass: 0x8c8a86, inset: true, entry: 0x7c4a48,
+    }, 1, 1)],
+    [-7559.59, side(0xb6bbc1)],
+    [-7541.89, side(0xb6bbc1)],
+  ],
+  '0069786': [
+    [-7542.53, box({
+      wall: 0xc9c3b2, trim: 0xbca890, sash: 0xd0c8b8, door: 0xccb898, frame: 0xa48c6c, lights: 0xbfc4c6, hip: true, steep: true,
+      fascia: 0xbca890, tile: 0x684644, at: 3.3, mid: [3.35, 3.35], doors: [[0.95, 0xccb898]], cut: [1.4, 0, 3.8],
+      pass: 0x8c8a86, inset: true,
+    }, 2.6, 2.1)],
+    [-7558.98, side(0xc9c3b2)],
+    [-7541.63, side(0xc9c3b2)],
+  ],
+  '0084696': [
+    [-7541.77, box({
+      wall: 0xc2b894, trim: 0x34323a, sash: white, door: 0x9a8470, frame: white, lights: 0x1e2026, hip: true, pitch: 1.9,
+      fascia: 0x44382f, tile: 0x50524f, at: 2.7, mid: [2.75, 2.75], cut: [1.4, 0, 3.8], pass: 0x807c74, inset: true,
+      stacks: [[0.7, 0.9, -1.6, 2.4, 1.5]], plants: [0.6, 5.3],
+    }, 2.4, 2)],
+    [-7558.19, side(0xc2b894)],
+    [-7540.61, side(0xc2b894)],
+  ],
+  '0062181': [
+    [-7540.17, {
+      wall: 0xa49488, trim: 0xd6d4d0, sash: white, door: 0xe2e4e6, frame: 0xdcdcdc, lights: 0x3a3a40, bay: 1, hip: 1,
+      tile: 0xa25848, rake: 0xa84c38, peak: [0.9, 4.2, 1.25], single: -1, at: 1.5, mid: [1.45, 4.5], gate: 0x1c1a1c,
+      arched: true, windows: [[2.3, 1.6], [1.35, 1.6]], plants: [3.3, 6],
+    }],
+    [-7541.08, box({
+      wall: 0xa49488, trim: 0xa49488, door: 0xa49488, garage: false, blank: 1, tile: 0xa84c38,
+      stacks: [[0.65, 1.15, 0.6, 0.55, 2.1, 0.85]], plants: [1],
+    }, 1, 1)],
+    [-7558.71, side(0xa49488)],
+    [-7539.37, side(0xa49488)],
+  ],
+  '0066926': [
+    [-7540.07, box({
+      wall: 0x7c8070, trim: 0xd8dad4, sash: 0xd8dad4, door: 0x4c424a, frame: 0x8c7c68, lights: 0x201c24, hip: true, pitch: 1.8,
+      tile: 0x56564a, quoins: 0x5c6461, rail: 1, iron, at: 1.8, mid: [1.85, 1.85], plants: [0.2],
+    }, 2.5, 2.1)],
+    [-7539.11, tunnel(0x7c8070, 0xd8dad4, 0x26262a, 1.6, 2.1, {
+      hip: true, pitch: 1.8, flush: -1, turn: 0, spread: [0.9, 0], tile: 0x56564a, quoins: 0x5c6461,
+      arches: [[2, 1.7, 0.85]], rake: 0x5c6461, end: 0x5c6461, plants: [0.5, 3.3],
+    })],
+    [-7557.96, side(0x7c8070)],
+    [-7538.69, side(0x7c8070)],
+  ],
+  '0063407': [
+    [-7539.36, box({
+      wall: 0xbaab92, trim: 0xb0a484, sash: white, door: 0x85746c, frame: 0xa08e6a, lights: 0x26242e, hip: true, pitch: 1.5,
+      fascia: 0x8f8c86, tile: 0x57575c, rail: 1, iron: 0xb8ac88, at: 1.95, mid: [2.05, 2.05], plants: [0.4],
+    }, 2.6, 1.9)],
+    [-7538.13, tunnel(0xbaab92, 0xbaab92, 0x1c1c1e, 1.3, 1.6, {
+      sash: white, hip: true, pitch: 1.5, flush: -1, turn: 0, spread: [0.9, 0], fascia: 0x8f8c86, tile: 0x57575c,
+      more: [[0.95, 2.1, 0.42, 1.6], [2.75, 2.1, 0.42, 1.6]], plants: [0.5, 3.2],
+    })],
+    [-7557.27, side(0xbaab92)],
+    [-7537.72, side(0xbaab92)],
+  ],
+  '0069459': [
+    [-7538.7, box({
+      wall: 0x9e9790, trim: 0xd8d8d4, sash: white, door: 0x6a655e, frame: 0xdcdcd8, hip: true, pitch: 1.5, tile: 0x62675f,
+      at: 1.7, mid: [1.75, 1.75], plants: [3.2],
+    }, 2.1, 2.2)],
+    [-7537.46, tunnel(0x9e9790, 0x9e9790, 0x26241f, 1.5, 1.9, {
+      sash: white, hip: true, pitch: 1.5, flush: -1, turn: 0, spread: [0.9, 0], fascia: 0xd8d8d4, tile: 0x62675f, arched: true,
+      awning: 0x8a837a, plants: [3.3],
+    })],
+    [-7556.36, side(0x9e9790)],
+    [-7536.92, side(0x9e9790)],
+  ],
+  '0063487': [
+    [-7537.74, box({
+      wall: 0x77786a, trim: 0x77786a, sash: white, fascia: 0xdcdcd4, door: 0x6c3c3e, frame: 0x8c8c80, parapet: 0.45,
+      at: 2.45, mid: [1.85, 1.85], balcony: [2.1, 3.5, iron], drum: [3.8, -0.95, 0.9], plants: [0.3, 3.6],
+    }, 2.1, 2.1)],
+    [-7536.53, tunnel(0x77786a, 0x77786a, 0x26262a, 1.8, 1.3, {
+      sash: white, fascia: 0xdcdcd4, parapet: 0.45, plants: [2.8],
+    })],
+    [-7555.95, side(0x77786a)],
+    [-7536.05, side(0x77786a)],
+  ],
+  '0059382': [
+    [-7536.82, box({
+      wall: 0xc0b296, trim: 0xd6cebe, sash: white, door: 0x6e6e5a, frame: 0xc4beb0, lights: 0x2a303c, hip: true, pitch: 1.4,
+      tile: 0x716c64, at: 1.9, mid: [1.95, 1.95],
+    }, 2.3, 2.1)],
+    [-7535.64, tunnel(0xc0b296, 0xc0b296, 0x1c1c1e, 1, 1.9, {
+      sash: white, hip: true, pitch: 1.4, flush: -1, turn: 0, spread: [0.9, 0], fascia: 0xd6cebe, tile: 0x716c64, quoins: 0xb09e7c,
+      arches: [[1.9, 1.7, 0.45]],
+    })],
+    [-7555.12, side(0xc0b296)],
+    [-7535.17, side(0xc0b296)],
+  ],
+  // Meadowbrook Drive, east side, north to south. 112, 118 and 124 are seen
+  // whole in 573328586971246, the others at an angle from 477822026760254,
+  // 3970098323098535, 266582448531466, 476850406897490, 491466925618796,
+  // 157036156364697 and 146324504165717. What stands under the upper floors of
+  // 154, 160 and 166 is mostly behind parked cars.
+  '0046875': [
+    [-7590.24, {
+      wall: 0x6b6865, trim: 0x4c4442, sash: white, door: 0x5e5957, frame: 0xe0e0e0, lights: 0x24262c, bay: -1, hip: -1,
+      gable: 1, rise: 1.25, rake: 0xb4b0a8, fascia: 0x3a363c, tile: 0x4e504c, shutters: 0x34353e, plain: 1, rail: 1, iron,
+      single: 1, gate: 0x1c1c1e, windows: [[1.4, 1.6], [2.5, 1.9]], stacks: [[7, 0.95, -2.4, 2.5, 1.7]],
+      plants: [0.5, 3.1, 7.1],
+    }],
+    [-7569.16, side(0x6b6865)],
+    [-7590.16, side(0x6b6865)],
+  ],
+  '0054905': [
+    [-7591.11, {
+      wall: 0x9aac96, trim: 0xe2e6e0, sash: white, door: 0x8c9c8a, frame: white, lights: 0x26282c, bay: -1, hip: true,
+      pitch: 1.7, tile: 0x5f4c48, quoins: 0x8aa084, shelf: -1, rail: 1, iron: 0xe4e6e2, arches: [[5.85, 2.3, 0.45]],
+      single: 1, gate: 0xc8cac6, arched: true, windows: [[1.4, 1.6], [2.8, 2]], plants: [0.7, 3.4, 4.3],
+    }],
+    [-7572.03, side(0x9aac96)],
+    [-7591.44, side(0x9aac96)],
+  ],
+  '0065437': [
+    [-7591.91, {
+      wall: 0xc2c5c1, trim: 0xd0d2ce, sash: 0x6c3a40, door: 0xc4c5be, frame: 0xd0d2ce, lights: 0x26282e, bay: -1, hip: true,
+      pitch: 1.5, fascia: 0xd0d2ce, tile: 0x5e605e, quoins: 0xb8bbb7, rail: 1, iron: 0x8c5650, arches: [[5.25, 2.5, 0.45]],
+      single: 1, gate: 0x54363a, arched: true, windows: [[1.3, 1.6], [2.3, 2]],
+    }],
+    [-7572.86, side(0xc2c5c1)],
+    [-7592.16, side(0xc2c5c1)],
+  ],
+  '0055871': [
+    [-7592.35, tunnel(0xbab1a2, 0xbcb09c, 0x2a2622, 1.3, 1.8, {
+      sash: 0xd4cfc2, bay: 1, hip: true, flush: 1, turn: 0, pitch: 1.6, tile: 0x4c4e56, quoins: 0xaa9d88, shelf: 1,
+      plants: [0.4, 3.5],
+    })],
+    [-7592.36, box({
+      wall: 0xbab1a2, trim: 0xbcb09c, sash: 0xd4cfc2, door: 0xbfb6a4, frame: 0xc8bfae, lights: 0x26282c, hip: true,
+      flush: -1, turn: 0, pitch: 1.6, tile: 0x4c4e56, rail: 1, iron: 0x7c7466, arches: [[1.8, 2.7, 0.6]],
+    }, 2.2, 2.2)],
+    [-7573.51, side(0xbab1a2)],
+    [-7592.26, side(0xbab1a2)],
+  ],
+  '0065775': [
+    [-7593.43, {
+      wall: 0xaeb8aa, trim: 0xb8c2b2, sash: 0xccd0c2, door: 0xc2c0b0, frame: 0xcac8ba, lights: 0x26282c, bay: -1,
+      parapet: 0.4, mid: [1.3, 4.7], drum: [2.9, 0.9, 0.48], balcony: [4.2, 2.9, 0xc6cabc], single: 1, at: 4.35,
+      gate: 0x3a3c3a, windows: [[1.6, 1.3], [1.9, 2]], plants: [0.2],
+    }],
+    [-7574.44, side(0xaeb8aa)],
+    [-7592.97, side(0xaeb8aa)],
+  ],
+  '0059972': [
+    [-7593.95, {
+      wall: 0x968977, trim: 0x342c30, sash: 0xe0e0e0, door: 0x403c3a, frame: 0x342c30, bay: -1, hip: true, pitch: 1.6,
+      fascia: 0x342c30, tile: 0x74767a, quoins: 0x867a69, shelf: -1, arches: [[1.9, 1.5, 0.6]], rake: 0x968977,
+      balcony: [5.7, 3.3, 0x1c1c1e, true], single: 1, gate: 0x1c1c1e, windows: [[1.1, 1.9], [2.2, 1.9]], plants: [0.5],
+    }],
+    [-7575.21, side(0x968977)],
+    [-7594.51, side(0x968977)],
+  ],
+  '0060084': [
+    [-7594.78, {
+      wall: 0xc8c1ac, trim: 0xc8c1ac, sash: 0xd6d2c4, door: 0x5a524c, frame: 0xbab29c, bay: -1, gable: -1, rise: 1.2,
+      hip: 1, tile: 0x9c6252, rake: 0x9c6252, rail: 1, iron, single: 1, gate: 0x544840, arched: true, blank: -1,
+      stacks: [[0.7, 1.15, 0.75, 0.25, 1.9]], windows: [[1, 1], [2.3, 2.1]],
+      plants: [3.2],
+    }],
+    [-7575.84, side(0xc8c1ac)],
+    [-7594.75, side(0xc8c1ac)],
+  ],
+  '0076642': [
+    [-7595.21, {
+      wall: 0xc9cbca, lower: 0xb9ab94, trim: 0xd6d8d6, sash: 0x4a4c52, door: 0xb0a08a, frame: 0x9c8c76, hip: true,
+      pitch: 1.5, tile: 0x62544c, shade: -1, awning: 0x5c5c5a, rail: -1, iron: 0xd8dad8, arches: [[2, 2.7, 0.9]],
+      single: 1, gate: 0x6a5846, bay: 1, windows: [[2, 2], [1.3, 1.6]],
+    }],
+    [-7578.24, side(0xc9cbca)],
+    [-7595.57, side(0xc9cbca)],
+  ],
+  '0067041': [
+    [-7595.69, {
+      wall: 0xc9cbca, trim: 0xd0d2d0, sash: 0x4a4c52, door: 0xcacac4, frame: 0xd6d6d0, lights: 0x26282c, hip: true,
+      pitch: 1.5, fascia: 0x4c4440, tile: 0x62544c, rail: 1, iron: 0x8c8e8c, peak: [4.6, 2, 0.8], rake: 0xd6d8d6,
+      blank: -1, single: 1, windows: [[1, 1], [1.8, 2]], plants: [0.4],
+    }],
+    [-7576.96, side(0xc9cbca)],
+    [-7593.13, side(0xc9cbca)],
+  ],
+  '0077218': [
+    [-7597.32, box({
+      wall: 0x6a6560, trim: 0x8a867e, sash: 0xcfcfc8, door: 0x6a6560, frame: 0x8a867e, fascia: 0x5a4c44, hip: true, pitch: 1.5,
+      tile: 0x54463e, spread: [1.3, 2.2],
+      lattice: [2.05, 4, 0xd4d4ce],
+    }, 2, 2)],
+    [-7596.46, box({ wall: 0x6a6560, trim: 0x5a4c44, door: 0x6a6560, garage: false, blank: 1 }, 1, 1)],
+    [-7597.06, box({ wall: 0x6a6560, trim: 0x5a4c44, door: 0x6a6560, garage: false, blank: 1, plants: [0.8] }, 1, 1)],
+    [-7579.55, side(0x6a6560)],
+    [-7597.05, side(0x6a6560)],
+  ],
+  '0062833': [
+    [-7597.25, box({
+      wall: 0xc4c1b2, trim: 0xcdcabc, sash: 0xd8d8d0, door: 0xcdcabf, frame: 0xb4b0a2, hip: true, pitch: 1.7,
+      fascia: 0x5c4844, tile: 0x5c504c, rake: 0xcdcabc, shelf: 1, arches: [[2.95, 2.9, 0.85]], at: 2.9, mid: [2.95, 2.95],
+      cut: [1.4, 1.9, 3], pass: 0x7c7670, plants: [0.4, 5.6],
+    }, 2.6, 1.9)],
+    [-7580.3, side(0xc4c1b2)],
+    [-7597.84, side(0xc4c1b2)],
+  ],
+  '0077150': [
+    [-7598.34, {
+      wall: 0xc2bdae, trim: 0xc9c4b6, sash: 0x7a4448, door: 0xb9b3a4, frame: 0x6e4a46, lights: 0x3a3438, hip: true,
+      pitch: 1.8, fascia: 0x5a3c3c, tile: 0x6c6862, shelf: -1, mid: [1.5, 4.6], at: 4.5, single: 1,
+      balcony: [4.6, 2.9, 0xe0e0da, true], windows: [[0.8, 1.2], [2, 2]], cut: [1.4, 1.9, 3], pass: 0x7c7670,
+      panels: [[0.02, 0.5, 0xb6b1a2]], plants: [3.1, 6.1],
+    }],
+    [-7581.13, side(0xc2bdae)],
+    [-7598.68, side(0xc2bdae)],
+  ],
+  '0078661': [
+    [-7599.4, box({
+      wall: 0x98a8b2, trim: 0xdcdfe0, sash: white, door: 0xe0e3e4, frame: 0xc8d0d4, hip: true, pitch: 1.9, fascia: 0xc4ccd0,
+      tile: 0x74757a, awning: 0xe6e8e8, at: 2.5, mid: [2.5, 2.5], cut: [1.4, 1.9, 3], doors: [[5.65, 0x52646e]],
+      spread: [0.8, -1.4], panels: [[0.02, 0.45, 0x8a9aa6], [4.5, 0.45, 0x8a9aa6]], plants: [4.6],
+    }, 2, 2)],
+    [-7581.94, side(0x98a8b2)],
+    [-7599.52, side(0x98a8b2)],
+  ],
+  // 100 at the Ocean Avenue corner, from the 2024 panoramas 1182731556143235,
+  // 511405331850173, 519832730781580, 1530328401182156 and 1255046979188514: low
+  // rooms along Ocean and round the corner, two storeys over the garage.
+  '0031427': [
+    [-7586.71, box({
+      wall: 0x908a84, trim: 0xdcdcd8, sash: white, door: 0xdedfe0, frame: 0xdcdcd8, lights: 0x3a3c44, hip: true,
+      fascia: 0xb8b4ae, tile: 0x4a4b50, at: 4.9, blank: 1, cut: [-2.6, 1.2, 3], slope: 1.1, steps: 0x8a5c4c,
+      balcony: [4.9, 2.5, iron], more: [[4.9, 2.75, 1.1, 2.2]], doors: [[1.5, 0x2c2c30, 4]], plants: [0.3, 2.7],
+    }, 1, 1)],
+    [-7588.88, box({
+      wall: 0x908a84, trim: 0xdcdcd8, sash: white, shutters: 0xdcdcd8, door: 0x908a84, garage: false, drop: 1.2, hip: true,
+      fascia: 0xb8b4ae, tile: 0x4a4b50, plants: [0.4, 4.6],
+    }, 1.7, 1.7)],
+    [-7574.03, box({
+      wall: 0x908a84, trim: 0xdcdcd8, sash: white, shutters: 0xdcdcd8, door: 0x908a84, garage: false, drop: 1.2, hip: true,
+      fascia: 0xb8b4ae, tile: 0x4a4b50, mid: [13.3, 13.3], more: [[5.7, 2, 1.7, 1.4], [8.5, 2.6, 1.1, 2]],
+      panels: [[7.25, 0.62, 0xd4d4d0]], stacks: [[11.2, 1.3, 0.55, -3, 3], [3, 1, -3.6, 2, 2], [5.4, 0.9, -5, 2, 2.3]],
+      plants: [-11.6, -10.4, -7.6, -5, -2.6, -1.2, 0.6, 2.2, 3.6, 7, 9.6, 12], fences: [[-12.2, 0, 0x77695a, -0.6, 1.8]],
+    }, 1.1, 1.6)],
+    [-7589.37, low(0x908a84, 4, 1.2)],
+    [-7574.32, low(0x908a84, 4, 1.2)],
+    [-7571.96, box({
+      wall: 0x908a84, trim: 0xdcdcd8, sash: white, door: 0x908a84, garage: false, hip: true, fascia: 0xb8b4ae,
+      tile: 0x4a4b50, mid: [0.9, 0.9],
+    }, 1.3, 1.5)],
+    [-7572.89, { ...side(0x908a84), hip: true, tile: 0x4a4b50, fascia: 0xb8b4ae, more: [[8.1, 2, 1.1, 1.5], [4, 2, 1.4, 1.3]] }],
+    [-7586.86, side(0x908a84)],
+  ],
+  // 190 at the Eucalyptus Drive corner, from 742369233102659, 146324504165717
+  // and 510876233257321: a gabled house of two storeys behind a low front room.
+  '0032808': [
+    [-7597.67, box({
+      wall: 0xa4907a, trim: 0x6a5048, sash: white, door: 0x6a5850, frame: 0x6a5048, blank: 1, bare: true, storey: 4, at: 1.75, steps: 0x74524a,
+      more: [[1.6, 2.2, 1.3, 1.3], [7.4, 1.7, 1.7, 1.3]], doors: [[5, 0x3c302a, 5]], plants: [3.6],
+    }, 1, 1)],
+    [-7601.34, box({
+      wall: 0xa4907a, trim: 0x6a5048, sash: white, door: 0xa4907a, garage: false, blank: 1, tile: 0x50484a,
+      fascia: 0x6a5048, cut: [6, 3.3, 3.12], slope: 1, spread: [0.3, 0], arches: [[2.6, 2, 0.5]],
+      more: [[2.6, 5.5, 2.7, 1.75]], plants: [0.3, 1.6, 3.4, 4.8],
+    }, 1, 1)],
+    [-7598.23, low(0xa4907a, 4, 3.3)],
+    [-7601.81, box({
+      wall: 0xa4907a, trim: 0x6a5048, sash: white, door: 0xa4907a, garage: false, blank: 1, tile: 0x50484a,
+      fascia: 0x6a5048, cut: [-3.05, 3.3], saddle: [3.14, 17.6, 11.6, 2, 0, true], stacks: [[4.9, 1.2, 0.5, -3.3, 2.7]],
+      more: [[1.9, 5.4, 1.1, 1.6], [7.8, 1.9, 1.5, 1.3], [11.6, 1.9, 1.8, 1.3], [7.8, 4.9, 1.5, 1.3], [11.6, 4.9, 1.8, 1.3]],
+      plants: [0.5, 2.6, 6.2, 7.6, 9.4, 11.4, 13.2],
+    }, 1, 1)],
+    [-7587.79, side(0xa4907a)],
+    [-7584.44, side(0xa4907a)],
+    [-7584.16, side(0xa4907a)],
+    [-7584.78, side(0xa4907a)],
+  ],
+  // 1100 Eucalyptus Drive at Forest View, from 302501071468946,
+  // 207449090933085, 750587105608737, 312855833788603 and 510876233257321. Two
+  // boarded gables stand over the low rooms, one to each street.
+  '0033447': [
+    [-7546.61, box({
+      wall: 0xc4b27e, trim: 0xe0e0da, sash: white, door: 0xc8b88a, frame: 0xe4e4de, lights: 0xc4b27e, hip: true,
+      tile: 0x54443e, at: 2.25, mid: [2.1, 2.1], balcony: [2.1, 3.7, white, true], flank: [16.6, 1.5], plants: [4.4],
+    }, 1.5, 2.2)],
+    [-7547.48, box({
+      wall: 0xc4b27e, trim: 0xe0e0da, sash: white, door: 0xc4b27e, garage: false, blank: 1, tile: 0x54443e, end: 0xdcdcd8,
+      cut: [5, 1.5, 8], saddle: [0, 4.2, 8, 1.3, 1.5], more: [[2.1, 3.95, 1.5, 2]], plants: [0.4, 2.9],
+      fences: [[-3.4, 3.4, 0x584440, 4.4, 0.9]],
+    }, 1, 1)],
+    [-7554.12, box({
+      wall: 0xc4b27e, trim: 0xe0e0da, sash: white, door: 0xc4b27e, garage: false, blank: 1, tile: 0x54443e,
+      cut: [7.6, 1.5, 3.9], slope: 1.4,
+      stacks: [[3, 1.3, 0.55, -3, 0.9, 1.1]], more: [[1.5, 3.7, 0.9, 1.75], [5.2, 3.7, 1.1, 1.75]], plants: [1.9, 4.2, 5.6],
+      fences: [[0, 11, 0x584440, 3.3, 0.9]],
+    }, 1, 1)],
+    [-7564.3, box({
+      wall: 0xc4b27e, trim: 0xe0e0da, sash: white, door: 0xc4b27e, garage: false, blank: 1, tile: 0x54443e, end: 0xdcdcd8,
+      cut: [11, 1.5, 7], saddle: [-0.1, 8.1, 7, 1.7, 1.5],
+      more: [[0.85, 2.85, 1.3, 1.15], [7.2, 2.95, 1.5, 1.2], [9.1, 3.9, 1.6, 2.3]],
+      fences: [[0, 10, 0x584440, 1.2, 0.9], [-19.6, -0.4, 0xd2d2ce, 0.3, 1.8]], plants: [-16, -12.5, -8, -4.5, -1.2],
+    }, 1, 1)],
+    [-7554.37, { ...low(0xc4b27e, 3, 1.5), steps: 0x7c4440, doors: [[1.15, 0x54483c, 5]] }],
+    [-7563.09, { ...low(0xc4b27e, 6.5, 1.5), sash: white, trim: 0xe0e0da,
+      more: [[2.2, 1.9, 1.3, 1.3], [6, 3.4, 1.5, 1.9], [10.5, 2.85, 1.2, 1.15]] }],
+    [-7546.96, side(0xc4b27e)],
+  ],
+  // 101 Forest View Drive at Ocean Avenue, from the 2024 panoramas
+  // 1658595041539634, 1241804443639265, 553437820412888, 1321346792166858 and
+  // 538427221910088 and 1123391423195732 of 2025. Past the garage come a gate
+  // and a wall in the colour of the house, then the fence of 100 Meadowbrook.
+  '0041233': [
+    [-7537.64, box({
+      wall: 0xbb967a, trim: 0xe2e0da, sash: white, shutters: 0xe2e2de, blind: 0x86ada2, door: 0xb08c74, frame: 0xd8d0c0,
+      hip: true, tile: 0x5a524e, double: true, at: 11.5, mid: [1.75, 1.75], peak: [1.75, 3.9, 1], cut: [-3.5, 0.45, 3.6],
+      more: [[4.7, 1.8, 1.6, 1.1], [8.1, 1.7, 1.5, 0.95], [13.2, 2.05, 2.2, 1.5, -1]], panels: [[11.15, 0.6, 0xbb967a]],
+      stacks: [[3.6, 0.9, -4, 2.2, 1.9], [5.2, 0.9, -6, 2.2, 2.2], [9.4, 1.1, -2.6, 2.4, 1.7]],
+      fences: [[-6.05, 8.8, 0xe6e6e2, 1.3, 0.85], [14.5, 18.2, 0x5a4038, 0.25, 1.8],
+        [18.2, 24.2, 0xbb967a, 0.3, 1.8]],
+    }, 1.2, 1.7)],
+    [-7538.2, box({
+      wall: 0xbb967a, trim: 0xe2e0da, sash: white, shutters: 0xe2e2de, blind: 0x86ada2, door: 0xbb967a, garage: false,
+      cut: [5, 0.45, 0], plants: [3.6],
+    }, 1.1, 1.7)],
+    [-7536.34, box({
+      wall: 0xbb967a, trim: 0xe2e0da, sash: white, door: 0xbb967a, garage: false, hip: true, tile: 0x5a524e,
+      arches: [[2.3, 2.3, 0.55]], fences: [[0, 12.35, 0xe6e6e2, 3.6, 0.85]], plants: [0.5],
+    }, 1.8, 1.8)],
+    [-7536.79, box({
+      wall: 0xbb967a, trim: 0xe2e0da, door: 0xbb967a, garage: false, blank: 1, entry: 0x3c302a, steps: 0x4a4644, climb: 6,
+    }, 1, 1)],
+    [-7552.13, box({
+      wall: 0xbb967a, trim: 0xe2e0da, sash: white, shutters: 0xe2e2de, door: 0xbb967a, garage: false, blank: 1, hip: true,
+      tile: 0x5a524e, more: [[0.9, 2.05, 1.3, 1.5, 1], [6, 1.9, 1.1, 1.3]],
+    }, 1, 1)],
+    [-7553.27, side(0xbb967a)],
+  ],
 }
 
 // The roof survey has one level of 45.44 m for these five houses on Meadowbrook
 // Drive, drawn as a raised section on each. In the photographs their roofs step
-// down the street one by one and nothing stands on them.
-export const evenRoofs = new Set(['0079674', '0098870', '0074258', '0122179', '0122590'])
+// down the street one by one and nothing stands on them. The same goes for the
+// hipped roofs of 165 Forest View Drive and of 148, 154 and 166 Meadowbrook.
+export const evenRoofs = new Set([
+  '0079674', '0098870', '0074258', '0122179', '0122590', '0070006', '0060084', '0076642', '0077218',
+])
+
+// The survey gives 160 Meadowbrook Drive 7.4 m, half a storey more than the
+// houses on either side. Its eave is in line with theirs in 476850406897490,
+// and nothing stands above the row in 477822026760254.
+export const lakeshoreHeights: Record<string, number> = { '0067041': 5.75 }
 
 // Corner houses with a low wing around two walls. Their flat roof ends at the
 // ridge of the wing's slopes instead of at the eave, so that it does not hang
@@ -3271,7 +3676,60 @@ export const lakeshoreRoofs: Record<string, [number, number][]> = {
   '0060493': [
     [-7633.56, 5631.65], [-7632.6, 5623.75], [-7641.69, 5622.85], [-7642.55, 5630.98],
   ],
+  '0031427': [
+    [-7571.96, 5515.41], [-7572.89, 5524.34], [-7586.86, 5522.78], [-7586.77, 5518.6],
+    [-7583.78, 5518.54], [-7583.7, 5514.66],
+  ],
+  '0032808': [
+    [-7584.78, 5628.27], [-7584.44, 5623.19], [-7597.67, 5621.75], [-7598.23, 5627.94],
+    [-7598.24, 5633.24], [-7587.94, 5634.48], [-7587.79, 5633.56], [-7584.16, 5633.96],
+    [-7583.59, 5628.41],
+  ],
+  '0033447': [
+    [-7546.96, 5625.65], [-7563.09, 5623.83], [-7563.82, 5630.3], [-7546.61, 5630.58],
+  ],
+  '0041233': [
+    [-7541.28, 5518.95], [-7541.14, 5515.6], [-7552.13, 5515.13], [-7553.27, 5524.82],
+    [-7536.34, 5526.62], [-7535.89, 5522.09], [-7536.79, 5522], [-7536.54, 5520.13],
+    [-7538.2, 5519.91],
+  ],
+  '0062833': [
+    [-7580.44, 5601.44], [-7580.3, 5600.07], [-7597.25, 5598.32], [-7597.73, 5604.56],
+    [-7594.74, 5604.8], [-7594.85, 5606.19], [-7581.13, 5607.7], [-7580.98, 5606.38],
+    [-7578.79, 5606.63], [-7578.24, 5601.69],
+  ],
+  '0069786': [
+    [-7541.8, 5581.1], [-7545.57, 5580.65], [-7545.41, 5579.33], [-7558.11, 5578.03],
+    [-7558.4, 5580.52], [-7559.67, 5580.41], [-7559.57, 5579.45], [-7560.76, 5579.28],
+    [-7561.18, 5584.59], [-7558.89, 5584.79], [-7558.98, 5585.53], [-7542.53, 5587.26],
+  ],
+  '0077150': [
+    [-7581.94, 5615.37], [-7581.13, 5607.7], [-7598.34, 5605.91], [-7598.62, 5612.27],
+    [-7595.62, 5612.4], [-7595.68, 5613.8],
+  ],
+  '0078477': [
+    [-7543.92, 5602.45], [-7560.67, 5600.62], [-7561.45, 5608.27], [-7547.96, 5609.72],
+    [-7547.74, 5608.24], [-7544.77, 5608.67], [-7544.5, 5606.77], [-7543.98, 5606.84],
+  ],
+  '0078661': [
+    [-7582.74, 5622.98], [-7581.94, 5615.37], [-7598.28, 5613.71], [-7599.4, 5614.85],
+    [-7599.49, 5619.85], [-7596.49, 5619.91], [-7596.52, 5621.31],
+  ],
+  '0081341': [
+    [-7544.99, 5610.15], [-7561.45, 5608.27], [-7562.29, 5615.83], [-7548.61, 5617.12],
+    [-7548.34, 5615.75], [-7545.39, 5616.32], [-7544.33, 5610.81],
+  ],
+  '0082736': [
+    [-7542.31, 5588.68], [-7545.94, 5587.53], [-7545.77, 5586.93], [-7558.84, 5585.55],
+    [-7559.59, 5593.12], [-7543.12, 5594.77], [-7543.02, 5593.73], [-7542.42, 5593.79],
+    [-7541.95, 5589.76], [-7542.63, 5589.69],
+  ],
+  '0083782': [
+    [-7545.66, 5617.69], [-7562.29, 5615.83], [-7563.07, 5623.48], [-7549.52, 5625.08],
+    [-7549.34, 5623.49], [-7546.36, 5623.83],
+  ],
+  '0084696': [
+    [-7540.82, 5573.54], [-7544.58, 5572.97], [-7544.39, 5571.74], [-7557.31, 5570.31],
+    [-7558.19, 5578.02], [-7541.77, 5579.7],
+  ],
 }
-
-// Heights from base to roofline of houses whose survey reading the street photographs contradict.
-export const lakeshoreHeights: Record<string, number> = {}

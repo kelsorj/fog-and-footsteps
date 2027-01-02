@@ -1104,6 +1104,8 @@ const middlefieldSchool: [number, number, number, boolean?][] = [
   [-7753.2, 5481.6, 13], // Middlefield and Ocean
   [-7694.7, 5632.3, 9], // Eucalyptus and Sylvan
   [-7614, 5641, 11], // Eucalyptus and Meadowbrook
+  [-7537, 5643.5, 12], // Eucalyptus and Forest View
+  [-7521.5, 5505, 13], // Ocean and Forest View
 ]
 
 export function paintCrossings(g: CanvasRenderingContext2D, cell?: Detail) {

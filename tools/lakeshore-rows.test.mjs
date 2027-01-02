@@ -151,6 +151,17 @@ const meadowbrook = { '0079674': 'ES', '0098870': 'EES', '0074258': 'ES', '01221
   '0095432': 'EENS', '0083601': 'EENS', '0091273': 'ESN' }
 // Its corner houses, 101 Meadowbrook at Ocean Avenue and 1200 Eucalyptus Drive.
 const meadowbrookCorners = { '0032110': 'NNENEWNS', '0060493': 'SEWN' }
+// Block 060750331002010, between Meadowbrook and Forest View Drives from Ocean Avenue to Eucalyptus Drive, fixed by
+// house number, each with the way its modelled walls face: 183 to 111 Forest View, south to north, and 112 to 184
+// Meadowbrook, north to south.
+const forestView = { '0083782': 'ESN', '0081341': 'ESN', '0078477': 'EESN', '0070006': 'EESN', '0082736': 'EEESN',
+  '0069786': 'ESN', '0084696': 'ESN', '0062181': 'EESN', '0066926': 'EESN', '0063407': 'EESN', '0069459': 'EESN',
+  '0063487': 'EESN', '0059382': 'EESN' }
+const meadowbrookEast = { '0046875': 'WNS', '0054905': 'WNS', '0065437': 'WNS', '0055871': 'WWNS', '0065775': 'WNS',
+  '0059972': 'WNS', '0060084': 'WNS', '0076642': 'WNS', '0067041': 'WNS', '0077218': 'WWWNS', '0062833': 'WNS',
+  '0077150': 'WNS', '0078661': 'WNS' }
+// Its corner houses, 100 Meadowbrook and 101 Forest View at Ocean Avenue, 190 Meadowbrook and 1100 Eucalyptus Drive.
+const forestCorners = { '0031427': 'WWNSENES', '0041233': 'NEEEWS', '0032808': 'WWNSSNEE', '0033447': 'EESSEWN' }
 // A plain side wall where a low room meets the taller part of its house.
 const plainSide = (spec) => !!spec.cut && spec.blank === 1
 
@@ -160,8 +171,9 @@ test('every Lakeshore row front names one street wall of its own footprint', asy
   for (const [id, fronts] of Object.entries(lakeshoreRows)) {
     const p = found.get(id)
     assert.ok(p, 'missing footprint ' + id)
-    // The corner houses beside the school crossings and the Meadowbrook row have tests of their own.
-    if (schoolCorners[id] || sylvanCorners[id] || meadowbrook[id] || meadowbrookCorners[id]) continue
+    // The corner houses beside the school crossings and the Meadowbrook and Forest View rows have tests of their own.
+    if (schoolCorners[id] || sylvanCorners[id] || meadowbrook[id] || meadowbrookCorners[id] || forestView[id] ||
+      meadowbrookEast[id] || forestCorners[id]) continue
     const side = (i) => !!(sideFronts[id] ?? lakeSides[id])?.includes(i) || plainSide(fronts[i][1])
     // The house at 1401 Eucalyptus steps back twice from the street.
     assert.ok((id === '0019922' ? [3] : [1, 2]).includes(fronts.filter((_, i) => !side(i)).length), id)
@@ -1922,7 +1934,7 @@ test('between Middlefield and Sylvan each front keeps the doors, rooms and deck 
   assert.ok(over.faces.every((f) => f.y + f.h < floor + 0.01) && over.triangles.length === 0)
   // Where a low room meets the taller part of a house, its side wall stops under the low eave.
   const sides = Object.entries(lakeshoreRows).flatMap(([id, fronts]) =>
-    fronts.flatMap(([, s], i) => (s.cut && !meadowbrook[id] && !meadowbrookCorners[id] ? [[id, i]] : [])))
+    fronts.flatMap(([, s], i) => (s.cut && ![meadowbrook, meadowbrookCorners, forestView, meadowbrookEast, forestCorners].some((row) => row[id]) ? [[id, i]] : [])))
   assert.deepEqual(sides.map(([id]) => id).sort(),
     ['0019671', '0021231', '0021231', '0024226', '0025039', '0032479', '0068207', '0068207'])
   for (const [id, i] of sides) {
@@ -2028,7 +2040,7 @@ test('between Sylvan and Meadowbrook each front keeps the gate, roof and stairs 
     const awning = drawn.quads.filter((q) => q.colour === s.awning)
     assert.ok(awning.length === 1 && awning[0].pts.every((v) => v[1] > pane.y + pane.h && v[1] < 5.8), id)
   }
-  assert.deepEqual(Object.keys(lakeshoreRows).filter((id) => lakeshoreRows[id].some(([, s]) => s.awning)).sort(),
+  assert.deepEqual(Object.keys(lakeshoreRows).filter((id) => meadowbrook[id] && lakeshoreRows[id].some(([, s]) => s.awning)).sort(),
     ['0098870', '0125256'])
   // 1200 has a two-car door at the west end, its front door under a canopy, and a low flat-roofed east part.
   const south = wall('0060493', 0), grey = draw(south.s, south.length, 5.5, (x) => x * 0.05)
@@ -2048,10 +2060,150 @@ test('between Sylvan and Meadowbrook each front keeps the gate, roof and stairs 
   // One survey level spans five houses whose roofs step down the street, so none of it is drawn.
   const raw = readFileSync('public/world/clannos.bin'), whole = lots(true)
   const survey = new CityRoofs(new Uint32Array(raw.buffer, raw.byteOffset, raw.length / 4))
-  assert.deepEqual([...evenRoofs], ['0079674', '0098870', '0074258', '0122179', '0122590'])
-  for (const id of evenRoofs) {
+  const level = ['0079674', '0098870', '0074258', '0122179', '0122590']
+  assert.deepEqual([...evenRoofs], [...level, '0070006', '0060084', '0076642', '0077218'])
+  for (const id of level) {
     const lot = whole.get(id), fit = survey.fit(lot, lot.top, lot.base)
     assert.ok(fit?.cap && near(fit.level, 45.44) && !lakeshoreRoofs[id], id)
+  }
+})
+
+test('between Meadowbrook and Forest View each front keeps the stairs, gate and roof the photographs show', async (t) => {
+  const { rowFront, lakeshoreRows, lakeshoreRoofs, lakeshoreHeights, evenRoofs, CityRoofs } = await load(t)
+  const found = lots(true)
+  const draw = (spec, len, top, at = () => 0) => {
+    const faces = [], quads = [], ledges = [], triangles = [], rods = []
+    const batch = { at, quad: (key, colour, ...pts) => quads.push({ colour, pts }),
+      triangle: (key, colour, ...pts) => triangles.push({ colour, pts }), rod: (colour, a, b) => rods.push({ colour, a, b }),
+      box() {}, solid() {} }
+    rowFront({
+      b: batch, len, pt: (u, y, out = 0) => [u, y, out],
+      ledge: (colour, u, y, w, h, d, out) => ledges.push({ colour, u, y, w, h, d, out }),
+      face: (key, colour, u, y, w, h, out = 0) => faces.push({ colour, u, y, w, h, out }),
+    }, 0, top, true, spec)
+    return { faces, quads, ledges, triangles, rods }
+  }
+  const near = (a, b, most = 0.01) => Math.abs(a - b) < most
+  const glass = (drawn) => drawn.faces.filter((f) => f.colour === 0x5d6872 && f.w > 0.5)
+  const wall = (id, i) => {
+    const p = found.get(id).p, [x, s] = lakeshoreRows[id][i]
+    const starts = p.flatMap((v, j) => (v[0] === x ? [j] : []))
+    assert.equal(starts.length, 1, id + ' ' + x)
+    const a = p[starts[0]], b = p[(starts[0] + 1) % p.length], dx = b[0] - a[0], dz = b[1] - a[1]
+    return { s, a, b, length: Math.hypot(dx, dz),
+      facing: Math.abs(dx) > Math.abs(dz) ? (dx < 0 ? 'N' : 'S') : dz > 0 ? 'W' : 'E' }
+  }
+  const mid = (id) => found.get(id).p.reduce((sum, v) => sum + v[1], 0) / found.get(id).p.length
+  const height = (id) => lakeshoreHeights[id] ?? found.get(id).top - found.get(id).base
+  const east = ['0033447', ...Object.keys(forestView).sort((a, b) => mid(b) - mid(a)), '0041233']
+  const west = ['0031427', ...Object.keys(meadowbrookEast).sort((a, b) => mid(a) - mid(b)), '0032808']
+  assert.deepEqual(east.slice(1, -1), ['0083782', '0081341', '0078477', '0070006', '0082736', '0069786', '0084696',
+    '0062181', '0066926', '0063407', '0069459', '0063487', '0059382'])
+  assert.deepEqual(west.slice(1, -1), ['0046875', '0054905', '0065437', '0055871', '0065775', '0059972', '0060084',
+    '0076642', '0067041', '0077218', '0062833', '0077150', '0078661'])
+  for (let i = 1; i < east.length; i++) assert.ok(mid(east[i]) < mid(east[i - 1]), east[i] + ' is north of ' + east[i - 1])
+  for (let i = 1; i < west.length; i++) assert.ok(mid(west[i]) > mid(west[i - 1]), west[i] + ' is south of ' + west[i - 1])
+  // Every modelled wall is where it is listed, and no pane on it runs past its ends, over another or over a door.
+  for (const [id, sides] of Object.entries({ ...forestView, ...meadowbrookEast, ...forestCorners })) {
+    assert.equal(lakeshoreRows[id].map((_, i) => wall(id, i).facing).join(''), sides, id)
+    lakeshoreRows[id].forEach((_, i) => {
+      const { s, length } = wall(id, i), drawn = draw(s, length, height(id)), panes = glass(drawn)
+      const doors = drawn.faces.filter((f) => f.h > 1.8 && f.w > 0.8 && f.w < 1 && (s.doors ?? []).some((d) => d[1] === f.colour))
+      assert.equal(doors.length, s.doors?.length ?? 0, id + ' ' + i)
+      // One upper window of 190 looks out over its low front room, past the end of the wall.
+      for (const f of panes) assert.ok(f.u > 0 && f.u + f.w < length + (id === '0032808' && !i ? 2.1 : 0), id + ' ' + i)
+      for (const [j, f] of panes.entries()) for (const g of [...panes.slice(j + 1), ...doors])
+        assert.ok(f.u > g.u + g.w || g.u > f.u + f.w || f.y > g.y + g.h || g.y > f.y + f.h, id + ' ' + i + ' clear')
+    })
+  }
+  // Steps climb to a door a storey up at the south end of 171 to 183 Forest View and of 172 and 178 Meadowbrook, and
+  // at the north end of 147 to 159 Forest View. Those three stand open, with no wall across.
+  const stairs = { '0083782': [0, 'S'], '0081341': [0, 'S'], '0078477': [0, 'S'], '0082736': [2, 'N'],
+    '0069786': [0, 'N'], '0084696': [0, 'N'], '0062833': [0, 'S'], '0077150': [0, 'S'] }
+  assert.deepEqual(Object.keys({ ...forestView, ...meadowbrookEast }).filter((id) => lakeshoreRows[id].some(([, s]) => s.pass !== undefined)).sort(),
+    Object.keys(stairs).sort())
+  for (const [id, [i, end]] of Object.entries(stairs)) {
+    const { s, length, facing } = wall(id, i), [cut, fell, deep] = s.cut, top = height(id), drawn = draw(s, length, top)
+    const from = cut < 0 ? 0 : length - cut, to = cut < 0 ? -cut : length, inside = (u) => u > from - 0.01 && u < to + 0.01
+    assert.ok((cut < 0) === ((facing === 'E') === (end === 'S')) && !!s.inset === (end === 'N'), id)
+    const steps = s.inset ? drawn.ledges.filter((q) => q.colour === s.pass) : drawn.faces.filter((q) => q.colour === s.pass)
+    assert.ok(steps.length >= 6 && steps.every((q) => inside(s.inset ? q.u - q.w / 2 : q.u) && inside(s.inset ? q.u + q.w / 2 : q.u + q.w)), id)
+    const [door] = drawn.faces.filter((f) => f.colour === (s.entry ?? 0x2f2c2a) && near(f.out, -deep + 0.04))
+    assert.ok(door && door.y > 2.5 && inside(door.u) && inside(door.u + door.w), id)
+    for (const pane of glass(drawn)) assert.ok(pane.u > to || pane.u + pane.w < from, id + ' has no window in its passage')
+    const across = drawn.faces.filter((f) => f.colour === s.wall && near(f.y, 0) && near(f.u, from) && near(f.w, to - from))
+    assert.equal(across.length, s.inset ? 0 : 1, id)
+    if (!s.inset) assert.ok(near(across[0].h, top - fell), id)
+    // The roof stays off it.
+    assert.ok(lakeshoreRoofs[id], id)
+  }
+  // Each other house from 165 to 111 has its garage on the south half and a gate to the stair on the north half, and
+  // each from 112 to 148 the same way round.
+  for (const id of ['0070006', '0066926', '0063407', '0069459', '0063487', '0059382']) {
+    const first = wall(id, 0), second = wall(id, 1)
+    assert.ok(first.a[1] > second.a[1] && first.s.garage === undefined && first.s.gate === undefined, id)
+    assert.ok(second.s.garage === false && second.s.gate !== undefined && first.s.wall === second.s.wall, id)
+  }
+  for (const id of ['0046875', '0054905', '0065437', '0065775', '0059972', '0060084', '0062181', '0076642']) {
+    const { s, length } = wall(id, 0), south = id === '0062181' ? -1 : 1
+    assert.ok(s.single === south && s.gate !== undefined, id)
+    const doors = draw(s, length, height(id)).faces.filter((f) => f.colour === s.door && f.w > 2 && f.h > 1.5)
+    assert.ok(doors.length === 1 && Math.sign(doors[0].u + doors[0].w / 2 - length / 2) === south, id)
+  }
+  // The survey puts the roof of 160 Meadowbrook 1.6 m over both its neighbours. In the photographs the eaves run on.
+  assert.deepEqual(Object.keys(lakeshoreHeights), ['0067041'])
+  for (const id of ['0076642', '0077218']) {
+    const survey = (id) => found.get(id).top - found.get(id).base
+    assert.ok(survey('0067041') - survey(id) > 1.5 && near(height('0067041'), survey(id), 0.2), id)
+  }
+  // Curved blocks of glass turn the corner where the upper floor steps forward at 117 Forest View and 136 Meadowbrook.
+  for (const id of ['0063487', '0065775']) {
+    const { s, length } = wall(id, 0), [at, run, out] = s.drum, drawn = draw(s, length, height(id))
+    const blocks = drawn.quads.filter((q) => q.colour === 0xa4b2b6)
+    assert.equal(blocks.length, 3, id)
+    for (const v of blocks.flatMap((q) => q.pts))
+      assert.ok((v[0] - at) * Math.sign(run) > 0 && near(Math.hypot((v[0] - at) / (Math.abs(run) + 0.03), v[2] / (out + 0.03)), 1, 0.05), id)
+  }
+  assert.deepEqual(Object.keys(lakeshoreRows).filter((id) => lakeshoreRows[id].some(([, s]) => s.drum)).sort(), ['0063487', '0065775'])
+  // 154 shades its window under the round gable alone, and 123 and 184 the one over the door.
+  const shaded = { '0076642': [0, -1], '0069459': [1, 0], '0078661': [0, 0] }
+  for (const [id, [i, half]] of Object.entries(shaded)) {
+    const { s, length } = wall(id, i), drawn = draw(s, length, height(id)), hoods = drawn.quads.filter((q) => q.colour === s.awning)
+    assert.equal(hoods.length, 1, id)
+    if (half) assert.ok(hoods[0].pts.every((v) => Math.sign(v[0] - length / 2) === half), id)
+  }
+  assert.deepEqual(Object.keys({ ...forestView, ...meadowbrookEast }).filter((id) => lakeshoreRows[id].some(([, s]) => s.awning)).sort(),
+    Object.keys(shaded).sort())
+  // Chimneys stand against the street walls of 171, 141 and 148 and on the sides of 190 and 1100, clear of the glass.
+  for (const [id, i] of [['0078477', 0], ['0062181', 1], ['0060084', 0], ['0032808', 3], ['0033447', 2], ['0031427', 2]]) {
+    const { s, length } = wall(id, i), [[at, width, out, , rise]] = s.stacks, drawn = draw(s, length, height(id))
+    assert.ok(out > 0.4 && rise > 0.8, id)
+    for (const f of glass(drawn)) assert.ok(f.u > at + width / 2 || f.u + f.w < at - width / 2, id + ' chimney clears the windows')
+  }
+  // Dark pickets follow the ground round 1100 Eucalyptus and white ones round 101 Forest View, all on their own side
+  // of the kerb. Boards run on from 1100 as far as 190 Meadowbrook.
+  const fences = (id) => lakeshoreRows[id].flatMap(([, s], i) => (s.fences ?? []).map((q) => ({ ...wall(id, i), q })))
+  assert.deepEqual(fences('0033447').map(({ facing, q }) => facing + ' ' + q[4]), ['E 0.9', 'S 0.9', 'S 0.9', 'S 1.8'])
+  assert.deepEqual(fences('0041233').map(({ facing, q }) => facing + ' ' + q[4]), ['N 0.85', 'N 1.8', 'N 1.8', 'E 0.85'])
+  // Along Ocean Avenue a gate, a wall in the colour of 101 and the fence of 100 close the whole gap between the two.
+  const [, gate, plain] = fences('0041233'), [boarded] = fences('0031427')
+  assert.ok(near(gate.q[1], plain.q[0]) && near(gate.q[0], gate.length) && plain.q[2] === plain.s.wall)
+  const reach = ({ a, b, length, q }, u) => a.map((v, j) => v + (b[j] - v) * q[u] / length)
+  const [end, start] = [reach(plain, 1), reach(boarded, 0)]
+  assert.ok(Math.hypot(end[0] - start[0], end[1] - start[1]) < 1.6 && near(boarded.q[1], 0))
+  const south = fences('0033447')[3], board = draw(south.s, south.length, 5.75, (x) => x * 0.05)
+  const planks = board.ledges.filter((q) => q.colour === south.q[2] && near(q.h, 2))
+  assert.ok(planks.length === 8 && planks.every((q) => near(q.y - q.h / 2, q.u * 0.05 - 0.2)))
+  const [sx, sz] = [(south.b[0] - south.a[0]) / south.length, (south.b[1] - south.a[1]) / south.length]
+  const foot = [south.a[0] + south.q[0] * sx, south.a[1] + south.q[0] * sz]
+  assert.ok(found.get('0032808').p.some((v) => Math.hypot(v[0] - foot[0], v[1] - foot[1]) < 1.5))
+  // The survey raises a part of four hipped roofs here that no photograph shows.
+  const raw = readFileSync('public/world/clannos.bin')
+  const survey = new CityRoofs(new Uint32Array(raw.buffer, raw.byteOffset, raw.length / 4))
+  for (const id of ['0070006', '0060084', '0076642', '0077218']) {
+    const lot = found.get(id)
+    assert.ok(evenRoofs.has(id) && !lakeshoreRoofs[id] && survey.fit(lot, lot.top, lot.base)?.cap, id)
+    assert.ok(lakeshoreRows[id].some(([, s]) => s.hip), id)
   }
 })
 
@@ -2059,9 +2211,11 @@ test('the flat roof of a corner house stops short of its low wing', async (t) =>
   const { lakeshoreRoofs, lakeshoreRows } = await load(t)
   const found = lots()
   // The room in front of 150 Middlefield is low too, and so are the parts beside the front doors of 129 and 111
-  // Meadowbrook, where the roof leaves only a small deck open.
+  // Meadowbrook, where the roof leaves only a small deck open, and the stair passages of the next block east.
+  const passages = ['0083782', '0081341', '0078477', '0082736', '0069786', '0084696', '0062833', '0077150', '0078661']
   assert.deepEqual(Object.keys(lakeshoreRoofs).sort(), [...Object.keys(sideFronts), ...Object.keys(schoolCorners),
-    ...Object.keys(sylvanCorners), '0068207', ...Object.keys(meadowbrookCorners), '0072139', '0091273'].sort())
+    ...Object.keys(sylvanCorners), '0068207', ...Object.keys(meadowbrookCorners), '0072139', '0091273',
+    ...Object.keys(forestCorners), ...passages].sort())
   const area = (p) => Math.abs(p.reduce((sum, v, i) => {
     const w = p[(i + 1) % p.length]
     return sum + v[0] * w[1] - w[0] * v[1]
@@ -2070,8 +2224,20 @@ test('the flat roof of a corner house stops short of its low wing', async (t) =>
   for (const [id, roof] of Object.entries(lakeshoreRoofs)) {
     const p = found.get(id)
     const share = area(roof) / area(p)
-    const small = meadowbrook[id] !== undefined
-    assert.ok(share > (id === '0060493' ? 0.49 : 0.5) && share < (small ? 0.96 : 0.9), id + ' ' + share.toFixed(2))
+    // It never reaches past the walls of its own house.
+    const within = (v) => p.reduce((on, a, i) => {
+      const b = p[(i + 1) % p.length]
+      return (a[1] > v[1]) !== (b[1] > v[1]) && v[0] < a[0] + (v[1] - a[1]) * (b[0] - a[0]) / (b[1] - a[1]) ? !on : on
+    }, false)
+    const gap = (v) => Math.min(...p.map((a, i) => {
+      const b = p[(i + 1) % p.length], dx = b[0] - a[0], dz = b[1] - a[1]
+      const t = Math.max(0, Math.min(1, ((v[0] - a[0]) * dx + (v[1] - a[1]) * dz) / (dx * dx + dz * dz)))
+      return Math.hypot(v[0] - a[0] - t * dx, v[1] - a[1] - t * dz)
+    }))
+    for (const v of roof) assert.ok(within(v) || gap(v) < 0.1, id + ' ' + v + ' is ' + gap(v).toFixed(2) + ' m outside')
+    // At 101 Forest View only the porch stands back.
+    const small = meadowbrook[id] !== undefined || passages.includes(id) || id === '0041233'
+    assert.ok(share > (id === '0060493' ? 0.49 : 0.5) && share < (small ? 0.975 : 0.9), id + ' ' + share.toFixed(2))
     const turn = Math.sign(p.reduce((sum, v, i) => {
       const w = p[(i + 1) % p.length]
       return sum + v[0] * w[1] - w[0] * v[1]
@@ -2189,6 +2355,8 @@ test('the school crossings at Middlefield, Riverton and Springfield are yellow o
       : Math.hypot(x + 7753.2, z - 5481.6) < 13 ? 'middlefield ocean'
       : Math.hypot(x + 7694.7, z - 5632.3) < 9 ? 'sylvan'
       : Math.hypot(x + 7614, z - 5641) < 11 ? 'meadowbrook'
+      : Math.hypot(x + 7537, z - 5643.5) < 12 ? 'forest view'
+      : Math.hypot(x + 7521.5, z - 5505) < 13 ? 'forest view ocean'
       : [['riverton', -7843.8, 5617.8], ['springfield', -7919.5, 5589.4], ['middlefield', -7818.2, 5754.1],
         ['merced', -7820.9, 5769.2], ['gellert', -7826, 5740]].find(([, a, b]) => Math.hypot(x - a, z - b) < 1)?.[0]
     // The crossings of Ocean Avenue at Everglade and Springfield, white in the panoramas of 2024, keep their white
@@ -2204,7 +2372,7 @@ test('the school crossings at Middlefield, Riverton and Springfield are yellow o
     else assert.ok(bars.length === Math.round(length / 1.2) && bars.every((b) => b.w === 0.6 && b.h === 3), site)
   }
   assert.deepEqual([...found].map(([site, set]) => [site, set.size]).sort(), [
-    ['eucalyptus', 4], ['gellert', 1], ['meadowbrook', 3], ['merced', 1], ['middlefield ocean', 4], ['middlefield', 1],
+    ['eucalyptus', 4], ['forest view ocean', 4], ['forest view', 3], ['gellert', 1], ['meadowbrook', 3], ['merced', 1], ['middlefield ocean', 4], ['middlefield', 1],
     ['riverton ocean', 4], ['riverton', 1], ['springfield', 1], ['sylvan', 2],
   ])
 })
