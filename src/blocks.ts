@@ -987,7 +987,7 @@ const changes = [
     image: 'ivmscallop',
     title: '23rd Avenue taupe house 3075',
     note: 'Replaced a windowed box with the taupe house at 3075: a gable edged with a white scalloped board over a tall window, a shuttered window and a rising rail. It was read from about 40 m away.',
-    walk: './#walk--7130_5703_0029787',
+    walk: './#walk--7151_5665_0029787',
     shot: '999406594160365',
   },
   {
