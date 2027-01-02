@@ -743,3 +743,7 @@ Compared [41st Avenue](https://www.mapillary.com/app/?pKey=286425832954403) and 
 ### Irving Street at 44th Avenue
 
 [South frontage](https://www.mapillary.com/app/?pKey=494126353590389) by marker_geo1, September 11, 2024, Mapillary CC BY-SA 4.0. Added the stepped chimney at Sunset Glass and the neighboring lavender facade, projecting sills and tiled roof. Heights and colors are estimates. Check shop signage, pavement and the Judah crossing.
+
+### 43rd Avenue south of Irving
+
+[West frontage](https://www.mapillary.com/app/?pKey=318131793043526) by bhousel, September 13, 2016, Mapillary CC BY-SA 4.0. Changed the yellow house to a short tiled canopy, added the glazed service door and garage fanlights and detailed the four arched windows. Small panes are estimated. Check the planter, driveway edges and adjoining homes.

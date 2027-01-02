@@ -23,6 +23,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750352022000',
+    image: 'irving43arches',
+    title: '43rd Avenue south of Irving',
+    note: 'Restored tiled canopy, arched window details and glazed service door.',
+    walk: './#walk--8675_2077_0037647',
+    shot: '318131793043526',
+  },
+  {
     code: '060750352022001',
     image: 'irving44chimney',
     title: 'Irving Street at 44th Avenue',

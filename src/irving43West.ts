@@ -1,5 +1,5 @@
 import { type Batch, type Building, type Point, Wall } from './geometry'
-import { arch, archedLight, bay, iron, ivory, panel, point, railing, shrub, volume, windowPane, type Part } from './houseDetails'
+import { arch, archedLight, bay, iron, ivory, panel, point, railing, shrub, tileEdge, volume, windowPane, type Part } from './houseDetails'
 import type { Access } from './portalSteps'
 import { block, projection, stoop } from './surveyDetails'
 import { avenueSteps, roomRoof, streetShell } from './rowHouse'
@@ -199,7 +199,10 @@ function bows(w: Wall, parts: Part[], h: Home, near: boolean) {
   const paper = ['white', 'picture', 'sage', 'pearl', 'taupe', 'sand'].includes(style)
   roomRoof(w, parts, h, 'flat')
   const rim = panel(w, u - span / 2, u + span / 2, 1.08)
-  if (style !== 'cream') roomRoof(rim, parts, h, 'hip', paper ? 0x635343 : clay, peak + 0.13, 1.88)
+  if (yellow) {
+    block(w, parts, u, span + 0.12, 0.91, 0.94, eave, eave + 0.19, paint)
+    if (near) tileEdge(panel(w, u - span / 2, u + span / 2, 0.88), eave + 0.16)
+  } else if (style !== 'cream') roomRoof(rim, parts, h, 'hip', paper ? 0x635343 : clay, peak + 0.13, 1.88)
   if (['cream', 'tile', 'burgundy'].includes(style)) {
     for (const [du, width, lift] of [[1.07, 4.16, 0.14], [2.39, 1.57, 0.29], [2.84, 0.74, 0.37]])
       block(w, parts, du + width / 2, width, 0.07, 0.28, peak, peak + lift, paint)
@@ -207,8 +210,11 @@ function bows(w: Wall, parts: Part[], h: Home, near: boolean) {
   if (!near) return
   for (const [i, face] of faces.entries()) {
     const center = face.len / 2
-    if (yellow) archedLight(face, center, eave - 2.31, 0.96, trim)
-    else {
+    if (yellow) {
+      archedLight(face, center, eave - 2.31, 0.96, trim)
+      for (const y of [eave - 1.64, eave - 1.03])
+        face.ledge(trim, center, y, 0.96, 0.039, 0.044, 0.14)
+    } else {
       const panes = wide && i === 1 ? style === 'picture' ? 3 : 2 : 1
       windowPane(face, center, eave - 2.26, face.len - 0.14, 1.74, panes, 0.055, trim)
       if (style === 'tile') for (let k = 1; k < 4; k++)
@@ -216,15 +222,19 @@ function bows(w: Wall, parts: Part[], h: Home, near: boolean) {
     }
     face.ledge(paper ? trim : ivory, center, eave - 2.27, face.len - 0.06, 0.066, 0.19, 0.09)
   }
-  const dark = ['yellow', 'white', 'clay', 'sage'].includes(style)
-  pairDrive(w, h, style === 'burgundy' || style === 'picture' ? 0xbdb0a2 : h.enamel, dark ? 2 : 0)
+  const dark = ['white', 'clay', 'sage'].includes(style)
+  const floor = pairDrive(w, h, style === 'burgundy' || style === 'picture' ? 0xbdb0a2 : h.enamel, dark ? 2 : 0)
   if (style === 'tile' || style === 'sage' || style === 'white') {
     const u = h.garage - 0.84
     const base = w.b.at(...point(w, u, 0))
     w.ledge(h.enamel, u, base + 1.1, 0.76, 2.2, 0.052, 0.214)
     windowPane(w, u, base + 1.11, 0.57, 0.91, 1, 0.25, h.enamel)
   }
-  if (yellow) w.ledge(0x65594b, 1.94, eave - 4.66, 0.93, 2.16, 0.08, 0.07)
+  if (yellow) {
+    fanlights(w, h, floor, 2)
+    w.ledge(h.enamel, 1.94, floor + 1.08, 0.93, 2.16, 0.08, 0.07)
+    windowPane(w, 1.94, floor + 0.91, 0.74, 1.12, 2, 0.12, trim)
+  }
   if (style === 'white' || style === 'taupe' || style === 'pearl' || style === 'cream') {
     for (const x of [0.83, w.len - 0.82]) shrub(w, x, 1.34, style === 'pearl' ? 2.36 : 1.91)
   } else if (style === 'burgundy' || style === 'sand') shrub(w, 0.89, 1.55, 2.23)
