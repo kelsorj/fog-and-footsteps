@@ -32,6 +32,10 @@ const periwinkleDeco = '0128880'
 const creamGableRow = '0129135'
 const butterSiding = '0129141'
 const whiteShingleMansard = '0130273'
+const navyGableRow = '0130440'
+const sageGreyDeco = '0130768'
+const whiteBlackMansard = '0132665'
+const slateMansardRow = '0133608'
 
 const lots = new Map<string, LotMeta>([
   [yellowPorthole, { anchor: -9341.45, count: 12, base: 7.34, top: 17.6 }],
@@ -57,6 +61,10 @@ const lots = new Map<string, LotMeta>([
   [creamGableRow, { anchor: -9362.99, count: 4, base: 7.44, top: 15.96 }],
   [butterSiding, { anchor: -9293.97, count: 9, base: 9.62, top: 15.88 }],
   [whiteShingleMansard, { anchor: -9309.56, count: 6, base: 9.02, top: 15.19 }],
+  [navyGableRow, { anchor: -9364.64, count: 4, base: 7.49, top: 16.05 }],
+  [sageGreyDeco, { anchor: -9306.82, count: 6, base: 8.31, top: 14.33 }],
+  [whiteBlackMansard, { anchor: -9363.8, count: 4, base: 7.45, top: 16 }],
+  [slateMansardRow, { anchor: -9359.8, count: 4, base: 7.42, top: 16.06 }],
 ])
 
 export const sunsetBatch03002Site = (id: string) => lots.has(id)
@@ -993,6 +1001,159 @@ function buildWhiteShingleMansard(b: Batch, lot: Building, parts: Part[], near: 
   front.face('flat', darkRecess, L * 0.62, floor, 1.88, 2.22, 0.05)
 }
 
+function buildNavyGableRow(b: Batch, lot: Building, parts: Part[], near: boolean) {
+  const p = lot.p
+  // West-facing Great Highway front: e2 (p[2]->p[3], len 7.44)
+  // Looking east: u=0 is left (north), u=L is right (south)
+  const front = new Wall(b, ...p[2], ...p[3])
+  const floor = b.at(...point(front, front.len / 2, 0))
+  const lo = Math.min(lot.base - 0.6, floor - 0.4)
+  const eave = lot.top
+  const navy = 0x1b232e
+  const shade = 0x131921
+  const garageBrown = 0x45261e
+  const entryTan = 0x5c473b
+  const frameDark = 0x10151c
+
+  shell(b, parts, p, lo, eave, navy, shade)
+  const L = front.len
+  // Right slightly projecting bay + stepped triangular gable above eave
+  const bayH = eave - (floor + 2.45)
+  front.ledge(navy, L * 0.76, floor + 2.45 + bayH / 2, L * 0.46, bayH, 0.36, 0.18)
+  front.ledge(navy, L * 0.76, eave + 0.32, L * 0.46, 0.64, 0.36, 0.18)
+  front.ledge(navy, L * 0.76, eave + 0.78, L * 0.3, 0.44, 0.36, 0.18)
+  front.ledge(navy, L * 0.76, eave + 1.14, L * 0.14, 0.3, 0.36, 0.18)
+  lot.top = Math.max(lot.top, eave + 1.32)
+  if (!near) return
+
+  // Left half: two stacked dark-framed 2-pane windows + dark reddish-brown garage door
+  windowPane(front, L * 0.26, floor + 5.75, 1.48, 1.35, 2, 0.06, frameDark)
+  windowPane(front, L * 0.26, floor + 3.05, 1.48, 1.35, 2, 0.06, frameDark)
+  front.face('flat', garageBrown, L * 0.05, floor, 3.35, 2.2, 0.05)
+
+  // Right projecting bay: two stacked tall dark-framed 2-pane windows (out > 0.36)
+  windowPane(front, L * 0.76, floor + 5.65, 1.65, 1.82, 2, 0.38, frameDark)
+  windowPane(front, L * 0.76, floor + 2.85, 1.65, 1.82, 2, 0.38, frameDark)
+  front.face('flat', entryTan, L * 0.72, floor, 0.88, 2.15, 0.05)
+}
+
+function buildSageGreyDeco(b: Batch, lot: Building, parts: Part[], near: boolean) {
+  const p = lot.p
+  // East-facing 48th Ave front: e3 (p[3]->p[4], len 5.64) + recessed right wing e5 (p[5]->p[0], len 1.89)
+  // Looking west: u=0 is left (south), u=L is right (north, next to 0115466 blushQuoin)
+  const front = new Wall(b, ...p[3], ...p[4])
+  const rightWing = new Wall(b, ...p[5], ...p[0])
+  const floor = b.at(...point(front, front.len / 2, 0))
+  const lo = Math.min(lot.base - 0.6, floor - 0.4)
+  const eave = lot.top
+  const sage = 0x8e938b
+  const shade = 0x767a73
+  const white = 0xedece8
+  const glassBlock = 0xa8b3b8
+  const darkRecess = 0x1b1d1f
+
+  shell(b, parts, p, lo, eave, sage, shade)
+  const L = front.len
+  // Art Deco flat parapet with stepped center rise + horizontal white cornice stripes
+  front.ledge(sage, L * 0.44, eave + 0.24, L * 0.82, 0.48, 0.24, 0.12)
+  front.ledge(white, L * 0.44, eave + 0.5, L * 0.84, 0.1, 0.28, 0.14)
+  front.ledge(white, L / 2, eave - 0.08, L + 0.14, 0.1, 0.26, 0.13)
+  rightWing.ledge(white, rightWing.len / 2, eave - 0.14, rightWing.len + 0.12, 0.12, 0.22, 0.11)
+  lot.top = Math.max(lot.top, eave + 0.58)
+  if (!near) return
+
+  // Wide 3-part white-trimmed upper window + narrow vertical glass-block slot
+  windowPane(front, L * 0.42, floor + 2.85, 2.38, 1.68, 3, 0.06, white)
+  front.face('flat', white, L * 0.78 - 0.2, floor + 3.05, 0.4, 1.25, 0.045)
+  front.face('flat', glassBlock, L * 0.78 - 0.14, floor + 3.11, 0.28, 1.13, 0.06)
+  // Twin short white curved-bracket ledges flanking dark lower garage opening
+  front.ledge(white, L * 0.12, floor + 2.28, 0.78, 0.22, 0.26, 0.13)
+  front.ledge(white, L * 0.76, floor + 2.28, 0.78, 0.22, 0.26, 0.13)
+  front.face('flat', darkRecess, L * 0.18, floor, 2.55, 2.15, 0.05)
+
+  // Right recessed wing: dark upper window + stepped concrete stair wall
+  windowPane(rightWing, rightWing.len * 0.5, floor + 2.95, 0.96, 1.38, 1, 0.06, white)
+  rightWing.ledge(sage, rightWing.len * 0.52, floor + 0.72, rightWing.len * 0.92, 1.45, 1.25, 0.62)
+}
+
+function buildWhiteBlackMansard(b: Batch, lot: Building, parts: Part[], near: boolean) {
+  const p = lot.p
+  // West-facing Great Highway front: e2 (p[2]->p[3], len 7.56)
+  // Looking east: u=0 is left (north, touching 0129135), u=L is right (south, touching 0130440)
+  const front = new Wall(b, ...p[2], ...p[3])
+  const floor = b.at(...point(front, front.len / 2, 0))
+  const lo = Math.min(lot.base - 0.6, floor - 0.4)
+  const eave = lot.top
+  const white = 0xdcdad4
+  const shade = 0xc2c0ba
+  const mansard = 0x1e2024
+  const trimWhite = 0xedece8
+  const darkRecess = 0x141619
+
+  shell(b, parts, p, lo, eave, white, shade)
+  const L = front.len
+  // Dark charcoal mansard shingle roof band across left & right + slightly projecting right bay peak
+  front.ledge(mansard, L * 0.25, eave + 0.28, L * 0.52, 0.85, 0.34, 0.17)
+  const bayH = eave - (floor + 2.45)
+  front.ledge(white, L * 0.76, floor + 2.45 + bayH / 2, L * 0.48, bayH, 0.36, 0.18)
+  front.ledge(mansard, L * 0.76, eave + 0.36, L * 0.48, 0.98, 0.42, 0.21)
+  front.ledge(mansard, L * 0.76, eave + 0.92, L * 0.26, 0.34, 0.42, 0.21)
+  // Dark awning above lower garage opening on left
+  front.ledge(mansard, L * 0.26, floor + 2.45, L * 0.48, 0.22, 0.42, 0.21)
+  lot.top = Math.max(lot.top, eave + 1.15)
+  if (!near) return
+
+  // Left half: two stacked white-trimmed square windows + dark recessed garage opening
+  windowPane(front, L * 0.26, floor + 5.75, 1.48, 1.35, 2, 0.06, trimWhite)
+  windowPane(front, L * 0.26, floor + 3.05, 1.48, 1.35, 2, 0.06, trimWhite)
+  front.face('flat', darkRecess, L * 0.06, floor, 3.25, 2.2, 0.05)
+
+  // Right projecting bay: two stacked tall white-trimmed 2-pane windows (out > 0.36)
+  windowPane(front, L * 0.76, floor + 5.65, 1.65, 1.82, 2, 0.38, trimWhite)
+  windowPane(front, L * 0.76, floor + 2.85, 1.65, 1.82, 2, 0.38, trimWhite)
+  // Right lower cream entry door flanked by dark sidelights
+  front.face('flat', shade, L * 0.62, floor, 1.48, 2.18, 0.04)
+  front.face('flat', trimWhite, L * 0.67, floor, 0.88, 2.12, 0.055)
+}
+
+function buildSlateMansardRow(b: Batch, lot: Building, parts: Part[], near: boolean) {
+  const p = lot.p
+  // West-facing Great Highway front: e2 (p[2]->p[3], len 7.50)
+  // Looking east: u=0 is left (north, touching 0127299), u=L is right (south, touching 0128599)
+  const front = new Wall(b, ...p[2], ...p[3])
+  const floor = b.at(...point(front, front.len / 2, 0))
+  const lo = Math.min(lot.base - 0.6, floor - 0.4)
+  const eave = lot.top
+  const slate = 0x576780
+  const shade = 0x445266
+  const mansard = 0x1b1d21
+  const white = 0xe3e7ea
+  const darkEntry = 0x141518
+
+  shell(b, parts, p, lo, eave, slate, shade)
+  const L = front.len
+  // Dark charcoal mansard shingle roof band + slightly projecting right bay peak
+  front.ledge(mansard, L * 0.25, eave + 0.28, L * 0.52, 0.85, 0.34, 0.17)
+  const bayH = eave - (floor + 2.45)
+  front.ledge(slate, L * 0.76, floor + 2.45 + bayH / 2, L * 0.48, bayH, 0.36, 0.18)
+  front.ledge(mansard, L * 0.76, eave + 0.36, L * 0.48, 0.98, 0.42, 0.21)
+  front.ledge(mansard, L * 0.76, eave + 0.92, L * 0.26, 0.34, 0.42, 0.21)
+  front.ledge(white, L * 0.26, floor + 2.45, L * 0.48, 0.1, 0.2, 0.1)
+  lot.top = Math.max(lot.top, eave + 1.15)
+  if (!near) return
+
+  // Left half: two stacked white-trimmed square 2-pane windows + matching slate-blue garage door
+  windowPane(front, L * 0.26, floor + 5.75, 1.48, 1.35, 2, 0.06, white)
+  windowPane(front, L * 0.26, floor + 3.05, 1.48, 1.35, 2, 0.06, white)
+  front.face('flat', shade, L * 0.05, floor, 3.32, 2.2, 0.05)
+
+  // Right projecting bay: two stacked tall white-trimmed 2-pane windows (out > 0.36)
+  windowPane(front, L * 0.76, floor + 5.65, 1.65, 1.82, 2, 0.38, white)
+  windowPane(front, L * 0.76, floor + 2.85, 1.65, 1.82, 2, 0.38, white)
+  // Ground floor right dark recessed entry door
+  front.face('flat', darkEntry, L * 0.66, floor, 1.48, 2.16, 0.05)
+}
+
 export function sunsetBatch03002(b: Batch, lot: Building, near: boolean) {
   const meta = lots.get(lot.id)
   if (!meta || lot.p[0][0] !== meta.anchor || lot.p.length !== meta.count) return
@@ -1020,6 +1181,10 @@ export function sunsetBatch03002(b: Batch, lot: Building, near: boolean) {
   else if (lot.id === creamGableRow) buildCreamGableRow(b, lot, parts, near)
   else if (lot.id === butterSiding) buildButterSiding(b, lot, parts, near)
   else if (lot.id === whiteShingleMansard) buildWhiteShingleMansard(b, lot, parts, near)
+  else if (lot.id === navyGableRow) buildNavyGableRow(b, lot, parts, near)
+  else if (lot.id === sageGreyDeco) buildSageGreyDeco(b, lot, parts, near)
+  else if (lot.id === whiteBlackMansard) buildWhiteBlackMansard(b, lot, parts, near)
+  else if (lot.id === slateMansardRow) buildSlateMansardRow(b, lot, parts, near)
   lot.top = Math.max(lot.top, ...parts.map(part => part.top))
   return recordProfile(lot, parts)
 }
