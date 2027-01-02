@@ -135,7 +135,15 @@ const middlefieldSchool = ['0057934', '0062160', '0062639', '0068004', '0064316'
   '0121068', '0085192', '0089493']
 // Its four corner houses, 3945 and 3901 Ocean Avenue and 1450 and 1400 Eucalyptus Drive, have a front on every side
 // that shows: the compass side of each wall, in the order of the table.
-const schoolCorners = { '0024480': 'NWS', '0026069': 'NNNES', '0026840': 'SWN', '0024226': 'SEEN' }
+const schoolCorners = { '0024480': 'NWS', '0026069': 'NNNES', '0026840': 'SWN', '0024226': 'SEENN' }
+// Block 060750331004021, between Middlefield and Sylvan Drives from Ocean Avenue to Eucalyptus Drive, fixed by house
+// number: 110 to 182 Middlefield, north to south. The Sylvan side is modelled house by house elsewhere.
+const middlefieldSylvan = ['0062480', '0057009', '0066354', '0062870', '0061747', '0068207', '0044432', '0063662',
+  '0061171', '0061951']
+// Its corner houses, 1350 and 1300 Eucalyptus Drive and 3845 and 3801 Ocean Avenue, in the same way.
+const sylvanCorners = { '0032479': 'WWSSN', '0025039': 'SEENN', '0019671': 'NNWSE', '0021231': 'NNEESSW' }
+// A plain side wall where a low room meets the taller part of its house.
+const plainSide = (spec) => !!spec.cut && spec.blank === 1
 
 test('every Lakeshore row front names one street wall of its own footprint', async (t) => {
   const { lakeshoreRows } = await load(t)
@@ -143,9 +151,9 @@ test('every Lakeshore row front names one street wall of its own footprint', asy
   for (const [id, fronts] of Object.entries(lakeshoreRows)) {
     const p = found.get(id)
     assert.ok(p, 'missing footprint ' + id)
-    // The four corner houses beside the school crossings have a test of their own.
-    if (schoolCorners[id]) continue
-    const side = (i) => !!(sideFronts[id] ?? lakeSides[id])?.includes(i)
+    // The corner houses beside the school crossings have tests of their own.
+    if (schoolCorners[id] || sylvanCorners[id]) continue
+    const side = (i) => !!(sideFronts[id] ?? lakeSides[id])?.includes(i) || plainSide(fronts[i][1])
     // The house at 1401 Eucalyptus steps back twice from the street.
     assert.ok((id === '0019922' ? [3] : [1, 2]).includes(fronts.filter((_, i) => !side(i)).length), id)
     const walls = fronts.map(([x, spec, z], i) => {
@@ -153,6 +161,10 @@ test('every Lakeshore row front names one street wall of its own footprint', asy
       assert.equal(starts.length, 1, id + ' has ' + starts.length + ' walls starting at ' + x)
       const a = p[starts[0]], b = p[(starts[0] + 1) % p.length]
       const length = Math.hypot(b[0] - a[0], b[1] - a[1])
+      if (plainSide(spec)) {
+        assert.ok(Math.abs(a[0] - b[0]) > Math.abs(a[1] - b[1]) && spec.garage === false, id + ' has a plain side')
+        return { a, b, spec }
+      }
       // One garage needs 3 m. A lone picture window takes the whole lot width.
       // A detached split-level front is wider than a row house.
       // So is a detached house on Gellert Drive.
@@ -189,9 +201,9 @@ test('every Lakeshore row front names one street wall of its own footprint', asy
       // 240 Everglade spans 10.2 m, and its porch around the corner 2.9 m.
       const lake = [gellertLake, eucalyptusLake, evergladeLake, middlefieldLake].some((row) => row.includes(id))
       // Between Riverton and Middlefield south of Ocean Avenue a whole front is 7.8 to 8.8 m wide and a part of a
-      // stepped house 3.6 to 4.8 m.
-      const school = rivertonSchool.includes(id) || middlefieldSchool.includes(id)
-      const [least, most] = school ? (spec.solo ? [3.5, 4.9] : [7.7, 8.9]) : lake ? (id === '0023440' ? (spec.gable === 0 ? [10.1, 10.3] : [2.8, 8.6])
+      // stepped house 3.5 to 4.8 m, and so it is between Middlefield and Sylvan.
+      const school = rivertonSchool.includes(id) || middlefieldSchool.includes(id) || middlefieldSylvan.includes(id)
+      const [least, most] = school ? (spec.solo ? [3.45, 4.9] : [7.7, 8.9]) : lake ? (id === '0023440' ? (spec.gable === 0 ? [10.1, 10.3] : [2.8, 8.6])
         : spec.solo ? [3.4, 6.1] : [7.9, 10.3])
         : bend ? (side(i) ? [8, 10] : sideFronts[id]?.length === 1 ? [20.8, 21.1]
         : id === '0027431' ? [10.3, 10.5] : spec.solo ? [3.5, 6.5]
@@ -235,11 +247,12 @@ test('every Lakeshore row front names one street wall of its own footprint', asy
     // Each row faces its own street: the west row of a block runs north to south, the east row south to north.
     const west = [middlefield, riverton, springfield, everglade, evergladeSouth, gellert, morningsideEast,
       gellertSouth, morningsideOcean, westmoorlandEast, havensideEast, evergladeEast, springfieldEast,
-      springfieldNorth, clearfieldEast, evergladeLake, rivertonSchool].some((row) => row.includes(id))
+      springfieldNorth, clearfieldEast, evergladeLake, rivertonSchool, middlefieldSylvan].some((row) => row.includes(id))
     assert.ok(west || [sylvan, middlefieldWest, rivertonWest, springfieldWest, springfieldSouth, morningsideWest,
       clearfield, morningsideSouth, clearfieldSouth, westmoorland, havenside, evergladeOcean, springfieldOcean,
       rivertonOcean, rivertonNorth, evergladeWest, middlefieldLake, middlefieldSchool].some((row) => row.includes(id)), id)
-    for (const { a, b } of walls) assert.ok(west ? b[1] > a[1] : b[1] < a[1], id + ' faces its street')
+    for (const { a, b, spec } of walls) if (!plainSide(spec))
+      assert.ok(west ? b[1] > a[1] : b[1] < a[1], id + ' faces its street')
   }
 })
 
@@ -255,7 +268,7 @@ test('both rows keep the street order counted from Sloat Boulevard', async (t) =
     morningsideWest, gellert, morningsideEast, clearfield, morningsideSouth, gellertSouth, morningsideOcean,
     clearfieldSouth, westmoorland, westmoorlandEast, havenside, havensideEast, evergladeOcean, evergladeEast,
     springfieldOcean, springfieldEast, rivertonOcean, springfieldNorth, rivertonNorth, clearfieldEast, evergladeWest,
-    evergladeLake, rivertonSchool, middlefieldSchool])
+    evergladeLake, rivertonSchool, middlefieldSchool, middlefieldSylvan])
     for (let i = 1; i < row.length; i++) assert.ok(mid(row[i]) > mid(row[i - 1]), row[i] + ' is south of ' + row[i - 1])
   const across = (id) => found.get(id).reduce((sum, v) => sum + v[0], 0) / found.get(id).length
   for (const row of [[...eucalyptusSouth].reverse(), gellertNorth, gellertLake, eucalyptusLake])
@@ -1775,6 +1788,7 @@ test('between Riverton and Middlefield each front keeps the doors, wing and roof
       const facing = Math.abs(dx) > Math.abs(dz) ? (dx < 0 ? 'N' : 'S') : dz > 0 ? 'W' : 'E'
       assert.equal(facing, sides[i], id + ' ' + x)
       const length = Math.hypot(dx, dz), half = length / (s.solo ? 1 : 2)
+      if (plainSide(s)) { assert.ok(length < 1, id + ' ' + length); return }
       assert.ok(length > 4 && length < 21.3, id + ' ' + length)
       // Windows, doors and the front door lie within the wall and clear one another.
       const drawn = draw(s, length, 5)
@@ -1811,6 +1825,7 @@ test('between Riverton and Middlefield each front keeps the doors, wing and roof
   }
   // Round each corner the slopes of the two walls meet at one point of the ridge, instead of in two peaks.
   for (const id of Object.keys(schoolCorners)) for (const [, s] of lakeshoreRows[id]) {
+    if (plainSide(s)) continue
     if (!s.wing) { assert.equal(s.turn ?? 0, 0, id); continue }
     assert.equal(s.turn, id === '0026069' && s.entry ? 0 : 3.4, id)
     const len = s.solo ? 5 : 21, drawn = draw(s, len, 5)
@@ -1822,10 +1837,101 @@ test('between Riverton and Middlefield each front keeps the doors, wing and roof
   }
 })
 
+test('between Middlefield and Sylvan each front keeps the doors, rooms and deck the photographs show', async (t) => {
+  const { rowFront, lakeshoreRows } = await load(t)
+  const found = lots()
+  const draw = (spec, len, top) => {
+    const faces = [], quads = [], ledges = [], triangles = []
+    const batch = { at: () => 0, quad: (key, colour, ...pts) => quads.push({ colour, pts }),
+      triangle: (key, colour, ...pts) => triangles.push({ colour, pts }), rod() {}, box() {}, solid() {} }
+    rowFront({
+      b: batch, len, pt: (u, y, out = 0) => [u, y, out],
+      ledge: (colour, u, y, w, h, d, out) => ledges.push({ colour, u, y, w, h, d, out }),
+      face: (key, colour, u, y, w, h, out = 0) => faces.push({ colour, u, y, w, h, out }),
+    }, 0, top, true, spec)
+    return { faces, quads, ledges, triangles }
+  }
+  const spec = (id, i = 0) => lakeshoreRows[id][i][1]
+  const near = (a, b) => Math.abs(a - b) < 0.01
+  const glass = (drawn) => drawn.faces.filter((f) => f.colour === 0x5d6872 && f.w > 0.5)
+  const wall = (id, i) => {
+    const p = found.get(id), [x, s] = lakeshoreRows[id][i]
+    const starts = p.flatMap((v, j) => (v[0] === x ? [j] : []))
+    assert.equal(starts.length, 1, id + ' ' + x)
+    const a = p[starts[0]], b = p[(starts[0] + 1) % p.length], dx = b[0] - a[0], dz = b[1] - a[1]
+    return { s, a, b, length: Math.hypot(dx, dz),
+      facing: Math.abs(dx) > Math.abs(dz) ? (dx < 0 ? 'N' : 'S') : dz > 0 ? 'W' : 'E' }
+  }
+  // Every whole front on Middlefield has a bay on the north half and two garage doors.
+  const whole = middlefieldSylvan.filter((id) => lakeshoreRows[id].length === 1)
+  assert.deepEqual(middlefieldSylvan.filter((id) => !whole.includes(id)), ['0068207', '0044432'])
+  for (const id of whole) {
+    const s = spec(id)
+    assert.equal(s.bay, -1, id)
+    assert.equal(draw(s, 8.2, 5.8).faces.filter((f) => f.colour === s.door && f.w === 2.9 && f.h > 1).length, 2, id)
+  }
+  // 150 and 158 have the garage part on the north and a room standing forward, nearer the street, on the south.
+  for (const id of ['0068207', '0044432']) {
+    const [north, south] = [wall(id, 0), wall(id, 1)]
+    assert.ok(north.a[1] < south.a[1] && south.a[0] < north.a[0] - 1.5, id)
+    assert.ok(north.s.garage === undefined && south.s.garage === false, id)
+  }
+  // Each corner house has walls on the sides it is listed with, and what is drawn stays within them.
+  for (const [id, sides] of Object.entries(sylvanCorners)) {
+    assert.equal(lakeshoreRows[id].map((_, i) => wall(id, i).facing).join(''), sides, id)
+    lakeshoreRows[id].forEach((_, i) => {
+      const { s, length } = wall(id, i), drawn = draw(s, length, 5)
+      for (const f of drawn.faces) assert.ok(f.u > -0.01 && f.u + f.w < length + 0.01, id + ' ' + i)
+      const [door] = drawn.faces.filter((f) => s.entry && f.colour === s.entry)
+      const panes = glass(drawn)
+      for (const [j, f] of panes.entries()) {
+        for (const g of panes.slice(j + 1))
+          assert.ok(f.u > g.u + g.w || g.u > f.u + f.w || f.y > g.y + g.h || g.y > f.y + f.h, id + ' windows clear')
+        if (door) assert.ok(f.u > door.u + door.w || f.u + f.w < door.u || f.y > door.y + door.h, id + ' door clears')
+      }
+    })
+  }
+  // A garage named by its place on the wall is there: two narrow doors at 1300 Eucalyptus, one at each Ocean corner.
+  for (const [id, i, count] of [['0025039', 0, 2], ['0019671', 1, 1], ['0021231', 1, 1]]) {
+    const { s, length } = wall(id, i), doors = draw(s, length, 5).faces.filter((f) => f.colour === s.door && f.h > 1)
+    assert.equal(doors.length, count, id)
+    const from = Math.min(...doors.map((f) => f.u)), to = Math.max(...doors.map((f) => f.u + f.w))
+    assert.ok(near((from + to) / 2, s.at), id)
+  }
+  // Further windows stand where they are listed, below the eave of their own half.
+  const front = wall('0025039', 0), panes = glass(draw(front.s, front.length, 5))
+  for (const [at, below, span, height] of front.s.more) {
+    const head = at > front.length / 2 ? 5 - front.s.eave : 5
+    assert.ok(panes.some((f) => near(f.u + f.w / 2, at) && near(f.w, span - 0.18) && near(f.h, height - 0.18) &&
+      near(f.y - 0.09, head - below)), '1300 Eucalyptus at ' + at)
+  }
+  // The second garage at 3845 Ocean is under a deck with a blue screen: no roof over it, and the house wall beside it.
+  const deck = wall('0019671', 0), over = draw(deck.s, deck.length, 5), floor = 5 - deck.s.drop
+  assert.ok(over.quads.some((q) => q.pts.every((v) => near(v[1], floor)) && q.pts.some((v) => near(v[2], -8.5))))
+  assert.ok(over.quads.some((q) => q.pts.every((v) => near(v[0], deck.length)) && q.pts.some((v) => near(v[1], 5))))
+  assert.ok(over.ledges.some((q) => q.colour === 0x5c80b0 && near(q.w, deck.length) && q.y > floor))
+  assert.ok(over.faces.every((f) => f.y + f.h < floor + 0.01) && over.triangles.length === 0)
+  // Where a low room meets the taller part of a house, its side wall stops under the low eave.
+  const sides = Object.entries(lakeshoreRows).flatMap(([id, fronts]) =>
+    fronts.flatMap(([, s], i) => (s.cut ? [[id, i]] : [])))
+  assert.deepEqual(sides.map(([id]) => id).sort(),
+    ['0019671', '0021231', '0021231', '0024226', '0025039', '0032479', '0068207', '0068207'])
+  for (const [id, i] of sides) {
+    const { s, length } = wall(id, i), [cut, fall] = s.cut, faces = draw(s, length, 5).faces
+    const long = Math.min(Math.abs(cut), length)
+    assert.ok(faces.some((f) => f.colour === s.wall && near(f.w, long) && near(f.y + f.h, 5 - fall) &&
+      near(f.u, cut < 0 ? 0 : length - long)), id + ' ' + i)
+    // The fall is that of the front next to it.
+    assert.ok(lakeshoreRows[id].some(([, n]) => n !== s && (n.drop === fall || n.eave === fall)), id + ' ' + fall)
+  }
+})
+
 test('the flat roof of a corner house stops short of its low wing', async (t) => {
   const { lakeshoreRoofs, lakeshoreRows } = await load(t)
   const found = lots()
-  assert.deepEqual(Object.keys(lakeshoreRoofs).sort(), [...Object.keys(sideFronts), ...Object.keys(schoolCorners)].sort())
+  // The room in front of 150 Middlefield is low too.
+  assert.deepEqual(Object.keys(lakeshoreRoofs).sort(), [...Object.keys(sideFronts), ...Object.keys(schoolCorners),
+    ...Object.keys(sylvanCorners), '0068207'].sort())
   const area = (p) => Math.abs(p.reduce((sum, v, i) => {
     const w = p[(i + 1) % p.length]
     return sum + v[0] * w[1] - w[0] * v[1]
@@ -1843,20 +1949,30 @@ test('the flat roof of a corner house stops short of its low wing', async (t) =>
       const i = p.findIndex((v) => v[0] === x)
       return { a: p[i], b: p[(i + 1) % p.length], spec }
     })
+    // The taller part begins at the wall that closes a low room.
+    const join = walls.flatMap(({ a, b, spec }) => (plainSide(spec) ? [a, b] : []))
     for (const { a, b, spec } of walls) {
       const into = (v) => -turn * line(a, b, v)
       const along = (v) => ((v[0] - a[0]) * (b[0] - a[0]) + (v[1] - a[1]) * (b[1] - a[1])) / Math.hypot(b[0] - a[0], b[1] - a[1])
       const length = Math.hypot(b[0] - a[0], b[1] - a[1])
       const from = spec.wing === 1 && !spec.solo ? length / 2 : 0, to = spec.wing === -1 && !spec.solo ? length / 2 : length
       if (!spec.wing && !spec.drop) continue
+      // The roof leaves the whole deck at 3845 Ocean Avenue open, 2.57 m from its outer edge.
+      if (spec.terrace) {
+        if (spec.terrace[1] === 0) assert.ok(roof.every((v) => into(v) > 2.5), id + ' deck is open')
+        continue
+      }
       // Along a low eave it keeps back to the ridge: 3.4 m behind a hip and 2.2 to 2.7 m behind a wing. The garage
       // front at 400 Gellert stands 2 m behind its wing.
       const least = spec.drop ? 3.35 : 1.95
-      // The two side walls of 1400 Eucalyptus are 0.65 m out of line, and the roof steps with them.
-      const step = id === '0024226' && spec.flush === -1 ? 0.3 : -0.1
+      // The two side walls of 1400 and 1300 Eucalyptus and of 3801 Ocean Avenue are 0.6 to 0.9 m out of line, and
+      // the roof steps with them.
+      const step = ['0024226', '0025039'].includes(id) && spec.flush === -1 ? 0.3 : -0.1
+      const stop = id === '0021231' && spec.flush === 1 ? -0.3 : 0.1
       // The taller block's own corner stands on the wall, at the end of the eave, or half a metre behind it at 3901
       // Ocean Avenue.
-      for (const v of roof) if (along(v) > from + step && along(v) < to + 0.1 && into(v) < 6 &&
+      for (const v of roof) if (along(v) > from + step && along(v) < to + stop && into(v) < 6 &&
+        !join.some((q) => q[0] === v[0] && q[1] === v[1]) &&
         !(into(v) < 0.6 && (along(v) < from + 0.08 || along(v) > to - 0.08)))
         assert.ok(into(v) > least, id + ' ' + v + ' ' + into(v).toFixed(2))
     }
@@ -1940,12 +2056,13 @@ test('the school crossings at Middlefield, Riverton and Springfield are yellow o
     const site = Math.hypot(x + 7767.6, z - 5632.6) < 12 ? 'eucalyptus'
       : Math.hypot(x + 7830.3, z - 5473.6) < 13 ? 'riverton ocean'
       : Math.hypot(x + 7753.2, z - 5481.6) < 13 ? 'middlefield ocean'
+      : Math.hypot(x + 7694.7, z - 5632.3) < 9 ? 'sylvan'
       : [['riverton', -7843.8, 5617.8], ['springfield', -7919.5, 5589.4], ['middlefield', -7818.2, 5754.1],
         ['merced', -7820.9, 5769.2], ['gellert', -7826, 5740]].find(([, a, b]) => Math.hypot(x - a, z - b) < 1)?.[0]
-    // The next crossings east along Eucalyptus, outside these blocks, and those of Ocean Avenue at Everglade and
-    // Springfield, white in the panoramas of 2024, keep their white paint.
+    // The crossings of Ocean Avenue at Everglade and Springfield, white in the panoramas of 2024, keep their white
+    // paint.
     if (!site) {
-      const white = [[-7695, 5632], [-7984, 5458], [-8050.6, 5451.5]]
+      const white = [[-7984, 5458], [-8050.6, 5451.5]]
       if (white.some(([a, b]) => Math.hypot(x - a, z - b) < 15)) assert.ok(!yellow, x + ' ' + z)
       continue
     }
@@ -1956,6 +2073,6 @@ test('the school crossings at Middlefield, Riverton and Springfield are yellow o
   }
   assert.deepEqual([...found].map(([site, set]) => [site, set.size]).sort(), [
     ['eucalyptus', 4], ['gellert', 1], ['merced', 1], ['middlefield ocean', 4], ['middlefield', 1],
-    ['riverton ocean', 4], ['riverton', 1], ['springfield', 1],
+    ['riverton ocean', 4], ['riverton', 1], ['springfield', 1], ['sylvan', 2],
   ])
 })

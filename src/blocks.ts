@@ -759,6 +759,158 @@ const changes = [
     shot: '316005516820335',
   },
   {
+    code: '060750331004021',
+    image: 'mfeclay',
+    title: 'Middlefield Drive brown house 110 with shutters',
+    note: 'Replaced a windowed box with the brown house at 110: a wide window over a shelf in the bay on the north, a shuttered window on the south, and two brown garage doors in white frames between low brick piers. The boards of the bay and the fanlights in the doors are not drawn.',
+    walk: './#walk--7762_5512_0062480',
+    shot: '838204240174281',
+  },
+  {
+    code: '060750331004021',
+    image: 'mfegrey',
+    title: 'Middlefield Drive grey-green house 118 with panels under its windows',
+    note: 'Replaced a windowed box with the grey-green house at 118: two wide white-framed windows, each over a paler band, and two glazed garage doors between brick piers under a low hipped roof. The panels of the band are drawn as one strip.',
+    walk: './#walk--7764_5523_0057009',
+    shot: '838204240174281',
+  },
+  {
+    code: '060750331004021',
+    image: 'mfeblue',
+    title: 'Middlefield Drive white house 126 with blue frames and a steep dark roof',
+    note: 'Replaced a windowed box with the white house at 126: a steep dark roof, a bay edged with pale blocks on the north, a narrow window with a blue iron balcony on the south, and two white garage doors in blue frames. The pediment over the bay is not drawn.',
+    walk: './#walk--7764_5534_0066354',
+    shot: '525086392246663',
+  },
+  {
+    code: '060750331004021',
+    image: 'mfegreen',
+    title: 'Middlefield Drive green house 134 over a brick garage storey',
+    note: 'Replaced a windowed box with the green house at 134: two white-framed windows, the wider one in a bay on the north, over two white garage doors in a brick-red ground floor. The brick joints are not drawn.',
+    walk: './#walk--7766_5544_0062870',
+    shot: '2968462446729656',
+  },
+  {
+    code: '060750331004021',
+    image: 'mfetaupe',
+    title: 'Middlefield Drive taupe house 142 with white garage doors',
+    note: 'Replaced a windowed box with the taupe house at 142: two wide shuttered windows, the north one in a bay, over two white garage doors, with a low strip of stone at each side. The scalloped eave and the fanlights are not drawn.',
+    walk: './#walk--7767_5554_0061747',
+    shot: '1113559099125467',
+  },
+  {
+    code: '060750331004021',
+    image: 'mfeparapet',
+    title: 'Middlefield Drive grey house 150 with a room before its garage',
+    note: 'Replaced a windowed box with the grey house at 150: a garage part on the north with a dark-framed window over a dark door, and a lower room standing 2 m forward on the south with one tall dark-framed window over a darker base. The arched parapet over that room is not drawn.',
+    walk: './#walk--7767_5563_0068207',
+    shot: '1113559099125467',
+  },
+  {
+    code: '060750331004021',
+    image: 'mfeshelf',
+    title: 'Middlefield Drive pale grey house 158 with a shelf under each window',
+    note: 'Replaced a windowed box with the pale grey house at 158: a small window over a dark garage door on the north, and a room standing 3 m forward on the south with one three-part window behind tall bushes, each window over a shelf.',
+    walk: './#walk--7767_5573_0044432',
+    shot: '869289990595397',
+  },
+  {
+    code: '060750331004021',
+    image: 'mfegables',
+    title: 'Middlefield Drive cream house 166 with a small gable before a large one',
+    note: 'Replaced a windowed box with the cream house at 166: a small gable over the north half stands before a larger one across the whole front, with two white-framed windows over two white glazed garage doors.',
+    walk: './#walk--7770_5585_0063662',
+    shot: '483343462813297',
+  },
+  {
+    code: '060750331004021',
+    image: 'mfebalcony',
+    title: 'Middlefield Drive brown-grey house 174 with a white balcony',
+    note: 'Replaced a windowed box with the brown-grey house at 174: a wide window in the bay on the north, a white balcony before the south window, and two glazed garage doors in white frames. The posts of the balcony and the white grid on the doors are not drawn.',
+    walk: './#walk--7771_5594_0061171',
+    shot: '367763584622970',
+  },
+  {
+    code: '060750331004021',
+    image: 'mfeslate',
+    title: 'Middlefield Drive slate-blue house 182 with pale panels',
+    note: 'Replaced a windowed box with the slate-blue house at 182: two wide white-framed windows, each over a pale blue band, and two pale blue garage doors between low brick piers. The white grid over the band and the corner posts are not drawn.',
+    walk: './#walk--7772_5605_0061951',
+    shot: '757106815006323',
+  },
+  {
+    code: '060750331004021',
+    image: 'mfebalconette',
+    title: 'Middlefield Drive side of the corner house 1350 Eucalyptus',
+    note: 'Replaced a windowed box with the Middlefield Drive side of 1350 Eucalyptus Drive: a garage part with an iron balcony before its window on the north, and a low room with one wide window over a shelf and a hedge on the south, each under its own hipped roof.',
+    walk: './#walk--7773_5613_0032479',
+    shot: '991499274719134',
+  },
+  {
+    code: '060750331004021',
+    image: 'euckhaki',
+    title: 'Eucalyptus Drive pale corner house 1350 at Middlefield Drive',
+    note: 'Replaced a windowed box with the Eucalyptus Drive side of 1350: a low room on the corner, red steps to a front door beside it, and two storeys to the east whose upper floor stands out in a darker colour, with a window at the corner and an iron balcony. The one photograph sees this side at an angle and a tree hides part of it, so the widths are estimates.',
+    walk: './#walk--7750_5642_0032479',
+    shot: '544688966525327',
+  },
+  {
+    code: '060750331004021',
+    image: 'eucstrip',
+    title: 'Eucalyptus Drive brown-grey corner house 1300 at Sylvan Drive',
+    note: 'Replaced a windowed box with the corner house at 1300 Eucalyptus Drive: on the west an upper floor with two windows over a pair of cream garage doors and a small window in brick, red steps to a recessed front door, and on the east one storey with a wide strip window and a corner window. The cream panel around the strip window is not drawn.',
+    walk: './#walk--7714_5649_0025039',
+    shot: '505868420768639',
+  },
+  {
+    code: '060750331004021',
+    image: 'eucstripside',
+    title: 'Sylvan Drive side of the corner house 1300 Eucalyptus',
+    note: 'Replaced a windowed box with the Sylvan Drive side of 1300 Eucalyptus Drive: one storey with two windows over a row of bushes under a low grey roof. A tree hides most of the second window, and its width is an estimate.',
+    walk: './#walk--7684_5623_0025039',
+    shot: '187713713201103',
+  },
+  {
+    code: '060750331004021',
+    image: 'ocnrose',
+    title: 'Ocean Avenue rose-brown corner house 3845 with a roof deck',
+    note: 'Replaced a windowed box with the corner house at 3845 Ocean Avenue: two storeys with two windows, a second garage past the house on the east under a deck with a blue screen, a recessed front door, and one storey to the west with a strip window and a corner window under a red-brown roof. Hedges hide parts of the garage doors. The low gable over the strip window is not drawn.',
+    walk: './#walk--7730_5474_0019671',
+    shot: '1229259351596766',
+  },
+  {
+    code: '060750331004021',
+    image: 'ocnroseside',
+    title: 'Middlefield Drive side of the corner house 3845 Ocean',
+    note: 'Replaced a windowed box with the Middlefield Drive side of 3845 Ocean Avenue: one rose-brown storey with two wide windows behind round bushes under a red-brown hipped roof. The first window turns the corner in the photograph and is drawn on each side by itself.',
+    walk: './#walk--7762_5500_0019671',
+    shot: '1614821152403040',
+  },
+  {
+    code: '060750331004021',
+    image: 'ocnbrown',
+    title: 'Ocean Avenue brown corner house 3801 at Sylvan Drive',
+    note: 'Replaced a windowed box with the corner house at 3801 Ocean Avenue: one brown storey on the east with three windows, red steps to a recessed front door, and two storeys on the west with two windows over two small ones and a dark garage door. It was beige in 2016 and is brown in the panoramas of 2024, which is the colour drawn.',
+    walk: './#walk--7697_5476_0021231',
+    shot: '547431994410901',
+  },
+  {
+    code: '060750331004021',
+    image: 'ocnbrownside',
+    title: 'Sylvan Drive side of the corner house 3801 Ocean',
+    note: 'Replaced a windowed box with the Sylvan Drive side of 3801 Ocean Avenue: one storey with a wide window and a narrower one under a low grey roof, in the brown of 2024. The chimney beside the first window and the clipped hedge along the pavement are not drawn.',
+    walk: './#walk--7672_5508_0021231',
+    shot: '830416490892287',
+  },
+  {
+    code: '060750331004021',
+    image: 'sylcross',
+    title: 'Yellow crossings at Eucalyptus Drive and Sylvan Drive',
+    note: 'Repainted the two crossings, one over Sylvan Drive and one over Eucalyptus Drive on the west, in yellow as the photographs of 2016 show. The game drew them white. The east side has only a stop line.',
+    walk: './#walk--7714_5640',
+    shot: '298315155125106',
+  },
+  {
     code: '060750331004020',
     image: 'rvsgrey',
     title: 'Riverton Drive grey house 110 with a gable over its garage',
@@ -5663,6 +5815,9 @@ const changes = [
     id: '0003464',
     shot: '770567965448108',
   },
+]
+// The list is in two parts because the compiler gives up on one array of about 1,400. Add new entries to the first.
+const earlier = [
   {
     code: '060750180001007',
     image: 'townsendwrap',
@@ -11298,6 +11453,19 @@ const changes = [
     shot: '859010995339378',
   },
 ]
+type Comparison = {
+  code: string
+  image: string
+  title: string
+  note: string
+  id?: string
+  walk?: string
+  shot?: string
+  plan?: string
+  reference?: string
+  referenceLabel?: string
+}
+const comparisons: Comparison[] = [...changes, ...earlier]
 const num = (n: number) => n.toLocaleString('en-US')
 function el<T extends HTMLElement = HTMLElement>(id: string) {
   return document.getElementById(id) as T
@@ -11414,7 +11582,7 @@ async function start() {
     status.add(new Option(label + ' · ' + num(counts[key as keyof typeof labels]), key))
   let page = 0
   const size = 10
-  let selected = location.hash.slice(1) || changes[0].code
+  let selected = location.hash.slice(1) || comparisons[0].code
   let list: AuditBlock[] = []
   let shownBlock = ''
   function render() {
@@ -11471,7 +11639,7 @@ async function start() {
     else url.searchParams.delete('queue')
     history.replaceState(null, '', url)
     if (shownBlock !== selected) {
-      const comparison = changes.find((c) => c.code === selected)
+      const comparison = comparisons.find((c) => c.code === selected)
       if (comparison) show(comparison)
     }
     if (block.nodes?.length) {
@@ -11551,7 +11719,7 @@ async function start() {
     if (index < 0) selected = list[0]?.code ?? ''
     render()
   }
-  function show(c: (typeof changes)[number]) {
+  function show(c: Comparison) {
     shownBlock = c.code
     el('title').textContent = c.title
     el('change').textContent = c.note
@@ -11563,7 +11731,7 @@ async function start() {
     const r = blocks.get(c.code)!.rows.find((b) => b.id === c.id)
     el('actions').replaceChildren(
       r ? link('Survey record', './survey.html#' + r.segment + '/' + r.id) : link('Walk here', c.walk!),
-      c.reference ? link(c.referenceLabel, c.reference) : c.plan
+      c.reference ? link(c.referenceLabel!, c.reference) : c.plan
         ? link(c.code === '060750254023006' ? 'City stall plan ↗' : 'Stairway photos ↗', c.plan)
         : link('Street photo ↗', 'https://www.mapillary.com/app/?pKey=' + c.shot),
     )
@@ -11582,7 +11750,7 @@ async function start() {
         choices.scrollTop += item.top - bounds.top - (bounds.height - item.height) / 2
     }
   }
-  for (const c of changes) {
+  for (const c of comparisons) {
     const b = document.createElement('button')
     b.dataset.view = c.image
     b.textContent = c.title
@@ -11604,7 +11772,7 @@ async function start() {
     }
   el('message').hidden = true
   document.querySelector('main')!.hidden = false
-  show(changes.find((c) => c.code === selected) ?? changes[0])
+  show(comparisons.find((c) => c.code === selected) ?? comparisons[0])
   filter()
 }
 void start().catch((e) => {

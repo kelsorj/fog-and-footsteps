@@ -192,6 +192,18 @@ export type RowFront = {
   porch?: Side
   // Steps in this colour up to a front door raised above the street.
   steps?: number
+  // Centre of the garage doors, measured from the first corner of the wall,
+  // where they are not under the middle of their half.
+  at?: number
+  // Further windows: the centre from the first corner, the sill below the
+  // eave, the width and the height.
+  more?: [number, number, number, number][]
+  // Instead of a roof, a deck this deep behind a screen in this colour. The
+  // taller part of the house begins at the far end of the wall.
+  terrace?: [number, number]
+  // The last metres of a plain wall, or with a negative length the first, and
+  // how far they stop below the rest: the side of a low room.
+  cut?: [number, number]
   // Distance between the two windows on each half, zero for a half with one.
   pair?: [number, number]
   // The window on this half has no shutters.
@@ -1073,7 +1085,7 @@ export function rowFront(w: Wall, base: number, roofline: number, near: boolean,
     if (near) for (const t of [0.25, 0.75])
       w.face('flat', sash, u + span * (t - 0.5) - 0.025, sill, 0.05, height, out + 0.07)
   })
-  if (s.drop && (!s.hip || s.slope)) {
+  if (s.drop && !s.terrace && (!s.hip || s.slope)) {
     // The taller block stands behind the eave in the photographs.
     w.face('flat', s.block ?? s.wall, 0, top, w.len, roofline - top)
     if (s.third) upperWindows(0, false)
@@ -1153,7 +1165,12 @@ export function rowFront(w: Wall, base: number, roofline: number, near: boolean,
     const fall = s.eave ?? 0.86
     const head = low ? top - fall : top
     // The low half of an undivided wall has no garage storey.
-    if (s.lower === undefined || (low && !s.solo)) w.face('flat', s.wall, start, base, half, head - base)
+    const [cut, fell] = s.cut && i === (s.cut[0] < 0 ? 0 : count - 1) ? s.cut : [0, 0]
+    if (cut) {
+      const long = Math.min(half, Math.abs(cut)), from = cut < 0 ? start : start + half - long
+      w.face('flat', s.wall, from, base, long, head - fell - base)
+      if (half > long) w.face('flat', s.wall, cut < 0 ? start + long : start, base, half - long, head - base)
+    } else if (s.lower === undefined || (low && !s.solo)) w.face('flat', s.wall, start, base, half, head - base)
     else {
       w.face('flat', s.lower, start, base, half, floor - base)
       w.face('flat', s.wall, start, floor, half, head - floor)
@@ -1182,7 +1199,18 @@ export function rowFront(w: Wall, base: number, roofline: number, near: boolean,
         w.b.quad('flat', s.wall, w.pt(join, head, 0), w.pt(join, head, flank), w.pt(join, top, flank), w.pt(join, top, 0))
       }
       w.ledge(s.trim, u, head, half + 0.2, 0.1, 0.16, 0.36)
-    } else if (s.gable !== 0 && !s.hip) w.ledge(fascia, u, top + 0.02, half + 0.26, 0.2, 0.86 + out, 0.3 + out / 2)
+    } else if (s.terrace) {
+      const [screen, deep] = s.terrace
+      if (deep) {
+        w.b.quad('flat', s.trim, w.pt(0, top, 0), w.pt(w.len, top, 0), w.pt(w.len, top, -deep), w.pt(0, top, -deep))
+        w.b.quad('flat', s.wall, w.pt(w.len, top, -deep), w.pt(w.len, top, 0), w.pt(w.len, roofline, 0),
+          w.pt(w.len, roofline, -deep))
+      }
+      w.ledge(screen, w.len / 2, top + 0.5, w.len, 0.8, 0.05, 0)
+      w.ledge(s.trim, w.len / 2, top + 0.95, w.len + 0.06, 0.08, 0.1, 0)
+      if (near) for (let j = 0; j <= 3; j++) w.ledge(s.trim, j * w.len / 3, top + 0.48, 0.1, 0.96, 0.1, 0)
+    } else if (s.gable !== 0 && !s.hip && !cut)
+      w.ledge(fascia, u, top + 0.02, half + 0.26, 0.2, 0.86 + out, 0.3 + out / 2)
     if (near && s.quoins !== undefined && (!s.bay || s.bay === side)) for (const du of [-1, 1])
       for (let h = floor + 0.3; h < head - 0.3; h += 0.5) w.ledge(s.quoins, u + du * (half / 2 - 0.2), h, 0.32, 0.2, 0.06, out + 0.03)
     const [span, height] = s.windows[i]
@@ -1267,7 +1295,7 @@ export function rowFront(w: Wall, base: number, roofline: number, near: boolean,
     // Two doors under a front less than six metres wide are narrower.
     const door = s.double ? 4.9 : half < 3 ? half - 0.4 : 2.9, panes = s.double ? 8 : 4
     // A two-car door wider than its half runs on under the other half.
-    const g = !s.double || s.solo || half >= door + 0.2 ? u : side < 0 ? door / 2 + 0.35 : w.len - door / 2 - 0.35
+    const g = s.at ?? (!s.double || s.solo || half >= door + 0.2 ? u : side < 0 ? door / 2 + 0.35 : w.len - door / 2 - 0.35)
     const wide = s.double === 2 ? door / 2 - 0.16 : door, lites = s.double === 2 ? 4 : panes
     for (const at of s.double === 2 ? [g - door / 4 - 0.08, g + door / 4 + 0.08] : [g]) {
       w.face('flat', frame, at - wide / 2 - 0.09, base, wide + 0.18, floor - base - 0.12, 0.03)
@@ -1281,6 +1309,17 @@ export function rowFront(w: Wall, base: number, roofline: number, near: boolean,
     }
     if (s.brick !== undefined && !s.solo)
       for (const dx of [-1, 1]) w.ledge(s.brick, g + dx * (door / 2 + 0.3), grade + 0.38, 0.34, 0.76, 0.3, 0.15)
+  }
+  for (const [at, below, span, height] of s.more ?? []) {
+    const side: Side = s.solo || at > half ? 1 : -1
+    const head = s.wing === side || (s.solo && s.wing !== undefined) ? top - (s.eave ?? 0.86) : top
+    const sill = head - below, o = (sill > floor ? depth(side) : 0) + 0.03
+    w.face('flat', sash, at - span / 2, sill, span, height, o)
+    w.face('flat', glass, at - span / 2 + 0.09, sill + 0.09, span - 0.18, height - 0.18, o + 0.02)
+    if (!near) continue
+    for (const t of span < 1.9 ? [0.5] : [0.25, 0.75])
+      w.face('flat', sash, at + span * (t - 0.5) - 0.025, sill, 0.05, height, o + 0.04)
+    w.ledge(s.trim, at, sill - 0.05, span + 0.14, 0.1, 0.2, o + 0.08)
   }
   if (near) for (const u of s.plants ?? []) shrub(w, u, 0.9, 1.45)
 }
