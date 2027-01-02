@@ -190,7 +190,7 @@ function row(b: Batch, lot: Building, parts: Part[], h: Home, near: boolean, own
   // The red clay material is reserved for the unpainted brick base.
   const masonry = s === 'veneer' || s === 'stone' || s === 'sunshine' || s === 'brown' || s === 'brick' || s === 'cap' || side || s === 'white'
   const brick = s === 'brick' || s === 'cap' ? 0xc18568 : s === 'brown' ? 0xbe9587 : side ? 0xf5dfb1
-    : s === 'white' ? 0x7a7071 : s === 'sunshine' ? 0xcfac90 : 0xdbcab3
+    : s === 'white' ? 0x7a7071 : s === 'sunshine' ? 0x947a66 : 0xdbcab3
   const base = Math.min(grade, gate) - 0.24
   if (masonry) {
     const a = door - h.width / 2, c = door + h.width / 2
@@ -204,7 +204,12 @@ function row(b: Batch, lot: Building, parts: Part[], h: Home, near: boolean, own
       for (let j = 1; bottom + j * step < top; j++) {
         const v = bottom + j * step
         f.ledge(seam, x + span / 2, v, span, 0.012, 0.019, 0.021)
-        if (step > 0.2) for (let u = x + 0.29 + (j % 3) * 0.21; u < end; u += 0.76)
+        if (s === 'sunshine') {
+          const count = Math.ceil(span / 0.49) + j % 2
+          const width = span / count
+          for (let i = 0; i < count; i++)
+            f.face('flat', [0xbd9d80, 0xa78c77, 0xd1b99d][(i + j * 2) % 3], x + i * width, v - step, width - 0.014, step - 0.014, 0.027)
+        } else if (step > 0.2) for (let u = x + 0.29 + (j % 3) * 0.21; u < end; u += 0.76)
           f.ledge(seam, u, v - step / 2, 0.014, step, 0.019, 0.021)
       }
     }
@@ -222,7 +227,13 @@ function row(b: Batch, lot: Building, parts: Part[], h: Home, near: boolean, own
   }
   if (s === 'sunshine') {
     r.ledge(0x152d65, r.len / 2, y + 0.41, 3.07, 0.83, 0.24, 0.133)
-    sign(r, owned, 'LITTLE SUNSHINE', '#ffdf69', r.len / 2, y + 0.33, 2.61, 0.32, 0.263)
+    const sun = r.len / 2 - 1.16
+    for (let j = 0; j < 8; j++) {
+      const angle = j * Math.PI / 4
+      b.rod(0xffd851, r.pt(sun, y + 0.44, 0.28),
+        r.pt(sun + 0.22 * Math.cos(angle), y + 0.44 + 0.22 * Math.sin(angle), 0.28), 0.052)
+    }
+    sign(r, owned, 'LITTLE SUNSHINE', '#ffdf69', r.len / 2 + 0.26, y + 0.33, 2.29, 0.32, 0.263)
     for (const u of [3.47, 4.01]) w.ledge(0xb23840, u, gate + 1.34, 0.51, 0.61, 0.29, 0.18)
   }
   if (s === 'tile') tileEdge(panel(r, 0.61, r.len - 0.61, 0.05), peak - 0.08)
@@ -257,6 +268,11 @@ function row(b: Batch, lot: Building, parts: Part[], h: Home, near: boolean, own
     windowPane(f, f.len / 2, sill, width, y + 2.38 - sill, lights, 0.066, rim)
     if (grid || (right && (s === 'mint' || s === 'tile' || s === 'brown' || s === 'frame' || s === 'charcoal')))
       f.ledge(rim, f.len / 2, sill + (grid ? 0.83 : 0.48), width, 0.052, 0.062, 0.14)
+    if (s === 'sunshine') {
+      const height = y + 2.38 - sill
+      for (let j = -4; j <= 4; j++)
+        f.ledge(trim, f.len / 2 + j * width / 9, sill + height / 2, 0.027, height, 0.038, 0.19)
+    }
     if (s === 'blue') for (let j = -3; j <= 3; j++)
       f.ledge(iron, f.len / 2 + j * width / 6, sill + 0.88, 0.032, 1.71, 0.05, 0.18)
     if (s === 'brick' || s === 'cap' || s === 'cream') for (const sign of [-1, 1])

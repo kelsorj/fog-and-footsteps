@@ -735,3 +735,7 @@ Compared [41st Avenue](https://www.mapillary.com/app/?pKey=286425832954403) and 
 ### 41st Avenue north of Irving
 
 [West frontage](https://www.mapillary.com/app/?pKey=792692074703581) by bhousel, September 13, 2016, Mapillary CC BY-SA 4.0. Matched the four dark-framed garage sections and vertical entry grille. Brick hue and grille spacing are approximate. Bay windows and pavement remain open.
+
+### 44th Avenue south of Vicente
+
+[East frontage](https://www.mapillary.com/app/?pKey=760995934567030) by bhousel, September 13, 2016, Mapillary CC BY-SA 4.0. Restored pale window grilles, the yellow sun emblem and varied masonry tones. The emblem is approximate. Small lettering, planters and the neighboring Vicente garages need review.

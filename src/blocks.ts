@@ -23,6 +23,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750354005000',
+    image: 'vicente44sun',
+    title: '44th Avenue south of Vicente',
+    note: 'Restored window guards, stone tones and the sun emblem at Little Sunshine.',
+    walk: './#walk--9042_4692_0043790',
+    shot: '760995934567030',
+  },
+  {
     code: '060750351011005',
     image: 'irving41garage',
     title: '41st Avenue north of Irving',
