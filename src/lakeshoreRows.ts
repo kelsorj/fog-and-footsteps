@@ -3272,3 +3272,6 @@ export const lakeshoreRoofs: Record<string, [number, number][]> = {
     [-7633.56, 5631.65], [-7632.6, 5623.75], [-7641.69, 5622.85], [-7642.55, 5630.98],
   ],
 }
+
+// Heights from base to roofline of houses whose survey reading the street photographs contradict.
+export const lakeshoreHeights: Record<string, number> = {}
