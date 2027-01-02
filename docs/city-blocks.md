@@ -747,3 +747,7 @@ Compared [41st Avenue](https://www.mapillary.com/app/?pKey=286425832954403) and 
 ### 43rd Avenue south of Irving
 
 [West frontage](https://www.mapillary.com/app/?pKey=318131793043526) by bhousel, September 13, 2016, Mapillary CC BY-SA 4.0. Changed the yellow house to a short tiled canopy, added the glazed service door and garage fanlights and detailed the four arched windows. Small panes are estimated. Check the planter, driveway edges and adjoining homes.
+
+### 44th Avenue south of Moraga
+
+[East frontage](https://www.mapillary.com/app/?pKey=1178360895957922) by bhousel, September 13, 2016, Mapillary CC BY-SA 4.0. Added the burgundy band below the upper story, corrected the garage grid and tightened the entry chevrons. A parked car hides the lower gate. Check the chimney and landscaping.

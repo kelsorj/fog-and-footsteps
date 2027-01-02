@@ -197,9 +197,12 @@ function front(b: Batch, lot: Building, parts: Part[], h: Home, near: boolean) {
       r.face('flat', accent, 0, y - 0.13, r.len, 2.89, 0.043)
       tileEdge(l, eave)
       tileEdge(r, eave)
+      l.ledge(0x883334, left, y - 0.1, l.len, 0.17, 0.15, 0.085)
+      l.ledge(trim, left, y + 0.71, a, 0.048, 0.052, 0.15)
+      r.ledge(trim, rightMid, y + 0.85, z, 0.048, 0.052, 0.15)
     } else l.ledge(0x2a4351, left, eave, l.len, 0.19, 0.18, 0.06)
     const color = cobalt ? 0x466887 : 0xe6d8bb
-    r.ledge(color, rightMid, y - 0.1, r.len, 0.18, 0.7, 0.32)
+    r.ledge(cobalt ? 0x883334 : color, rightMid, y - 0.1, r.len, 0.18, 0.7, 0.32)
     for (let i = 0; i < 3; i++) r.ledge(color, rightMid, y + 0.33 * i + 0.19, r.len, 0.053, 0.052, 0.61)
     for (const u of [0.07, rightMid, r.len - 0.07]) r.ledge(color, u, y + 0.39, 0.052, 0.93, 0.048, 0.61)
   }
@@ -239,8 +242,14 @@ function front(b: Batch, lot: Building, parts: Part[], h: Home, near: boolean) {
   }
   const infill = style === 'yellow' ? 0xe2c986 : moss ? 0x717870 : sienna ? 0xdcc8ab : cobalt ? 0x636975 : pots ? 0x70756b :
     peak ? 0x566787 : style === 'navy' ? 0xd9dbd7 : arch ? 0xd6cfc1 : h.enamel
-  const lights = pink || cream || cobalt || peak || arch || ['mist', 'snow', 'white', 'wood'].includes(style)
-  const floor = pairDrive(w, h, infill, lights ? 3 : 0)
+  const lights = pink || cream || peak || arch || ['mist', 'snow', 'white', 'wood'].includes(style)
+  const floor = pairDrive(w, h, infill, lights ? 3 : 0, 0xb9af9e, cobalt ? 3 : 2)
+  if (cobalt) {
+    const width = (span - 0.12) / 4
+    w.face('flat', h.enamel, garage - span / 2, floor + 1.65, span, 0.55, 0.13)
+    for (let i = 0; i < 4; i++)
+      w.face('flat', 0x343c46, garage - span / 2 + 0.1 + i * width, floor + 1.72, width - 0.08, 0.39, 0.14)
+  }
   if (style === 'taupe') for (let j = -6; j <= 6; j++)
     w.ledge(0x885648, garage + j * span / 13, floor + 1.11, span / 13 - 0.016, 2.19, 0.055, 0.16)
   if (style === 'blush') fanlights(w, h, floor, 2)
@@ -250,9 +259,9 @@ function front(b: Batch, lot: Building, parts: Part[], h: Home, near: boolean) {
     pairEntry(w, h, ['sage', 'cream', 'navy', 'white', 'pink', 'moss', 'yellow'].includes(style) ? 'bars' :
       ['taupe', 'gray', 'rose', 'wood', 'mist', 'snow', 'arch', 'cobalt', 'sienna'].includes(style) ? 'cross' : 'round')
     if (cobalt) for (const sign of [1, -1]) for (let j = 0; j < 6; j++) {
-      const x = door + sign * (0.77 + j * 0.079)
+      const x = door + sign * (0.71 + j * 0.05)
       for (const s of [1, -1]) b.rod(ivory, w.pt(x, base + (s > 0 ? 2.16 : 0.61), 0.09),
-        w.pt(x + sign * 0.75, base + 1.39, 0.09), 0.031)
+        w.pt(x + sign * 0.51, base + 1.39, 0.09), 0.031)
     }
     if (['gray', 'yellow', 'sienna', 'navy', 'snow'].includes(style)) {
       for (const s of style === 'gray' ? [-1, 1] : [1]) {

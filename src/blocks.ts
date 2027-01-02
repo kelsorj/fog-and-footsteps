@@ -23,6 +23,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750352015000',
+    image: 'moraga44cobalt',
+    title: '44th Avenue south of Moraga',
+    note: 'Corrected the blue house garage, balcony trim and gate.',
+    walk: './#walk--8849_2832_0034712',
+    shot: '1178360895957922',
+  },
+  {
     code: '060750352022000',
     image: 'irving43arches',
     title: '43rd Avenue south of Irving',
