@@ -327,8 +327,9 @@ export type RowFront = {
   rake?: number
   // Centre of the upper window of each half where it is not under the middle.
   mid?: [number, number]
-  // Curved pediments standing on the eave: centre, width and rise.
-  arches?: [number, number, number][]
+  // Curved pediments standing on the eave: centre, width, rise, and how far
+  // they stand above the roof line where the eave is raised.
+  arches?: [number, number, number, number?][]
   // A gable along the eave that fills no half exactly: centre, width and rise.
   peak?: [number, number, number]
   // Chimneys: centre, width, how far the front face stands out from the wall,
@@ -400,6 +401,9 @@ export type RowFront = {
   // Part of the upper floor overhangs the garage storey: its start and end, and
   // whether a pair of brackets carries it.
   jut?: [number, number, true?]
+  // The footprint follows an upper floor that overhangs the garage storey by
+  // this much: nothing of the wall stands below that floor but what `fill` puts there.
+  hung?: number
   // Width of the shutters, 0.36 m unless given.
   leaf?: number
   // The garage opening has a rounded head: how far down its sides the curve starts.
@@ -1223,6 +1227,11 @@ export function rowFront(w: Wall, base: number, roofline: number, near: boolean,
   const count = s.solo ? 1 : 2
   const half = w.len / count
   const floor = top - (s.tower ? s.eave ?? 0.86 : 0) - (s.storey ?? 2.96)
+  const ground = base
+  if (s.hung !== undefined) {
+    base = floor - 0.05
+    if (s.hung) w.ledge(s.wall, w.len / 2, floor, w.len, 0.1, s.hung, -s.hung / 2)
+  }
   const frame = s.frame ?? s.trim
   const fascia = s.fascia ?? s.trim
   const tile = s.tile ?? 0x5f5a56
@@ -1404,7 +1413,7 @@ export function rowFront(w: Wall, base: number, roofline: number, near: boolean,
   }
   for (const [from, to, back, front, fall = 0] of s.fill ?? []) {
     const width = to - from, thick = back + front, head = top - fall, sill = Math.min(floor, head)
-    w.ledge(s.lower ?? s.wall, from + width / 2, (base + sill) / 2, width, sill - base, thick, (front - back) / 2)
+    w.ledge(s.lower ?? s.wall, from + width / 2, (ground + sill) / 2, width, sill - ground, thick, (front - back) / 2)
     if (head > floor) w.ledge(s.wall, from + width / 2, (floor + head) / 2, width, head - floor, thick, (front - back) / 2)
     if (fall) w.ledge(s.trim, from + width / 2, head, width + 0.06, 0.1, thick + 0.1, (front - back) / 2)
   }
@@ -1508,9 +1517,9 @@ export function rowFront(w: Wall, base: number, roofline: number, near: boolean,
     for (const [u, side] of [[from, -1], [to, 1]]) if (square !== side)
       w.b.rod(fascia, w.pt(u, lo, out), w.pt(u, lo, -deep), 0.14, 'matte', 'box')
   }
-  for (const [at, width, rise] of s.arches ?? []) {
+  for (const [at, width, rise, lift = 0] of s.arches ?? []) {
     // A round head belongs to a dormer, a shallow one to a low wall.
-    const round = rise > width * 0.3, out = outAt(at) + 0.24, back = round ? -2.2 : out - 0.4, top = eaveAt(at)
+    const round = rise > width * 0.3, out = outAt(at) + 0.24, back = round ? -2.2 : out - 0.4, top = eaveAt(at) + lift
     const curve = (j: number, deep: number) => {
       const t = round ? -Math.cos(j * Math.PI / 8) : j / 4 - 1
       return w.pt(at + t * width / 2, top + 0.06 + rise * (round ? Math.sqrt(Math.max(0, 1 - t * t)) : 1 - t * t), deep)

@@ -1,0 +1,14 @@
+// Streets of Lakeshore that the photographs show without a painted centre
+// line. Each is one stretch between two crossings, keyed by its name and the
+// first point of its road. Only the paint is left out, and traffic still keeps its sides.
+export const unlined = new Set([
+  // Inverness Drive from Sloat Boulevard to Ocean Avenue, bare along its whole
+  // length in Mapillary 310333297152687, 136788231763558 and 257245969415895
+  // of 2016 and newly paved without a line in 1230746181306548 of 2024.
+  'Inverness,-7421.33,5303.09',
+  // 26th Avenue from Sloat Boulevard to Ocean Avenue, from its two ends in
+  // 345334470286090 of 2020 and 1596580031235804 of 2024.
+  '26Th,-7343.16,5302.67',
+])
+
+export const unlinedStreet = (name: string, x: number, z: number) => unlined.has(name + ',' + x + ',' + z)

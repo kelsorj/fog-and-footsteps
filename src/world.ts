@@ -19,6 +19,7 @@ import { altonCorner, wharfInn, zkGallery, taylorArcade, masonWharf, boudinBaker
 import { obscuresThirdEntry, paintThirdTransit, paintToniStone, toniIsland } from './thirdTransit'
 import { townsendStore } from './townsendStore'
 import { clarenceSide, clarenceWarehouse, unstripedClarence } from './clarenceWarehouse'
+import { unlinedStreet } from './lakeshoreStreets'
 import { hotelPlan, paintThirdTownsend, thirdTownsend, townsendGarage } from './thirdTownsend'
 import { king188, baseballCorner, kingArcade, paintThirdKing } from './kingThird'
 import { fourthBrannan, fourthWorkshops, buttercupWarehouse, townsendReturns, townsend180, townsend164, townsendTowersPhoto, northTownsendPhoto, townsendOffices, townsendPhoto } from './townsendOffices'
@@ -1003,7 +1004,7 @@ function groundTexture(
   courtCrossing(g, x, z)
   if (near) {
     g.lineCap = 'butt'
-    for (const [, w, p, lanes] of block.r) {
+    for (const [name, w, p, lanes] of block.r) {
       // Mid-block utility repairs share the road canvas. Seed from global
       // endpoints so both tiles agree where a patch straddles a seam.
       const [ax, az] = p[0],
@@ -1106,7 +1107,7 @@ function groundTexture(
         continue
       }
       // Only simple spans get a center stripe. Routing endpoints are not crossings.
-      if (w < 8 || p.length > 3 || (ax === 1462.34 && az === 2101.8 && bx === 1381.74 && bz === 2095.19) || unstripedClarence(ax, az, bx, bz)) continue
+      if (w < 8 || p.length > 3 || (ax === 1462.34 && az === 2101.8 && bx === 1381.74 && bz === 2095.19) || unstripedClarence(ax, az, bx, bz) || unlinedStreet(name, ax, az)) continue
       const a = p[0],
         b = p[p.length - 1]
       if (Math.hypot(a[0] - b[0], a[1] - b[1]) < 34) continue
