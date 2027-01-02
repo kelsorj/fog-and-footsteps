@@ -23,6 +23,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750351022006',
+    image: 'lawton42peach',
+    title: '42nd Avenue south of Lawton',
+    note: 'Restored peach stucco, pale balcony rails and two garage window bands.',
+    walk: './#walk--8645_2697_0054004',
+    shot: '518378559544695',
+  },
+  {
     code: '060750353005002',
     image: 'ulloa43mint',
     title: '43rd Avenue south of Ulloa',

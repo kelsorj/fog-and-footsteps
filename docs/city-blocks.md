@@ -879,3 +879,7 @@ Compared [41st Avenue](https://www.mapillary.com/app/?pKey=286425832954403) and 
 ### 43rd Avenue south of Ulloa
 
 [East frontage](https://www.mapillary.com/app/?pKey=286137243170061) by bhousel, September 13, 2016, Mapillary CC BY-SA 4.0. Compared two crops of the same frame. The white house is shifted one frontage in the camera match. Removed spurious right shutters and corrected the three-column garage door. Window screen tone and panel spacing are approximate. Check camera alignment and driveway planting.
+
+### 42nd Avenue south of Lawton
+
+[West frontage](https://www.mapillary.com/app/?pKey=518378559544695) by bhousel, September 13, 2016, Mapillary CC BY-SA 4.0. Matched peach stucco, pale corner blocks and balcony rails. Added dark glazing to both garages and yellow trim below the gable. Parked vehicles obscure lower panels. Recheck driveway beds and gates.

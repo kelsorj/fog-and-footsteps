@@ -42,8 +42,8 @@ const homes = new Map<string, House>([
   ['0054004', { anchor: -8680.85, count: 8, edge: 6, outline: 'plain', project: 'left', trim: 0xcbc548,
     paint: 0xeeeae1, roof: 'gable', eave: 33.51, peak: 35.77, door: 2.07, garage: 5.95, cut: 4.55, reach: 6.5,
     enamel: 0xb3ab2f, span: 2.4, width: 1.44, recess: 0 }],
-  ['0076205', { anchor: -8679.93, count: 8, edge: 4, end: 7, outline: 'plain', trim: 0xe6bca9,
-    paint: 0xe8dedb, roof: 'hip', eave: 33.26, peak: 34.68, door: 0.66, garage: 3.42, cut: 4.99, reach: 6.43,
+  ['0076205', { anchor: -8679.93, count: 8, edge: 4, end: 7, outline: 'plain', trim: 0xeee7de,
+    paint: 0xe6bca9, roof: 'hip', eave: 33.26, peak: 34.68, door: 0.66, garage: 3.42, cut: 4.99, reach: 6.43,
     enamel: 0xbb8a77, span: 2.45, width: 1.24, recess: 0 }],
   ['0080902', { anchor: -8678.01, count: 9, edge: 7, outline: 'plain', project: 'right', trim: 0xe8e4dd,
     paint: 0x7894be, roof: 'hip', eave: 33.14, peak: 34.14, door: 5.6, garage: 1.98, cut: 3.05, reach: 6.45,
@@ -118,6 +118,12 @@ function garage(w: Wall, h: House, id: string) {
     }
   } else {
     paneled(w, x, span, y, enamel, grid ? 0xe4ded3 : enamel)
+    if (id === peach || id === lemon) {
+      const count = id === peach ? 2 : 3
+      const width = span / count
+      for (let i = 0; i < count; i++)
+        w.face('flat', 0x33383d, x - span / 2 + width * i + 0.06, y + 1.74, width - 0.12, 0.32, 0.15)
+    }
     if ([white, tan, vine, brown, aqua, ochre].includes(id))
       windowPane(w, x, y + 1.54, span - 0.12, 0.46, 3, 0.13, enamel)
     if (id === sky || id === teal) for (const s of [-1, 1]) for (let i = 0; i < 4; i++)
@@ -214,7 +220,7 @@ function upper(w: Wall, h: House, id: string, parts: Part[], near: boolean) {
     roomRoof(w, parts, h, 'hip', tile)
     if (!near) return
     windowPane(at, at.len / 2, eave - 2.51, 2.6, 2.11, 3, 0.05)
-    balcony(at, 2.83, eave - 2.52, id === peach ? iron : ivory, false)
+    balcony(at, 2.83, eave - 2.52, ivory, false)
     crest(at, eave, 3.22, paint, trim)
     for (const x of [0.29, half - 1.73, half + 1.73, w.len - 0.26]) for (let j = 0; j < 7; j++)
       w.ledge(trim, x, eave - 0.23 - j * 0.429, 0.44, 0.38, 0.09, x < 0.5 || x > w.len - 0.5 ? 0.06 : 0.59)
@@ -246,7 +252,7 @@ function upper(w: Wall, h: House, id: string, parts: Part[], near: boolean) {
   const smallRight = [ochre, olive, rose, tan, vine, aqua, sky, brown, cream, green, teal, yellow].includes(id)
   if (id === lemon) {
     l.ledge(trim, l.len / 2, eave - 0.06, l.len, 0.073, 0.09, 0.09)
-    l.ledge(paint, l.len / 2, eave - 2.62, 2.03, 0.12, 0.31, 0.13)
+    l.ledge(trim, l.len / 2, eave - 2.62, 2.03, 0.12, 0.31, 0.13)
   }
   const hue = [green, teal, moraga, rose].includes(id) ? trim : ivory
   if (id === moraga) windowPane(l, 0.58, eave - 2.63, 1.03, 2.24, 1, 1.3, hue)
