@@ -380,10 +380,19 @@ function stairsAndBays(w: Wall, parts: Part[], h: Home, near: boolean) {
     const gable = projection(w, parts, garage, 3.47, eave - 3.01, eave, paint)
     roomRoof(gable, parts, h, 'gable', gray, peak + 0.18, 3.68)
     if (!near) return
+    for (const edge of [-0.14, gable.len + 0.14])
+      w.b.rod(trim, gable.pt(edge, eave - 0.08, 0.12), gable.pt(gable.len / 2, peak + 0.21, 0.12), 0.17)
+    for (const edge of [0.04, gable.len - 0.04])
+      gable.ledge(trim, edge, eave - 1.5, 0.08, 3, 0.09, 0.07)
     upper(gable, eave, 2.61, trim, 3)
     for (const x of [1.72, 5.11]) windowPane(w, x, y, 2.19, 1.68, 2)
     for (const [x, span] of [[1.47, 2.94], [5.42, 2.78], [9.77, 0.89]])
-      w.ledge(0xd0c9bd, x, eave - 4.62, span, 3.11, 0.12, 0.056)
+      for (let row = 0; row < 12; row++) {
+        const count = Math.ceil(span / 0.55) + row % 2
+        const width = span / count
+        for (let i = 0; i < count; i++)
+          w.face('flat', (row + i) % 3 ? 0xe6e5df : 0xcecfcd, x - span / 2 + i * width, eave - 6.17 + row * 0.26, width - 0.014, 0.25, 0.116)
+      }
     courses(w, eave, 16, 0x3a2926, 0.17)
   } else if (near) {
     for (let i = 0; i < 12; i++) {
@@ -489,6 +498,8 @@ function modern(w: Wall, parts: Part[], h: Home, near: boolean) {
       for (let i = 0; i < 17; i++)
         w.ledge(i % 3 === 1 ? 0xa59680 : 0x726455, x, eave - 3.45 - i * 0.17, 0.182, 0.161, 0.16, 0.1)
     }
+    for (let i = 0; i < 26; i++)
+      w.face('flat', [0x827466, 0x62594e, 0x948679][i % 3], i * 0.32, eave - 3.78, 0.31, 0.42, 0.13)
     windowPane(w, 6.88, eave - 5.29, 2.26, 1.54, 2)
     pairDrive(w, { ...h, garage: 4.04, cut: 4.04 }, h.enamel, 0)
   } else if (near) {

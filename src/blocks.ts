@@ -23,6 +23,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750352023001',
+    image: 'judah44stone',
+    title: '44th Avenue south of Judah',
+    note: 'Restored white gable edging and stonework on two adjacent homes.',
+    walk: './#walk--8793_2267_0021285',
+    shot: '318222452982246',
+  },
+  {
     code: '060750354002004',
     image: 'quintara44blue',
     title: '44th Avenue south of Quintara',

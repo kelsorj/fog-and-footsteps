@@ -723,3 +723,7 @@ Compared [41st Avenue](https://www.mapillary.com/app/?pKey=286425832954403) and 
 ### 44th Avenue south of Quintara
 
 [West frontage](https://www.mapillary.com/app/?pKey=474828040453052) by bhousel, September 13, 2016, Mapillary CC BY-SA 4.0. Removed the heavy grille, outlined the window, added gable trim and changed the garage to blue panels in a white frame. Parked car obscures the lower right panels. Stairs and landscaping remain open.
+
+### 44th Avenue south of Judah
+
+[West frontage](https://www.mapillary.com/app/?pKey=318222452982246) by bhousel, September 13, 2016, Mapillary CC BY-SA 4.0. Added white roof edging and light masonry to the brown house and a stone band above the adjacent garages. Stone joints are approximate. Trees obscure parts of the frontage. Check fences and stair rails.
