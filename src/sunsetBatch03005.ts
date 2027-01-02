@@ -36,6 +36,10 @@ const greigeShutter48th = '0136818'
 const oliveMaroon48th = '0136857'
 const lavenderShutter48th = '0136949'
 const warmTaupeHip48th = '0138311'
+const tealHipGreatHwy = '0138550'
+const butterGable48th = '0138593'
+const aquaDecoPorthole = '0139338'
+const slateBlueOctBay = '0142821'
 
 const lots = new Map<string, LotMeta>([
   [sageShutterBox, { anchor: -9344.68, count: 4, base: 8.71, top: 14.16 }],
@@ -65,6 +69,10 @@ const lots = new Map<string, LotMeta>([
   [oliveMaroon48th, { anchor: -9320.6, count: 8, base: 9.41, top: 14.98 }],
   [lavenderShutter48th, { anchor: -9329.14, count: 8, base: 9.34, top: 14.89 }],
   [warmTaupeHip48th, { anchor: -9332.93, count: 8, base: 9.26, top: 14.77 }],
+  [tealHipGreatHwy, { anchor: -9390.43, count: 8, base: 8.05, top: 14.09 }],
+  [butterGable48th, { anchor: -9330.61, count: 8, base: 9.35, top: 14.94 }],
+  [aquaDecoPorthole, { anchor: -9379.88, count: 8, base: 7.97, top: 13.77 }],
+  [slateBlueOctBay, { anchor: -9378.31, count: 8, base: 8.04, top: 17.36 }],
 ])
 
 export const sunsetBatch03005Site = (id: string) => lots.has(id)
@@ -1142,6 +1150,160 @@ function buildWarmTaupeHip48th(b: Batch, lot: Building, parts: Part[], near: boo
   front.face('flat', darkGarage, L * 0.63, floor, 1.32, 2.08, 0.05)
 }
 
+function buildTealHipGreatHwy(b: Batch, lot: Building, parts: Part[], near: boolean) {
+  const p = lot.p
+  // West-facing Great Highway front: recessed left wing e0 (p[0]->p[1], len 2.02) + projecting main bay e2 (p[2]->p[3], len 4.28)
+  // Looking east: u=0 is left (north), u=L is right (south)
+  const leftWing = new Wall(b, ...p[0], ...p[1])
+  const front = new Wall(b, ...p[2], ...p[3])
+  const floor = b.at(...point(front, front.len / 2, 0))
+  const lo = Math.min(lot.base - 0.6, floor - 0.4)
+  const eave = lot.top
+  const teal = 0x3e5676
+  const shade = 0x2e415a
+  const roof = 0x242224
+  const white = 0xdce2e8
+  const garageBlue = 0x526986
+
+  shell(b, parts, p, lo, eave, teal, shade)
+  const L = front.len
+  front.ledge(roof, L / 2, eave + 0.24, L + 0.12, 0.5, 0.36, 0.18)
+  front.ledge(roof, L / 2, eave + 0.58, L * 0.62, 0.3, 0.32, 0.16)
+  leftWing.ledge(roof, leftWing.len / 2, eave + 0.08, leftWing.len + 0.12, 0.24, 0.26, 0.13)
+  lot.top = Math.max(lot.top, eave + 0.82)
+  if (!near) return
+
+  windowPane(front, L * 0.64, floor + 2.95, 1.85, 1.55, 1, 0.06, white)
+  front.face('flat', garageBlue, L * 0.18, floor, 2.55, 2.12, 0.05)
+  front.face('flat', roof, L * 0.18 + 0.14, floor + 1.56, 2.27, 0.3, 0.062)
+
+  windowPane(leftWing, leftWing.len * 0.5, floor + 2.95, 1.25, 1.52, 1, 0.06, white)
+  leftWing.ledge(teal, leftWing.len * 0.5, floor + 0.72, leftWing.len * 0.94, 1.45, 1.25, 0.62)
+}
+
+function buildButterGable48th(b: Batch, lot: Building, parts: Part[], near: boolean) {
+  const p = lot.p
+  // East-facing 48th Ave front: e6 (p[6]->p[7], len 7.32)
+  // Looking west: u=0 is left (south), u=L is right (north)
+  const front = new Wall(b, ...p[6], ...p[7])
+  const floor = b.at(...point(front, front.len / 2, 0))
+  const lo = Math.min(lot.base - 0.6, floor - 0.4)
+  const eave = lot.top
+  const butter = 0xddd2ae
+  const shade = 0xc2b58e
+  const white = 0xecedec
+  const roof = 0x55473f
+  const darkEntry = 0x1e1d1c
+
+  shell(b, parts, p, lo, eave, butter, shade)
+  const L = front.len
+  front.ledge(roof, L * 0.24, eave + 0.12, L * 0.5, 0.26, 0.26, 0.13)
+  const bayH = eave - (floor + 2.45)
+  front.ledge(butter, L * 0.74, floor + 2.45 + bayH / 2, L * 0.52, bayH, 0.48, 0.24)
+  front.ledge(shade, L * 0.74, floor + 2.34, L * 0.5, 0.18, 0.44, 0.22)
+  front.ledge(butter, L * 0.74, eave + 0.24, L * 0.46, 0.48, 0.46, 0.23)
+  front.ledge(butter, L * 0.74, eave + 0.62, L * 0.3, 0.34, 0.46, 0.23)
+  front.ledge(butter, L * 0.74, eave + 0.9, L * 0.14, 0.22, 0.46, 0.23)
+  lot.top = Math.max(lot.top, eave + 1.05)
+  if (!near) return
+
+  for (let y = floor + 2.5; y < eave - 0.1; y += 0.32) {
+    front.face('flat', shade, 0, y, L * 0.48, 0.03, 0.025)
+  }
+  windowPane(front, L * 0.24, floor + 2.95, 1.72, 1.52, 3, 0.06, white)
+  front.face('flat', white, L * 0.06, floor, 2.55, 2.12, 0.045)
+  for (let i = 0; i < 4; i++) {
+    front.face('flat', darkEntry, L * 0.06 + 0.16 + i * 0.58, floor + 1.48, 0.46, 0.26, 0.062)
+  }
+
+  windowPane(front, L * 0.74, floor + 2.95, 1.38, 1.52, 2, 0.5, white)
+  front.face('flat', darkEntry, L * 0.63, floor, 1.32, 2.08, 0.05)
+}
+
+function buildAquaDecoPorthole(b: Batch, lot: Building, parts: Part[], near: boolean) {
+  const p = lot.p
+  // West-facing Great Highway front: recessed left wing e0 (p[0]->p[1], len 1.77) + projecting main bay e2 (p[2]->p[3], len 4.44)
+  // Looking east: u=0 is left (north), u=L is right (south)
+  const leftWing = new Wall(b, ...p[0], ...p[1])
+  const front = new Wall(b, ...p[2], ...p[3])
+  const floor = b.at(...point(front, front.len / 2, 0))
+  const lo = Math.min(lot.base - 0.6, floor - 0.4)
+  const eave = lot.top
+  const aqua = 0x4b748a
+  const shade = 0x3a5c6e
+  const white = 0xe4eaec
+  const darkGarage = 0x222c34
+
+  shell(b, parts, p, lo, eave, aqua, shade)
+  const L = front.len
+  // Stepped Art Deco parapet cap
+  front.ledge(aqua, L / 2, eave + 0.12, L + 0.1, 0.26, 0.3, 0.15)
+  front.ledge(aqua, L / 2, eave + 0.32, L * 0.6, 0.22, 0.3, 0.15)
+  leftWing.ledge(shade, leftWing.len / 2, eave + 0.04, leftWing.len + 0.12, 0.16, 0.24, 0.12)
+  lot.top = Math.max(lot.top, eave + 0.46)
+  if (!near) return
+
+  // Streamline Moderne white horizontal speed-line belt stripes
+  for (const sy of [floor + 2.45, floor + 2.58, floor + 2.71]) {
+    front.face('flat', white, 0, sy, L, 0.055, 0.05)
+  }
+  windowPane(front, L * 0.64, floor + 3.05, 1.85, 1.52, 1, 0.06, white)
+  front.face('flat', white, L * 0.22 - 0.28, floor + 3.55, 0.56, 0.56, 0.05)
+  front.face('flat', darkGarage, L * 0.22 - 0.18, floor + 3.65, 0.36, 0.36, 0.064)
+
+  front.face('flat', darkGarage, L * 0.18, floor, 2.55, 2.12, 0.045)
+  for (const gy of [floor + 0.5, floor + 1.0, floor + 1.5, floor + 1.98]) {
+    front.face('flat', white, L * 0.18 + 0.08, gy, 2.39, 0.045, 0.062)
+  }
+  for (const gx of [0.18, 0.96, 1.74, 2.52]) {
+    front.face('flat', white, L * 0.18 + gx, floor + 0.04, 0.045, 2.02, 0.062)
+  }
+
+  windowPane(leftWing, leftWing.len * 0.5, floor + 2.95, 1.18, 1.52, 1, 0.06, white)
+  leftWing.ledge(aqua, leftWing.len * 0.5, floor + 0.72, leftWing.len * 0.94, 1.45, 1.25, 0.62)
+}
+
+function buildSlateBlueOctBay(b: Batch, lot: Building, parts: Part[], near: boolean) {
+  const p = lot.p
+  // West-facing Great Highway front: recessed left wing e2 (p[2]->p[3], len 2.04) + projecting main bay e4 (p[4]->p[5], len 4.36)
+  // Looking east: u=0 is left (north), u=L is right (south)
+  const leftWing = new Wall(b, ...p[2], ...p[3])
+  const front = new Wall(b, ...p[4], ...p[5])
+  const floor = b.at(...point(front, front.len / 2, 0))
+  const lo = Math.min(lot.base - 0.6, floor - 0.4)
+  const eave = lot.top
+  const slate = 0x66788e
+  const shade = 0x506074
+  const roof = 0x282c32
+  const white = 0xe0e4e8
+  const garageWhite = 0xdce0e4
+
+  shell(b, parts, p, lo, eave, slate, shade)
+  const L = front.len
+  // 3rd-story dark hipped octagonal turret cap
+  front.ledge(roof, L / 2, eave + 0.16, L + 0.12, 0.34, 0.34, 0.17)
+  front.ledge(roof, L / 2, eave + 0.44, L * 0.66, 0.24, 0.3, 0.15)
+  // Projecting 2nd-floor box bay + dark hip cap
+  front.ledge(slate, L / 2, floor + 3.7, L * 0.94, 2.45, 0.44, 0.22)
+  front.ledge(roof, L / 2, floor + 4.98, L + 0.04, 0.26, 0.5, 0.25)
+  leftWing.ledge(shade, leftWing.len / 2, eave - 0.12, leftWing.len + 0.12, 0.22, 0.24, 0.12)
+  lot.top = Math.max(lot.top, eave + 0.62)
+  if (!near) return
+
+  windowPane(front, L * 0.32, floor + 5.65, 1.32, 1.48, 1, 0.06, white)
+  windowPane(front, L * 0.68, floor + 5.65, 1.32, 1.48, 1, 0.06, white)
+  windowPane(front, L * 0.64, floor + 2.95, 1.95, 1.55, 1, 0.46, white)
+  windowPane(front, L * 0.2, floor + 3.15, 0.62, 1.05, 1, 0.46, white)
+
+  front.face('flat', garageWhite, L * 0.18, floor, 2.55, 2.12, 0.045)
+  for (const gy of [floor + 0.5, floor + 1.0, floor + 1.5]) {
+    front.face('flat', shade, L * 0.18 + 0.12, gy, 2.31, 0.045, 0.06)
+  }
+
+  windowPane(leftWing, leftWing.len * 0.5, floor + 2.95, 1.25, 1.52, 1, 0.06, white)
+  leftWing.ledge(slate, leftWing.len * 0.5, floor + 0.72, leftWing.len * 0.94, 1.45, 1.25, 0.62)
+}
+
 export function sunsetBatch03005(b: Batch, lot: Building, near: boolean) {
   const meta = lots.get(lot.id)
   if (!meta || lot.p[0][0] !== meta.anchor || lot.p.length !== meta.count) return
@@ -1173,6 +1335,10 @@ export function sunsetBatch03005(b: Batch, lot: Building, near: boolean) {
   else if (lot.id === oliveMaroon48th) buildOliveMaroon48th(b, lot, parts, near)
   else if (lot.id === lavenderShutter48th) buildLavenderShutter48th(b, lot, parts, near)
   else if (lot.id === warmTaupeHip48th) buildWarmTaupeHip48th(b, lot, parts, near)
+  else if (lot.id === tealHipGreatHwy) buildTealHipGreatHwy(b, lot, parts, near)
+  else if (lot.id === butterGable48th) buildButterGable48th(b, lot, parts, near)
+  else if (lot.id === aquaDecoPorthole) buildAquaDecoPorthole(b, lot, parts, near)
+  else if (lot.id === slateBlueOctBay) buildSlateBlueOctBay(b, lot, parts, near)
   lot.top = Math.max(lot.top, ...parts.map(part => part.top))
   return recordProfile(lot, parts)
 }
