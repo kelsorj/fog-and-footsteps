@@ -224,8 +224,9 @@ export type RowFront = {
   spread?: [number, number]
   // Centres of small gables along the eave of a hipped roof.
   brows?: number[]
-  // Stretches of the wall in another finish: start, length and colour.
-  panels?: [number, number, number][]
+  // Stretches of the wall in another finish: start, length and colour. With 1
+  // the garage storey alone has it, with -1 the upper one.
+  panels?: [number, number, number, Side?][]
   // A board fence with a lattice top in line with the wall: where it starts
   // and ends, measured from the first corner, and its colour.
   fence?: [number, number, number]
@@ -319,12 +320,12 @@ export type RowFront = {
   lattice?: [number, number, number]
   // A rounded corner of glass blocks where the upper floor steps forward: the
   // place of the step, how far the curve runs along the wall, negative toward
-  // the first corner, and how far it comes forward.
-  drum?: [number, number, number]
+  // the first corner, and how far it comes forward. A plain one has no glass.
+  drum?: [number, number, number, true?]
   // A flat roof stands behind a wall this high above the eave.
   parapet?: number
-  // The awning shades this half, which is no bay.
-  shade?: Side
+  // The awning shades this half, which is no bay, or with zero both.
+  shade?: Side | 0
   // No edge of a flat roof: a gabled one of its own stands over the wall. With
   // a drop, nothing taller stands right behind the eave.
   bare?: true
@@ -1356,7 +1357,7 @@ export function rowFront(w: Wall, base: number, roofline: number, near: boolean,
     }
   }
   if (s.drum) {
-    const [at, run, out] = s.drum, head = top + (s.parapet ?? 0), pane = s.windows[1]
+    const [at, run, out, plain] = s.drum, head = top + (s.parapet ?? 0), pane = s.windows[1]
     const curve = (j: number, h: number, lift = 0) => {
       const t = (run < 0 ? j : 5 - j) * Math.PI / 10
       return w.pt(at + (run + Math.sign(run) * lift) * Math.cos(t), h, (out + lift) * Math.sin(t))
@@ -1366,7 +1367,7 @@ export function rowFront(w: Wall, base: number, roofline: number, near: boolean,
       w.b.triangle('flat', s.trim, w.pt(at, head, 0), curve(j, head), curve(j + 1, head))
       w.b.triangle('flat', s.trim, w.pt(at, floor, 0), curve(j + 1, floor), curve(j, floor))
       w.b.rod(fascia, curve(j, top, 0.1), curve(j + 1, top, 0.1), 0.2, 'matte', 'box')
-      if (!j || j === 4) continue
+      if (plain || !j || j === 4) continue
       const sill = top - 0.5 - pane[1]
       w.b.quad('flat', 0xa4b2b6, curve(j, sill, 0.03), curve(j + 1, sill, 0.03), curve(j + 1, top - 0.5, 0.03), curve(j, top - 0.5, 0.03))
       if (near) for (let h = sill; h < top - 0.45; h += 0.24) w.b.rod(sash, curve(j, h, 0.04), curve(j + 1, h, 0.04), 0.035)
@@ -1497,9 +1498,10 @@ export function rowFront(w: Wall, base: number, roofline: number, near: boolean,
       w.face('flat', s.lower, start, base, half, floor - base)
       w.face('flat', s.wall, start, floor, half, head - floor)
     }
-    if (i === 0) for (const [a, length, paint] of s.panels ?? []) {
+    if (i === 0) for (const [a, length, paint, storey] of s.panels ?? []) {
       const low = s.cut && a >= w.len - s.cut[0] - 0.05 && s.cut[0] > 0 ? s.cut[1] : 0
-      w.face('flat', paint, a, base, length, head - low - base, 0.012)
+      const foot = storey === -1 ? floor : base
+      w.face('flat', paint, a, foot, length, (storey === 1 ? floor : head - low) - foot, 0.012)
     }
     if (out) {
       w.ledge(s.upper ?? s.wall, u, (floor + top) / 2, half, top - floor, out, out / 2)
@@ -1560,7 +1562,7 @@ export function rowFront(w: Wall, base: number, roofline: number, near: boolean,
     const shift = open && s.porch ? s.porch * 1.1 : 0
     const gap = s.pair?.[i] ?? 0
     const centre = s.mid?.[i] ?? u - shift
-    if (s.awning !== undefined && lit && (s.solo || (s.shade ?? s.bay) === side)) {
+    if (s.awning !== undefined && lit && (s.solo || s.shade === 0 || (s.shade ?? s.bay) === side)) {
       const c = s.mid ? centre : u
       const y = sill + height + 0.06, l = c - span / 2 - 0.2, r = c + span / 2 + 0.2, lip = out + 0.62
       w.b.quad('flat', s.awning, w.pt(l, y - 0.02, lip), w.pt(r, y - 0.02, lip), w.pt(r, y + 0.36, out + 0.04), w.pt(l, y + 0.36, out + 0.04))
@@ -1691,7 +1693,7 @@ export function rowFront(w: Wall, base: number, roofline: number, near: boolean,
   for (const [at, below, span, height, leaf] of s.more ?? []) {
     const side: Side = s.solo || at > half ? 1 : -1
     const head = s.wing === side || (s.solo && s.wing !== undefined) ? top - (s.eave ?? 0.86) : top
-    const sill = head - below, o = (sill > floor ? depth(side) : 0) + 0.03
+    const sill = head - below, o = (sill > floor && at > 0 && at < w.len ? depth(side) : 0) + 0.03
     w.face('flat', sash, at - span / 2, sill, span, height, o)
     w.face('flat', glass, at - span / 2 + 0.09, sill + 0.09, span - 0.18, height - 0.18, o + 0.02)
     if (!near) continue
