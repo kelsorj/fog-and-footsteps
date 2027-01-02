@@ -240,10 +240,28 @@ function front(b: Batch, lot: Building, parts: Part[], h: Home, near: boolean) {
   const infill = pink || rose || lemon || green ? paint : black || ice ? 0xe1dcd1 : h.enamel
   const path = powder || lemon || pink ? 0xb37168 : 0xb6aa9d
   const floor = pairDrive(w, h, infill, ice || green || blush ? 2 : 0, path)
-  if (rose || step || porch || powder) fanlights(w, h, floor, rose ? 3 : 2)
+  if (rose || porch || powder) fanlights(w, h, floor, rose ? 3 : 2)
   if (ice) garageArch(w, garage, h.span, floor, paint)
-  pairEntry(w, h, sage || porch || lemon || ice || sand ? 'round' : powder || black ? 'bars' : 'cross',
+  const entry = pairEntry(w, h, sage || porch || lemon || ice || sand ? 'round' : powder || black || step ? 'bars' : 'cross',
     powder || pink ? path : 0xb5aca1)
+  if (step) {
+    // Paired rectangular lights and recessed panels below the stepped parapet.
+    for (const side of [-1, 1]) {
+      const x = garage + side * h.span / 4
+      w.ledge(0x615951, x, floor + 1.92, 1.11, 0.36, 0.035, 0.15)
+      w.ledge(0x97a4a9, x, floor + 1.92, 1, 0.26, 0.035, 0.178)
+      for (const dy of [0.28, 0.83, 1.38])
+        w.ledge(0xd2cfc5, x, floor + dy, 1.01, 0.33, 0.024, 0.14)
+    }
+    const gate = panel(w, 0, w.len, -(h.recess ?? 0))
+    for (const offset of [-0.63, 0, 0.63])
+      gate.ledge(trim, door + offset, entry + 1.06, 0.041, 2.12, 0.04, 0.19)
+    gate.ledge(trim, door, entry + 1.06, 1.3, 0.045, 0.04, 0.19)
+    for (const dy of [0.06, 1.07]) for (const dx of [-0.62, 0])
+      for (const sign of [-1, 1])
+        b.rod(trim, gate.pt(door + dx + 0.31 + sign * 0.3, entry + dy, 0.19),
+          gate.pt(door + dx + 0.31 - sign * 0.3, entry + dy + 0.99, 0.19), 0.035)
+  }
   if (navy || mint || black || stone || style === 'gable' || sand || green || pink) {
     for (const sign of pink || green ? [1] : [-1, 1]) {
       const x = door + sign * 1.38

@@ -23,6 +23,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750352011001',
+    image: 'noriega44gate',
+    title: '44th Avenue south of Noriega',
+    note: 'Matched the white cross gate and rectangular garage glazing.',
+    walk: './#walk--8873_3038_0047240',
+    shot: '228649635685854',
+  },
+  {
     code: '060750352023001',
     image: 'judah44stone',
     title: '44th Avenue south of Judah',

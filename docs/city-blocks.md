@@ -727,3 +727,7 @@ Compared [41st Avenue](https://www.mapillary.com/app/?pKey=286425832954403) and 
 ### 44th Avenue south of Judah
 
 [West frontage](https://www.mapillary.com/app/?pKey=318222452982246) by bhousel, September 13, 2016, Mapillary CC BY-SA 4.0. Added white roof edging and light masonry to the brown house and a stone band above the adjacent garages. Stone joints are approximate. Trees obscure parts of the frontage. Check fences and stair rails.
+
+### 44th Avenue south of Noriega
+
+[West frontage](https://www.mapillary.com/app/?pKey=228649635685854) by bhousel, September 13, 2016, Mapillary CC BY-SA 4.0. Replaced arched fanlights with rectangular glazing and modeled the four white cross braces. Ornamental ironwork is simplified. Check lower garage panels behind the parked vehicle.
