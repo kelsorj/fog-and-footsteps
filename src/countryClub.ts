@@ -372,8 +372,13 @@ export type RowFront = {
   flank?: [number, number]
   // A gabled roof from one point along the wall to another, this deep and
   // high, its eave so far below the roof line. The ridge runs back from the
-  // wall, or along it if the last value is true.
-  saddle?: [number, number, number, number, number, boolean?]
+  // wall, or along it if the sixth value is true. The seventh is how far the
+  // gable stands in front of the wall, or with a negative value behind it.
+  saddle?: [number, number, number, number, number, boolean?, number?]
+  // Tiled slopes that fall along the wall, as the long side of an uneven gable:
+  // one end and its drop below the roof line, the other end and its drop, how
+  // deep they run back, and how far they begin in front of the wall or behind.
+  slopes?: [number, number, number, number, number, number?][]
   // Fences in front of the wall: start, end, colour, distance from the wall
   // and height. Low ones are of pickets, high ones of boards, or plain walls if
   // they have the colour of the house.
@@ -430,8 +435,9 @@ export type RowFront = {
   // roof line, height and how far out.
   battens?: [number, number, number, number, number, number, number][]
   // Raking posts and timbers: one end and its depth below the roof line, the
-  // other end and its depth, how far out, colour and thickness.
-  struts?: [number, number, number, number, number, number, number][]
+  // other end and its depth, how far out, colour and thickness. An eighth
+  // number sets how far out the other end is, for a coping that runs back.
+  struts?: [number, number, number, number, number, number, number, number?][]
   // Round stair turrets under a cone of tiles: centre along the wall and out
   // from it, radius, drop from the roof line to the eave, rise of the cone,
   // wall, and half width, sill and spring of an arched doorway.
@@ -1499,10 +1505,19 @@ export function rowFront(w: Wall, base: number, roofline: number, near: boolean,
   for (const at of s.brows ?? []) gable(at - 0.65, 1.3, 0.14, 0.48, top + 0.06)
   if (s.peak) gable(s.peak[0] - s.peak[1] / 2, s.peak[1], outAt(s.peak[0]), s.peak[2], eaveAt(s.peak[0]))
   if (s.saddle) {
-    const [from, to, deep, rise, fall, along = false] = s.saddle
-    ridge(w, from, to, top - fall, top - fall + rise, deep, tile, s.end ?? s.wall, along, 0.3)
+    const [from, to, deep, rise, fall, along = false, stand = 0] = s.saddle
+    const [x0, , z0] = w.pt(0, 0, stand), [x1, , z1] = w.pt(w.len, 0, stand)
+    const plane = stand ? new Wall(w.b, x0, z0, x1, z1) : w
+    ridge(plane, from, to, top - fall, top - fall + rise, deep, tile, s.end ?? s.wall, along, 0.3)
     if (!along) for (const u of [from - 0.08, to + 0.08])
-      w.b.rod(s.rake ?? s.trim, w.pt(u, top - fall, 0.32), w.pt((from + to) / 2, top - fall + rise, 0.32), 0.14)
+      w.b.rod(s.rake ?? s.trim, w.pt(u, top - fall, stand + 0.32), w.pt((from + to) / 2, top - fall + rise, stand + 0.32), 0.14)
+  }
+  for (const [u0, fall0, u1, fall1, deep, stand = 0] of s.slopes ?? []) {
+    const [a, b] = u0 < u1 ? [[u0, top - fall0], [u1, top - fall1]] : [[u1, top - fall1], [u0, top - fall0]]
+    const lo = Math.min(a[1], b[1]), on = ([u, y]: number[], out: number) => w.pt(u, y, stand + out)
+    w.b.quad('flat', tile, on(a, 0.3), on(b, 0.3), on(b, -deep), on(a, -deep))
+    w.b.triangle('flat', s.end ?? s.wall, on([a[0], lo], 0.02), on([b[0], lo], 0.02), a[1] > b[1] ? on(a, 0.02) : on(b, 0.02))
+    w.b.rod(s.rake ?? s.trim, on(a, 0.32), on(b, 0.32), 0.14)
   }
   if (s.flank) {
     const [deep, fell] = s.flank
@@ -2016,8 +2031,8 @@ export function rowFront(w: Wall, base: number, roofline: number, near: boolean,
       w.b.quad('flat', 0x35302e, ring(radius + 0.03, edge(j), sill), ring(radius + 0.03, edge(j + 1), sill),
         ring(radius + 0.03, edge(j + 1), head(j + 1)), ring(radius + 0.03, edge(j), head(j)))
   }
-  for (const [from, low, to, high, out, paint, thick] of s.struts ?? [])
-    w.b.rod(paint, w.pt(from, top - low, out), w.pt(to, top - high, out), thick, 'matte', 'box')
+  for (const [from, low, to, high, out, paint, thick, far = out] of s.struts ?? [])
+    w.b.rod(paint, w.pt(from, top - low, out), w.pt(to, top - high, far), thick, 'matte', 'box')
   if (near) for (const [at, above, paint] of s.swags ?? []) {
     const o = outAt(at) + (above > 0 ? 0.34 : 0.05), y = top + above
     w.b.solid('ball', paint, ...w.pt(at, y, o), 0.26, 0.4, 0.12)
