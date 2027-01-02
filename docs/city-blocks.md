@@ -719,3 +719,7 @@ Compared [41st Avenue](https://www.mapillary.com/app/?pKey=286425832954403) and 
 ### Irving Street near 44th Avenue
 
 [North frontage](https://www.mapillary.com/app/?pKey=2992695940958931) by bhousel, September 13, 2016, Mapillary CC BY-SA 4.0. Replaced continuous boards with staggered cedar tones and adjusted glazing and garage trim. Shingle size is approximate. Check center garage height and neighboring entrances.
+
+### 44th Avenue south of Quintara
+
+[West frontage](https://www.mapillary.com/app/?pKey=474828040453052) by bhousel, September 13, 2016, Mapillary CC BY-SA 4.0. Removed the heavy grille, outlined the window, added gable trim and changed the garage to blue panels in a white frame. Parked car obscures the lower right panels. Stairs and landscaping remain open.

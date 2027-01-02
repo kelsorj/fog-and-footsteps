@@ -23,6 +23,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750354002004',
+    image: 'quintara44blue',
+    title: '44th Avenue south of Quintara',
+    note: 'Restored blue garage panels, white window edging and gable trim.',
+    walk: './#walk--8942_3659_0038960',
+    shot: '474828040453052',
+  },
+  {
     code: '060750352021001',
     image: 'irving44shingles',
     title: 'Irving Street near 44th Avenue',

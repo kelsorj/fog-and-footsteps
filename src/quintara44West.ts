@@ -164,12 +164,12 @@ function details(w: Wall, entry: Wall, front: Wall, main: Wall, h: Home, y: numb
   const west = style === 'stripe', south = style === 'rivera'
   const { b } = w
   const red = 0x984a39
-  const infill = west ? 0xeeeae5 : style === 'hoop' ? 0x77899b : style === 'wine' ? ivory :
-    ['ink', 'ledge', 'vents', 'peak', 'visor', 'mauve', 'pine'].includes(style) ? h.enamel : paint
-  const lights = ['pink', 'mauve', 'round', 'slate', 'sea', 'balcony'].includes(style) ? 0 :
-    ['ink', 'ruby', 'ledge', 'vents', 'arch'].includes(style) ? 4 : 2
+  const infill = style === 'ink' ? paint : west ? 0xeeeae5 : style === 'hoop' ? 0x77899b : style === 'wine' ? ivory :
+    ['ledge', 'vents', 'peak', 'visor', 'mauve', 'pine'].includes(style) ? h.enamel : paint
+  const lights = ['ink', 'pink', 'mauve', 'round', 'slate', 'sea', 'balcony'].includes(style) ? 0 :
+    ['ruby', 'ledge', 'vents', 'arch'].includes(style) ? 4 : 2
   const ground = pairDrive(w, h, infill, lights, style === 'clay' || style === 'cedar' ? 0xa36459 : 0xb4ab9d,
-    style === 'pink' || style === 'gray' || style === 'hoop' || style === 'clay' ? 3 : 2)
+    style === 'pink' || style === 'gray' || style === 'hoop' || style === 'ink' || style === 'clay' ? 3 : 2)
   if (style === 'pink') fanlights(w, h, ground, 3)
   if (style === 'slate' || style === 'screen' || style === 'clay') {
     const x = garage + h.span / 2 + 0.62
@@ -213,7 +213,17 @@ function details(w: Wall, entry: Wall, front: Wall, main: Wall, h: Home, y: numb
   if (!['visor', 'wine', 'arch', 'balcony', 'tiles', 'ink', 'gray'].includes(style))
     main.ledge(sash, mid, floor + (style === 'clay' ? 1.47 : 0.46), span, 0.061, 0.071, 0.17)
   if (style === 'balcony') balcony(panel(main, mid - 1.6, mid + 1.6, 0.14), 3.31, y + 0.08, ivory, true)
-  if (style === 'ink' || style === 'visor' || style === 'pink') for (let j = -8; j <= 8; j++)
+  if (style === 'ink') {
+    main.face('flat', 0xaaa9a4, mid - 0.49, floor + 0.45, 0.98, height - 0.55, 0.163)
+    main.ledge(ivory, mid, floor + 0.45, span, 0.064, 0.05, 0.19)
+    for (const side of [-1, 1]) {
+      main.ledge(ivory, mid + side * span / 2, floor + height / 2, 0.07, height, 0.05, 0.19)
+      main.ledge(trim, mid + side * 0.49, floor + height / 2, 0.05, height, 0.05, 0.19)
+    }
+    main.ledge(trim, mid, floor + height + 0.32, span - 0.41, 0.11, 0.08, 0.12)
+    main.ledge(trim, mid, eave + 0.65, 0.11, 0.72, 0.08, 0.12)
+  }
+  if (style === 'visor' || style === 'pink') for (let j = -8; j <= 8; j++)
     main.ledge(iron, mid + j * 0.143, floor + height / 2, 0.022, height, 0.061, 0.194)
   if (style === 'ruby' || style === 'hoop') roundel(front, front.len / 2, eave + 0.45, 0.197, 12, 0.072)
   if (style === 'pink' || style === 'round' || south) roundel(front, south ? front.len - 0.68 : 0.68, y + 1.64, 0.31, 8, 0.061)
