@@ -24,6 +24,10 @@ const cedarModernRow = '0128692'
 const coralBoxModern = '0129056'
 const charcoalArchHip = '0131318'
 const skyBlueHipDark = '0131580'
+const limeHipRow = '0132306'
+const terracottaGableRow = '0133449'
+const sageBoxModern = '0133709'
+const iceGlassModern = '0134734'
 
 const lots = new Map<string, LotMeta>([
   [sageShutterBox, { anchor: -9344.68, count: 4, base: 8.71, top: 14.16 }],
@@ -41,6 +45,10 @@ const lots = new Map<string, LotMeta>([
   [coralBoxModern, { anchor: -9367.34, count: 8, base: 7.87, top: 17.81 }],
   [charcoalArchHip, { anchor: -9369.86, count: 8, base: 7.95, top: 13.88 }],
   [skyBlueHipDark, { anchor: -9376.33, count: 8, base: 7.96, top: 15.97 }],
+  [limeHipRow, { anchor: -9371.35, count: 8, base: 8.02, top: 14.7 }],
+  [terracottaGableRow, { anchor: -9376.85, count: 8, base: 7.94, top: 17.73 }],
+  [sageBoxModern, { anchor: -9386.05, count: 8, base: 8.04, top: 17.11 }],
+  [iceGlassModern, { anchor: -9380.65, count: 8, base: 7.96, top: 17.54 }],
 ])
 
 export const sunsetBatch03005Site = (id: string) => lots.has(id)
@@ -652,6 +660,179 @@ function buildSkyBlueHipDark(b: Batch, lot: Building, parts: Part[], near: boole
   leftWing.ledge(skyBlue, leftWing.len * 0.5, floor + 0.72, leftWing.len * 0.94, 1.45, 1.25, 0.62)
 }
 
+function buildLimeHipRow(b: Batch, lot: Building, parts: Part[], near: boolean) {
+  const p = lot.p
+  // West-facing Great Highway front: recessed left wing e2 (p[2]->p[3], len 1.80) + projecting main bay e4 (p[4]->p[5], len 4.53)
+  // Looking east: u=0 is left (north), u=L is right (south)
+  const leftWing = new Wall(b, ...p[2], ...p[3])
+  const front = new Wall(b, ...p[4], ...p[5])
+  const floor = b.at(...point(front, front.len / 2, 0))
+  const lo = Math.min(lot.base - 0.6, floor - 0.4)
+  const eave = lot.top
+  const lime = 0x8aa867
+  const shade = 0x6f8952
+  const roof = 0x4e392f
+  const white = 0xe2e4e6
+  const redDoor = 0x8b3a3a
+  const darkGarage = 0x3b2a26
+
+  shell(b, parts, p, lo, eave, lime, shade)
+  const L = front.len
+  // Lime 3rd-story setback penthouse band with thin eave
+  front.ledge(lime, L / 2, eave - 0.65, L * 0.94, 1.3, 0.16, 0.02)
+  front.ledge(shade, L / 2, eave + 0.04, L + 0.1, 0.14, 0.28, 0.1)
+  // Projecting 2nd-floor bay + dark brown hipped roof cap
+  front.ledge(lime, L / 2, floor + 3.7, L * 0.96, 2.5, 0.44, 0.22)
+  front.ledge(roof, L / 2, floor + 5.02, L + 0.06, 0.28, 0.5, 0.25)
+  front.ledge(roof, L / 2, floor + 5.26, L * 0.68, 0.24, 0.44, 0.22)
+  leftWing.ledge(shade, leftWing.len / 2, eave - 0.12, leftWing.len + 0.12, 0.2, 0.24, 0.12)
+  lot.top = Math.max(lot.top, eave + 0.22)
+  if (!near) return
+
+  // 3rd-story wide horizontal white-trimmed window
+  windowPane(front, L * 0.48, floor + 5.45, L * 0.72, 1.12, 3, 0.14, white)
+  // Projecting 2nd-floor bay: wide white-trimmed square window on right + small plaque on left (out > 0.44)
+  windowPane(front, L * 0.66, floor + 2.95, 1.95, 1.58, 2, 0.46, white)
+  front.face('flat', shade, L * 0.24 - 0.18, floor + 3.65, 0.36, 0.42, 0.45)
+  // Ground floor recessed reddish-brown horizontal-pane garage door + narrow red entry door on right
+  front.face('flat', darkGarage, L * 0.14, floor, 2.65, 2.12, 0.05)
+  for (const gy of [floor + 0.52, floor + 1.04, floor + 1.56]) {
+    front.face('flat', shade, L * 0.14 + 0.12, gy, 2.41, 0.05, 0.062)
+  }
+  front.face('flat', redDoor, L * 0.78, floor, 0.76, 2.08, 0.05)
+
+  // Left recessed wing: white-trimmed upper window + lime stepped stair wall
+  windowPane(leftWing, leftWing.len * 0.5, floor + 2.95, 1.18, 1.52, 1, 0.06, white)
+  leftWing.ledge(lime, leftWing.len * 0.5, floor + 0.72, leftWing.len * 0.94, 1.45, 1.25, 0.62)
+}
+
+function buildTerracottaGableRow(b: Batch, lot: Building, parts: Part[], near: boolean) {
+  const p = lot.p
+  // West-facing Great Highway front: recessed left wing e2 (p[2]->p[3], len 2.13) + projecting main bay e4 (p[4]->p[5], len 4.40)
+  // Looking east: u=0 is left (north), u=L is right (south)
+  const leftWing = new Wall(b, ...p[2], ...p[3])
+  const front = new Wall(b, ...p[4], ...p[5])
+  const floor = b.at(...point(front, front.len / 2, 0))
+  const lo = Math.min(lot.base - 0.6, floor - 0.4)
+  const eave = lot.top
+  const terra = 0x9e5e58
+  const shade = 0x804945
+  const white = 0xe0e2e4
+  const roof = 0x28272a
+  const darkGarage = 0x1c1d20
+
+  shell(b, parts, p, lo, eave, terra, shade)
+  const L = front.len
+  // Pitched gable cap at 3rd-story top
+  front.ledge(terra, L / 2, eave + 0.24, L * 0.92, 0.48, 0.28, 0.14)
+  front.ledge(terra, L / 2, eave + 0.58, L * 0.58, 0.34, 0.28, 0.14)
+  front.ledge(white, L / 2, eave + 0.8, L * 0.32, 0.16, 0.32, 0.16)
+  // Projecting 2nd-floor bay + pitched gable trim
+  front.ledge(terra, L / 2, floor + 3.7, L * 0.94, 2.45, 0.42, 0.21)
+  front.ledge(roof, L / 2, floor + 5.0, L + 0.04, 0.24, 0.48, 0.24)
+  front.ledge(terra, L / 2, floor + 5.24, L * 0.54, 0.28, 0.44, 0.22)
+  leftWing.ledge(shade, leftWing.len / 2, eave - 0.12, leftWing.len + 0.12, 0.22, 0.24, 0.12)
+  lot.top = Math.max(lot.top, eave + 0.92)
+  if (!near) return
+
+  // 3rd-story arched-top right window + small left vertical window
+  windowPane(front, L * 0.64, floor + 5.65, 1.52, 1.48, 1, 0.06, white)
+  front.face('flat', white, L * 0.64 - 0.62, floor + 7.1, 1.24, 0.2, 0.055)
+  windowPane(front, L * 0.22, floor + 5.75, 0.62, 1.15, 1, 0.06, white)
+  // Projecting 2nd-floor bay: wide right window + small left vertical window (out > 0.42)
+  windowPane(front, L * 0.62, floor + 2.95, 1.95, 1.58, 2, 0.44, white)
+  windowPane(front, L * 0.2, floor + 3.15, 0.58, 1.05, 1, 0.44, white)
+  // Ground floor dark shadowed garage/entry
+  front.face('flat', darkGarage, L * 0.16, floor, 2.85, 2.18, 0.05)
+
+  // Left recessed wing: white-trimmed upper windows + terracotta lower stair wall
+  windowPane(leftWing, leftWing.len * 0.5, floor + 5.55, 1.18, 1.42, 1, 0.06, white)
+  windowPane(leftWing, leftWing.len * 0.5, floor + 2.95, 1.18, 1.42, 1, 0.06, white)
+  leftWing.ledge(terra, leftWing.len * 0.5, floor + 0.72, leftWing.len * 0.94, 1.45, 1.25, 0.62)
+}
+
+function buildSageBoxModern(b: Batch, lot: Building, parts: Part[], near: boolean) {
+  const p = lot.p
+  // West-facing Great Highway front: recessed left wing e0 (p[0]->p[1], len 1.50) + projecting main bay e2 (p[2]->p[3], len 4.50)
+  // Looking east: u=0 is left (north), u=L is right (south)
+  const leftWing = new Wall(b, ...p[0], ...p[1])
+  const front = new Wall(b, ...p[2], ...p[3])
+  const floor = b.at(...point(front, front.len / 2, 0))
+  const lo = Math.min(lot.base - 0.6, floor - 0.4)
+  const eave = lot.top
+  const sage = 0x7b8582
+  const shade = 0x636c69
+  const white = 0xe0e4e6
+  const darkGarage = 0x1c1e20
+
+  shell(b, parts, p, lo, eave, sage, shade)
+  const L = front.len
+  // Projecting 2nd-floor cube bay + crisp flat parapet coping at top
+  front.ledge(sage, L / 2, floor + 3.7, L * 0.96, 2.5, 0.48, 0.24)
+  front.ledge(shade, L / 2, floor + 4.98, L + 0.04, 0.14, 0.52, 0.26)
+  front.ledge(shade, L / 2, eave + 0.06, L + 0.14, 0.18, 0.32, 0.16)
+  leftWing.ledge(shade, leftWing.len / 2, eave - 0.12, leftWing.len + 0.12, 0.2, 0.24, 0.12)
+  lot.top = Math.max(lot.top, eave + 0.2)
+  if (!near) return
+
+  // 3rd-story wide white-trimmed horizontal clerestory window on right
+  windowPane(front, L * 0.64, floor + 5.55, 2.15, 1.18, 2, 0.06, white)
+  // Projecting 2nd-floor cube bay: square white-trimmed window (out > 0.48)
+  windowPane(front, L * 0.42, floor + 3.05, 1.58, 1.48, 1, 0.5, white)
+  // Ground floor dark recessed garage opening
+  front.face('flat', darkGarage, L * 0.28, floor, 2.55, 2.18, 0.05)
+
+  // Left recessed wing: narrow upper window + stepped sage stair wall
+  windowPane(leftWing, leftWing.len * 0.5, floor + 2.95, 0.95, 1.45, 1, 0.06, white)
+  leftWing.ledge(sage, leftWing.len * 0.5, floor + 0.72, leftWing.len * 0.94, 1.45, 1.25, 0.62)
+}
+
+function buildIceGlassModern(b: Batch, lot: Building, parts: Part[], near: boolean) {
+  const p = lot.p
+  // West-facing Great Highway front: recessed left wing e2 (p[2]->p[3], len 2.05) + projecting main bay e4 (p[4]->p[5], len 4.44)
+  // Looking east: u=0 is left (north), u=L is right (south)
+  const leftWing = new Wall(b, ...p[2], ...p[3])
+  const front = new Wall(b, ...p[4], ...p[5])
+  const floor = b.at(...point(front, front.len / 2, 0))
+  const lo = Math.min(lot.base - 0.6, floor - 0.4)
+  const eave = lot.top
+  const ice = 0xaab4ba
+  const shade = 0x8c969c
+  const slateBase = 0x2d323a
+  const darkTrim = 0x24282c
+  const garageLight = 0x8d959b
+
+  shell(b, parts, p, lo, eave, ice, shade)
+  const L = front.len
+  // Thin overhanging 3rd-story penthouse eave
+  front.ledge(ice, L / 2, eave + 0.06, L + 0.16, 0.16, 0.42, 0.18)
+  // Projecting 2nd-floor flat modern box bay
+  front.ledge(ice, L / 2, floor + 3.7, L * 0.96, 2.5, 0.48, 0.24)
+  front.ledge(shade, L / 2, floor + 4.98, L + 0.04, 0.12, 0.52, 0.26)
+  leftWing.ledge(shade, leftWing.len / 2, eave - 0.1, leftWing.len + 0.12, 0.18, 0.26, 0.13)
+  lot.top = Math.max(lot.top, eave + 0.2)
+  if (!near) return
+
+  // 3rd-story wide full-height 3-pane glazing behind slim dark deck railing
+  windowPane(front, L * 0.5, floor + 5.25, L * 0.84, 2.15, 3, 0.06, darkTrim)
+  front.face('flat', darkTrim, L * 0.08, floor + 5.95, L * 0.84, 0.055, 0.28)
+  front.face('flat', darkTrim, L * 0.08, floor + 5.25, L * 0.84, 0.055, 0.28)
+  // Projecting 2nd-floor box: wide 3-pane dark-framed window (out > 0.48)
+  windowPane(front, L * 0.56, floor + 2.95, 2.65, 1.55, 3, 0.5, darkTrim)
+  // Ground floor dark slate base + frosted glass-pane garage door + small pale entry door
+  front.face('flat', slateBase, 0, floor, L, 2.42, 0.03)
+  front.face('flat', garageLight, L * 0.22, floor, 2.15, 2.12, 0.05)
+  for (const gy of [floor + 0.5, floor + 1.0, floor + 1.5, floor + 1.98]) {
+    front.face('flat', darkTrim, L * 0.22 + 0.08, gy, 1.99, 0.045, 0.062)
+  }
+  front.face('flat', ice, L * 0.78, floor, 0.78, 2.08, 0.05)
+
+  // Left recessed wing: 3rd-story window, small vertical lower window, solid light-grey patio privacy wall
+  windowPane(leftWing, leftWing.len * 0.5, floor + 5.45, 1.32, 1.55, 1, 0.06, darkTrim)
+  windowPane(leftWing, leftWing.len * 0.5, floor + 3.15, 0.58, 0.92, 1, 0.06, darkTrim)
+  leftWing.ledge(ice, leftWing.len * 0.5, floor + 0.88, leftWing.len * 0.96, 1.76, 1.25, 0.62)
+}
+
 export function sunsetBatch03005(b: Batch, lot: Building, near: boolean) {
   const meta = lots.get(lot.id)
   if (!meta || lot.p[0][0] !== meta.anchor || lot.p.length !== meta.count) return
@@ -671,6 +852,10 @@ export function sunsetBatch03005(b: Batch, lot: Building, near: boolean) {
   else if (lot.id === coralBoxModern) buildCoralBoxModern(b, lot, parts, near)
   else if (lot.id === charcoalArchHip) buildCharcoalArchHip(b, lot, parts, near)
   else if (lot.id === skyBlueHipDark) buildSkyBlueHipDark(b, lot, parts, near)
+  else if (lot.id === limeHipRow) buildLimeHipRow(b, lot, parts, near)
+  else if (lot.id === terracottaGableRow) buildTerracottaGableRow(b, lot, parts, near)
+  else if (lot.id === sageBoxModern) buildSageBoxModern(b, lot, parts, near)
+  else if (lot.id === iceGlassModern) buildIceGlassModern(b, lot, parts, near)
   lot.top = Math.max(lot.top, ...parts.map(part => part.top))
   return recordProfile(lot, parts)
 }
