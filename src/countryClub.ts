@@ -414,9 +414,9 @@ export type RowFront = {
   // The garage opening has a rounded head: how far down its sides the curve starts.
   vault?: number
   // Openings with a round head: centre, foot below the roof line, width, height,
-  // rise of the head, colour and the colour of the rim. One over another
-  // stands in front of it.
-  rounds?: [number, number, number, number, number, number, number?][]
+  // rise of the head, colour, the colour of the rim and how far out. One over
+  // another stands in front of it unless its own place is given.
+  rounds?: [number, number, number, number, number, number, number?, number?][]
   // Plaster garlands: centre, height above the roof line and colour.
   swags?: [number, number, number][]
   // Solid pieces on or behind the wall: start, end, foot below the roof line,
@@ -1992,8 +1992,8 @@ export function rowFront(w: Wall, base: number, roofline: number, near: boolean,
     w.ledge(s.trim, at, sill - 0.05, span + 0.14, 0.1, 0.2, o + 0.08)
     if (hung && s.shutters !== undefined) w.face('flat', s.shutters, at + hung * (span / 2 + 0.04 + leaf / 2) - leaf / 2, sill, leaf, height, o)
   }
-  for (const [i, [at, below, span, height, rise, paint, rim]] of (s.rounds ?? []).entries()) {
-    const sill = top - below, spring = sill + height - rise, o = (sill > floor - 0.02 ? outAt(at) : 0) + 0.035 + i * 0.012
+  for (const [i, [at, below, span, height, rise, paint, rim, stand]] of (s.rounds ?? []).entries()) {
+    const sill = top - below, spring = sill + height - rise, o = stand ?? (sill > floor - 0.02 ? outAt(at) : 0) + 0.035 + i * 0.012
     const curve = (j: number) => w.pt(at + span / 2 * Math.cos(j * Math.PI / 12), spring + rise * Math.sin(j * Math.PI / 12), o)
     if (height > rise) w.face('flat', paint, at - span / 2, sill, span, height - rise, o)
     for (let j = 0; j < 12; j++) w.b.triangle('flat', paint, w.pt(at, spring, o), curve(j), curve(j + 1))
